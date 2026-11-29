@@ -7,13 +7,11 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
-  pages: write
-  id-token: write
+  contents: write
 
 concurrency:
-  group: pages
-  cancel-in-progress: true
+  group: maj-donnees
+  cancel-in-progress: false
 
 jobs:
   maj:
@@ -46,25 +44,15 @@ jobs:
       - name: Générer le site
         run: node tools/build-data.mjs
 
-      - name: Préparer le dossier à publier
+      - name: Publier si les données ont changé
         run: |
-          mkdir -p publication
-          cp index.html publication/
-          cp -r assets publication/
-          rm -f publication/assets/js/data.js.bak
-          touch publication/.nojekyll
-
-      - uses: actions/configure-pages@v5
-        with:
-          enablement: true
-
-      - uses: actions/upload-pages-artifact@v3
-        with:
-          path: publication
-
-      - uses: actions/deploy-pages@v4
-        id: deployment
-
-      - name: Adresse du site
-        run: |
-          echo "Site en ligne : ${{ steps.deployment.outputs.page_url }}"
+          git config user.name "Perigny Ping"
+          git config user.email "classements@perigny-ping.fr"
+          if git diff --quiet -- assets/js/data.js; then
+            echo "Aucune évolution, rien à publier."
+          else
+            git add assets/js/data.js
+            git commit -m "Mise à jour des données du $(date +'%d/%m/%Y %H:%M')"
+            git push
+            echo "Site mis à jour."
+          fi
