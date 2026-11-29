@@ -1,0 +1,67 @@
+name: Mise à jour des données
+
+# Toutes les heures, et à la demande depuis l'onglet Actions.
+on:
+  schedule:
+    - cron: "5 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  maj:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+
+      - name: Vérifier Chrome
+        run: google-chrome --version
+
+      # La base est conservée d'un passage à l'autre : le rafraîchissement reste
+      # incrémental (1 appel quand rien n'a changé) et rien n'est perdu en cas d'échec.
+      - uses: actions/cache@v4
+        with:
+          path: data
+          key: perigny-db-${{ github.run_id }}
+          restore-keys: |
+            perigny-db-
+
+      - name: Rafraîchir la base FFTT
+        env:
+          FFTT_ID: ${{ secrets.FFTT_ID }}
+          FFTT_PW: ${{ secrets.FFTT_PW }}
+        run: node tools/refresh.mjs
+
+      - name: Générer le site
+        run: node tools/build-data.mjs
+
+      - name: Préparer le dossier à publier
+        run: |
+          mkdir -p publication
+          cp index.html publication/
+          cp -r assets publication/
+          rm -f publication/assets/js/data.js.bak
+          touch publication/.nojekyll
+
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: publication
+
+      - uses: actions/deploy-pages@v4
+        id: deployment
+
+      - name: Adresse du site
+        run: echo "Site en ligne : ${{ steps.deployment.outputs.page_url }}"

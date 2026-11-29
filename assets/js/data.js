@@ -1,0 +1,21536 @@
+window.PP_DATA = {
+ "meta": {
+  "source": "FFTT — API Smartping",
+  "sourceUrl": "https://www.fftt.com",
+  "maj": "2026-11-29",
+  "phase": "Phase 1",
+  "demo": false,
+  "note": "Classements officiels, points mensuels et résultats de la saison en cours."
+ },
+ "club": {
+  "nom": "Périgny Ping",
+  "numero": "10170042",
+  "ville": "Périgny",
+  "departement": "Charente-Maritime (17)",
+  "comite": "Comité Départemental 17",
+  "ligue": "Nouvelle-Aquitaine",
+  "salle": "Gymnase du Complexe Sportif — 6C rue de Saint-Rogatien, 17180 Périgny",
+  "federation": "FFTT",
+  "saisonCourante": "2026-2027",
+  "saisons": [
+   "2026-2027"
+  ],
+  "site": "https://www.perigny-ping.net",
+  "president": "Loïc Fouquet"
+ },
+ "joueurs": [
+  {
+   "id": "thierry-abgrall",
+   "nom": "Abgrall",
+   "prenom": "Thierry",
+   "categorie": "Vétéran 55",
+   "famille": "Vétérans",
+   "licence": "5956415",
+   "sexe": "H",
+   "type": "Compétition",
+   "classe": 14,
+   "points": 1478.5,
+   "pointsOfficiels": 1464,
+   "pointsMensuels": 1478.5,
+   "variation": 14.5,
+   "progMensuelle": 14,
+   "historique": [
+    {
+     "date": "2009-03-01",
+     "points": 1000
+    },
+    {
+     "date": "2009-10-01",
+     "points": 1000
+    },
+    {
+     "date": "2010-03-01",
+     "points": 1000
+    },
+    {
+     "date": "2011-03-01",
+     "points": 1000
+    },
+    {
+     "date": "2011-10-01",
+     "points": 1000
+    },
+    {
+     "date": "2012-03-01",
+     "points": 991
+    },
+    {
+     "date": "2012-10-01",
+     "points": 1145
+    },
+    {
+     "date": "2013-03-01",
+     "points": 1189
+    },
+    {
+     "date": "2013-10-01",
+     "points": 1405
+    },
+    {
+     "date": "2014-03-01",
+     "points": 1417
+    },
+    {
+     "date": "2014-10-01",
+     "points": 1455
+    },
+    {
+     "date": "2015-03-01",
+     "points": 1476
+    },
+    {
+     "date": "2015-10-01",
+     "points": 1597
+    },
+    {
+     "date": "2016-03-01",
+     "points": 1609
+    },
+    {
+     "date": "2016-10-01",
+     "points": 1622
+    },
+    {
+     "date": "2017-03-01",
+     "points": 1614
+    },
+    {
+     "date": "2017-10-01",
+     "points": 1593
+    },
+    {
+     "date": "2018-03-01",
+     "points": 1569
+    },
+    {
+     "date": "2018-10-01",
+     "points": 1547
+    },
+    {
+     "date": "2019-03-01",
+     "points": 1520
+    },
+    {
+     "date": "2022-03-01",
+     "points": 1516
+    },
+    {
+     "date": "2022-10-01",
+     "points": 1568
+    },
+    {
+     "date": "2023-03-01",
+     "points": 1578
+    },
+    {
+     "date": "2023-10-01",
+     "points": 1575
+    },
+    {
+     "date": "2024-03-01",
+     "points": 1549
+    },
+    {
+     "date": "2024-10-01",
+     "points": 1538
+    },
+    {
+     "date": "2025-03-01",
+     "points": 1512
+    },
+    {
+     "date": "2025-10-01",
+     "points": 1519
+    },
+    {
+     "date": "2026-03-01",
+     "points": 1487
+    },
+    {
+     "date": "2026-10-01",
+     "points": 1464
+    },
+    {
+     "date": "2026-11-29",
+     "points": 1478.5
+    }
+   ]
+  },
+  {
+   "id": "anthony-morvan",
+   "nom": "Morvan",
+   "prenom": "Anthony",
+   "categorie": "Vétéran 45",
+   "famille": "Vétérans",
+   "licence": "7815339",
+   "sexe": "H",
+   "type": "Compétition",
+   "classe": 13,
+   "points": 1351,
+   "pointsOfficiels": 1354,
+   "pointsMensuels": 1351,
+   "variation": -3,
+   "progMensuelle": 1,
+   "historique": [
+    {
+     "date": "2002-03-01",
+     "points": 1640
+    },
+    {
+     "date": "2002-10-01",
+     "points": 1642
+    },
+    {
+     "date": "2003-03-01",
+     "points": 1624
+    },
+    {
+     "date": "2003-10-01",
+     "points": 1586
+    },
+    {
+     "date": "2004-10-01",
+     "points": 1614
+    },
+    {
+     "date": "2005-03-01",
+     "points": 1609
+    },
+    {
+     "date": "2005-10-01",
+     "points": 1645
+    },
+    {
+     "date": "2016-10-01",
+     "points": 1195
+    },
+    {
+     "date": "2017-03-01",
+     "points": 1187
+    },
+    {
+     "date": "2017-10-01",
+     "points": 1219
+    },
+    {
+     "date": "2018-03-01",
+     "points": 1282
+    },
+    {
+     "date": "2018-10-01",
+     "points": 1276
+    },
+    {
+     "date": "2019-03-01",
+     "points": 1300
+    },
+    {
+     "date": "2019-10-01",
+     "points": 1339
+    },
+    {
+     "date": "2020-03-01",
+     "points": 1347
+    },
+    {
+     "date": "2020-10-01",
+     "points": 1319
+    },
+    {
+     "date": "2021-03-01",
+     "points": 1319
+    },
+    {
+     "date": "2021-10-01",
+     "points": 1331
+    },
+    {
+     "date": "2022-03-01",
+     "points": 1337
+    },
+    {
+     "date": "2022-10-01",
+     "points": 1339
+    },
+    {
+     "date": "2023-03-01",
+     "points": 1354
+    },
+    {
+     "date": "2023-10-01",
+     "points": 1405
+    },
+    {
+     "date": "2024-03-01",
+     "points": 1400
+    },
+    {
+     "date": "2024-10-01",
+     "points": 1428
+    },
+    {
+     "date": "2025-03-01",
+     "points": 1414
+    },
+    {
+     "date": "2025-10-01",
+     "points": 1397
+    },
+    {
+     "date": "2026-03-01",
+     "points": 1378
+    },
+    {
+     "date": "2026-10-01",
+     "points": 1354
+    },
+    {
+     "date": "2026-11-29",
+     "points": 1351
+    }
+   ]
+  },
+  {
+   "id": "jean-yves-louarn",
+   "nom": "Louarn",
+   "prenom": "Jean Yves",
+   "categorie": "Vétéran 60",
+   "famille": "Vétérans",
+   "licence": "867316",
+   "sexe": "H",
+   "type": "Compétition",
+   "classe": 12,
+   "points": 1334.5,
+   "pointsOfficiels": 1298,
+   "pointsMensuels": 1334.5,
+   "variation": 36.5,
+   "progMensuelle": 23.5,
+   "historique": [
+    {
+     "date": "2003-10-01",
+     "points": 1250
+    },
+    {
+     "date": "2004-03-01",
+     "points": 1431
+    },
+    {
+     "date": "2004-10-01",
+     "points": 1580
+    },
+    {
+     "date": "2005-03-01",
+     "points": 1631
+    },
+    {
+     "date": "2005-10-01",
+     "points": 1655
+    },
+    {
+     "date": "2006-03-01",
+     "points": 1674
+    },
+    {
+     "date": "2006-10-01",
+     "points": 1638
+    },
+    {
+     "date": "2007-03-01",
+     "points": 1592
+    },
+    {
+     "date": "2007-10-01",
+     "points": 1613
+    },
+    {
+     "date": "2008-03-01",
+     "points": 1565
+    },
+    {
+     "date": "2008-10-01",
+     "points": 1614
+    },
+    {
+     "date": "2009-03-01",
+     "points": 1608
+    },
+    {
+     "date": "2009-10-01",
+     "points": 1617
+    },
+    {
+     "date": "2010-03-01",
+     "points": 1647
+    },
+    {
+     "date": "2010-10-01",
+     "points": 1600
+    },
+    {
+     "date": "2011-03-01",
+     "points": 1518
+    },
+    {
+     "date": "2011-10-01",
+     "points": 1562
+    },
+    {
+     "date": "2012-03-01",
+     "points": 1541
+    },
+    {
+     "date": "2012-10-01",
+     "points": 1538
+    },
+    {
+     "date": "2013-03-01",
+     "points": 1564
+    },
+    {
+     "date": "2013-10-01",
+     "points": 1510
+    },
+    {
+     "date": "2014-03-01",
+     "points": 1475
+    },
+    {
+     "date": "2014-10-01",
+     "points": 1463
+    },
+    {
+     "date": "2015-03-01",
+     "points": 1437
+    },
+    {
+     "date": "2015-10-01",
+     "points": 1408
+    },
+    {
+     "date": "2016-03-01",
+     "points": 1353
+    },
+    {
+     "date": "2016-10-01",
+     "points": 1345
+    },
+    {
+     "date": "2017-03-01",
+     "points": 1324
+    },
+    {
+     "date": "2017-10-01",
+     "points": 1331
+    },
+    {
+     "date": "2018-03-01",
+     "points": 1358
+    },
+    {
+     "date": "2018-10-01",
+     "points": 1369
+    },
+    {
+     "date": "2019-03-01",
+     "points": 1358
+    },
+    {
+     "date": "2019-10-01",
+     "points": 1416
+    },
+    {
+     "date": "2020-03-01",
+     "points": 1374
+    },
+    {
+     "date": "2020-10-01",
+     "points": 1381
+    },
+    {
+     "date": "2021-03-01",
+     "points": 1381
+    },
+    {
+     "date": "2021-10-01",
+     "points": 1383
+    },
+    {
+     "date": "2022-03-01",
+     "points": 1394
+    },
+    {
+     "date": "2022-10-01",
+     "points": 1420
+    },
+    {
+     "date": "2023-03-01",
+     "points": 1382
+    },
+    {
+     "date": "2023-10-01",
+     "points": 1401
+    },
+    {
+     "date": "2024-03-01",
+     "points": 1396
+    },
+    {
+     "date": "2024-10-01",
+     "points": 1400
+    },
+    {
+     "date": "2025-03-01",
+     "points": 1360
+    },
+    {
+     "date": "2025-10-01",
+     "points": 1364
+    },
+    {
+     "date": "2026-03-01",
+     "points": 1357
+    },
+    {
+     "date": "2026-10-01",
+     "points": 1298
+    },
+    {
+     "date": "2026-11-29",
+     "points": 1334.5
+    }
+   ]
+  },
+  {
+   "id": "marc-autusse",
+   "nom": "Autusse",
+   "prenom": "Marc",
+   "categorie": "Senior",
+   "famille": "Seniors",
+   "licence": "364175",
+   "sexe": "H",
+   "type": "Compétition",
+   "classe": 13,
+   "points": 1333,
+   "pointsOfficiels": 1331,
+   "pointsMensuels": 1333,
+   "variation": 2,
+   "progMensuelle": 1.5,
+   "historique": [
+    {
+     "date": "2002-03-01",
+     "points": 789
+    },
+    {
+     "date": "2002-10-01",
+     "points": 797
+    },
+    {
+     "date": "2005-10-01",
+     "points": 650
+    },
+    {
+     "date": "2006-03-01",
+     "points": 659
+    },
+    {
+     "date": "2006-10-01",
+     "points": 739
+    },
+    {
+     "date": "2007-03-01",
+     "points": 803
+    },
+    {
+     "date": "2007-10-01",
+     "points": 919
+    },
+    {
+     "date": "2008-03-01",
+     "points": 1049
+    },
+    {
+     "date": "2008-10-01",
+     "points": 1186
+    },
+    {
+     "date": "2009-03-01",
+     "points": 1370
+    },
+    {
+     "date": "2010-10-01",
+     "points": 1420
+    },
+    {
+     "date": "2011-03-01",
+     "points": 1435
+    },
+    {
+     "date": "2011-10-01",
+     "points": 1424
+    },
+    {
+     "date": "2012-03-01",
+     "points": 1422
+    },
+    {
+     "date": "2017-03-01",
+     "points": 1257
+    },
+    {
+     "date": "2017-10-01",
+     "points": 1281
+    },
+    {
+     "date": "2018-03-01",
+     "points": 1324
+    },
+    {
+     "date": "2018-10-01",
+     "points": 1354
+    },
+    {
+     "date": "2019-03-01",
+     "points": 1368
+    },
+    {
+     "date": "2019-10-01",
+     "points": 1425
+    },
+    {
+     "date": "2020-03-01",
+     "points": 1421
+    },
+    {
+     "date": "2020-10-01",
+     "points": 1395
+    },
+    {
+     "date": "2021-03-01",
+     "points": 1395
+    },
+    {
+     "date": "2021-10-01",
+     "points": 1376
+    },
+    {
+     "date": "2022-03-01",
+     "points": 1393
+    },
+    {
+     "date": "2022-10-01",
+     "points": 1368
+    },
+    {
+     "date": "2023-03-01",
+     "points": 1406
+    },
+    {
+     "date": "2023-10-01",
+     "points": 1375
+    },
+    {
+     "date": "2024-03-01",
+     "points": 1335
+    },
+    {
+     "date": "2024-10-01",
+     "points": 1346
+    },
+    {
+     "date": "2025-03-01",
+     "points": 1324
+    },
+    {
+     "date": "2025-10-01",
+     "points": 1347
+    },
+    {
+     "date": "2026-03-01",
+     "points": 1371
+    },
+    {
+     "date": "2026-10-01",
+     "points": 1331
+    },
+    {
+     "date": "2026-11-29",
+     "points": 1333
+    }
+   ]
+  },
+  {
+   "id": "alexandre-dang",
+   "nom": "Dang",
+   "prenom": "Alexandre",
+   "categorie": "Senior",
+   "famille": "Seniors",
+   "licence": "9417484",
+   "sexe": "H",
+   "type": "Compétition",
+   "classe": 12,
+   "points": 1202.5,
+   "pointsOfficiels": 1218,
+   "pointsMensuels": 1202.5,
+   "variation": -15.5,
+   "progMensuelle": 0,
+   "historique": [
+    {
+     "date": "2002-03-01",
+     "points": 884
+    },
+    {
+     "date": "2002-10-01",
+     "points": 981
+    },
+    {
+     "date": "2003-03-01",
+     "points": 1041
+    },
+    {
+     "date": "2003-10-01",
+     "points": 1336
+    },
+    {
+     "date": "2004-03-01",
+     "points": 1357
+    },
+    {
+     "date": "2004-10-01",
+     "points": 1352
+    },
+    {
+     "date": "2005-03-01",
+     "points": 1391
+    },
+    {
+     "date": "2005-10-01",
+     "points": 1443
+    },
+    {
+     "date": "2006-03-01",
+     "points": 1496
+    },
+    {
+     "date": "2006-10-01",
+     "points": 1644
+    },
+    {
+     "date": "2007-03-01",
+     "points": 1668
+    },
+    {
+     "date": "2007-10-01",
+     "points": 1655
+    },
+    {
+     "date": "2008-03-01",
+     "points": 1527
+    },
+    {
+     "date": "2008-10-01",
+     "points": 1538
+    },
+    {
+     "date": "2009-03-01",
+     "points": 1510
+    },
+    {
+     "date": "2009-10-01",
+     "points": 1472
+    },
+    {
+     "date": "2010-03-01",
+     "points": 1470
+    },
+    {
+     "date": "2010-10-01",
+     "points": 1569
+    },
+    {
+     "date": "2011-03-01",
+     "points": 1539
+    },
+    {
+     "date": "2014-10-01",
+     "points": 1319
+    },
+    {
+     "date": "2015-03-01",
+     "points": 1317
+    },
+    {
+     "date": "2024-10-01",
+     "points": 1117
+    },
+    {
+     "date": "2025-03-01",
+     "points": 1208
+    },
+    {
+     "date": "2025-10-01",
+     "points": 1215
+    },
+    {
+     "date": "2026-03-01",
+     "points": 1192
+    },
+    {
+     "date": "2026-10-01",
+     "points": 1218
+    },
+    {
+     "date": "2026-11-29",
+     "points": 1202.5
+    }
+   ]
+  },
+  {
+   "id": "arnaud-pineau",
+   "nom": "Pineau",
+   "prenom": "Arnaud",
+   "categorie": "Senior",
+   "famille": "Seniors",
+   "licence": "365942",
+   "sexe": "H",
+   "type": "Compétition",
+   "classe": 10,
+   "points": 1149,
+   "pointsOfficiels": 1076,
+   "pointsMensuels": 1149,
+   "variation": 73,
+   "progMensuelle": 70.5,
+   "historique": [
+    {
+     "date": "2008-10-01",
+     "points": 650
+    },
+    {
+     "date": "2009-03-01",
+     "points": 667
+    },
+    {
+     "date": "2009-10-01",
+     "points": 660
+    },
+    {
+     "date": "2010-03-01",
+     "points": 660
+    },
+    {
+     "date": "2010-10-01",
+     "points": 660
+    },
+    {
+     "date": "2011-03-01",
+     "points": 645
+    },
+    {
+     "date": "2011-10-01",
+     "points": 630
+    },
+    {
+     "date": "2012-03-01",
+     "points": 681
+    },
+    {
+     "date": "2012-10-01",
+     "points": 718
+    },
+    {
+     "date": "2013-03-01",
+     "points": 789
+    },
+    {
+     "date": "2013-10-01",
+     "points": 872
+    },
+    {
+     "date": "2014-03-01",
+     "points": 953
+    },
+    {
+     "date": "2014-10-01",
+     "points": 959
+    },
+    {
+     "date": "2015-03-01",
+     "points": 1055
+    },
+    {
+     "date": "2015-10-01",
+     "points": 1057
+    },
+    {
+     "date": "2016-03-01",
+     "points": 1169
+    },
+    {
+     "date": "2016-10-01",
+     "points": 1141
+    },
+    {
+     "date": "2017-03-01",
+     "points": 1180
+    },
+    {
+     "date": "2017-10-01",
+     "points": 1224
+    },
+    {
+     "date": "2018-03-01",
+     "points": 1256
+    },
+    {
+     "date": "2018-10-01",
+     "points": 1198
+    },
+    {
+     "date": "2019-03-01",
+     "points": 1208
+    },
+    {
+     "date": "2019-10-01",
+     "points": 1173
+    },
+    {
+     "date": "2020-03-01",
+     "points": 1176
+    },
+    {
+     "date": "2022-03-01",
+     "points": 1187
+    },
+    {
+     "date": "2022-10-01",
+     "points": 1233
+    },
+    {
+     "date": "2023-03-01",
+     "points": 1217
+    },
+    {
+     "date": "2023-10-01",
+     "points": 1226
+    },
+    {
+     "date": "2026-11-29",
+     "points": 1149
+    }
+   ]
+  },
+  {
+   "id": "loic-fouquet",
+   "nom": "Fouquet",
+   "prenom": "Loic",
+   "categorie": "Senior",
+   "famille": "Seniors",
+   "licence": "363867",
+   "sexe": "H",
+   "type": "Compétition",
+   "classe": 11,
+   "points": 1131,
+   "pointsOfficiels": 1124,
+   "pointsMensuels": 1131,
+   "variation": 7,
+   "progMensuelle": 1,
+   "historique": [
+    {
+     "date": "2002-03-01",
+     "points": 831
+    },
+    {
+     "date": "2002-10-01",
+     "points": 795
+    },
+    {
+     "date": "2003-03-01",
+     "points": 752
+    },
+    {
+     "date": "2003-10-01",
+     "points": 751
+    },
+    {
+     "date": "2005-10-01",
+     "points": 650
+    },
+    {
+     "date": "2006-03-01",
+     "points": 650
+    },
+    {
+     "date": "2010-03-01",
+     "points": 500
+    },
+    {
+     "date": "2010-10-01",
+     "points": 500
+    },
+    {
+     "date": "2011-03-01",
+     "points": 589
+    },
+    {
+     "date": "2011-10-01",
+     "points": 696
+    },
+    {
+     "date": "2012-03-01",
+     "points": 789
+    },
+    {
+     "date": "2012-10-01",
+     "points": 856
+    },
+    {
+     "date": "2013-03-01",
+     "points": 963
+    },
+    {
+     "date": "2013-10-01",
+     "points": 994
+    },
+    {
+     "date": "2014-03-01",
+     "points": 999
+    },
+    {
+     "date": "2014-10-01",
+     "points": 1034
+    },
+    {
+     "date": "2015-03-01",
+     "points": 979
+    },
+    {
+     "date": "2015-10-01",
+     "points": 935
+    },
+    {
+     "date": "2016-03-01",
+     "points": 961
+    },
+    {
+     "date": "2016-10-01",
+     "points": 972
+    },
+    {
+     "date": "2017-03-01",
+     "points": 1010
+    },
+    {
+     "date": "2017-10-01",
+     "points": 1007
+    },
+    {
+     "date": "2018-03-01",
+     "points": 1016
+    },
+    {
+     "date": "2018-10-01",
+     "points": 1043
+    },
+    {
+     "date": "2019-03-01",
+     "points": 1066
+    },
+    {
+     "date": "2019-10-01",
+     "points": 1129
+    },
+    {
+     "date": "2020-03-01",
+     "points": 1149
+    },
+    {
+     "date": "2020-10-01",
+     "points": 1142
+    },
+    {
+     "date": "2021-03-01",
+     "points": 1142
+    },
+    {
+     "date": "2021-10-01",
+     "points": 1155
+    },
+    {
+     "date": "2022-03-01",
+     "points": 1164
+    },
+    {
+     "date": "2022-10-01",
+     "points": 1150
+    },
+    {
+     "date": "2023-03-01",
+     "points": 1165
+    },
+    {
+     "date": "2023-10-01",
+     "points": 1158
+    },
+    {
+     "date": "2024-03-01",
+     "points": 1129
+    },
+    {
+     "date": "2024-10-01",
+     "points": 1173
+    },
+    {
+     "date": "2025-03-01",
+     "points": 1173
+    },
+    {
+     "date": "2025-10-01",
+     "points": 1178
+    },
+    {
+     "date": "2026-03-01",
+     "points": 1149
+    },
+    {
+     "date": "2026-10-01",
+     "points": 1124
+    },
+    {
+     "date": "2026-11-29",
+     "points": 1131
+    }
+   ]
+  },
+  {
+   "id": "maxime-abergel",
+   "nom": "Abergel",
+   "prenom": "Maxime",
+   "categorie": "Senior",
+   "famille": "Seniors",
+   "licence": "1719348",
+   "sexe": "H",
+   "type": "Compétition",
+   "classe": 10,
+   "points": 1128.5,
+   "pointsOfficiels": 1040,
+   "pointsMensuels": 1128.5,
+   "variation": 88.5,
+   "progMensuelle": 82,
+   "historique": [
+    {
+     "date": "2024-03-01",
+     "points": 618
+    },
+    {
+     "date": "2024-10-01",
+     "points": 694
+    },
+    {
+     "date": "2025-03-01",
+     "points": 799
+    },
+    {
+     "date": "2025-10-01",
+     "points": 894
+    },
+    {
+     "date": "2026-03-01",
+     "points": 1031
+    },
+    {
+     "date": "2026-10-01",
+     "points": 1040
+    },
+    {
+     "date": "2026-11-29",
+     "points": 1128.5
+    }
+   ]
+  },
+  {
+   "id": "david-duranceau",
+   "nom": "Duranceau",
+   "prenom": "David",
+   "categorie": "Vétéran 45",
+   "famille": "Vétérans",
+   "licence": "178207",
+   "sexe": "H",
+   "type": "Compétition",
+   "classe": 11,
+   "points": 1122,
+   "pointsOfficiels": 1122,
+   "pointsMensuels": 1122,
+   "variation": 0,
+   "progMensuelle": 0,
+   "historique": [
+    {
+     "date": "2002-03-01",
+     "points": 1451
+    },
+    {
+     "date": "2002-10-01",
+     "points": 1492
+    },
+    {
+     "date": "2003-03-01",
+     "points": 1468
+    },
+    {
+     "date": "2003-10-01",
+     "points": 1479
+    },
+    {
+     "date": "2004-03-01",
+     "points": 1471
+    },
+    {
+     "date": "2004-10-01",
+     "points": 1534
+    },
+    {
+     "date": "2005-03-01",
+     "points": 1531
+    },
+    {
+     "date": "2005-10-01",
+     "points": 1501
+    },
+    {
+     "date": "2006-03-01",
+     "points": 1493
+    },
+    {
+     "date": "2006-10-01",
+     "points": 1473
+    },
+    {
+     "date": "2007-03-01",
+     "points": 1458
+    },
+    {
+     "date": "2007-10-01",
+     "points": 1470
+    },
+    {
+     "date": "2008-03-01",
+     "points": 1455
+    },
+    {
+     "date": "2008-10-01",
+     "points": 1442
+    },
+    {
+     "date": "2009-03-01",
+     "points": 1431
+    },
+    {
+     "date": "2009-10-01",
+     "points": 1432
+    },
+    {
+     "date": "2010-03-01",
+     "points": 1440
+    },
+    {
+     "date": "2010-10-01",
+     "points": 1425
+    },
+    {
+     "date": "2011-03-01",
+     "points": 1425
+    },
+    {
+     "date": "2011-10-01",
+     "points": 1467
+    },
+    {
+     "date": "2012-03-01",
+     "points": 1471
+    },
+    {
+     "date": "2012-10-01",
+     "points": 1482
+    },
+    {
+     "date": "2013-03-01",
+     "points": 1480
+    },
+    {
+     "date": "2013-10-01",
+     "points": 1511
+    },
+    {
+     "date": "2014-03-01",
+     "points": 1503
+    },
+    {
+     "date": "2014-10-01",
+     "points": 1438
+    },
+    {
+     "date": "2015-03-01",
+     "points": 1431
+    },
+    {
+     "date": "2015-10-01",
+     "points": 1378
+    },
+    {
+     "date": "2016-03-01",
+     "points": 1364
+    },
+    {
+     "date": "2016-10-01",
+     "points": 1322
+    },
+    {
+     "date": "2017-03-01",
+     "points": 1301
+    },
+    {
+     "date": "2017-10-01",
+     "points": 1269
+    },
+    {
+     "date": "2018-03-01",
+     "points": 1264
+    },
+    {
+     "date": "2018-10-01",
+     "points": 1243
+    },
+    {
+     "date": "2019-03-01",
+     "points": 1230
+    },
+    {
+     "date": "2019-10-01",
+     "points": 1209
+    },
+    {
+     "date": "2020-03-01",
+     "points": 1211
+    },
+    {
+     "date": "2020-10-01",
+     "points": 1208
+    },
+    {
+     "date": "2021-03-01",
+     "points": 1208
+    },
+    {
+     "date": "2021-10-01",
+     "points": 1213
+    },
+    {
+     "date": "2022-03-01",
+     "points": 1190
+    },
+    {
+     "date": "2022-10-01",
+     "points": 1167
+    },
+    {
+     "date": "2023-03-01",
+     "points": 1146
+    },
+    {
+     "date": "2023-10-01",
+     "points": 1145
+    },
+    {
+     "date": "2024-03-01",
+     "points": 1144
+    },
+    {
+     "date": "2024-10-01",
+     "points": 1150
+    },
+    {
+     "date": "2025-03-01",
+     "points": 1157
+    },
+    {
+     "date": "2025-10-01",
+     "points": 1142
+    },
+    {
+     "date": "2026-03-01",
+     "points": 1157
+    },
+    {
+     "date": "2026-10-01",
+     "points": 1122
+    }
+   ]
+  },
+  {
+   "id": "yann-baland",
+   "nom": "Baland",
+   "prenom": "Yann",
+   "categorie": "Vétéran 50",
+   "famille": "Vétérans",
+   "licence": "1713067",
+   "sexe": "H",
+   "type": "Compétition",
+   "classe": 10,
+   "points": 1106,
+   "pointsOfficiels": 1088,
+   "pointsMensuels": 1106,
+   "variation": 18,
+   "progMensuelle": 18,
+   "historique": [
+    {
+     "date": "2007-10-01",
+     "points": 650
+    },
+    {
+     "date": "2008-03-01",
+     "points": 650
+    },
+    {
+     "date": "2008-10-01",
+     "points": 807
+    },
+    {
+     "date": "2009-03-01",
+     "points": 910
+    },
+    {
+     "date": "2009-10-01",
+     "points": 936
+    },
+    {
+     "date": "2010-03-01",
+     "points": 959
+    },
+    {
+     "date": "2010-10-01",
+     "points": 989
+    },
+    {
+     "date": "2011-03-01",
+     "points": 1013
+    },
+    {
+     "date": "2011-10-01",
+     "points": 1073
+    },
+    {
+     "date": "2012-03-01",
+     "points": 1085
+    },
+    {
+     "date": "2012-10-01",
+     "points": 1125
+    },
+    {
+     "date": "2013-03-01",
+     "points": 1162
+    },
+    {
+     "date": "2013-10-01",
+     "points": 1194
+    },
+    {
+     "date": "2014-03-01",
+     "points": 1188
+    },
+    {
+     "date": "2014-10-01",
+     "points": 1191
+    },
+    {
+     "date": "2015-03-01",
+     "points": 1219
+    },
+    {
+     "date": "2015-10-01",
+     "points": 1166
+    },
+    {
+     "date": "2016-03-01",
+     "points": 1146
+    },
+    {
+     "date": "2016-10-01",
+     "points": 1109
+    },
+    {
+     "date": "2017-03-01",
+     "points": 1128
+    },
+    {
+     "date": "2017-10-01",
+     "points": 1156
+    },
+    {
+     "date": "2018-03-01",
+     "points": 1233
+    },
+    {
+     "date": "2018-10-01",
+     "points": 1228
+    },
+    {
+     "date": "2019-03-01",
+     "points": 1216
+    },
+    {
+     "date": "2019-10-01",
+     "points": 1186
+    },
+    {
+     "date": "2020-03-01",
+     "points": 1176
+    },
+    {
+     "date": "2020-10-01",
+     "points": 1198
+    },
+    {
+     "date": "2021-03-01",
+     "points": 1198
+    },
+    {
+     "date": "2021-10-01",
+     "points": 1202
+    },
+    {
+     "date": "2022-03-01",
+     "points": 1218
+    },
+    {
+     "date": "2022-10-01",
+     "points": 1212
+    },
+    {
+     "date": "2023-03-01",
+     "points": 1169
+    },
+    {
+     "date": "2023-10-01",
+     "points": 1136
+    },
+    {
+     "date": "2024-03-01",
+     "points": 1168
+    },
+    {
+     "date": "2024-10-01",
+     "points": 1138
+    },
+    {
+     "date": "2026-03-01",
+     "points": 1121
+    },
+    {
+     "date": "2026-10-01",
+     "points": 1088
+    },
+    {
+     "date": "2026-11-29",
+     "points": 1106
+    }
+   ]
+  },
+  {
+   "id": "julien-beneton",
+   "nom": "Beneton",
+   "prenom": "Julien",
+   "categorie": "Senior",
+   "famille": "Seniors",
+   "licence": "1712023",
+   "sexe": "H",
+   "type": "Compétition",
+   "classe": 10,
+   "points": 1093.25,
+   "pointsOfficiels": 1087,
+   "pointsMensuels": 1093.25,
+   "variation": 6.3,
+   "progMensuelle": 1.3,
+   "historique": [
+    {
+     "date": "2005-10-01",
+     "points": 650
+    },
+    {
+     "date": "2006-03-01",
+     "points": 708
+    },
+    {
+     "date": "2006-10-01",
+     "points": 765
+    },
+    {
+     "date": "2007-03-01",
+     "points": 945
+    },
+    {
+     "date": "2007-10-01",
+     "points": 1018
+    },
+    {
+     "date": "2008-03-01",
+     "points": 1037
+    },
+    {
+     "date": "2008-10-01",
+     "points": 1128
+    },
+    {
+     "date": "2009-03-01",
+     "points": 1189
+    },
+    {
+     "date": "2009-10-01",
+     "points": 1217
+    },
+    {
+     "date": "2010-03-01",
+     "points": 1178
+    },
+    {
+     "date": "2010-10-01",
+     "points": 1183
+    },
+    {
+     "date": "2011-03-01",
+     "points": 1116
+    },
+    {
+     "date": "2011-10-01",
+     "points": 1101
+    },
+    {
+     "date": "2012-03-01",
+     "points": 1152
+    },
+    {
+     "date": "2012-10-01",
+     "points": 1159
+    },
+    {
+     "date": "2013-03-01",
+     "points": 1187
+    },
+    {
+     "date": "2013-10-01",
+     "points": 1195
+    },
+    {
+     "date": "2014-03-01",
+     "points": 1187
+    },
+    {
+     "date": "2023-10-01",
+     "points": 981
+    },
+    {
+     "date": "2024-03-01",
+     "points": 1004
+    },
+    {
+     "date": "2024-10-01",
+     "points": 1023
+    },
+    {
+     "date": "2025-03-01",
+     "points": 998
+    },
+    {
+     "date": "2025-10-01",
+     "points": 1025
+    },
+    {
+     "date": "2026-03-01",
+     "points": 1068
+    },
+    {
+     "date": "2026-10-01",
+     "points": 1087
+    },
+    {
+     "date": "2026-11-29",
+     "points": 1093.25
+    }
+   ]
+  },
+  {
+   "id": "michael-moreau",
+   "nom": "Moreau",
+   "prenom": "Michael",
+   "categorie": "Vétéran 50",
+   "famille": "Vétérans",
+   "licence": "639703",
+   "sexe": "H",
+   "type": "Compétition",
+   "classe": 10,
+   "points": 1074.5,
+   "pointsOfficiels": 1088,
+   "pointsMensuels": 1074.5,
+   "variation": -13.5,
+   "progMensuelle": 5,
+   "historique": [
+    {
+     "date": "2002-10-01",
+     "points": 650
+    },
+    {
+     "date": "2003-03-01",
+     "points": 650
+    },
+    {
+     "date": "2003-10-01",
+     "points": 651
+    },
+    {
+     "date": "2004-03-01",
+     "points": 656
+    },
+    {
+     "date": "2004-10-01",
+     "points": 652
+    },
+    {
+     "date": "2005-03-01",
+     "points": 650
+    },
+    {
+     "date": "2005-10-01",
+     "points": 691
+    },
+    {
+     "date": "2006-03-01",
+     "points": 686
+    },
+    {
+     "date": "2006-10-01",
+     "points": 679
+    },
+    {
+     "date": "2007-03-01",
+     "points": 703
+    },
+    {
+     "date": "2007-10-01",
+     "points": 689
+    },
+    {
+     "date": "2008-03-01",
+     "points": 690
+    },
+    {
+     "date": "2008-10-01",
+     "points": 767
+    },
+    {
+     "date": "2009-03-01",
+     "points": 757
+    },
+    {
+     "date": "2009-10-01",
+     "points": 763
+    },
+    {
+     "date": "2010-03-01",
+     "points": 764
+    },
+    {
+     "date": "2010-10-01",
+     "points": 851
+    },
+    {
+     "date": "2011-03-01",
+     "points": 923
+    },
+    {
+     "date": "2011-10-01",
+     "points": 989
+    },
+    {
+     "date": "2012-03-01",
+     "points": 991
+    },
+    {
+     "date": "2012-10-01",
+     "points": 1013
+    },
+    {
+     "date": "2013-03-01",
+     "points": 1034
+    },
+    {
+     "date": "2013-10-01",
+     "points": 1053
+    },
+    {
+     "date": "2014-03-01",
+     "points": 1071
+    },
+    {
+     "date": "2014-10-01",
+     "points": 1075
+    },
+    {
+     "date": "2015-03-01",
+     "points": 1088
+    },
+    {
+     "date": "2015-10-01",
+     "points": 1062
+    },
+    {
+     "date": "2016-03-01",
+     "points": 1075
+    },
+    {
+     "date": "2016-10-01",
+     "points": 1069
+    },
+    {
+     "date": "2017-03-01",
+     "points": 1020
+    },
+    {
+     "date": "2017-10-01",
+     "points": 1037
+    },
+    {
+     "date": "2018-03-01",
+     "points": 1021
+    },
+    {
+     "date": "2018-10-01",
+     "points": 999
+    },
+    {
+     "date": "2019-03-01",
+     "points": 995
+    },
+    {
+     "date": "2019-10-01",
+     "points": 974
+    },
+    {
+     "date": "2020-03-01",
+     "points": 1025
+    },
+    {
+     "date": "2020-10-01",
+     "points": 1008
+    },
+    {
+     "date": "2021-03-01",
+     "points": 1008
+    },
+    {
+     "date": "2021-10-01",
+     "points": 1037
+    },
+    {
+     "date": "2022-03-01",
+     "points": 1035
+    },
+    {
+     "date": "2022-10-01",
+     "points": 1071
+    },
+    {
+     "date": "2023-03-01",
+     "points": 1071
+    },
+    {
+     "date": "2023-10-01",
+     "points": 1101
+    },
+    {
+     "date": "2024-03-01",
+     "points": 1120
+    },
+    {
+     "date": "2024-10-01",
+     "points": 1111
+    },
+    {
+     "date": "2025-03-01",
+     "points": 1141
+    },
+    {
+     "date": "2025-10-01",
+     "points": 1134
+    },
+    {
+     "date": "2026-03-01",
+     "points": 1133
+    },
+    {
+     "date": "2026-10-01",
+     "points": 1088
+    },
+    {
+     "date": "2026-11-29",
+     "points": 1074.5
+    }
+   ]
+  },
+  {
+   "id": "jonathan-gomes",
+   "nom": "Gomes",
+   "prenom": "Jonathan",
+   "categorie": "Vétéran 45",
+   "famille": "Vétérans",
+   "licence": "9233539",
+   "sexe": "H",
+   "type": "Compétition",
+   "classe": 10,
+   "points": 1004.5,
+   "pointsOfficiels": 1011,
+   "pointsMensuels": 1004.5,
+   "variation": -6.5,
+   "progMensuelle": -6.5,
+   "historique": [
+    {
+     "date": "2005-10-01",
+     "points": 650
+    },
+    {
+     "date": "2006-03-01",
+     "points": 650
+    },
+    {
+     "date": "2006-10-01",
+     "points": 670
+    },
+    {
+     "date": "2007-03-01",
+     "points": 687
+    },
+    {
+     "date": "2007-10-01",
+     "points": 713
+    },
+    {
+     "date": "2008-03-01",
+     "points": 718
+    },
+    {
+     "date": "2009-10-01",
+     "points": 614
+    },
+    {
+     "date": "2010-03-01",
+     "points": 677
+    },
+    {
+     "date": "2010-10-01",
+     "points": 682
+    },
+    {
+     "date": "2011-03-01",
+     "points": 727
+    },
+    {
+     "date": "2011-10-01",
+     "points": 754
+    },
+    {
+     "date": "2012-03-01",
+     "points": 803
+    },
+    {
+     "date": "2012-10-01",
+     "points": 838
+    },
+    {
+     "date": "2013-03-01",
+     "points": 898
+    },
+    {
+     "date": "2013-10-01",
+     "points": 918
+    },
+    {
+     "date": "2014-03-01",
+     "points": 882
+    },
+    {
+     "date": "2014-10-01",
+     "points": 956
+    },
+    {
+     "date": "2015-03-01",
+     "points": 1020
+    },
+    {
+     "date": "2015-10-01",
+     "points": 1040
+    },
+    {
+     "date": "2016-03-01",
+     "points": 1015
+    },
+    {
+     "date": "2016-10-01",
+     "points": 1026
+    },
+    {
+     "date": "2017-03-01",
+     "points": 1060
+    },
+    {
+     "date": "2017-10-01",
+     "points": 1046
+    },
+    {
+     "date": "2018-03-01",
+     "points": 1109
+    },
+    {
+     "date": "2018-10-01",
+     "points": 1140
+    },
+    {
+     "date": "2019-03-01",
+     "points": 1142
+    },
+    {
+     "date": "2019-10-01",
+     "points": 1140
+    },
+    {
+     "date": "2020-03-01",
+     "points": 1155
+    },
+    {
+     "date": "2020-10-01",
+     "points": 1132
+    },
+    {
+     "date": "2021-03-01",
+     "points": 1132
+    },
+    {
+     "date": "2021-10-01",
+     "points": 1124
+    },
+    {
+     "date": "2024-03-01",
+     "points": 1061
+    },
+    {
+     "date": "2024-10-01",
+     "points": 1055
+    },
+    {
+     "date": "2025-03-01",
+     "points": 1024
+    },
+    {
+     "date": "2025-10-01",
+     "points": 1027
+    },
+    {
+     "date": "2026-03-01",
+     "points": 1011
+    },
+    {
+     "date": "2026-10-01",
+     "points": 1011
+    },
+    {
+     "date": "2026-11-29",
+     "points": 1004.5
+    }
+   ]
+  },
+  {
+   "id": "mathieu-alves",
+   "nom": "Alves",
+   "prenom": "Mathieu",
+   "categorie": "Senior",
+   "famille": "Seniors",
+   "licence": "4442308",
+   "sexe": "H",
+   "type": "Compétition",
+   "classe": 9,
+   "points": 1004,
+   "pointsOfficiels": 957,
+   "pointsMensuels": 1004,
+   "variation": 47,
+   "progMensuelle": 8.5,
+   "historique": [
+    {
+     "date": "2009-10-01",
+     "points": 500
+    },
+    {
+     "date": "2010-03-01",
+     "points": 506
+    },
+    {
+     "date": "2010-10-01",
+     "points": 572
+    },
+    {
+     "date": "2011-03-01",
+     "points": 666
+    },
+    {
+     "date": "2011-10-01",
+     "points": 796
+    },
+    {
+     "date": "2012-03-01",
+     "points": 817
+    },
+    {
+     "date": "2012-10-01",
+     "points": 837
+    },
+    {
+     "date": "2013-03-01",
+     "points": 913
+    },
+    {
+     "date": "2013-10-01",
+     "points": 912
+    },
+    {
+     "date": "2014-03-01",
+     "points": 950
+    },
+    {
+     "date": "2014-10-01",
+     "points": 945
+    },
+    {
+     "date": "2015-03-01",
+     "points": 949
+    },
+    {
+     "date": "2015-10-01",
+     "points": 957
+    },
+    {
+     "date": "2016-03-01",
+     "points": 949
+    },
+    {
+     "date": "2017-10-01",
+     "points": 905
+    },
+    {
+     "date": "2018-03-01",
+     "points": 984
+    },
+    {
+     "date": "2018-10-01",
+     "points": 1038
+    },
+    {
+     "date": "2019-03-01",
+     "points": 1045
+    },
+    {
+     "date": "2019-10-01",
+     "points": 1065
+    },
+    {
+     "date": "2020-03-01",
+     "points": 1049
+    },
+    {
+     "date": "2022-03-01",
+     "points": 1020
+    },
+    {
+     "date": "2022-10-01",
+     "points": 1027
+    },
+    {
+     "date": "2023-03-01",
+     "points": 1074
+    },
+    {
+     "date": "2023-10-01",
+     "points": 1054
+    },
+    {
+     "date": "2024-03-01",
+     "points": 1038
+    },
+    {
+     "date": "2024-10-01",
+     "points": 1027
+    },
+    {
+     "date": "2025-03-01",
+     "points": 1036
+    },
+    {
+     "date": "2025-10-01",
+     "points": 1007
+    },
+    {
+     "date": "2026-11-29",
+     "points": 1004
+    }
+   ]
+  },
+  {
+   "id": "christophe-noulin",
+   "nom": "Noulin",
+   "prenom": "Christophe",
+   "categorie": "Vétéran 50",
+   "famille": "Vétérans",
+   "licence": "178208",
+   "sexe": "H",
+   "type": "Compétition",
+   "classe": 9,
+   "points": 984,
+   "pointsOfficiels": 989,
+   "pointsMensuels": 984,
+   "variation": -5,
+   "progMensuelle": -5,
+   "historique": [
+    {
+     "date": "2002-03-01",
+     "points": 1038
+    },
+    {
+     "date": "2002-10-01",
+     "points": 1073
+    },
+    {
+     "date": "2003-10-01",
+     "points": 1073
+    },
+    {
+     "date": "2004-03-01",
+     "points": 1061
+    },
+    {
+     "date": "2004-10-01",
+     "points": 1106
+    },
+    {
+     "date": "2005-03-01",
+     "points": 1108
+    },
+    {
+     "date": "2005-10-01",
+     "points": 1128
+    },
+    {
+     "date": "2006-03-01",
+     "points": 1149
+    },
+    {
+     "date": "2006-10-01",
+     "points": 1161
+    },
+    {
+     "date": "2007-03-01",
+     "points": 1163
+    },
+    {
+     "date": "2007-10-01",
+     "points": 1195
+    },
+    {
+     "date": "2008-03-01",
+     "points": 1178
+    },
+    {
+     "date": "2008-10-01",
+     "points": 1140
+    },
+    {
+     "date": "2009-03-01",
+     "points": 1156
+    },
+    {
+     "date": "2009-10-01",
+     "points": 1155
+    },
+    {
+     "date": "2010-03-01",
+     "points": 1146
+    },
+    {
+     "date": "2010-10-01",
+     "points": 1036
+    },
+    {
+     "date": "2011-03-01",
+     "points": 1038
+    },
+    {
+     "date": "2011-10-01",
+     "points": 1053
+    },
+    {
+     "date": "2012-03-01",
+     "points": 1043
+    },
+    {
+     "date": "2012-10-01",
+     "points": 1037
+    },
+    {
+     "date": "2013-03-01",
+     "points": 1037
+    },
+    {
+     "date": "2013-10-01",
+     "points": 1037
+    },
+    {
+     "date": "2014-03-01",
+     "points": 1039
+    },
+    {
+     "date": "2014-10-01",
+     "points": 1054
+    },
+    {
+     "date": "2015-03-01",
+     "points": 1060
+    },
+    {
+     "date": "2015-10-01",
+     "points": 1052
+    },
+    {
+     "date": "2016-03-01",
+     "points": 1055
+    },
+    {
+     "date": "2016-10-01",
+     "points": 1028
+    },
+    {
+     "date": "2017-03-01",
+     "points": 1026
+    },
+    {
+     "date": "2017-10-01",
+     "points": 1027
+    },
+    {
+     "date": "2018-03-01",
+     "points": 1030
+    },
+    {
+     "date": "2018-10-01",
+     "points": 1036
+    },
+    {
+     "date": "2019-03-01",
+     "points": 1061
+    },
+    {
+     "date": "2019-10-01",
+     "points": 1109
+    },
+    {
+     "date": "2020-03-01",
+     "points": 1127
+    },
+    {
+     "date": "2020-10-01",
+     "points": 1128
+    },
+    {
+     "date": "2021-03-01",
+     "points": 1128
+    },
+    {
+     "date": "2021-10-01",
+     "points": 1128
+    },
+    {
+     "date": "2022-10-01",
+     "points": 1099
+    },
+    {
+     "date": "2023-03-01",
+     "points": 1094
+    },
+    {
+     "date": "2023-10-01",
+     "points": 1082
+    },
+    {
+     "date": "2024-03-01",
+     "points": 1065
+    },
+    {
+     "date": "2024-10-01",
+     "points": 1049
+    },
+    {
+     "date": "2025-03-01",
+     "points": 1016
+    },
+    {
+     "date": "2025-10-01",
+     "points": 994
+    },
+    {
+     "date": "2026-03-01",
+     "points": 995
+    },
+    {
+     "date": "2026-10-01",
+     "points": 989
+    },
+    {
+     "date": "2026-11-29",
+     "points": 984
+    }
+   ]
+  },
+  {
+   "id": "benoit-ruiz",
+   "nom": "Ruiz",
+   "prenom": "Benoit",
+   "categorie": "Vétéran 40",
+   "famille": "Vétérans",
+   "licence": "3312919",
+   "sexe": "H",
+   "type": "Compétition",
+   "classe": 9,
+   "points": 965,
+   "pointsOfficiels": 947,
+   "pointsMensuels": 965,
+   "variation": 18,
+   "progMensuelle": 18,
+   "historique": [
+    {
+     "date": "2002-03-01",
+     "points": 1113
+    },
+    {
+     "date": "2002-10-01",
+     "points": 1092
+    },
+    {
+     "date": "2003-03-01",
+     "points": 1099
+    },
+    {
+     "date": "2003-10-01",
+     "points": 1066
+    },
+    {
+     "date": "2004-03-01",
+     "points": 1072
+    },
+    {
+     "date": "2005-10-01",
+     "points": 984
+    },
+    {
+     "date": "2006-03-01",
+     "points": 1008
+    },
+    {
+     "date": "2006-10-01",
+     "points": 1042
+    },
+    {
+     "date": "2007-03-01",
+     "points": 1019
+    },
+    {
+     "date": "2007-10-01",
+     "points": 988
+    },
+    {
+     "date": "2008-03-01",
+     "points": 988
+    },
+    {
+     "date": "2008-10-01",
+     "points": 1022
+    },
+    {
+     "date": "2009-03-01",
+     "points": 1020
+    },
+    {
+     "date": "2009-10-01",
+     "points": 1062
+    },
+    {
+     "date": "2010-03-01",
+     "points": 1034
+    },
+    {
+     "date": "2011-10-01",
+     "points": 939
+    },
+    {
+     "date": "2012-03-01",
+     "points": 917
+    },
+    {
+     "date": "2019-03-01",
+     "points": 690
+    },
+    {
+     "date": "2019-10-01",
+     "points": 699
+    },
+    {
+     "date": "2020-03-01",
+     "points": 755
+    },
+    {
+     "date": "2020-10-01",
+     "points": 771
+    },
+    {
+     "date": "2021-03-01",
+     "points": 771
+    },
+    {
+     "date": "2021-10-01",
+     "points": 786
+    },
+    {
+     "date": "2022-03-01",
+     "points": 777
+    },
+    {
+     "date": "2022-10-01",
+     "points": 802
+    },
+    {
+     "date": "2023-03-01",
+     "points": 853
+    },
+    {
+     "date": "2023-10-01",
+     "points": 920
+    },
+    {
+     "date": "2024-03-01",
+     "points": 936
+    },
+    {
+     "date": "2024-10-01",
+     "points": 942
+    },
+    {
+     "date": "2025-03-01",
+     "points": 914
+    },
+    {
+     "date": "2025-10-01",
+     "points": 890
+    },
+    {
+     "date": "2026-03-01",
+     "points": 909
+    },
+    {
+     "date": "2026-10-01",
+     "points": 947
+    },
+    {
+     "date": "2026-11-29",
+     "points": 965
+    }
+   ]
+  },
+  {
+   "id": "stephane-bigot",
+   "nom": "Bigot",
+   "prenom": "Stephane",
+   "categorie": "Vétéran 50",
+   "famille": "Vétérans",
+   "licence": "166522",
+   "sexe": "H",
+   "type": "Compétition",
+   "classe": 9,
+   "points": 910.75,
+   "pointsOfficiels": 947,
+   "pointsMensuels": 910.75,
+   "variation": -36.2,
+   "progMensuelle": -36.2,
+   "historique": [
+    {
+     "date": "2001-10-01",
+     "points": 1250
+    },
+    {
+     "date": "2006-03-01",
+     "points": 1025
+    },
+    {
+     "date": "2006-10-01",
+     "points": 1082
+    },
+    {
+     "date": "2007-03-01",
+     "points": 1128
+    },
+    {
+     "date": "2007-10-01",
+     "points": 1100
+    },
+    {
+     "date": "2008-03-01",
+     "points": 1127
+    },
+    {
+     "date": "2008-10-01",
+     "points": 1183
+    },
+    {
+     "date": "2009-03-01",
+     "points": 1125
+    },
+    {
+     "date": "2009-10-01",
+     "points": 1201
+    },
+    {
+     "date": "2010-03-01",
+     "points": 1207
+    },
+    {
+     "date": "2010-10-01",
+     "points": 1260
+    },
+    {
+     "date": "2011-03-01",
+     "points": 1201
+    },
+    {
+     "date": "2011-10-01",
+     "points": 1160
+    },
+    {
+     "date": "2012-03-01",
+     "points": 1127
+    },
+    {
+     "date": "2012-10-01",
+     "points": 1121
+    },
+    {
+     "date": "2013-03-01",
+     "points": 1109
+    },
+    {
+     "date": "2016-10-01",
+     "points": 982
+    },
+    {
+     "date": "2017-03-01",
+     "points": 964
+    },
+    {
+     "date": "2022-03-01",
+     "points": 874
+    },
+    {
+     "date": "2022-10-01",
+     "points": 892
+    },
+    {
+     "date": "2023-03-01",
+     "points": 901
+    },
+    {
+     "date": "2023-10-01",
+     "points": 924
+    },
+    {
+     "date": "2024-03-01",
+     "points": 954
+    },
+    {
+     "date": "2024-10-01",
+     "points": 941
+    },
+    {
+     "date": "2025-03-01",
+     "points": 952
+    },
+    {
+     "date": "2025-10-01",
+     "points": 942
+    },
+    {
+     "date": "2026-03-01",
+     "points": 945
+    },
+    {
+     "date": "2026-10-01",
+     "points": 947
+    },
+    {
+     "date": "2026-11-29",
+     "points": 910.75
+    }
+   ]
+  },
+  {
+   "id": "louis-butreau",
+   "nom": "Butreau",
+   "prenom": "Louis",
+   "categorie": "Cadet 2",
+   "famille": "Jeunes",
+   "licence": "1720128",
+   "sexe": "H",
+   "type": "Compétition",
+   "classe": 8,
+   "points": 898.75,
+   "pointsOfficiels": 873,
+   "pointsMensuels": 898.75,
+   "variation": 25.8,
+   "progMensuelle": 18.8,
+   "historique": [
+    {
+     "date": "2024-10-01",
+     "points": 500
+    },
+    {
+     "date": "2025-03-01",
+     "points": 519
+    },
+    {
+     "date": "2025-10-01",
+     "points": 605
+    },
+    {
+     "date": "2026-03-01",
+     "points": 706
+    },
+    {
+     "date": "2026-10-01",
+     "points": 873
+    },
+    {
+     "date": "2026-11-29",
+     "points": 898.75
+    }
+   ]
+  },
+  {
+   "id": "james-morisse",
+   "nom": "Morisse",
+   "prenom": "James",
+   "categorie": "Vétéran 55",
+   "famille": "Vétérans",
+   "licence": "8521724",
+   "sexe": "H",
+   "type": "Compétition",
+   "classe": 8,
+   "points": 878,
+   "pointsOfficiels": 847,
+   "pointsMensuels": 878,
+   "variation": 31,
+   "progMensuelle": 26,
+   "historique": [
+    {
+     "date": "2008-10-01",
+     "points": 650
+    },
+    {
+     "date": "2009-03-01",
+     "points": 780
+    },
+    {
+     "date": "2009-10-01",
+     "points": 855
+    },
+    {
+     "date": "2010-03-01",
+     "points": 900
+    },
+    {
+     "date": "2010-10-01",
+     "points": 931
+    },
+    {
+     "date": "2011-03-01",
+     "points": 968
+    },
+    {
+     "date": "2011-10-01",
+     "points": 1004
+    },
+    {
+     "date": "2012-03-01",
+     "points": 959
+    },
+    {
+     "date": "2012-10-01",
+     "points": 1003
+    },
+    {
+     "date": "2013-03-01",
+     "points": 969
+    },
+    {
+     "date": "2013-10-01",
+     "points": 970
+    },
+    {
+     "date": "2014-03-01",
+     "points": 987
+    },
+    {
+     "date": "2014-10-01",
+     "points": 974
+    },
+    {
+     "date": "2015-03-01",
+     "points": 960
+    },
+    {
+     "date": "2015-10-01",
+     "points": 978
+    },
+    {
+     "date": "2016-03-01",
+     "points": 972
+    },
+    {
+     "date": "2016-10-01",
+     "points": 1020
+    },
+    {
+     "date": "2017-03-01",
+     "points": 990
+    },
+    {
+     "date": "2017-10-01",
+     "points": 1035
+    },
+    {
+     "date": "2018-03-01",
+     "points": 1022
+    },
+    {
+     "date": "2018-10-01",
+     "points": 1017
+    },
+    {
+     "date": "2019-03-01",
+     "points": 1045
+    },
+    {
+     "date": "2019-10-01",
+     "points": 1071
+    },
+    {
+     "date": "2020-03-01",
+     "points": 1045
+    },
+    {
+     "date": "2022-03-01",
+     "points": 1007
+    },
+    {
+     "date": "2022-10-01",
+     "points": 1001
+    },
+    {
+     "date": "2023-03-01",
+     "points": 972
+    },
+    {
+     "date": "2023-10-01",
+     "points": 954
+    },
+    {
+     "date": "2024-03-01",
+     "points": 914
+    },
+    {
+     "date": "2024-10-01",
+     "points": 909
+    },
+    {
+     "date": "2025-03-01",
+     "points": 879
+    },
+    {
+     "date": "2025-10-01",
+     "points": 870
+    },
+    {
+     "date": "2026-03-01",
+     "points": 862
+    },
+    {
+     "date": "2026-10-01",
+     "points": 847
+    },
+    {
+     "date": "2026-11-29",
+     "points": 878
+    }
+   ]
+  },
+  {
+   "id": "kevin-oliveira",
+   "nom": "Oliveira",
+   "prenom": "Kevin",
+   "categorie": "Vétéran 45",
+   "famille": "Vétérans",
+   "licence": "9A1561",
+   "sexe": "H",
+   "type": "Compétition",
+   "classe": 8,
+   "points": 858,
+   "pointsOfficiels": 858,
+   "pointsMensuels": 858,
+   "variation": 0,
+   "progMensuelle": 0,
+   "historique": [
+    {
+     "date": "2018-10-01",
+     "points": 500
+    },
+    {
+     "date": "2019-03-01",
+     "points": 571
+    },
+    {
+     "date": "2019-10-01",
+     "points": 613
+    },
+    {
+     "date": "2020-03-01",
+     "points": 722
+    },
+    {
+     "date": "2022-03-01",
+     "points": 683
+    },
+    {
+     "date": "2022-10-01",
+     "points": 677
+    },
+    {
+     "date": "2024-10-01",
+     "points": 627
+    },
+    {
+     "date": "2025-03-01",
+     "points": 694
+    },
+    {
+     "date": "2025-10-01",
+     "points": 798
+    },
+    {
+     "date": "2026-03-01",
+     "points": 838
+    },
+    {
+     "date": "2026-10-01",
+     "points": 858
+    }
+   ]
+  },
+  {
+   "id": "olivier-renaud",
+   "nom": "Renaud",
+   "prenom": "Olivier",
+   "categorie": "Senior",
+   "famille": "Seniors",
+   "licence": "1710599",
+   "sexe": "H",
+   "type": "Compétition",
+   "classe": 8,
+   "points": 855,
+   "pointsOfficiels": 850,
+   "pointsMensuels": 855,
+   "variation": 5,
+   "progMensuelle": 7,
+   "historique": [
+    {
+     "date": "2002-10-01",
+     "points": 650
+    },
+    {
+     "date": "2003-03-01",
+     "points": 650
+    },
+    {
+     "date": "2003-10-01",
+     "points": 650
+    },
+    {
+     "date": "2006-10-01",
+     "points": 650
+    },
+    {
+     "date": "2007-03-01",
+     "points": 695
+    },
+    {
+     "date": "2007-10-01",
+     "points": 746
+    },
+    {
+     "date": "2008-03-01",
+     "points": 729
+    },
+    {
+     "date": "2008-10-01",
+     "points": 831
+    },
+    {
+     "date": "2009-03-01",
+     "points": 817
+    },
+    {
+     "date": "2009-10-01",
+     "points": 858
+    },
+    {
+     "date": "2010-03-01",
+     "points": 924
+    },
+    {
+     "date": "2010-10-01",
+     "points": 937
+    },
+    {
+     "date": "2011-03-01",
+     "points": 992
+    },
+    {
+     "date": "2011-10-01",
+     "points": 977
+    },
+    {
+     "date": "2012-03-01",
+     "points": 973
+    },
+    {
+     "date": "2017-10-01",
+     "points": 736
+    },
+    {
+     "date": "2018-03-01",
+     "points": 763
+    },
+    {
+     "date": "2018-10-01",
+     "points": 769
+    },
+    {
+     "date": "2019-03-01",
+     "points": 776
+    },
+    {
+     "date": "2019-10-01",
+     "points": 765
+    },
+    {
+     "date": "2020-03-01",
+     "points": 757
+    },
+    {
+     "date": "2023-03-01",
+     "points": 742
+    },
+    {
+     "date": "2023-10-01",
+     "points": 796
+    },
+    {
+     "date": "2024-03-01",
+     "points": 820
+    },
+    {
+     "date": "2024-10-01",
+     "points": 810
+    },
+    {
+     "date": "2025-03-01",
+     "points": 804
+    },
+    {
+     "date": "2025-10-01",
+     "points": 813
+    },
+    {
+     "date": "2026-03-01",
+     "points": 827
+    },
+    {
+     "date": "2026-10-01",
+     "points": 850
+    },
+    {
+     "date": "2026-11-29",
+     "points": 855
+    }
+   ]
+  },
+  {
+   "id": "philippe-aubertot",
+   "nom": "Aubertot",
+   "prenom": "Philippe",
+   "categorie": "Vétéran 70",
+   "famille": "Vétérans",
+   "licence": "7710693",
+   "sexe": "H",
+   "type": "Compétition",
+   "classe": 8,
+   "points": 855,
+   "pointsOfficiels": 829,
+   "pointsMensuels": 855,
+   "variation": 26,
+   "progMensuelle": 20,
+   "historique": [
+    {
+     "date": "2002-03-01",
+     "points": 778
+    },
+    {
+     "date": "2002-10-01",
+     "points": 852
+    },
+    {
+     "date": "2003-03-01",
+     "points": 868
+    },
+    {
+     "date": "2003-10-01",
+     "points": 885
+    },
+    {
+     "date": "2004-03-01",
+     "points": 881
+    },
+    {
+     "date": "2004-10-01",
+     "points": 869
+    },
+    {
+     "date": "2005-03-01",
+     "points": 871
+    },
+    {
+     "date": "2005-10-01",
+     "points": 886
+    },
+    {
+     "date": "2006-03-01",
+     "points": 878
+    },
+    {
+     "date": "2006-10-01",
+     "points": 854
+    },
+    {
+     "date": "2007-03-01",
+     "points": 877
+    },
+    {
+     "date": "2007-10-01",
+     "points": 895
+    },
+    {
+     "date": "2008-03-01",
+     "points": 906
+    },
+    {
+     "date": "2008-10-01",
+     "points": 942
+    },
+    {
+     "date": "2009-03-01",
+     "points": 937
+    },
+    {
+     "date": "2009-10-01",
+     "points": 916
+    },
+    {
+     "date": "2010-03-01",
+     "points": 873
+    },
+    {
+     "date": "2010-10-01",
+     "points": 843
+    },
+    {
+     "date": "2011-03-01",
+     "points": 857
+    },
+    {
+     "date": "2011-10-01",
+     "points": 869
+    },
+    {
+     "date": "2012-03-01",
+     "points": 870
+    },
+    {
+     "date": "2012-10-01",
+     "points": 874
+    },
+    {
+     "date": "2013-03-01",
+     "points": 859
+    },
+    {
+     "date": "2013-10-01",
+     "points": 903
+    },
+    {
+     "date": "2014-03-01",
+     "points": 884
+    },
+    {
+     "date": "2014-10-01",
+     "points": 860
+    },
+    {
+     "date": "2015-03-01",
+     "points": 881
+    },
+    {
+     "date": "2015-10-01",
+     "points": 908
+    },
+    {
+     "date": "2016-03-01",
+     "points": 865
+    },
+    {
+     "date": "2016-10-01",
+     "points": 851
+    },
+    {
+     "date": "2017-03-01",
+     "points": 818
+    },
+    {
+     "date": "2017-10-01",
+     "points": 814
+    },
+    {
+     "date": "2018-03-01",
+     "points": 819
+    },
+    {
+     "date": "2018-10-01",
+     "points": 803
+    },
+    {
+     "date": "2019-03-01",
+     "points": 807
+    },
+    {
+     "date": "2019-10-01",
+     "points": 823
+    },
+    {
+     "date": "2020-03-01",
+     "points": 778
+    },
+    {
+     "date": "2020-10-01",
+     "points": 794
+    },
+    {
+     "date": "2021-03-01",
+     "points": 794
+    },
+    {
+     "date": "2021-10-01",
+     "points": 804
+    },
+    {
+     "date": "2022-03-01",
+     "points": 806
+    },
+    {
+     "date": "2022-10-01",
+     "points": 849
+    },
+    {
+     "date": "2023-03-01",
+     "points": 843
+    },
+    {
+     "date": "2023-10-01",
+     "points": 836
+    },
+    {
+     "date": "2024-03-01",
+     "points": 848
+    },
+    {
+     "date": "2024-10-01",
+     "points": 825
+    },
+    {
+     "date": "2025-03-01",
+     "points": 821
+    },
+    {
+     "date": "2025-10-01",
+     "points": 808
+    },
+    {
+     "date": "2026-03-01",
+     "points": 838
+    },
+    {
+     "date": "2026-10-01",
+     "points": 829
+    },
+    {
+     "date": "2026-11-29",
+     "points": 855
+    }
+   ]
+  },
+  {
+   "id": "alexandre-babovic",
+   "nom": "Babovic",
+   "prenom": "Alexandre",
+   "categorie": "Senior",
+   "famille": "Seniors",
+   "licence": "1715580",
+   "sexe": "H",
+   "type": "Compétition",
+   "classe": 8,
+   "points": 835,
+   "pointsOfficiels": 834,
+   "pointsMensuels": 835,
+   "variation": 1,
+   "progMensuelle": 6,
+   "historique": [
+    {
+     "date": "2013-10-01",
+     "points": 500
+    },
+    {
+     "date": "2014-03-01",
+     "points": 500
+    },
+    {
+     "date": "2014-10-01",
+     "points": 500
+    },
+    {
+     "date": "2015-03-01",
+     "points": 500
+    },
+    {
+     "date": "2015-10-01",
+     "points": 500
+    },
+    {
+     "date": "2016-03-01",
+     "points": 547
+    },
+    {
+     "date": "2016-10-01",
+     "points": 531
+    },
+    {
+     "date": "2017-03-01",
+     "points": 639
+    },
+    {
+     "date": "2017-10-01",
+     "points": 698
+    },
+    {
+     "date": "2018-03-01",
+     "points": 722
+    },
+    {
+     "date": "2018-10-01",
+     "points": 753
+    },
+    {
+     "date": "2019-03-01",
+     "points": 760
+    },
+    {
+     "date": "2019-10-01",
+     "points": 822
+    },
+    {
+     "date": "2020-03-01",
+     "points": 866
+    },
+    {
+     "date": "2020-10-01",
+     "points": 832
+    },
+    {
+     "date": "2021-03-01",
+     "points": 832
+    },
+    {
+     "date": "2021-10-01",
+     "points": 885
+    },
+    {
+     "date": "2024-03-01",
+     "points": 841
+    },
+    {
+     "date": "2024-10-01",
+     "points": 834
+    },
+    {
+     "date": "2026-11-29",
+     "points": 835
+    }
+   ]
+  },
+  {
+   "id": "emmanuel-mary",
+   "nom": "Mary",
+   "prenom": "Emmanuel",
+   "categorie": "Vétéran 45",
+   "famille": "Vétérans",
+   "licence": "1711322",
+   "sexe": "H",
+   "type": "Compétition",
+   "classe": 8,
+   "points": 825.75,
+   "pointsOfficiels": 823,
+   "pointsMensuels": 825.75,
+   "variation": 2.8,
+   "progMensuelle": 2.8,
+   "historique": [
+    {
+     "date": "2012-10-01",
+     "points": 500
+    },
+    {
+     "date": "2013-03-01",
+     "points": 500
+    },
+    {
+     "date": "2013-10-01",
+     "points": 554
+    },
+    {
+     "date": "2014-03-01",
+     "points": 559
+    },
+    {
+     "date": "2014-10-01",
+     "points": 656
+    },
+    {
+     "date": "2015-03-01",
+     "points": 692
+    },
+    {
+     "date": "2015-10-01",
+     "points": 689
+    },
+    {
+     "date": "2016-03-01",
+     "points": 690
+    },
+    {
+     "date": "2016-10-01",
+     "points": 707
+    },
+    {
+     "date": "2017-03-01",
+     "points": 704
+    },
+    {
+     "date": "2017-10-01",
+     "points": 742
+    },
+    {
+     "date": "2018-03-01",
+     "points": 773
+    },
+    {
+     "date": "2018-10-01",
+     "points": 807
+    },
+    {
+     "date": "2019-03-01",
+     "points": 786
+    },
+    {
+     "date": "2019-10-01",
+     "points": 793
+    },
+    {
+     "date": "2020-03-01",
+     "points": 793
+    },
+    {
+     "date": "2020-10-01",
+     "points": 803
+    },
+    {
+     "date": "2021-03-01",
+     "points": 803
+    },
+    {
+     "date": "2021-10-01",
+     "points": 808
+    },
+    {
+     "date": "2022-03-01",
+     "points": 820
+    },
+    {
+     "date": "2022-10-01",
+     "points": 817
+    },
+    {
+     "date": "2023-10-01",
+     "points": 821
+    },
+    {
+     "date": "2024-03-01",
+     "points": 853
+    },
+    {
+     "date": "2024-10-01",
+     "points": 846
+    },
+    {
+     "date": "2025-03-01",
+     "points": 868
+    },
+    {
+     "date": "2025-10-01",
+     "points": 889
+    },
+    {
+     "date": "2026-03-01",
+     "points": 855
+    },
+    {
+     "date": "2026-10-01",
+     "points": 823
+    },
+    {
+     "date": "2026-11-29",
+     "points": 825.75
+    }
+   ]
+  },
+  {
+   "id": "ludovic-bacque",
+   "nom": "Bacque",
+   "prenom": "Ludovic",
+   "categorie": "Vétéran 45",
+   "famille": "Vétérans",
+   "licence": "1712438",
+   "sexe": "H",
+   "type": "Compétition",
+   "classe": 7,
+   "points": 788,
+   "pointsOfficiels": 785,
+   "pointsMensuels": 788,
+   "variation": 3,
+   "progMensuelle": 3,
+   "historique": [
+    {
+     "date": "2006-10-01",
+     "points": 650
+    },
+    {
+     "date": "2007-03-01",
+     "points": 650
+    },
+    {
+     "date": "2007-10-01",
+     "points": 650
+    },
+    {
+     "date": "2008-03-01",
+     "points": 650
+    },
+    {
+     "date": "2008-10-01",
+     "points": 650
+    },
+    {
+     "date": "2009-03-01",
+     "points": 650
+    },
+    {
+     "date": "2009-10-01",
+     "points": 650
+    },
+    {
+     "date": "2010-03-01",
+     "points": 664
+    },
+    {
+     "date": "2010-10-01",
+     "points": 676
+    },
+    {
+     "date": "2011-03-01",
+     "points": 651
+    },
+    {
+     "date": "2011-10-01",
+     "points": 628
+    },
+    {
+     "date": "2012-03-01",
+     "points": 620
+    },
+    {
+     "date": "2012-10-01",
+     "points": 663
+    },
+    {
+     "date": "2013-03-01",
+     "points": 665
+    },
+    {
+     "date": "2013-10-01",
+     "points": 690
+    },
+    {
+     "date": "2014-03-01",
+     "points": 684
+    },
+    {
+     "date": "2014-10-01",
+     "points": 712
+    },
+    {
+     "date": "2015-03-01",
+     "points": 728
+    },
+    {
+     "date": "2015-10-01",
+     "points": 726
+    },
+    {
+     "date": "2016-03-01",
+     "points": 710
+    },
+    {
+     "date": "2016-10-01",
+     "points": 683
+    },
+    {
+     "date": "2017-03-01",
+     "points": 654
+    },
+    {
+     "date": "2017-10-01",
+     "points": 673
+    },
+    {
+     "date": "2018-03-01",
+     "points": 720
+    },
+    {
+     "date": "2018-10-01",
+     "points": 723
+    },
+    {
+     "date": "2019-03-01",
+     "points": 709
+    },
+    {
+     "date": "2019-10-01",
+     "points": 717
+    },
+    {
+     "date": "2020-03-01",
+     "points": 724
+    },
+    {
+     "date": "2020-10-01",
+     "points": 697
+    },
+    {
+     "date": "2021-03-01",
+     "points": 697
+    },
+    {
+     "date": "2021-10-01",
+     "points": 691
+    },
+    {
+     "date": "2022-03-01",
+     "points": 674
+    },
+    {
+     "date": "2022-10-01",
+     "points": 706
+    },
+    {
+     "date": "2023-03-01",
+     "points": 710
+    },
+    {
+     "date": "2023-10-01",
+     "points": 718
+    },
+    {
+     "date": "2024-03-01",
+     "points": 761
+    },
+    {
+     "date": "2024-10-01",
+     "points": 758
+    },
+    {
+     "date": "2025-03-01",
+     "points": 776
+    },
+    {
+     "date": "2025-10-01",
+     "points": 795
+    },
+    {
+     "date": "2026-03-01",
+     "points": 813
+    },
+    {
+     "date": "2026-10-01",
+     "points": 785
+    },
+    {
+     "date": "2026-11-29",
+     "points": 788
+    }
+   ]
+  },
+  {
+   "id": "thomas-deveaux",
+   "nom": "Deveaux",
+   "prenom": "Thomas",
+   "categorie": "Senior",
+   "famille": "Seniors",
+   "licence": "8611158",
+   "sexe": "H",
+   "type": "Compétition",
+   "classe": 7,
+   "points": 786,
+   "pointsOfficiels": 755,
+   "pointsMensuels": 786,
+   "variation": 31,
+   "progMensuelle": 31,
+   "historique": [
+    {
+     "date": "2011-10-01",
+     "points": 500
+    },
+    {
+     "date": "2012-03-01",
+     "points": 500
+    },
+    {
+     "date": "2012-10-01",
+     "points": 500
+    },
+    {
+     "date": "2013-03-01",
+     "points": 500
+    },
+    {
+     "date": "2013-10-01",
+     "points": 514
+    },
+    {
+     "date": "2014-03-01",
+     "points": 500
+    },
+    {
+     "date": "2014-10-01",
+     "points": 542
+    },
+    {
+     "date": "2015-03-01",
+     "points": 591
+    },
+    {
+     "date": "2015-10-01",
+     "points": 633
+    },
+    {
+     "date": "2016-03-01",
+     "points": 630
+    },
+    {
+     "date": "2016-10-01",
+     "points": 653
+    },
+    {
+     "date": "2017-03-01",
+     "points": 688
+    },
+    {
+     "date": "2017-10-01",
+     "points": 760
+    },
+    {
+     "date": "2018-03-01",
+     "points": 789
+    },
+    {
+     "date": "2018-10-01",
+     "points": 848
+    },
+    {
+     "date": "2019-03-01",
+     "points": 884
+    },
+    {
+     "date": "2024-10-01",
+     "points": 759
+    },
+    {
+     "date": "2025-03-01",
+     "points": 808
+    },
+    {
+     "date": "2025-10-01",
+     "points": 805
+    },
+    {
+     "date": "2026-11-29",
+     "points": 786
+    }
+   ]
+  },
+  {
+   "id": "simon-roy",
+   "nom": "Roy",
+   "prenom": "Simon",
+   "categorie": "Senior",
+   "famille": "Seniors",
+   "licence": "1718454",
+   "sexe": "H",
+   "type": "Compétition",
+   "classe": 7,
+   "points": 776.75,
+   "pointsOfficiels": 732,
+   "pointsMensuels": 776.75,
+   "variation": 44.8,
+   "progMensuelle": 45.8,
+   "historique": [
+    {
+     "date": "2022-03-01",
+     "points": 500
+    },
+    {
+     "date": "2022-10-01",
+     "points": 500
+    },
+    {
+     "date": "2023-03-01",
+     "points": 500
+    },
+    {
+     "date": "2023-10-01",
+     "points": 508
+    },
+    {
+     "date": "2024-03-01",
+     "points": 519
+    },
+    {
+     "date": "2024-10-01",
+     "points": 522
+    },
+    {
+     "date": "2025-03-01",
+     "points": 525
+    },
+    {
+     "date": "2025-10-01",
+     "points": 564
+    },
+    {
+     "date": "2026-03-01",
+     "points": 653
+    },
+    {
+     "date": "2026-10-01",
+     "points": 732
+    },
+    {
+     "date": "2026-11-29",
+     "points": 776.75
+    }
+   ]
+  },
+  {
+   "id": "laurent-chatellier",
+   "nom": "Chatellier",
+   "prenom": "Laurent",
+   "categorie": "Vétéran 55",
+   "famille": "Vétérans",
+   "licence": "4436436",
+   "sexe": "H",
+   "type": "Compétition",
+   "classe": 7,
+   "points": 764,
+   "pointsOfficiels": 758,
+   "pointsMensuels": 764,
+   "variation": 6,
+   "progMensuelle": 3,
+   "historique": [
+    {
+     "date": "2006-10-01",
+     "points": 650
+    },
+    {
+     "date": "2007-03-01",
+     "points": 672
+    },
+    {
+     "date": "2007-10-01",
+     "points": 747
+    },
+    {
+     "date": "2008-03-01",
+     "points": 781
+    },
+    {
+     "date": "2008-10-01",
+     "points": 819
+    },
+    {
+     "date": "2009-03-01",
+     "points": 815
+    },
+    {
+     "date": "2009-10-01",
+     "points": 831
+    },
+    {
+     "date": "2010-03-01",
+     "points": 851
+    },
+    {
+     "date": "2010-10-01",
+     "points": 867
+    },
+    {
+     "date": "2011-03-01",
+     "points": 918
+    },
+    {
+     "date": "2011-10-01",
+     "points": 924
+    },
+    {
+     "date": "2012-03-01",
+     "points": 920
+    },
+    {
+     "date": "2012-10-01",
+     "points": 913
+    },
+    {
+     "date": "2013-03-01",
+     "points": 913
+    },
+    {
+     "date": "2013-10-01",
+     "points": 913
+    },
+    {
+     "date": "2014-03-01",
+     "points": 886
+    },
+    {
+     "date": "2014-10-01",
+     "points": 877
+    },
+    {
+     "date": "2015-03-01",
+     "points": 867
+    },
+    {
+     "date": "2015-10-01",
+     "points": 846
+    },
+    {
+     "date": "2016-03-01",
+     "points": 850
+    },
+    {
+     "date": "2016-10-01",
+     "points": 847
+    },
+    {
+     "date": "2017-03-01",
+     "points": 830
+    },
+    {
+     "date": "2017-10-01",
+     "points": 809
+    },
+    {
+     "date": "2018-03-01",
+     "points": 806
+    },
+    {
+     "date": "2018-10-01",
+     "points": 814
+    },
+    {
+     "date": "2019-03-01",
+     "points": 808
+    },
+    {
+     "date": "2019-10-01",
+     "points": 793
+    },
+    {
+     "date": "2020-03-01",
+     "points": 784
+    },
+    {
+     "date": "2020-10-01",
+     "points": 787
+    },
+    {
+     "date": "2021-03-01",
+     "points": 787
+    },
+    {
+     "date": "2021-10-01",
+     "points": 805
+    },
+    {
+     "date": "2022-03-01",
+     "points": 810
+    },
+    {
+     "date": "2022-10-01",
+     "points": 801
+    },
+    {
+     "date": "2023-03-01",
+     "points": 796
+    },
+    {
+     "date": "2023-10-01",
+     "points": 775
+    },
+    {
+     "date": "2024-03-01",
+     "points": 785
+    },
+    {
+     "date": "2024-10-01",
+     "points": 783
+    },
+    {
+     "date": "2025-03-01",
+     "points": 755
+    },
+    {
+     "date": "2025-10-01",
+     "points": 767
+    },
+    {
+     "date": "2026-03-01",
+     "points": 770
+    },
+    {
+     "date": "2026-10-01",
+     "points": 758
+    },
+    {
+     "date": "2026-11-29",
+     "points": 764
+    }
+   ]
+  },
+  {
+   "id": "hubert-calvez",
+   "nom": "Calvez",
+   "prenom": "Hubert",
+   "categorie": "Vétéran 75",
+   "famille": "Vétérans",
+   "licence": "173405",
+   "sexe": "H",
+   "type": "Compétition",
+   "classe": 7,
+   "points": 744,
+   "pointsOfficiels": 769,
+   "pointsMensuels": 744,
+   "variation": -25,
+   "progMensuelle": -20,
+   "historique": [
+    {
+     "date": "2002-03-01",
+     "points": 1182
+    },
+    {
+     "date": "2002-10-01",
+     "points": 1180
+    },
+    {
+     "date": "2003-03-01",
+     "points": 1162
+    },
+    {
+     "date": "2003-10-01",
+     "points": 1176
+    },
+    {
+     "date": "2004-03-01",
+     "points": 1147
+    },
+    {
+     "date": "2004-10-01",
+     "points": 1176
+    },
+    {
+     "date": "2005-03-01",
+     "points": 1146
+    },
+    {
+     "date": "2005-10-01",
+     "points": 1129
+    },
+    {
+     "date": "2006-03-01",
+     "points": 1078
+    },
+    {
+     "date": "2006-10-01",
+     "points": 1079
+    },
+    {
+     "date": "2007-03-01",
+     "points": 1067
+    },
+    {
+     "date": "2007-10-01",
+     "points": 1083
+    },
+    {
+     "date": "2008-03-01",
+     "points": 1048
+    },
+    {
+     "date": "2008-10-01",
+     "points": 1104
+    },
+    {
+     "date": "2009-03-01",
+     "points": 1123
+    },
+    {
+     "date": "2009-10-01",
+     "points": 1161
+    },
+    {
+     "date": "2010-03-01",
+     "points": 1083
+    },
+    {
+     "date": "2010-10-01",
+     "points": 1089
+    },
+    {
+     "date": "2011-03-01",
+     "points": 1055
+    },
+    {
+     "date": "2011-10-01",
+     "points": 1044
+    },
+    {
+     "date": "2012-03-01",
+     "points": 1087
+    },
+    {
+     "date": "2012-10-01",
+     "points": 1074
+    },
+    {
+     "date": "2013-03-01",
+     "points": 1096
+    },
+    {
+     "date": "2013-10-01",
+     "points": 1057
+    },
+    {
+     "date": "2014-03-01",
+     "points": 1027
+    },
+    {
+     "date": "2014-10-01",
+     "points": 978
+    },
+    {
+     "date": "2015-03-01",
+     "points": 1006
+    },
+    {
+     "date": "2015-10-01",
+     "points": 981
+    },
+    {
+     "date": "2016-03-01",
+     "points": 977
+    },
+    {
+     "date": "2016-10-01",
+     "points": 934
+    },
+    {
+     "date": "2017-03-01",
+     "points": 903
+    },
+    {
+     "date": "2017-10-01",
+     "points": 818
+    },
+    {
+     "date": "2018-03-01",
+     "points": 809
+    },
+    {
+     "date": "2018-10-01",
+     "points": 862
+    },
+    {
+     "date": "2019-03-01",
+     "points": 852
+    },
+    {
+     "date": "2019-10-01",
+     "points": 830
+    },
+    {
+     "date": "2020-03-01",
+     "points": 844
+    },
+    {
+     "date": "2020-10-01",
+     "points": 852
+    },
+    {
+     "date": "2021-03-01",
+     "points": 852
+    },
+    {
+     "date": "2021-10-01",
+     "points": 864
+    },
+    {
+     "date": "2022-03-01",
+     "points": 818
+    },
+    {
+     "date": "2022-10-01",
+     "points": 805
+    },
+    {
+     "date": "2023-03-01",
+     "points": 769
+    },
+    {
+     "date": "2023-10-01",
+     "points": 775
+    },
+    {
+     "date": "2024-03-01",
+     "points": 768
+    },
+    {
+     "date": "2024-10-01",
+     "points": 751
+    },
+    {
+     "date": "2025-03-01",
+     "points": 778
+    },
+    {
+     "date": "2025-10-01",
+     "points": 755
+    },
+    {
+     "date": "2026-03-01",
+     "points": 723
+    },
+    {
+     "date": "2026-10-01",
+     "points": 769
+    },
+    {
+     "date": "2026-11-29",
+     "points": 744
+    }
+   ]
+  },
+  {
+   "id": "julie-matheau",
+   "nom": "Matheau",
+   "prenom": "Julie",
+   "categorie": "Senior",
+   "famille": "Seniors",
+   "licence": "1718055",
+   "sexe": "F",
+   "type": "Compétition",
+   "classe": 7,
+   "points": 717.5,
+   "pointsOfficiels": 721,
+   "pointsMensuels": 717.5,
+   "variation": -3.5,
+   "progMensuelle": -4.5,
+   "historique": [
+    {
+     "date": "2019-10-01",
+     "points": 500
+    },
+    {
+     "date": "2020-03-01",
+     "points": 500
+    },
+    {
+     "date": "2020-10-01",
+     "points": 500
+    },
+    {
+     "date": "2021-03-01",
+     "points": 500
+    },
+    {
+     "date": "2021-10-01",
+     "points": 519
+    },
+    {
+     "date": "2022-03-01",
+     "points": 547
+    },
+    {
+     "date": "2022-10-01",
+     "points": 603
+    },
+    {
+     "date": "2023-03-01",
+     "points": 615
+    },
+    {
+     "date": "2023-10-01",
+     "points": 593
+    },
+    {
+     "date": "2024-03-01",
+     "points": 578
+    },
+    {
+     "date": "2024-10-01",
+     "points": 624
+    },
+    {
+     "date": "2025-03-01",
+     "points": 617
+    },
+    {
+     "date": "2025-10-01",
+     "points": 628
+    },
+    {
+     "date": "2026-03-01",
+     "points": 713
+    },
+    {
+     "date": "2026-10-01",
+     "points": 721
+    },
+    {
+     "date": "2026-11-29",
+     "points": 717.5
+    }
+   ]
+  },
+  {
+   "id": "michel-fourneaux",
+   "nom": "Fourneaux",
+   "prenom": "Michel",
+   "categorie": "Vétéran 70",
+   "famille": "Vétérans",
+   "licence": "1714492",
+   "sexe": "H",
+   "type": "Compétition",
+   "classe": 7,
+   "points": 715,
+   "pointsOfficiels": 715,
+   "pointsMensuels": 715,
+   "variation": 0,
+   "progMensuelle": 0,
+   "historique": [
+    {
+     "date": "2010-10-01",
+     "points": 500
+    },
+    {
+     "date": "2011-03-01",
+     "points": 500
+    },
+    {
+     "date": "2011-10-01",
+     "points": 511
+    },
+    {
+     "date": "2012-03-01",
+     "points": 532
+    },
+    {
+     "date": "2012-10-01",
+     "points": 572
+    },
+    {
+     "date": "2013-03-01",
+     "points": 609
+    },
+    {
+     "date": "2013-10-01",
+     "points": 644
+    },
+    {
+     "date": "2014-03-01",
+     "points": 613
+    },
+    {
+     "date": "2014-10-01",
+     "points": 649
+    },
+    {
+     "date": "2015-03-01",
+     "points": 634
+    },
+    {
+     "date": "2015-10-01",
+     "points": 697
+    },
+    {
+     "date": "2016-03-01",
+     "points": 722
+    },
+    {
+     "date": "2016-10-01",
+     "points": 722
+    },
+    {
+     "date": "2017-03-01",
+     "points": 718
+    },
+    {
+     "date": "2017-10-01",
+     "points": 762
+    },
+    {
+     "date": "2018-03-01",
+     "points": 734
+    },
+    {
+     "date": "2018-10-01",
+     "points": 719
+    },
+    {
+     "date": "2019-03-01",
+     "points": 700
+    },
+    {
+     "date": "2019-10-01",
+     "points": 678
+    },
+    {
+     "date": "2020-03-01",
+     "points": 661
+    },
+    {
+     "date": "2022-03-01",
+     "points": 630
+    },
+    {
+     "date": "2022-10-01",
+     "points": 644
+    },
+    {
+     "date": "2023-03-01",
+     "points": 672
+    },
+    {
+     "date": "2023-10-01",
+     "points": 672
+    },
+    {
+     "date": "2024-03-01",
+     "points": 674
+    },
+    {
+     "date": "2024-10-01",
+     "points": 711
+    },
+    {
+     "date": "2025-03-01",
+     "points": 700
+    },
+    {
+     "date": "2025-10-01",
+     "points": 674
+    },
+    {
+     "date": "2026-03-01",
+     "points": 678
+    },
+    {
+     "date": "2026-10-01",
+     "points": 715
+    }
+   ]
+  },
+  {
+   "id": "aurelien-dazy",
+   "nom": "Dazy",
+   "prenom": "Aurelien",
+   "categorie": "Vétéran 40",
+   "famille": "Vétérans",
+   "licence": "175445",
+   "sexe": "H",
+   "type": "Compétition",
+   "classe": 6,
+   "points": 673.5,
+   "pointsOfficiels": 664,
+   "pointsMensuels": 673.5,
+   "variation": 9.5,
+   "progMensuelle": 9,
+   "historique": [
+    {
+     "date": "2002-10-01",
+     "points": 1050
+    },
+    {
+     "date": "2003-03-01",
+     "points": 1030
+    },
+    {
+     "date": "2003-10-01",
+     "points": 1014
+    },
+    {
+     "date": "2013-10-01",
+     "points": 500
+    },
+    {
+     "date": "2014-03-01",
+     "points": 561
+    },
+    {
+     "date": "2014-10-01",
+     "points": 705
+    },
+    {
+     "date": "2015-03-01",
+     "points": 716
+    },
+    {
+     "date": "2024-10-01",
+     "points": 516
+    },
+    {
+     "date": "2025-03-01",
+     "points": 548
+    },
+    {
+     "date": "2025-10-01",
+     "points": 542
+    },
+    {
+     "date": "2026-03-01",
+     "points": 633
+    },
+    {
+     "date": "2026-10-01",
+     "points": 664
+    },
+    {
+     "date": "2026-11-29",
+     "points": 673.5
+    }
+   ]
+  },
+  {
+   "id": "philippe-helaine",
+   "nom": "Helaine",
+   "prenom": "Philippe",
+   "categorie": "Vétéran 70",
+   "famille": "Vétérans",
+   "licence": "5610909",
+   "sexe": "H",
+   "type": "Compétition",
+   "classe": 6,
+   "points": 654.5,
+   "pointsOfficiels": 668,
+   "pointsMensuels": 654.5,
+   "variation": -13.5,
+   "progMensuelle": -17,
+   "historique": [
+    {
+     "date": "2001-10-01",
+     "points": 850
+    },
+    {
+     "date": "2011-10-01",
+     "points": 500
+    },
+    {
+     "date": "2012-03-01",
+     "points": 500
+    },
+    {
+     "date": "2013-10-01",
+     "points": 500
+    },
+    {
+     "date": "2014-03-01",
+     "points": 545
+    },
+    {
+     "date": "2014-10-01",
+     "points": 632
+    },
+    {
+     "date": "2015-03-01",
+     "points": 646
+    },
+    {
+     "date": "2015-10-01",
+     "points": 716
+    },
+    {
+     "date": "2016-03-01",
+     "points": 737
+    },
+    {
+     "date": "2016-10-01",
+     "points": 767
+    },
+    {
+     "date": "2017-03-01",
+     "points": 748
+    },
+    {
+     "date": "2017-10-01",
+     "points": 746
+    },
+    {
+     "date": "2018-03-01",
+     "points": 734
+    },
+    {
+     "date": "2018-10-01",
+     "points": 719
+    },
+    {
+     "date": "2019-03-01",
+     "points": 696
+    },
+    {
+     "date": "2019-10-01",
+     "points": 688
+    },
+    {
+     "date": "2020-03-01",
+     "points": 659
+    },
+    {
+     "date": "2020-10-01",
+     "points": 665
+    },
+    {
+     "date": "2021-03-01",
+     "points": 665
+    },
+    {
+     "date": "2021-10-01",
+     "points": 668
+    },
+    {
+     "date": "2022-03-01",
+     "points": 676
+    },
+    {
+     "date": "2022-10-01",
+     "points": 729
+    },
+    {
+     "date": "2023-03-01",
+     "points": 730
+    },
+    {
+     "date": "2023-10-01",
+     "points": 745
+    },
+    {
+     "date": "2024-03-01",
+     "points": 723
+    },
+    {
+     "date": "2024-10-01",
+     "points": 700
+    },
+    {
+     "date": "2025-03-01",
+     "points": 707
+    },
+    {
+     "date": "2025-10-01",
+     "points": 706
+    },
+    {
+     "date": "2026-03-01",
+     "points": 703
+    },
+    {
+     "date": "2026-10-01",
+     "points": 668
+    },
+    {
+     "date": "2026-11-29",
+     "points": 654.5
+    }
+   ]
+  },
+  {
+   "id": "carl-courtault",
+   "nom": "Courtault",
+   "prenom": "Carl",
+   "categorie": "Vétéran 50",
+   "famille": "Vétérans",
+   "licence": "1711792",
+   "sexe": "H",
+   "type": "Compétition",
+   "classe": 6,
+   "points": 640,
+   "pointsOfficiels": 646,
+   "pointsMensuels": 640,
+   "variation": -6,
+   "progMensuelle": 0,
+   "historique": [
+    {
+     "date": "2006-03-01",
+     "points": 650
+    },
+    {
+     "date": "2006-10-01",
+     "points": 664
+    },
+    {
+     "date": "2007-03-01",
+     "points": 650
+    },
+    {
+     "date": "2007-10-01",
+     "points": 650
+    },
+    {
+     "date": "2008-03-01",
+     "points": 650
+    },
+    {
+     "date": "2008-10-01",
+     "points": 725
+    },
+    {
+     "date": "2009-03-01",
+     "points": 769
+    },
+    {
+     "date": "2009-10-01",
+     "points": 773
+    },
+    {
+     "date": "2010-03-01",
+     "points": 776
+    },
+    {
+     "date": "2010-10-01",
+     "points": 684
+    },
+    {
+     "date": "2011-03-01",
+     "points": 706
+    },
+    {
+     "date": "2011-10-01",
+     "points": 678
+    },
+    {
+     "date": "2012-03-01",
+     "points": 646
+    },
+    {
+     "date": "2012-10-01",
+     "points": 708
+    },
+    {
+     "date": "2013-03-01",
+     "points": 710
+    },
+    {
+     "date": "2013-10-01",
+     "points": 690
+    },
+    {
+     "date": "2014-03-01",
+     "points": 633
+    },
+    {
+     "date": "2014-10-01",
+     "points": 691
+    },
+    {
+     "date": "2015-03-01",
+     "points": 664
+    },
+    {
+     "date": "2015-10-01",
+     "points": 676
+    },
+    {
+     "date": "2016-03-01",
+     "points": 682
+    },
+    {
+     "date": "2016-10-01",
+     "points": 669
+    },
+    {
+     "date": "2017-03-01",
+     "points": 663
+    },
+    {
+     "date": "2017-10-01",
+     "points": 662
+    },
+    {
+     "date": "2018-03-01",
+     "points": 666
+    },
+    {
+     "date": "2018-10-01",
+     "points": 633
+    },
+    {
+     "date": "2019-03-01",
+     "points": 653
+    },
+    {
+     "date": "2019-10-01",
+     "points": 628
+    },
+    {
+     "date": "2020-03-01",
+     "points": 636
+    },
+    {
+     "date": "2020-10-01",
+     "points": 630
+    },
+    {
+     "date": "2021-03-01",
+     "points": 630
+    },
+    {
+     "date": "2021-10-01",
+     "points": 633
+    },
+    {
+     "date": "2022-03-01",
+     "points": 642
+    },
+    {
+     "date": "2022-10-01",
+     "points": 674
+    },
+    {
+     "date": "2023-03-01",
+     "points": 666
+    },
+    {
+     "date": "2023-10-01",
+     "points": 691
+    },
+    {
+     "date": "2024-03-01",
+     "points": 688
+    },
+    {
+     "date": "2024-10-01",
+     "points": 733
+    },
+    {
+     "date": "2025-03-01",
+     "points": 717
+    },
+    {
+     "date": "2025-10-01",
+     "points": 702
+    },
+    {
+     "date": "2026-03-01",
+     "points": 675
+    },
+    {
+     "date": "2026-10-01",
+     "points": 646
+    },
+    {
+     "date": "2026-11-29",
+     "points": 640
+    }
+   ]
+  },
+  {
+   "id": "jerome-poulard",
+   "nom": "Poulard",
+   "prenom": "Jerome",
+   "categorie": "Vétéran 45",
+   "famille": "Vétérans",
+   "licence": "1719760",
+   "sexe": "H",
+   "type": "Compétition",
+   "classe": 6,
+   "points": 633.5,
+   "pointsOfficiels": 626,
+   "pointsMensuels": 633.5,
+   "variation": 7.5,
+   "progMensuelle": 7,
+   "historique": [
+    {
+     "date": "2024-03-01",
+     "points": 750
+    },
+    {
+     "date": "2024-10-01",
+     "points": 726
+    },
+    {
+     "date": "2025-03-01",
+     "points": 702
+    },
+    {
+     "date": "2025-10-01",
+     "points": 696
+    },
+    {
+     "date": "2026-03-01",
+     "points": 700
+    },
+    {
+     "date": "2026-10-01",
+     "points": 626
+    },
+    {
+     "date": "2026-11-29",
+     "points": 633.5
+    }
+   ]
+  },
+  {
+   "id": "david-taglialatela",
+   "nom": "Taglialatela",
+   "prenom": "David",
+   "categorie": "Vétéran 55",
+   "famille": "Vétérans",
+   "licence": "1719674",
+   "sexe": "H",
+   "type": "Loisir",
+   "classe": 6,
+   "points": 627,
+   "pointsOfficiels": 627,
+   "pointsMensuels": 627,
+   "variation": 0,
+   "progMensuelle": 0,
+   "historique": [
+    {
+     "date": "2024-03-01",
+     "points": 500
+    },
+    {
+     "date": "2024-10-01",
+     "points": 562
+    },
+    {
+     "date": "2025-03-01",
+     "points": 582
+    },
+    {
+     "date": "2025-10-01",
+     "points": 606
+    },
+    {
+     "date": "2026-03-01",
+     "points": 626
+    },
+    {
+     "date": "2026-10-01",
+     "points": 627
+    }
+   ]
+  },
+  {
+   "id": "olivier-roussely",
+   "nom": "Roussely",
+   "prenom": "Olivier",
+   "categorie": "Vétéran 50",
+   "famille": "Vétérans",
+   "licence": "1718704",
+   "sexe": "H",
+   "type": "Compétition",
+   "classe": 6,
+   "points": 626.25,
+   "pointsOfficiels": 634,
+   "pointsMensuels": 626.25,
+   "variation": -7.7,
+   "progMensuelle": -12.2,
+   "historique": [
+    {
+     "date": "2022-10-01",
+     "points": 500
+    },
+    {
+     "date": "2023-03-01",
+     "points": 500
+    },
+    {
+     "date": "2023-10-01",
+     "points": 500
+    },
+    {
+     "date": "2024-03-01",
+     "points": 534
+    },
+    {
+     "date": "2024-10-01",
+     "points": 592
+    },
+    {
+     "date": "2025-03-01",
+     "points": 558
+    },
+    {
+     "date": "2025-10-01",
+     "points": 596
+    },
+    {
+     "date": "2026-03-01",
+     "points": 606
+    },
+    {
+     "date": "2026-10-01",
+     "points": 634
+    },
+    {
+     "date": "2026-11-29",
+     "points": 626.25
+    }
+   ]
+  },
+  {
+   "id": "yannick-gouabault",
+   "nom": "Gouabault",
+   "prenom": "Yannick",
+   "categorie": "Vétéran 45",
+   "famille": "Vétérans",
+   "licence": "1719361",
+   "sexe": "H",
+   "type": "Compétition",
+   "classe": 5,
+   "points": 613.5,
+   "pointsOfficiels": 593,
+   "pointsMensuels": 613.5,
+   "variation": 20.5,
+   "progMensuelle": 15.5,
+   "historique": [
+    {
+     "date": "2024-03-01",
+     "points": 500
+    },
+    {
+     "date": "2024-10-01",
+     "points": 502
+    },
+    {
+     "date": "2025-03-01",
+     "points": 535
+    },
+    {
+     "date": "2025-10-01",
+     "points": 566
+    },
+    {
+     "date": "2026-03-01",
+     "points": 599
+    },
+    {
+     "date": "2026-10-01",
+     "points": 593
+    },
+    {
+     "date": "2026-11-29",
+     "points": 613.5
+    }
+   ]
+  },
+  {
+   "id": "hugo-dore",
+   "nom": "Doré",
+   "prenom": "Hugo",
+   "categorie": "Junior 2",
+   "famille": "Jeunes",
+   "licence": "1720129",
+   "sexe": "H",
+   "type": "Compétition",
+   "classe": 5,
+   "points": 613.5,
+   "pointsOfficiels": 581,
+   "pointsMensuels": 613.5,
+   "variation": 32.5,
+   "progMensuelle": 8.5,
+   "historique": [
+    {
+     "date": "2024-10-01",
+     "points": 500
+    },
+    {
+     "date": "2025-03-01",
+     "points": 500
+    },
+    {
+     "date": "2025-10-01",
+     "points": 509
+    },
+    {
+     "date": "2026-03-01",
+     "points": 512
+    },
+    {
+     "date": "2026-10-01",
+     "points": 581
+    },
+    {
+     "date": "2026-11-29",
+     "points": 613.5
+    }
+   ]
+  },
+  {
+   "id": "guillaume-charpentier",
+   "nom": "Charpentier",
+   "prenom": "Guillaume",
+   "categorie": "Vétéran 40",
+   "famille": "Vétérans",
+   "licence": "178041",
+   "sexe": "H",
+   "type": "Compétition",
+   "classe": 5,
+   "points": 610.25,
+   "pointsOfficiels": 550,
+   "pointsMensuels": 610.25,
+   "variation": 60.3,
+   "progMensuelle": 60.3,
+   "historique": [
+    {
+     "date": "2001-10-01",
+     "points": 1050
+    },
+    {
+     "date": "2026-11-29",
+     "points": 610.25
+    }
+   ]
+  },
+  {
+   "id": "johann-pineau",
+   "nom": "Pineau",
+   "prenom": "Johann",
+   "categorie": "Senior",
+   "famille": "Seniors",
+   "licence": "169659",
+   "sexe": "H",
+   "type": "Compétition",
+   "classe": 5,
+   "points": 601,
+   "pointsOfficiels": 557,
+   "pointsMensuels": 601,
+   "variation": 44,
+   "progMensuelle": 44,
+   "historique": [
+    {
+     "date": "2007-03-01",
+     "points": 650
+    },
+    {
+     "date": "2023-03-01",
+     "points": 500
+    },
+    {
+     "date": "2023-10-01",
+     "points": 500
+    },
+    {
+     "date": "2024-03-01",
+     "points": 500
+    },
+    {
+     "date": "2024-10-01",
+     "points": 500
+    },
+    {
+     "date": "2025-03-01",
+     "points": 500
+    },
+    {
+     "date": "2025-10-01",
+     "points": 500
+    },
+    {
+     "date": "2026-03-01",
+     "points": 500
+    },
+    {
+     "date": "2026-10-01",
+     "points": 557
+    },
+    {
+     "date": "2026-11-29",
+     "points": 601
+    }
+   ]
+  },
+  {
+   "id": "francois-pasquier",
+   "nom": "Pasquier",
+   "prenom": "Francois",
+   "categorie": "Vétéran 55",
+   "famille": "Vétérans",
+   "licence": "417116",
+   "sexe": "H",
+   "type": "Compétition",
+   "classe": 5,
+   "points": 598,
+   "pointsOfficiels": 598,
+   "pointsMensuels": 598,
+   "variation": 0,
+   "progMensuelle": 0,
+   "historique": [
+    {
+     "date": "2002-03-01",
+     "points": 1353
+    },
+    {
+     "date": "2002-10-01",
+     "points": 1349
+    },
+    {
+     "date": "2003-03-01",
+     "points": 1314
+    },
+    {
+     "date": "2003-10-01",
+     "points": 1324
+    },
+    {
+     "date": "2004-03-01",
+     "points": 1288
+    },
+    {
+     "date": "2004-10-01",
+     "points": 1268
+    },
+    {
+     "date": "2005-03-01",
+     "points": 1250
+    },
+    {
+     "date": "2005-10-01",
+     "points": 1277
+    },
+    {
+     "date": "2006-03-01",
+     "points": 1265
+    },
+    {
+     "date": "2006-10-01",
+     "points": 1262
+    },
+    {
+     "date": "2007-03-01",
+     "points": 1249
+    },
+    {
+     "date": "2007-10-01",
+     "points": 1239
+    },
+    {
+     "date": "2008-03-01",
+     "points": 1236
+    },
+    {
+     "date": "2009-03-01",
+     "points": 1289
+    },
+    {
+     "date": "2009-10-01",
+     "points": 1255
+    },
+    {
+     "date": "2010-03-01",
+     "points": 1250
+    },
+    {
+     "date": "2017-03-01",
+     "points": 930
+    },
+    {
+     "date": "2017-10-01",
+     "points": 918
+    },
+    {
+     "date": "2018-03-01",
+     "points": 937
+    },
+    {
+     "date": "2018-10-01",
+     "points": 921
+    },
+    {
+     "date": "2019-03-01",
+     "points": 891
+    },
+    {
+     "date": "2019-10-01",
+     "points": 890
+    },
+    {
+     "date": "2020-03-01",
+     "points": 898
+    },
+    {
+     "date": "2026-11-29",
+     "points": 598
+    }
+   ]
+  },
+  {
+   "id": "alexis-herve",
+   "nom": "Herve",
+   "prenom": "Alexis",
+   "categorie": "Senior",
+   "famille": "Seniors",
+   "licence": "0212810",
+   "sexe": "H",
+   "type": "Compétition",
+   "classe": 5,
+   "points": 597,
+   "pointsOfficiels": 500,
+   "pointsMensuels": 597,
+   "variation": 97,
+   "progMensuelle": 97,
+   "historique": [
+    {
+     "date": "2020-10-01",
+     "points": 500
+    },
+    {
+     "date": "2021-03-01",
+     "points": 500
+    },
+    {
+     "date": "2021-10-01",
+     "points": 500
+    },
+    {
+     "date": "2022-03-01",
+     "points": 500
+    },
+    {
+     "date": "2022-10-01",
+     "points": 516
+    },
+    {
+     "date": "2023-03-01",
+     "points": 500
+    },
+    {
+     "date": "2023-10-01",
+     "points": 573
+    },
+    {
+     "date": "2024-03-01",
+     "points": 600
+    },
+    {
+     "date": "2024-10-01",
+     "points": 587
+    },
+    {
+     "date": "2026-11-29",
+     "points": 597
+    }
+   ]
+  },
+  {
+   "id": "olivier-roy",
+   "nom": "Roy",
+   "prenom": "Olivier",
+   "categorie": "Vétéran 50",
+   "famille": "Vétérans",
+   "licence": "1718545",
+   "sexe": "H",
+   "type": "Compétition",
+   "classe": 6,
+   "points": 588.75,
+   "pointsOfficiels": 605,
+   "pointsMensuels": 588.75,
+   "variation": -16.2,
+   "progMensuelle": -16.2,
+   "historique": [
+    {
+     "date": "2022-03-01",
+     "points": 500
+    },
+    {
+     "date": "2022-10-01",
+     "points": 500
+    },
+    {
+     "date": "2023-03-01",
+     "points": 533
+    },
+    {
+     "date": "2023-10-01",
+     "points": 570
+    },
+    {
+     "date": "2024-03-01",
+     "points": 519
+    },
+    {
+     "date": "2024-10-01",
+     "points": 548
+    },
+    {
+     "date": "2025-03-01",
+     "points": 520
+    },
+    {
+     "date": "2025-10-01",
+     "points": 552
+    },
+    {
+     "date": "2026-03-01",
+     "points": 572
+    },
+    {
+     "date": "2026-10-01",
+     "points": 605
+    },
+    {
+     "date": "2026-11-29",
+     "points": 588.75
+    }
+   ]
+  },
+  {
+   "id": "amaury-carteau",
+   "nom": "Carteau",
+   "prenom": "Amaury",
+   "categorie": "Minime 2",
+   "famille": "Jeunes",
+   "licence": "1720084",
+   "sexe": "H",
+   "type": "Compétition",
+   "classe": 5,
+   "points": 588.5,
+   "pointsOfficiels": 524,
+   "pointsMensuels": 588.5,
+   "variation": 64.5,
+   "progMensuelle": 64.5,
+   "historique": [
+    {
+     "date": "2025-03-01",
+     "points": 504
+    },
+    {
+     "date": "2025-10-01",
+     "points": 504
+    },
+    {
+     "date": "2026-03-01",
+     "points": 511
+    },
+    {
+     "date": "2026-10-01",
+     "points": 524
+    },
+    {
+     "date": "2026-11-29",
+     "points": 588.5
+    }
+   ]
+  },
+  {
+   "id": "alexis-dore",
+   "nom": "Doré",
+   "prenom": "Alexis",
+   "categorie": "Cadet 1",
+   "famille": "Jeunes",
+   "licence": "1720130",
+   "sexe": "H",
+   "type": "Compétition",
+   "classe": 5,
+   "points": 580,
+   "pointsOfficiels": 541,
+   "pointsMensuels": 580,
+   "variation": 39,
+   "progMensuelle": 39,
+   "historique": [
+    {
+     "date": "2024-10-01",
+     "points": 500
+    },
+    {
+     "date": "2025-03-01",
+     "points": 500
+    },
+    {
+     "date": "2025-10-01",
+     "points": 500
+    },
+    {
+     "date": "2026-03-01",
+     "points": 500
+    },
+    {
+     "date": "2026-10-01",
+     "points": 541
+    },
+    {
+     "date": "2026-11-29",
+     "points": 580
+    }
+   ]
+  },
+  {
+   "id": "xavier-d-hoker",
+   "nom": "D Hoker",
+   "prenom": "Xavier",
+   "categorie": "Vétéran 50",
+   "famille": "Vétérans",
+   "licence": "1718331",
+   "sexe": "H",
+   "type": "Compétition",
+   "classe": 5,
+   "points": 579,
+   "pointsOfficiels": 579,
+   "pointsMensuels": 579,
+   "variation": 0,
+   "progMensuelle": 0,
+   "historique": [
+    {
+     "date": "2022-03-01",
+     "points": 500
+    },
+    {
+     "date": "2022-10-01",
+     "points": 550
+    },
+    {
+     "date": "2023-03-01",
+     "points": 567
+    },
+    {
+     "date": "2023-10-01",
+     "points": 618
+    },
+    {
+     "date": "2024-03-01",
+     "points": 618
+    },
+    {
+     "date": "2024-10-01",
+     "points": 629
+    },
+    {
+     "date": "2025-03-01",
+     "points": 640
+    },
+    {
+     "date": "2025-10-01",
+     "points": 640
+    },
+    {
+     "date": "2026-03-01",
+     "points": 635
+    },
+    {
+     "date": "2026-10-01",
+     "points": 579
+    }
+   ]
+  },
+  {
+   "id": "marin-fely",
+   "nom": "Fely",
+   "prenom": "Marin",
+   "categorie": "Benjamin 2",
+   "famille": "Jeunes",
+   "licence": "1721567",
+   "sexe": "H",
+   "type": "Compétition",
+   "classe": 5,
+   "points": 563,
+   "pointsOfficiels": 500,
+   "pointsMensuels": 563,
+   "variation": 63,
+   "progMensuelle": 63,
+   "historique": []
+  },
+  {
+   "id": "thomas-gaston",
+   "nom": "Gaston",
+   "prenom": "Thomas",
+   "categorie": "Cadet 1",
+   "famille": "Jeunes",
+   "licence": "1720293",
+   "sexe": "H",
+   "type": "Compétition",
+   "classe": 5,
+   "points": 548,
+   "pointsOfficiels": 510,
+   "pointsMensuels": 548,
+   "variation": 38,
+   "progMensuelle": 38,
+   "historique": [
+    {
+     "date": "2024-10-01",
+     "points": 500
+    },
+    {
+     "date": "2025-03-01",
+     "points": 502
+    },
+    {
+     "date": "2025-10-01",
+     "points": 509
+    },
+    {
+     "date": "2026-03-01",
+     "points": 500
+    },
+    {
+     "date": "2026-10-01",
+     "points": 510
+    },
+    {
+     "date": "2026-11-29",
+     "points": 548
+    }
+   ]
+  },
+  {
+   "id": "cedric-gautier",
+   "nom": "Gautier",
+   "prenom": "Cedric",
+   "categorie": "Vétéran 40",
+   "famille": "Vétérans",
+   "licence": "4454932",
+   "sexe": "H",
+   "type": "Loisir",
+   "classe": 5,
+   "points": 537,
+   "pointsOfficiels": 537,
+   "pointsMensuels": 537,
+   "variation": 0,
+   "progMensuelle": 0,
+   "historique": [
+    {
+     "date": "2016-10-01",
+     "points": 500
+    },
+    {
+     "date": "2017-03-01",
+     "points": 500
+    },
+    {
+     "date": "2017-10-01",
+     "points": 500
+    },
+    {
+     "date": "2018-03-01",
+     "points": 500
+    },
+    {
+     "date": "2024-10-01",
+     "points": 500
+    },
+    {
+     "date": "2025-03-01",
+     "points": 500
+    },
+    {
+     "date": "2025-10-01",
+     "points": 500
+    },
+    {
+     "date": "2026-03-01",
+     "points": 500
+    },
+    {
+     "date": "2026-10-01",
+     "points": 537
+    }
+   ]
+  },
+  {
+   "id": "lucile-laqueduc",
+   "nom": "Laqueduc",
+   "prenom": "Lucile",
+   "categorie": "Vétéran 40",
+   "famille": "Vétérans",
+   "licence": "7911982",
+   "sexe": "F",
+   "type": "Loisir",
+   "classe": 5,
+   "points": 534,
+   "pointsOfficiels": 534,
+   "pointsMensuels": 534,
+   "variation": 0,
+   "progMensuelle": 0,
+   "historique": [
+    {
+     "date": "2002-03-01",
+     "points": 515
+    },
+    {
+     "date": "2002-10-01",
+     "points": 604
+    },
+    {
+     "date": "2003-03-01",
+     "points": 628
+    },
+    {
+     "date": "2003-10-01",
+     "points": 732
+    },
+    {
+     "date": "2004-03-01",
+     "points": 681
+    },
+    {
+     "date": "2025-10-01",
+     "points": 500
+    },
+    {
+     "date": "2026-03-01",
+     "points": 500
+    },
+    {
+     "date": "2026-10-01",
+     "points": 534
+    }
+   ]
+  },
+  {
+   "id": "leo-charpentier",
+   "nom": "Charpentier",
+   "prenom": "Leo",
+   "categorie": "Poussin",
+   "famille": "Jeunes",
+   "licence": "1721569",
+   "sexe": "H",
+   "type": "Compétition",
+   "classe": 5,
+   "points": 530,
+   "pointsOfficiels": 500,
+   "pointsMensuels": 530,
+   "variation": 30,
+   "progMensuelle": 30,
+   "historique": [
+    {
+     "date": "2026-10-01",
+     "points": 500
+    },
+    {
+     "date": "2026-11-29",
+     "points": 530
+    }
+   ]
+  },
+  {
+   "id": "pascal-lepeme",
+   "nom": "Lepeme",
+   "prenom": "Pascal",
+   "categorie": "Vétéran 60",
+   "famille": "Vétérans",
+   "licence": "9137558",
+   "sexe": "H",
+   "type": "Compétition",
+   "classe": 5,
+   "points": 508.5,
+   "pointsOfficiels": 501,
+   "pointsMensuels": 508.5,
+   "variation": 7.5,
+   "progMensuelle": 2,
+   "historique": [
+    {
+     "date": "2010-10-01",
+     "points": 500
+    },
+    {
+     "date": "2011-03-01",
+     "points": 500
+    },
+    {
+     "date": "2011-10-01",
+     "points": 500
+    },
+    {
+     "date": "2012-03-01",
+     "points": 500
+    },
+    {
+     "date": "2012-10-01",
+     "points": 500
+    },
+    {
+     "date": "2013-03-01",
+     "points": 500
+    },
+    {
+     "date": "2013-10-01",
+     "points": 504
+    },
+    {
+     "date": "2014-03-01",
+     "points": 513
+    },
+    {
+     "date": "2014-10-01",
+     "points": 526
+    },
+    {
+     "date": "2015-03-01",
+     "points": 505
+    },
+    {
+     "date": "2015-10-01",
+     "points": 500
+    },
+    {
+     "date": "2016-03-01",
+     "points": 500
+    },
+    {
+     "date": "2018-10-01",
+     "points": 500
+    },
+    {
+     "date": "2019-03-01",
+     "points": 500
+    },
+    {
+     "date": "2019-10-01",
+     "points": 500
+    },
+    {
+     "date": "2020-03-01",
+     "points": 518
+    },
+    {
+     "date": "2020-10-01",
+     "points": 525
+    },
+    {
+     "date": "2021-03-01",
+     "points": 525
+    },
+    {
+     "date": "2021-10-01",
+     "points": 519
+    },
+    {
+     "date": "2022-03-01",
+     "points": 514
+    },
+    {
+     "date": "2022-10-01",
+     "points": 500
+    },
+    {
+     "date": "2023-03-01",
+     "points": 500
+    },
+    {
+     "date": "2023-10-01",
+     "points": 500
+    },
+    {
+     "date": "2024-03-01",
+     "points": 502
+    },
+    {
+     "date": "2024-10-01",
+     "points": 517
+    },
+    {
+     "date": "2025-03-01",
+     "points": 508
+    },
+    {
+     "date": "2025-10-01",
+     "points": 500
+    },
+    {
+     "date": "2026-03-01",
+     "points": 523
+    },
+    {
+     "date": "2026-10-01",
+     "points": 501
+    },
+    {
+     "date": "2026-11-29",
+     "points": 508.5
+    }
+   ]
+  },
+  {
+   "id": "serge-roche",
+   "nom": "Roche",
+   "prenom": "Serge",
+   "categorie": "Vétéran 75",
+   "famille": "Vétérans",
+   "licence": "1714116",
+   "sexe": "H",
+   "type": "Compétition",
+   "classe": 5,
+   "points": 500,
+   "pointsOfficiels": 500,
+   "pointsMensuels": 500,
+   "variation": 0,
+   "progMensuelle": 0,
+   "historique": [
+    {
+     "date": "2009-10-01",
+     "points": 500
+    },
+    {
+     "date": "2010-03-01",
+     "points": 500
+    },
+    {
+     "date": "2010-10-01",
+     "points": 500
+    },
+    {
+     "date": "2011-03-01",
+     "points": 500
+    },
+    {
+     "date": "2011-10-01",
+     "points": 500
+    },
+    {
+     "date": "2012-03-01",
+     "points": 500
+    },
+    {
+     "date": "2012-10-01",
+     "points": 500
+    },
+    {
+     "date": "2013-03-01",
+     "points": 500
+    },
+    {
+     "date": "2013-10-01",
+     "points": 500
+    },
+    {
+     "date": "2014-03-01",
+     "points": 500
+    },
+    {
+     "date": "2014-10-01",
+     "points": 500
+    },
+    {
+     "date": "2015-03-01",
+     "points": 500
+    },
+    {
+     "date": "2016-03-01",
+     "points": 500
+    },
+    {
+     "date": "2016-10-01",
+     "points": 500
+    },
+    {
+     "date": "2017-03-01",
+     "points": 500
+    },
+    {
+     "date": "2017-10-01",
+     "points": 500
+    },
+    {
+     "date": "2018-03-01",
+     "points": 500
+    },
+    {
+     "date": "2018-10-01",
+     "points": 500
+    },
+    {
+     "date": "2019-03-01",
+     "points": 500
+    },
+    {
+     "date": "2019-10-01",
+     "points": 500
+    },
+    {
+     "date": "2020-03-01",
+     "points": 500
+    },
+    {
+     "date": "2022-10-01",
+     "points": 500
+    },
+    {
+     "date": "2023-03-01",
+     "points": 500
+    },
+    {
+     "date": "2023-10-01",
+     "points": 500
+    },
+    {
+     "date": "2024-03-01",
+     "points": 500
+    },
+    {
+     "date": "2024-10-01",
+     "points": 500
+    },
+    {
+     "date": "2025-03-01",
+     "points": 501
+    },
+    {
+     "date": "2025-10-01",
+     "points": 527
+    },
+    {
+     "date": "2026-03-01",
+     "points": 500
+    },
+    {
+     "date": "2026-10-01",
+     "points": 500
+    }
+   ]
+  },
+  {
+   "id": "laurent-paladin",
+   "nom": "Paladin",
+   "prenom": "Laurent",
+   "categorie": "Vétéran 50",
+   "famille": "Vétérans",
+   "licence": "1716622",
+   "sexe": "H",
+   "type": "Compétition",
+   "classe": 5,
+   "points": 500,
+   "pointsOfficiels": 500,
+   "pointsMensuels": 500,
+   "variation": 0,
+   "progMensuelle": 0,
+   "historique": [
+    {
+     "date": "2015-10-01",
+     "points": 500
+    },
+    {
+     "date": "2016-03-01",
+     "points": 500
+    },
+    {
+     "date": "2016-10-01",
+     "points": 500
+    },
+    {
+     "date": "2017-03-01",
+     "points": 500
+    },
+    {
+     "date": "2017-10-01",
+     "points": 500
+    },
+    {
+     "date": "2018-03-01",
+     "points": 500
+    },
+    {
+     "date": "2018-10-01",
+     "points": 500
+    },
+    {
+     "date": "2019-03-01",
+     "points": 500
+    },
+    {
+     "date": "2019-10-01",
+     "points": 500
+    },
+    {
+     "date": "2020-03-01",
+     "points": 500
+    },
+    {
+     "date": "2020-10-01",
+     "points": 502
+    },
+    {
+     "date": "2021-03-01",
+     "points": 502
+    },
+    {
+     "date": "2021-10-01",
+     "points": 500
+    },
+    {
+     "date": "2023-03-01",
+     "points": 546
+    },
+    {
+     "date": "2023-10-01",
+     "points": 521
+    },
+    {
+     "date": "2024-03-01",
+     "points": 511
+    },
+    {
+     "date": "2024-10-01",
+     "points": 500
+    },
+    {
+     "date": "2025-03-01",
+     "points": 500
+    },
+    {
+     "date": "2025-10-01",
+     "points": 500
+    },
+    {
+     "date": "2026-03-01",
+     "points": 500
+    },
+    {
+     "date": "2026-10-01",
+     "points": 500
+    }
+   ]
+  },
+  {
+   "id": "evan-dandeu",
+   "nom": "Dandeu",
+   "prenom": "Evan",
+   "categorie": "Minime 2",
+   "famille": "Jeunes",
+   "licence": "1717862",
+   "sexe": "H",
+   "type": "Loisir",
+   "classe": 5,
+   "points": 500,
+   "pointsOfficiels": 500,
+   "pointsMensuels": 500,
+   "variation": 0,
+   "progMensuelle": 0,
+   "historique": [
+    {
+     "date": "2019-10-01",
+     "points": 500
+    },
+    {
+     "date": "2020-03-01",
+     "points": 500
+    },
+    {
+     "date": "2024-03-01",
+     "points": 500
+    },
+    {
+     "date": "2024-10-01",
+     "points": 500
+    },
+    {
+     "date": "2025-03-01",
+     "points": 500
+    },
+    {
+     "date": "2025-10-01",
+     "points": 500
+    },
+    {
+     "date": "2026-03-01",
+     "points": 500
+    },
+    {
+     "date": "2026-10-01",
+     "points": 500
+    }
+   ]
+  },
+  {
+   "id": "timeo-fourrier",
+   "nom": "Fourrier",
+   "prenom": "Timeo",
+   "categorie": "Minime 2",
+   "famille": "Jeunes",
+   "licence": "1719516",
+   "sexe": "H",
+   "type": "Compétition",
+   "classe": 5,
+   "points": 500,
+   "pointsOfficiels": 500,
+   "pointsMensuels": 500,
+   "variation": 0,
+   "progMensuelle": 0,
+   "historique": [
+    {
+     "date": "2024-03-01",
+     "points": 500
+    },
+    {
+     "date": "2024-10-01",
+     "points": 500
+    },
+    {
+     "date": "2025-03-01",
+     "points": 500
+    },
+    {
+     "date": "2025-10-01",
+     "points": 500
+    },
+    {
+     "date": "2026-03-01",
+     "points": 500
+    },
+    {
+     "date": "2026-10-01",
+     "points": 500
+    }
+   ]
+  },
+  {
+   "id": "ludovic-dubois",
+   "nom": "Dubois",
+   "prenom": "Ludovic",
+   "categorie": "Senior",
+   "famille": "Seniors",
+   "licence": "1720092",
+   "sexe": "H",
+   "type": "Loisir",
+   "classe": 5,
+   "points": 500,
+   "pointsOfficiels": 500,
+   "pointsMensuels": 500,
+   "variation": 0,
+   "progMensuelle": 0,
+   "historique": [
+    {
+     "date": "2025-03-01",
+     "points": 500
+    },
+    {
+     "date": "2025-10-01",
+     "points": 500
+    },
+    {
+     "date": "2026-03-01",
+     "points": 500
+    },
+    {
+     "date": "2026-10-01",
+     "points": 500
+    }
+   ]
+  },
+  {
+   "id": "raphael-dutheil-de-negrefeuille",
+   "nom": "Dutheil de Negrefeuille",
+   "prenom": "Raphaël",
+   "categorie": "Cadet 2",
+   "famille": "Jeunes",
+   "licence": "1720111",
+   "sexe": "H",
+   "type": "Loisir",
+   "classe": 5,
+   "points": 500,
+   "pointsOfficiels": 500,
+   "pointsMensuels": 500,
+   "variation": 0,
+   "progMensuelle": 0,
+   "historique": [
+    {
+     "date": "2025-03-01",
+     "points": 500
+    },
+    {
+     "date": "2025-10-01",
+     "points": 500
+    },
+    {
+     "date": "2026-03-01",
+     "points": 500
+    },
+    {
+     "date": "2026-10-01",
+     "points": 500
+    }
+   ]
+  },
+  {
+   "id": "tiago-de-andrade",
+   "nom": "De Andrade",
+   "prenom": "Tiago",
+   "categorie": "Minime 2",
+   "famille": "Jeunes",
+   "licence": "1720131",
+   "sexe": "H",
+   "type": "Loisir",
+   "classe": 5,
+   "points": 500,
+   "pointsOfficiels": 500,
+   "pointsMensuels": 500,
+   "variation": 0,
+   "progMensuelle": 0,
+   "historique": [
+    {
+     "date": "2024-10-01",
+     "points": 500
+    },
+    {
+     "date": "2025-03-01",
+     "points": 500
+    },
+    {
+     "date": "2025-10-01",
+     "points": 500
+    },
+    {
+     "date": "2026-03-01",
+     "points": 500
+    },
+    {
+     "date": "2026-10-01",
+     "points": 500
+    }
+   ]
+  },
+  {
+   "id": "claude-ernest-portron",
+   "nom": "Portron",
+   "prenom": "Claude-Ernest",
+   "categorie": "Vétéran 65",
+   "famille": "Vétérans",
+   "licence": "1720200",
+   "sexe": "H",
+   "type": "Loisir",
+   "classe": 5,
+   "points": 500,
+   "pointsOfficiels": 500,
+   "pointsMensuels": 500,
+   "variation": 0,
+   "progMensuelle": 0,
+   "historique": [
+    {
+     "date": "2024-10-01",
+     "points": 500
+    },
+    {
+     "date": "2025-03-01",
+     "points": 500
+    },
+    {
+     "date": "2025-10-01",
+     "points": 500
+    },
+    {
+     "date": "2026-03-01",
+     "points": 500
+    },
+    {
+     "date": "2026-10-01",
+     "points": 500
+    }
+   ]
+  },
+  {
+   "id": "alfred-hogard",
+   "nom": "Hogard",
+   "prenom": "Alfred",
+   "categorie": "Cadet 2",
+   "famille": "Jeunes",
+   "licence": "1720213",
+   "sexe": "H",
+   "type": "Compétition",
+   "classe": 5,
+   "points": 500,
+   "pointsOfficiels": 500,
+   "pointsMensuels": 500,
+   "variation": 0,
+   "progMensuelle": 0,
+   "historique": [
+    {
+     "date": "2024-10-01",
+     "points": 500
+    },
+    {
+     "date": "2025-03-01",
+     "points": 500
+    },
+    {
+     "date": "2025-10-01",
+     "points": 500
+    },
+    {
+     "date": "2026-03-01",
+     "points": 500
+    },
+    {
+     "date": "2026-10-01",
+     "points": 500
+    }
+   ]
+  },
+  {
+   "id": "matthias-brand",
+   "nom": "Brand",
+   "prenom": "Matthias",
+   "categorie": "Vétéran 55",
+   "famille": "Vétérans",
+   "licence": "1720493",
+   "sexe": "H",
+   "type": "Loisir",
+   "classe": 5,
+   "points": 500,
+   "pointsOfficiels": 500,
+   "pointsMensuels": 500,
+   "variation": 0,
+   "progMensuelle": 0,
+   "historique": [
+    {
+     "date": "2024-10-01",
+     "points": 500
+    },
+    {
+     "date": "2025-03-01",
+     "points": 500
+    },
+    {
+     "date": "2025-10-01",
+     "points": 500
+    },
+    {
+     "date": "2026-03-01",
+     "points": 500
+    },
+    {
+     "date": "2026-10-01",
+     "points": 500
+    }
+   ]
+  },
+  {
+   "id": "frederic-roux",
+   "nom": "Roux",
+   "prenom": "Frédéric",
+   "categorie": "Vétéran 50",
+   "famille": "Vétérans",
+   "licence": "1720499",
+   "sexe": "H",
+   "type": "Loisir",
+   "classe": 5,
+   "points": 500,
+   "pointsOfficiels": 500,
+   "pointsMensuels": 500,
+   "variation": 0,
+   "progMensuelle": 0,
+   "historique": [
+    {
+     "date": "2024-10-01",
+     "points": 500
+    },
+    {
+     "date": "2025-03-01",
+     "points": 500
+    },
+    {
+     "date": "2025-10-01",
+     "points": 500
+    },
+    {
+     "date": "2026-03-01",
+     "points": 500
+    },
+    {
+     "date": "2026-10-01",
+     "points": 500
+    }
+   ]
+  },
+  {
+   "id": "philippe-printemps",
+   "nom": "Printemps",
+   "prenom": "Philippe",
+   "categorie": "Vétéran 65",
+   "famille": "Vétérans",
+   "licence": "1720540",
+   "sexe": "H",
+   "type": "Loisir",
+   "classe": 5,
+   "points": 500,
+   "pointsOfficiels": 500,
+   "pointsMensuels": 500,
+   "variation": 0,
+   "progMensuelle": 0,
+   "historique": [
+    {
+     "date": "2024-10-01",
+     "points": 500
+    },
+    {
+     "date": "2025-03-01",
+     "points": 503
+    },
+    {
+     "date": "2025-10-01",
+     "points": 500
+    },
+    {
+     "date": "2026-03-01",
+     "points": 500
+    },
+    {
+     "date": "2026-10-01",
+     "points": 500
+    }
+   ]
+  },
+  {
+   "id": "flavien-bertin",
+   "nom": "Bertin",
+   "prenom": "Flavien",
+   "categorie": "Vétéran 40",
+   "famille": "Vétérans",
+   "licence": "1720543",
+   "sexe": "H",
+   "type": "Loisir",
+   "classe": 5,
+   "points": 500,
+   "pointsOfficiels": 500,
+   "pointsMensuels": 500,
+   "variation": 0,
+   "progMensuelle": 0,
+   "historique": [
+    {
+     "date": "2024-10-01",
+     "points": 500
+    },
+    {
+     "date": "2025-03-01",
+     "points": 500
+    },
+    {
+     "date": "2025-10-01",
+     "points": 500
+    },
+    {
+     "date": "2026-03-01",
+     "points": 500
+    },
+    {
+     "date": "2026-10-01",
+     "points": 500
+    }
+   ]
+  },
+  {
+   "id": "frederic-gilles",
+   "nom": "Gilles",
+   "prenom": "Frédéric",
+   "categorie": "Vétéran 65",
+   "famille": "Vétérans",
+   "licence": "1720597",
+   "sexe": "H",
+   "type": "Loisir",
+   "classe": 5,
+   "points": 500,
+   "pointsOfficiels": 500,
+   "pointsMensuels": 500,
+   "variation": 0,
+   "progMensuelle": 0,
+   "historique": [
+    {
+     "date": "2024-10-01",
+     "points": 500
+    },
+    {
+     "date": "2025-03-01",
+     "points": 500
+    },
+    {
+     "date": "2025-10-01",
+     "points": 500
+    },
+    {
+     "date": "2026-03-01",
+     "points": 500
+    },
+    {
+     "date": "2026-10-01",
+     "points": 500
+    }
+   ]
+  },
+  {
+   "id": "thierry-richer",
+   "nom": "Richer",
+   "prenom": "Thierry",
+   "categorie": "Vétéran 65",
+   "famille": "Vétérans",
+   "licence": "1720677",
+   "sexe": "H",
+   "type": "Loisir",
+   "classe": 5,
+   "points": 500,
+   "pointsOfficiels": 500,
+   "pointsMensuels": 500,
+   "variation": 0,
+   "progMensuelle": 0,
+   "historique": [
+    {
+     "date": "2024-10-01",
+     "points": 500
+    },
+    {
+     "date": "2025-03-01",
+     "points": 500
+    },
+    {
+     "date": "2025-10-01",
+     "points": 500
+    },
+    {
+     "date": "2026-03-01",
+     "points": 500
+    },
+    {
+     "date": "2026-10-01",
+     "points": 500
+    }
+   ]
+  },
+  {
+   "id": "michel-barbier",
+   "nom": "Barbier",
+   "prenom": "Michel",
+   "categorie": "Vétéran 65",
+   "famille": "Vétérans",
+   "licence": "1720720",
+   "sexe": "H",
+   "type": "Loisir",
+   "classe": 5,
+   "points": 500,
+   "pointsOfficiels": 500,
+   "pointsMensuels": 500,
+   "variation": 0,
+   "progMensuelle": 0,
+   "historique": [
+    {
+     "date": "2025-03-01",
+     "points": 500
+    },
+    {
+     "date": "2025-10-01",
+     "points": 500
+    },
+    {
+     "date": "2026-03-01",
+     "points": 500
+    },
+    {
+     "date": "2026-10-01",
+     "points": 500
+    }
+   ]
+  },
+  {
+   "id": "arthur-praud",
+   "nom": "Praud",
+   "prenom": "Arthur",
+   "categorie": "Cadet 1",
+   "famille": "Jeunes",
+   "licence": "1720894",
+   "sexe": "H",
+   "type": "Loisir",
+   "classe": 5,
+   "points": 500,
+   "pointsOfficiels": 500,
+   "pointsMensuels": 500,
+   "variation": 0,
+   "progMensuelle": 0,
+   "historique": [
+    {
+     "date": "2026-03-01",
+     "points": 500
+    },
+    {
+     "date": "2026-10-01",
+     "points": 500
+    }
+   ]
+  },
+  {
+   "id": "ludovic-carteau",
+   "nom": "Carteau",
+   "prenom": "Ludovic",
+   "categorie": "Vétéran 45",
+   "famille": "Vétérans",
+   "licence": "1720899",
+   "sexe": "H",
+   "type": "Compétition",
+   "classe": 5,
+   "points": 500,
+   "pointsOfficiels": 500,
+   "pointsMensuels": 500,
+   "variation": 0,
+   "progMensuelle": 0,
+   "historique": [
+    {
+     "date": "2026-03-01",
+     "points": 500
+    },
+    {
+     "date": "2026-10-01",
+     "points": 500
+    }
+   ]
+  },
+  {
+   "id": "bruno-conseil",
+   "nom": "Conseil",
+   "prenom": "Bruno",
+   "categorie": "Vétéran 65",
+   "famille": "Vétérans",
+   "licence": "1720906",
+   "sexe": "H",
+   "type": "Loisir",
+   "classe": 5,
+   "points": 500,
+   "pointsOfficiels": 500,
+   "pointsMensuels": 500,
+   "variation": 0,
+   "progMensuelle": 0,
+   "historique": [
+    {
+     "date": "2026-03-01",
+     "points": 500
+    },
+    {
+     "date": "2026-10-01",
+     "points": 500
+    }
+   ]
+  },
+  {
+   "id": "celeste-dore",
+   "nom": "Doré",
+   "prenom": "Céleste",
+   "categorie": "Poussin",
+   "famille": "Jeunes",
+   "licence": "1720907",
+   "sexe": "F",
+   "type": "Compétition",
+   "classe": 5,
+   "points": 500,
+   "pointsOfficiels": 500,
+   "pointsMensuels": 500,
+   "variation": 0,
+   "progMensuelle": 0,
+   "historique": [
+    {
+     "date": "2026-03-01",
+     "points": 500
+    },
+    {
+     "date": "2026-10-01",
+     "points": 500
+    }
+   ]
+  },
+  {
+   "id": "aurele-d-hoker",
+   "nom": "D'Hoker",
+   "prenom": "Aurèle",
+   "categorie": "Minime 2",
+   "famille": "Jeunes",
+   "licence": "1720911",
+   "sexe": "H",
+   "type": "Compétition",
+   "classe": 5,
+   "points": 500,
+   "pointsOfficiels": 500,
+   "pointsMensuels": 500,
+   "variation": 0,
+   "progMensuelle": 0,
+   "historique": [
+    {
+     "date": "2025-10-01",
+     "points": 500
+    },
+    {
+     "date": "2026-03-01",
+     "points": 501
+    },
+    {
+     "date": "2026-10-01",
+     "points": 500
+    }
+   ]
+  },
+  {
+   "id": "gabriel-nguy",
+   "nom": "Nguy",
+   "prenom": "Gabriel",
+   "categorie": "Minime 2",
+   "famille": "Jeunes",
+   "licence": "1720915",
+   "sexe": "H",
+   "type": "Compétition",
+   "classe": 5,
+   "points": 500,
+   "pointsOfficiels": 500,
+   "pointsMensuels": 500,
+   "variation": 0,
+   "progMensuelle": 0,
+   "historique": [
+    {
+     "date": "2025-10-01",
+     "points": 500
+    },
+    {
+     "date": "2026-03-01",
+     "points": 500
+    },
+    {
+     "date": "2026-10-01",
+     "points": 500
+    }
+   ]
+  },
+  {
+   "id": "antonin-proust",
+   "nom": "Proust",
+   "prenom": "Antonin",
+   "categorie": "Poussin",
+   "famille": "Jeunes",
+   "licence": "1720957",
+   "sexe": "H",
+   "type": "Compétition",
+   "classe": 5,
+   "points": 500,
+   "pointsOfficiels": 500,
+   "pointsMensuels": 500,
+   "variation": 0,
+   "progMensuelle": 0,
+   "historique": [
+    {
+     "date": "2026-03-01",
+     "points": 500
+    },
+    {
+     "date": "2026-10-01",
+     "points": 500
+    }
+   ]
+  },
+  {
+   "id": "daniele-andre",
+   "nom": "Andre",
+   "prenom": "Danièle",
+   "categorie": "Vétéran 55",
+   "famille": "Vétérans",
+   "licence": "1720986",
+   "sexe": "F",
+   "type": "Loisir",
+   "classe": 5,
+   "points": 500,
+   "pointsOfficiels": 500,
+   "pointsMensuels": 500,
+   "variation": 0,
+   "progMensuelle": 0,
+   "historique": [
+    {
+     "date": "2026-03-01",
+     "points": 500
+    },
+    {
+     "date": "2026-10-01",
+     "points": 500
+    }
+   ]
+  },
+  {
+   "id": "roland-scheich",
+   "nom": "Scheich",
+   "prenom": "Roland",
+   "categorie": "Vétéran 60",
+   "famille": "Vétérans",
+   "licence": "1721083",
+   "sexe": "H",
+   "type": "Loisir",
+   "classe": 5,
+   "points": 500,
+   "pointsOfficiels": 500,
+   "pointsMensuels": 500,
+   "variation": 0,
+   "progMensuelle": 0,
+   "historique": [
+    {
+     "date": "2026-03-01",
+     "points": 500
+    },
+    {
+     "date": "2026-10-01",
+     "points": 500
+    }
+   ]
+  },
+  {
+   "id": "thierry-essard",
+   "nom": "Essard",
+   "prenom": "Thierry",
+   "categorie": "Vétéran 60",
+   "famille": "Vétérans",
+   "licence": "1721089",
+   "sexe": "H",
+   "type": "Loisir",
+   "classe": 5,
+   "points": 500,
+   "pointsOfficiels": 500,
+   "pointsMensuels": 500,
+   "variation": 0,
+   "progMensuelle": 0,
+   "historique": [
+    {
+     "date": "2026-03-01",
+     "points": 500
+    },
+    {
+     "date": "2026-10-01",
+     "points": 500
+    }
+   ]
+  },
+  {
+   "id": "ethan-renaud",
+   "nom": "Renaud",
+   "prenom": "Ethan",
+   "categorie": "Benjamin 2",
+   "famille": "Jeunes",
+   "licence": "1721093",
+   "sexe": "H",
+   "type": "Compétition",
+   "classe": 5,
+   "points": 500,
+   "pointsOfficiels": 500,
+   "pointsMensuels": 500,
+   "variation": 0,
+   "progMensuelle": 0,
+   "historique": [
+    {
+     "date": "2025-10-01",
+     "points": 500
+    },
+    {
+     "date": "2026-03-01",
+     "points": 501
+    },
+    {
+     "date": "2026-10-01",
+     "points": 500
+    }
+   ]
+  },
+  {
+   "id": "owen-morvan",
+   "nom": "Morvan",
+   "prenom": "Owen",
+   "categorie": "Cadet 1",
+   "famille": "Jeunes",
+   "licence": "1721563",
+   "sexe": "H",
+   "type": "Loisir",
+   "classe": 5,
+   "points": 500,
+   "pointsOfficiels": 500,
+   "pointsMensuels": 500,
+   "variation": 0,
+   "progMensuelle": 0,
+   "historique": []
+  },
+  {
+   "id": "adrien-larue",
+   "nom": "Larue",
+   "prenom": "Adrien",
+   "categorie": "Minime 2",
+   "famille": "Jeunes",
+   "licence": "1721565",
+   "sexe": "H",
+   "type": "Compétition",
+   "classe": 5,
+   "points": 500,
+   "pointsOfficiels": 500,
+   "pointsMensuels": 500,
+   "variation": 0,
+   "progMensuelle": 0,
+   "historique": []
+  },
+  {
+   "id": "alexandre-larue",
+   "nom": "Larue",
+   "prenom": "Alexandre",
+   "categorie": "Cadet 1",
+   "famille": "Jeunes",
+   "licence": "1721566",
+   "sexe": "H",
+   "type": "Loisir",
+   "classe": 5,
+   "points": 500,
+   "pointsOfficiels": 500,
+   "pointsMensuels": 500,
+   "variation": 0,
+   "progMensuelle": 0,
+   "historique": []
+  },
+  {
+   "id": "thomas-baudon",
+   "nom": "Baudon",
+   "prenom": "Thomas",
+   "categorie": "Benjamin 2",
+   "famille": "Jeunes",
+   "licence": "1721571",
+   "sexe": "H",
+   "type": "Loisir",
+   "classe": 5,
+   "points": 500,
+   "pointsOfficiels": 500,
+   "pointsMensuels": 500,
+   "variation": 0,
+   "progMensuelle": 0,
+   "historique": []
+  },
+  {
+   "id": "antoine-perrotin",
+   "nom": "Perrotin",
+   "prenom": "Antoine",
+   "categorie": "Minime 2",
+   "famille": "Jeunes",
+   "licence": "1721572",
+   "sexe": "H",
+   "type": "Loisir",
+   "classe": 5,
+   "points": 500,
+   "pointsOfficiels": 500,
+   "pointsMensuels": 500,
+   "variation": 0,
+   "progMensuelle": 0,
+   "historique": []
+  },
+  {
+   "id": "maxence-mouchard",
+   "nom": "Mouchard",
+   "prenom": "Maxence",
+   "categorie": "Senior",
+   "famille": "Seniors",
+   "licence": "1721573",
+   "sexe": "H",
+   "type": "Loisir",
+   "classe": 5,
+   "points": 500,
+   "pointsOfficiels": 500,
+   "pointsMensuels": 500,
+   "variation": 0,
+   "progMensuelle": 0,
+   "historique": []
+  },
+  {
+   "id": "maxime-lapotre",
+   "nom": "Lapotre",
+   "prenom": "Maxime",
+   "categorie": "Benjamin 2",
+   "famille": "Jeunes",
+   "licence": "1721588",
+   "sexe": "H",
+   "type": "Loisir",
+   "classe": 5,
+   "points": 500,
+   "pointsOfficiels": 500,
+   "pointsMensuels": 500,
+   "variation": 0,
+   "progMensuelle": 0,
+   "historique": []
+  },
+  {
+   "id": "mathis-proux",
+   "nom": "Proux",
+   "prenom": "Mathis",
+   "categorie": "Minime 2",
+   "famille": "Jeunes",
+   "licence": "1721600",
+   "sexe": "H",
+   "type": "Compétition",
+   "classe": 5,
+   "points": 500,
+   "pointsOfficiels": 500,
+   "pointsMensuels": 500,
+   "variation": 0,
+   "progMensuelle": 0,
+   "historique": []
+  },
+  {
+   "id": "athanael-dazy",
+   "nom": "Dazy",
+   "prenom": "Athanaël",
+   "categorie": "Benjamin 1",
+   "famille": "Jeunes",
+   "licence": "1721601",
+   "sexe": "H",
+   "type": "Loisir",
+   "classe": 5,
+   "points": 500,
+   "pointsOfficiels": 500,
+   "pointsMensuels": 500,
+   "variation": 0,
+   "progMensuelle": 0,
+   "historique": []
+  },
+  {
+   "id": "jules-robin",
+   "nom": "Robin",
+   "prenom": "Jules",
+   "categorie": "Minime 2",
+   "famille": "Jeunes",
+   "licence": "1721645",
+   "sexe": "H",
+   "type": "Loisir",
+   "classe": 5,
+   "points": 500,
+   "pointsOfficiels": 500,
+   "pointsMensuels": 500,
+   "variation": 0,
+   "progMensuelle": 0,
+   "historique": []
+  },
+  {
+   "id": "liam-le-mercier",
+   "nom": "Le Mercier",
+   "prenom": "Liam",
+   "categorie": "Poussin",
+   "famille": "Jeunes",
+   "licence": "1721646",
+   "sexe": "H",
+   "type": "Loisir",
+   "classe": 5,
+   "points": 500,
+   "pointsOfficiels": 500,
+   "pointsMensuels": 500,
+   "variation": 0,
+   "progMensuelle": 0,
+   "historique": []
+  },
+  {
+   "id": "marceau-galpin",
+   "nom": "Galpin",
+   "prenom": "Marceau",
+   "categorie": "Minime 2",
+   "famille": "Jeunes",
+   "licence": "1721726",
+   "sexe": "H",
+   "type": "Loisir",
+   "classe": 5,
+   "points": 500,
+   "pointsOfficiels": 500,
+   "pointsMensuels": 500,
+   "variation": 0,
+   "progMensuelle": 0,
+   "historique": []
+  },
+  {
+   "id": "heloise-bonneau",
+   "nom": "Bonneau",
+   "prenom": "Heloïse",
+   "categorie": "Senior",
+   "famille": "Seniors",
+   "licence": "1721727",
+   "sexe": "F",
+   "type": "Loisir",
+   "classe": 5,
+   "points": 500,
+   "pointsOfficiels": 500,
+   "pointsMensuels": 500,
+   "variation": 0,
+   "progMensuelle": 0,
+   "historique": []
+  },
+  {
+   "id": "pascal-sebah",
+   "nom": "Sebah",
+   "prenom": "Pascal",
+   "categorie": "Vétéran 60",
+   "famille": "Vétérans",
+   "licence": "1721728",
+   "sexe": "H",
+   "type": "Loisir",
+   "classe": 5,
+   "points": 500,
+   "pointsOfficiels": 500,
+   "pointsMensuels": 500,
+   "variation": 0,
+   "progMensuelle": 0,
+   "historique": []
+  },
+  {
+   "id": "isabelle-poissonneau-sebah",
+   "nom": "Poissonneau-Sebah",
+   "prenom": "Isabelle",
+   "categorie": "Vétéran 60",
+   "famille": "Vétérans",
+   "licence": "1721729",
+   "sexe": "F",
+   "type": "Loisir",
+   "classe": 5,
+   "points": 500,
+   "pointsOfficiels": 500,
+   "pointsMensuels": 500,
+   "variation": 0,
+   "progMensuelle": 0,
+   "historique": []
+  },
+  {
+   "id": "titouan-bourbon",
+   "nom": "Bourbon",
+   "prenom": "Titouan",
+   "categorie": "Benjamin 2",
+   "famille": "Jeunes",
+   "licence": "1721730",
+   "sexe": "H",
+   "type": "Loisir",
+   "classe": 5,
+   "points": 500,
+   "pointsOfficiels": 500,
+   "pointsMensuels": 500,
+   "variation": 0,
+   "progMensuelle": 0,
+   "historique": []
+  },
+  {
+   "id": "eden-makpawo",
+   "nom": "Makpawo",
+   "prenom": "Eden",
+   "categorie": "Cadet 2",
+   "famille": "Jeunes",
+   "licence": "1721861",
+   "sexe": "H",
+   "type": "Compétition",
+   "classe": 5,
+   "points": 500,
+   "pointsOfficiels": 500,
+   "pointsMensuels": 500,
+   "variation": 0,
+   "progMensuelle": 0,
+   "historique": [
+    {
+     "date": "2026-10-01",
+     "points": 500
+    }
+   ]
+  },
+  {
+   "id": "uysse-fraud",
+   "nom": "Fraud",
+   "prenom": "Uysse",
+   "categorie": "Cadet 1",
+   "famille": "Jeunes",
+   "licence": "1721908",
+   "sexe": "H",
+   "type": "Compétition",
+   "classe": 5,
+   "points": 500,
+   "pointsOfficiels": 500,
+   "pointsMensuels": 500,
+   "variation": 0,
+   "progMensuelle": 0,
+   "historique": []
+  },
+  {
+   "id": "gillson-curtis",
+   "nom": "Curtis",
+   "prenom": "Gillson",
+   "categorie": "Minime 2",
+   "famille": "Jeunes",
+   "licence": "1721909",
+   "sexe": "H",
+   "type": "Loisir",
+   "classe": 5,
+   "points": 500,
+   "pointsOfficiels": 500,
+   "pointsMensuels": 500,
+   "variation": 0,
+   "progMensuelle": 0,
+   "historique": []
+  },
+  {
+   "id": "jean-marc-patoux",
+   "nom": "Patoux",
+   "prenom": "Jean Marc",
+   "categorie": "Vétéran 60",
+   "famille": "Vétérans",
+   "licence": "1721939",
+   "sexe": "H",
+   "type": "Loisir",
+   "classe": 5,
+   "points": 500,
+   "pointsOfficiels": 500,
+   "pointsMensuels": 500,
+   "variation": 0,
+   "progMensuelle": 0,
+   "historique": []
+  },
+  {
+   "id": "lucas-valin",
+   "nom": "Valin",
+   "prenom": "Lucas",
+   "categorie": "Minime 1",
+   "famille": "Jeunes",
+   "licence": "1721940",
+   "sexe": "H",
+   "type": "Compétition",
+   "classe": 5,
+   "points": 500,
+   "pointsOfficiels": 500,
+   "pointsMensuels": 500,
+   "variation": 0,
+   "progMensuelle": 0,
+   "historique": [
+    {
+     "date": "2026-10-01",
+     "points": 500
+    }
+   ]
+  },
+  {
+   "id": "laura-guillet",
+   "nom": "Guillet",
+   "prenom": "Laura",
+   "categorie": "Senior",
+   "famille": "Seniors",
+   "licence": "177190",
+   "sexe": "F",
+   "type": "Loisir",
+   "classe": 5,
+   "points": 500,
+   "pointsOfficiels": 500,
+   "pointsMensuels": 500,
+   "variation": 0,
+   "progMensuelle": 0,
+   "historique": [
+    {
+     "date": "2001-10-01",
+     "points": 600
+    },
+    {
+     "date": "2015-10-01",
+     "points": 500
+    },
+    {
+     "date": "2016-03-01",
+     "points": 500
+    }
+   ]
+  },
+  {
+   "id": "aodren-forestas",
+   "nom": "Forestas",
+   "prenom": "Aodren",
+   "categorie": "Cadet 1",
+   "famille": "Jeunes",
+   "licence": "3351721",
+   "sexe": "H",
+   "type": "Loisir",
+   "classe": 5,
+   "points": 500,
+   "pointsOfficiels": 500,
+   "pointsMensuels": 500,
+   "variation": 0,
+   "progMensuelle": 0,
+   "historique": [
+    {
+     "date": "2023-03-01",
+     "points": 500
+    },
+    {
+     "date": "2023-10-01",
+     "points": 500
+    },
+    {
+     "date": "2024-10-01",
+     "points": 500
+    },
+    {
+     "date": "2025-03-01",
+     "points": 500
+    },
+    {
+     "date": "2025-10-01",
+     "points": 500
+    },
+    {
+     "date": "2026-03-01",
+     "points": 500
+    },
+    {
+     "date": "2026-10-01",
+     "points": 500
+    }
+   ]
+  },
+  {
+   "id": "kyozo-forestas",
+   "nom": "Forestas",
+   "prenom": "Kyozo",
+   "categorie": "Benjamin 1",
+   "famille": "Jeunes",
+   "licence": "3351722",
+   "sexe": "H",
+   "type": "Loisir",
+   "classe": 5,
+   "points": 500,
+   "pointsOfficiels": 500,
+   "pointsMensuels": 500,
+   "variation": 0,
+   "progMensuelle": 0,
+   "historique": [
+    {
+     "date": "2023-03-01",
+     "points": 500
+    },
+    {
+     "date": "2023-10-01",
+     "points": 500
+    },
+    {
+     "date": "2025-10-01",
+     "points": 500
+    },
+    {
+     "date": "2026-03-01",
+     "points": 500
+    },
+    {
+     "date": "2026-10-01",
+     "points": 500
+    }
+   ]
+  },
+  {
+   "id": "frederic-nguy",
+   "nom": "Nguy",
+   "prenom": "Frederic",
+   "categorie": "Vétéran 40",
+   "famille": "Vétérans",
+   "licence": "5983621",
+   "sexe": "H",
+   "type": "Loisir",
+   "classe": 5,
+   "points": 500,
+   "pointsOfficiels": 500,
+   "pointsMensuels": 500,
+   "variation": 0,
+   "progMensuelle": 0,
+   "historique": [
+    {
+     "date": "2018-10-01",
+     "points": 500
+    },
+    {
+     "date": "2019-03-01",
+     "points": 500
+    },
+    {
+     "date": "2019-10-01",
+     "points": 500
+    },
+    {
+     "date": "2020-03-01",
+     "points": 500
+    },
+    {
+     "date": "2022-03-01",
+     "points": 500
+    },
+    {
+     "date": "2022-10-01",
+     "points": 500
+    },
+    {
+     "date": "2025-10-01",
+     "points": 500
+    },
+    {
+     "date": "2026-03-01",
+     "points": 500
+    },
+    {
+     "date": "2026-10-01",
+     "points": 500
+    }
+   ]
+  },
+  {
+   "id": "marc-bonnin",
+   "nom": "Bonnin",
+   "prenom": "Marc",
+   "categorie": "Senior",
+   "famille": "Seniors",
+   "licence": "7827859",
+   "sexe": "H",
+   "type": "Loisir",
+   "classe": 5,
+   "points": 500,
+   "pointsOfficiels": 500,
+   "pointsMensuels": 500,
+   "variation": 0,
+   "progMensuelle": 0,
+   "historique": [
+    {
+     "date": "2001-10-01",
+     "points": 650
+    },
+    {
+     "date": "2026-11-29",
+     "points": 500
+    }
+   ]
+  },
+  {
+   "id": "serge-bethus",
+   "nom": "Bethus",
+   "prenom": "Serge",
+   "categorie": "Vétéran 60",
+   "famille": "Vétérans",
+   "licence": "1718546",
+   "sexe": "H",
+   "type": "Compétition",
+   "classe": 5,
+   "points": 491.5,
+   "pointsOfficiels": 500,
+   "pointsMensuels": 491.5,
+   "variation": -8.5,
+   "progMensuelle": -8.5,
+   "historique": [
+    {
+     "date": "2022-03-01",
+     "points": 500
+    },
+    {
+     "date": "2022-10-01",
+     "points": 500
+    },
+    {
+     "date": "2023-03-01",
+     "points": 500
+    },
+    {
+     "date": "2023-10-01",
+     "points": 500
+    },
+    {
+     "date": "2024-03-01",
+     "points": 500
+    },
+    {
+     "date": "2024-10-01",
+     "points": 500
+    },
+    {
+     "date": "2025-03-01",
+     "points": 500
+    },
+    {
+     "date": "2025-10-01",
+     "points": 500
+    },
+    {
+     "date": "2026-03-01",
+     "points": 500
+    },
+    {
+     "date": "2026-10-01",
+     "points": 500
+    },
+    {
+     "date": "2026-11-29",
+     "points": 491.5
+    }
+   ]
+  },
+  {
+   "id": "celian-pasquet",
+   "nom": "Pasquet",
+   "prenom": "Célian",
+   "categorie": "Senior",
+   "famille": "Seniors",
+   "licence": "1720893",
+   "sexe": "H",
+   "type": "Compétition",
+   "classe": 5,
+   "points": 486.5,
+   "pointsOfficiels": 500,
+   "pointsMensuels": 486.5,
+   "variation": -13.5,
+   "progMensuelle": -13.5,
+   "historique": [
+    {
+     "date": "2026-03-01",
+     "points": 500
+    },
+    {
+     "date": "2026-10-01",
+     "points": 500
+    },
+    {
+     "date": "2026-11-29",
+     "points": 486.5
+    }
+   ]
+  },
+  {
+   "id": "timael-lacoste",
+   "nom": "Lacoste",
+   "prenom": "Timaël",
+   "categorie": "Benjamin 1",
+   "famille": "Jeunes",
+   "licence": "1720878",
+   "sexe": "H",
+   "type": "Compétition",
+   "classe": 5,
+   "points": 476,
+   "pointsOfficiels": 500,
+   "pointsMensuels": 476,
+   "variation": -24,
+   "progMensuelle": -24,
+   "historique": [
+    {
+     "date": "2025-10-01",
+     "points": 500
+    },
+    {
+     "date": "2026-03-01",
+     "points": 500
+    },
+    {
+     "date": "2026-10-01",
+     "points": 500
+    },
+    {
+     "date": "2026-11-29",
+     "points": 476
+    }
+   ]
+  },
+  {
+   "id": "evan-williams",
+   "nom": "Williams",
+   "prenom": "Evan",
+   "categorie": "Minime 1",
+   "famille": "Jeunes",
+   "licence": "1721137",
+   "sexe": "H",
+   "type": "Compétition",
+   "classe": 5,
+   "points": 473.5,
+   "pointsOfficiels": 502,
+   "pointsMensuels": 473.5,
+   "variation": -28.5,
+   "progMensuelle": -28.5,
+   "historique": [
+    {
+     "date": "2025-10-01",
+     "points": 500
+    },
+    {
+     "date": "2026-03-01",
+     "points": 500
+    },
+    {
+     "date": "2026-10-01",
+     "points": 502
+    },
+    {
+     "date": "2026-11-29",
+     "points": 473.5
+    }
+   ]
+  },
+  {
+   "id": "gaspard-majou",
+   "nom": "Majou",
+   "prenom": "Gaspard",
+   "categorie": "Cadet 1",
+   "famille": "Jeunes",
+   "licence": "1721564",
+   "sexe": "H",
+   "type": "Compétition",
+   "classe": 5,
+   "points": 471.5,
+   "pointsOfficiels": 500,
+   "pointsMensuels": 471.5,
+   "variation": -28.5,
+   "progMensuelle": -28.5,
+   "historique": [
+    {
+     "date": "2026-10-01",
+     "points": 500
+    },
+    {
+     "date": "2026-11-29",
+     "points": 471.5
+    }
+   ]
+  }
+ ],
+ "tournois": [
+  {
+   "id": "championnat-par-equipes-jeunes-journee-1-2026-11-28",
+   "nom": "Championnat par Équipes Jeunes — Journée 1",
+   "type": "Championnat",
+   "date": "2026-11-28",
+   "dateFin": "2026-11-28",
+   "lieu": "",
+   "salle": "",
+   "club": "Périgny Ping"
+  },
+  {
+   "id": "championnat-par-equipes-journee-5-2026-11-21",
+   "nom": "Championnat par Équipes — Journée 5",
+   "type": "Championnat",
+   "date": "2026-11-21",
+   "dateFin": "2026-11-22",
+   "lieu": "",
+   "salle": "",
+   "club": "Périgny Ping"
+  },
+  {
+   "id": "criterium-federal-tour-2-2026-11-14",
+   "nom": "Critérium Fédéral — Tour 2",
+   "type": "Critérium",
+   "date": "2026-11-14",
+   "dateFin": "2026-11-15",
+   "lieu": "",
+   "salle": "",
+   "club": "Périgny Ping"
+  },
+  {
+   "id": "championnat-par-equipes-veterans-journee-1-2026-11-13",
+   "nom": "Championnat par Équipes Vétérans — Journée 1",
+   "type": "Championnat",
+   "date": "2026-11-13",
+   "dateFin": "2026-11-13",
+   "lieu": "",
+   "salle": "",
+   "club": "Périgny Ping"
+  },
+  {
+   "id": "tournoi-regional-de-saintes-2026-11-11",
+   "nom": "Tournoi Régional de Saintes",
+   "type": "Tournoi",
+   "date": "2026-11-11",
+   "dateFin": "2026-11-11",
+   "lieu": "Saintes",
+   "salle": "Salle E. Matarasso, Parc des Expositions",
+   "club": "Périgny Ping"
+  },
+  {
+   "id": "championnat-par-equipes-journee-4-2026-11-07",
+   "nom": "Championnat par Équipes — Journée 4",
+   "type": "Championnat",
+   "date": "2026-11-07",
+   "dateFin": "2026-11-08",
+   "lieu": "",
+   "salle": "",
+   "club": "Périgny Ping"
+  },
+  {
+   "id": "tournoi-de-bazeilles-2026-10-31",
+   "nom": "Tournoi de Bazeilles",
+   "type": "Tournoi",
+   "date": "2026-10-31",
+   "dateFin": "2026-10-31",
+   "lieu": "Bazeilles",
+   "salle": "",
+   "club": "Périgny Ping"
+  },
+  {
+   "id": "championnat-par-equipes-journee-3-2026-10-17",
+   "nom": "Championnat par Équipes — Journée 3",
+   "type": "Championnat",
+   "date": "2026-10-17",
+   "dateFin": "2026-10-18",
+   "lieu": "",
+   "salle": "",
+   "club": "Périgny Ping"
+  },
+  {
+   "id": "criterium-federal-tour-1-2026-10-10",
+   "nom": "Critérium Fédéral — Tour 1",
+   "type": "Critérium",
+   "date": "2026-10-10",
+   "dateFin": "2026-10-11",
+   "lieu": "",
+   "salle": "",
+   "club": "Périgny Ping"
+  },
+  {
+   "id": "championnat-par-equipes-journee-2-2026-10-04",
+   "nom": "Championnat par Équipes — Journée 2",
+   "type": "Championnat",
+   "date": "2026-10-04",
+   "dateFin": "2026-10-04",
+   "lieu": "",
+   "salle": "",
+   "club": "Périgny Ping"
+  },
+  {
+   "id": "top-8-departemental-2026-09-27",
+   "nom": "Top 8 Départemental",
+   "type": "Top 8",
+   "date": "2026-09-27",
+   "dateFin": "2026-09-27",
+   "lieu": "Charente-Maritime",
+   "salle": "",
+   "club": "Périgny Ping"
+  },
+  {
+   "id": "championnat-par-equipes-journee-1-2026-09-19",
+   "nom": "Championnat par Équipes — Journée 1",
+   "type": "Championnat",
+   "date": "2026-09-19",
+   "dateFin": "2026-09-20",
+   "lieu": "",
+   "salle": "",
+   "club": "Périgny Ping"
+  },
+  {
+   "id": "tournoi-de-fontenay-le-comte-2026-09-12",
+   "nom": "Tournoi de Fontenay-le-Comte",
+   "type": "Tournoi",
+   "date": "2026-09-12",
+   "dateFin": "2026-09-12",
+   "lieu": "Fontenay-le-Comte",
+   "salle": "",
+   "club": "Périgny Ping"
+  }
+ ],
+ "evenements": [
+  {
+   "date": "2026-12-05",
+   "nom": "Journée Jeunes",
+   "type": "Journée Jeunes",
+   "lieu": "Charente-Maritime"
+  },
+  {
+   "date": "2026-12-06",
+   "nom": "Championnat par Équipes — Journée 6",
+   "type": "Championnat",
+   "lieu": ""
+  },
+  {
+   "date": "2026-12-19",
+   "nom": "Tournoi Régional de Saint-Palais-sur-Mer",
+   "type": "Tournoi",
+   "lieu": "Saint-Palais-sur-Mer",
+   "salle": "Salle omnisports Dominique Rocheteau"
+  },
+  {
+   "date": "2027-01-30",
+   "dateFin": "2027-01-31",
+   "nom": "Critérium Fédéral — Tour 3",
+   "type": "Critérium",
+   "lieu": "Saintes",
+   "salle": "Salle E. Matarasso — jeunes le samedi, adultes le dimanche"
+  },
+  {
+   "date": "2027-02-20",
+   "dateFin": "2027-02-21",
+   "nom": "Tournoi de Fouras",
+   "type": "Tournoi",
+   "lieu": "Fouras"
+  },
+  {
+   "date": "2027-02-28",
+   "nom": "Tournoi de Surgères",
+   "type": "Tournoi",
+   "lieu": "Surgères"
+  },
+  {
+   "date": "2027-03-06",
+   "dateFin": "2027-03-07",
+   "nom": "Critérium Fédéral — Tour 4",
+   "type": "Critérium",
+   "lieu": "Périgny",
+   "salle": "Gymnase du Stade — les autres divisions à Cozes, Saintes et Gémozac"
+  }
+ ],
+ "matchs": [
+  {
+   "id": "14726272",
+   "joueurId": "alexis-dore",
+   "tournoiId": "championnat-par-equipes-jeunes-journee-1-2026-11-28",
+   "date": "2026-11-28",
+   "adversaire": "Nicolas-Fourcade Baptiste",
+   "clubAdv": "Club Pongiste Nieulais",
+   "pointsAdv": 488,
+   "ecart": -92,
+   "points": 2.5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14726271",
+   "joueurId": "gaspard-majou",
+   "tournoiId": "championnat-par-equipes-jeunes-journee-1-2026-11-28",
+   "date": "2026-11-28",
+   "adversaire": "Kestenberg Louis",
+   "clubAdv": "Club Pongiste Nieulais",
+   "pointsAdv": 497,
+   "ecart": 25.5,
+   "points": -2.2,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14726269",
+   "joueurId": "gaspard-majou",
+   "tournoiId": "championnat-par-equipes-jeunes-journee-1-2026-11-28",
+   "date": "2026-11-28",
+   "adversaire": "Nicolas-Fourcade Baptiste",
+   "clubAdv": "Club Pongiste Nieulais",
+   "pointsAdv": 488,
+   "ecart": 16.5,
+   "points": -2.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14726268",
+   "joueurId": "alexis-dore",
+   "tournoiId": "championnat-par-equipes-jeunes-journee-1-2026-11-28",
+   "date": "2026-11-28",
+   "adversaire": "Kestenberg Louis",
+   "clubAdv": "Club Pongiste Nieulais",
+   "pointsAdv": 497,
+   "ecart": -83,
+   "points": -3.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": true
+  },
+  {
+   "id": "14726267",
+   "joueurId": "alexis-dore",
+   "tournoiId": "championnat-par-equipes-jeunes-journee-1-2026-11-28",
+   "date": "2026-11-28",
+   "adversaire": "Delaballe Camille",
+   "clubAdv": "Club Pongiste Nieulais",
+   "pointsAdv": 504,
+   "ecart": -76,
+   "points": 2.5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14726266",
+   "joueurId": "eden-makpawo",
+   "tournoiId": "championnat-par-equipes-jeunes-journee-1-2026-11-28",
+   "date": "2026-11-28",
+   "adversaire": "Lucazeau Louise",
+   "clubAdv": "Club Pongiste Nieulais",
+   "pointsAdv": 497,
+   "ecart": -3,
+   "points": -2.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": true
+  },
+  {
+   "id": "14726264",
+   "joueurId": "eden-makpawo",
+   "tournoiId": "championnat-par-equipes-jeunes-journee-1-2026-11-28",
+   "date": "2026-11-28",
+   "adversaire": "Delaballe Camille",
+   "clubAdv": "Club Pongiste Nieulais",
+   "pointsAdv": 504,
+   "ecart": 4,
+   "points": -2.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14726263",
+   "joueurId": "alexis-dore",
+   "tournoiId": "championnat-par-equipes-jeunes-journee-1-2026-11-28",
+   "date": "2026-11-28",
+   "adversaire": "Lucazeau Louise",
+   "clubAdv": "Club Pongiste Nieulais",
+   "pointsAdv": 497,
+   "ecart": -83,
+   "points": 2.5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14726262",
+   "joueurId": "eden-makpawo",
+   "tournoiId": "championnat-par-equipes-jeunes-journee-1-2026-11-28",
+   "date": "2026-11-28",
+   "adversaire": "Lemaitre Madi",
+   "clubAdv": "Club Pongiste Nieulais",
+   "pointsAdv": 500,
+   "ecart": 0,
+   "points": -2.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14726261",
+   "joueurId": "gaspard-majou",
+   "tournoiId": "championnat-par-equipes-jeunes-journee-1-2026-11-28",
+   "date": "2026-11-28",
+   "adversaire": "Pavio Hélory",
+   "clubAdv": "Club Pongiste Nieulais",
+   "pointsAdv": 500,
+   "ecart": 28.5,
+   "points": 3.5,
+   "estime": false,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "14726259",
+   "joueurId": "eden-makpawo",
+   "tournoiId": "championnat-par-equipes-jeunes-journee-1-2026-11-28",
+   "date": "2026-11-28",
+   "adversaire": "Pavio Hélory",
+   "clubAdv": "Club Pongiste Nieulais",
+   "pointsAdv": 500,
+   "ecart": 0,
+   "points": -2.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14726258",
+   "joueurId": "gaspard-majou",
+   "tournoiId": "championnat-par-equipes-jeunes-journee-1-2026-11-28",
+   "date": "2026-11-28",
+   "adversaire": "Lemaitre Madi",
+   "clubAdv": "Club Pongiste Nieulais",
+   "pointsAdv": 500,
+   "ecart": 28.5,
+   "points": 3.5,
+   "estime": false,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "14726257",
+   "joueurId": "hugo-dore",
+   "tournoiId": "championnat-par-equipes-jeunes-journee-1-2026-11-28",
+   "date": "2026-11-28",
+   "adversaire": "Garousseau Luka",
+   "clubAdv": "Marans-Courcon ALTT",
+   "pointsAdv": 671,
+   "ecart": 57.5,
+   "points": -2,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14726256",
+   "joueurId": "louis-butreau",
+   "tournoiId": "championnat-par-equipes-jeunes-journee-1-2026-11-28",
+   "date": "2026-11-28",
+   "adversaire": "Dao Sylvain",
+   "clubAdv": "Marans-Courcon ALTT",
+   "pointsAdv": 612.875,
+   "ecart": -285.9,
+   "points": 1,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14726254",
+   "joueurId": "hugo-dore",
+   "tournoiId": "championnat-par-equipes-jeunes-journee-1-2026-11-28",
+   "date": "2026-11-28",
+   "adversaire": "Dao Sylvain",
+   "clubAdv": "Marans-Courcon ALTT",
+   "pointsAdv": 612.875,
+   "ecart": -0.6,
+   "points": 3,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14726253",
+   "joueurId": "louis-butreau",
+   "tournoiId": "championnat-par-equipes-jeunes-journee-1-2026-11-28",
+   "date": "2026-11-28",
+   "adversaire": "Garousseau Luka",
+   "clubAdv": "Marans-Courcon ALTT",
+   "pointsAdv": 671,
+   "ecart": -227.7,
+   "points": 1,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14726252",
+   "joueurId": "hugo-dore",
+   "tournoiId": "championnat-par-equipes-jeunes-journee-1-2026-11-28",
+   "date": "2026-11-28",
+   "adversaire": "Dony Aaron",
+   "clubAdv": "T.T. Echillais",
+   "pointsAdv": 584,
+   "ecart": -29.5,
+   "points": 2.8,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14726251",
+   "joueurId": "louis-butreau",
+   "tournoiId": "championnat-par-equipes-jeunes-journee-1-2026-11-28",
+   "date": "2026-11-28",
+   "adversaire": "Lagorce Lenny",
+   "clubAdv": "T.T. Echillais",
+   "pointsAdv": 500,
+   "ecart": -398.7,
+   "points": 0.5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14726249",
+   "joueurId": "hugo-dore",
+   "tournoiId": "championnat-par-equipes-jeunes-journee-1-2026-11-28",
+   "date": "2026-11-28",
+   "adversaire": "Lagorce Lenny",
+   "clubAdv": "T.T. Echillais",
+   "pointsAdv": 500,
+   "ecart": -113.5,
+   "points": 2,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14726248",
+   "joueurId": "louis-butreau",
+   "tournoiId": "championnat-par-equipes-jeunes-journee-1-2026-11-28",
+   "date": "2026-11-28",
+   "adversaire": "Dony Aaron",
+   "clubAdv": "T.T. Echillais",
+   "pointsAdv": 584,
+   "ecart": -314.7,
+   "points": 0.5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14726247",
+   "joueurId": "mathis-proux",
+   "tournoiId": "championnat-par-equipes-jeunes-journee-1-2026-11-28",
+   "date": "2026-11-28",
+   "adversaire": "Prezeau Gabriel",
+   "clubAdv": "Club Pongiste Nieulais",
+   "pointsAdv": 500,
+   "ecart": 0,
+   "points": 3,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14726246",
+   "joueurId": "adrien-larue",
+   "tournoiId": "championnat-par-equipes-jeunes-journee-1-2026-11-28",
+   "date": "2026-11-28",
+   "adversaire": "Caro Isaac",
+   "clubAdv": "Club Pongiste Nieulais",
+   "pointsAdv": 500,
+   "ecart": 0,
+   "points": 3,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14726244",
+   "joueurId": "adrien-larue",
+   "tournoiId": "championnat-par-equipes-jeunes-journee-1-2026-11-28",
+   "date": "2026-11-28",
+   "adversaire": "Prezeau Gabriel",
+   "clubAdv": "Club Pongiste Nieulais",
+   "pointsAdv": 500,
+   "ecart": 0,
+   "points": 3,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14726243",
+   "joueurId": "mathis-proux",
+   "tournoiId": "championnat-par-equipes-jeunes-journee-1-2026-11-28",
+   "date": "2026-11-28",
+   "adversaire": "Caro Isaac",
+   "clubAdv": "Club Pongiste Nieulais",
+   "pointsAdv": 500,
+   "ecart": 0,
+   "points": 3,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14726242",
+   "joueurId": "adrien-larue",
+   "tournoiId": "championnat-par-equipes-jeunes-journee-1-2026-11-28",
+   "date": "2026-11-28",
+   "adversaire": "Forzy Justin",
+   "clubAdv": "Club Pongiste Nieulais",
+   "pointsAdv": 500,
+   "ecart": 0,
+   "points": 3,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14726241",
+   "joueurId": "mathis-proux",
+   "tournoiId": "championnat-par-equipes-jeunes-journee-1-2026-11-28",
+   "date": "2026-11-28",
+   "adversaire": "Doido Charley",
+   "clubAdv": "Club Pongiste Nieulais",
+   "pointsAdv": 500,
+   "ecart": 0,
+   "points": 3,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14726239",
+   "joueurId": "adrien-larue",
+   "tournoiId": "championnat-par-equipes-jeunes-journee-1-2026-11-28",
+   "date": "2026-11-28",
+   "adversaire": "Doido Charley",
+   "clubAdv": "Club Pongiste Nieulais",
+   "pointsAdv": 500,
+   "ecart": 0,
+   "points": 3,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14726238",
+   "joueurId": "mathis-proux",
+   "tournoiId": "championnat-par-equipes-jeunes-journee-1-2026-11-28",
+   "date": "2026-11-28",
+   "adversaire": "Forzy Justin",
+   "clubAdv": "Club Pongiste Nieulais",
+   "pointsAdv": 500,
+   "ecart": 0,
+   "points": 3,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14726232",
+   "joueurId": "timeo-fourrier",
+   "tournoiId": "championnat-par-equipes-jeunes-journee-1-2026-11-28",
+   "date": "2026-11-28",
+   "adversaire": "Lacoste-Aribaud Andrea",
+   "clubAdv": "Marans-Courcon ALTT",
+   "pointsAdv": 513.5,
+   "ecart": 13.5,
+   "points": -2.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14726231",
+   "joueurId": "lucas-valin",
+   "tournoiId": "championnat-par-equipes-jeunes-journee-1-2026-11-28",
+   "date": "2026-11-28",
+   "adversaire": "Lascaud Louis",
+   "clubAdv": "Marans-Courcon ALTT",
+   "pointsAdv": 486,
+   "ecart": -14,
+   "points": -2.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": true
+  },
+  {
+   "id": "14726229",
+   "joueurId": "lucas-valin",
+   "tournoiId": "championnat-par-equipes-jeunes-journee-1-2026-11-28",
+   "date": "2026-11-28",
+   "adversaire": "Lacoste-Aribaud Andrea",
+   "clubAdv": "Marans-Courcon ALTT",
+   "pointsAdv": 513.5,
+   "ecart": 13.5,
+   "points": -2.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14726228",
+   "joueurId": "timeo-fourrier",
+   "tournoiId": "championnat-par-equipes-jeunes-journee-1-2026-11-28",
+   "date": "2026-11-28",
+   "adversaire": "Lascaud Louis",
+   "clubAdv": "Marans-Courcon ALTT",
+   "pointsAdv": 486,
+   "ecart": -14,
+   "points": -2.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": true
+  },
+  {
+   "id": "14726222",
+   "joueurId": "aurele-d-hoker",
+   "tournoiId": "championnat-par-equipes-jeunes-journee-1-2026-11-28",
+   "date": "2026-11-28",
+   "adversaire": "Dulais Juliette",
+   "clubAdv": "Marans-Courcon ALTT",
+   "pointsAdv": 512,
+   "ecart": 12,
+   "points": 3,
+   "estime": false,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "14726221",
+   "joueurId": "gabriel-nguy",
+   "tournoiId": "championnat-par-equipes-jeunes-journee-1-2026-11-28",
+   "date": "2026-11-28",
+   "adversaire": "Lascaud Louis",
+   "clubAdv": "Marans-Courcon ALTT",
+   "pointsAdv": 486,
+   "ecart": -14,
+   "points": -2.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": true
+  },
+  {
+   "id": "14726219",
+   "joueurId": "gabriel-nguy",
+   "tournoiId": "championnat-par-equipes-jeunes-journee-1-2026-11-28",
+   "date": "2026-11-28",
+   "adversaire": "Dulais Juliette",
+   "clubAdv": "Marans-Courcon ALTT",
+   "pointsAdv": 512,
+   "ecart": 12,
+   "points": -2.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14726218",
+   "joueurId": "aurele-d-hoker",
+   "tournoiId": "championnat-par-equipes-jeunes-journee-1-2026-11-28",
+   "date": "2026-11-28",
+   "adversaire": "Lascaud Louis",
+   "clubAdv": "Marans-Courcon ALTT",
+   "pointsAdv": 486,
+   "ecart": -14,
+   "points": -2.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": true
+  },
+  {
+   "id": "14726217",
+   "joueurId": "evan-williams",
+   "tournoiId": "championnat-par-equipes-jeunes-journee-1-2026-11-28",
+   "date": "2026-11-28",
+   "adversaire": "Guilloteau Louis",
+   "clubAdv": "Marans-Courcon ALTT",
+   "pointsAdv": 499.5,
+   "ecart": 26,
+   "points": -2.2,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14726216",
+   "joueurId": "amaury-carteau",
+   "tournoiId": "championnat-par-equipes-jeunes-journee-1-2026-11-28",
+   "date": "2026-11-28",
+   "adversaire": "Boiteux Eyden",
+   "clubAdv": "Marans-Courcon ALTT",
+   "pointsAdv": 542.5,
+   "ecart": -46,
+   "points": 2.8,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14726214",
+   "joueurId": "evan-williams",
+   "tournoiId": "championnat-par-equipes-jeunes-journee-1-2026-11-28",
+   "date": "2026-11-28",
+   "adversaire": "Boiteux Eyden",
+   "clubAdv": "Marans-Courcon ALTT",
+   "pointsAdv": 542.5,
+   "ecart": 69,
+   "points": -2,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14726213",
+   "joueurId": "amaury-carteau",
+   "tournoiId": "championnat-par-equipes-jeunes-journee-1-2026-11-28",
+   "date": "2026-11-28",
+   "adversaire": "Guilloteau Louis",
+   "clubAdv": "Marans-Courcon ALTT",
+   "pointsAdv": 499.5,
+   "ecart": -89,
+   "points": -3.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": true
+  },
+  {
+   "id": "14726212",
+   "joueurId": "evan-williams",
+   "tournoiId": "championnat-par-equipes-jeunes-journee-1-2026-11-28",
+   "date": "2026-11-28",
+   "adversaire": "Boiron Robin",
+   "clubAdv": "Bourgneuf/St-Rogatien TT",
+   "pointsAdv": 507.5,
+   "ecart": 34,
+   "points": 3.5,
+   "estime": false,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "14726211",
+   "joueurId": "amaury-carteau",
+   "tournoiId": "championnat-par-equipes-jeunes-journee-1-2026-11-28",
+   "date": "2026-11-28",
+   "adversaire": "Ragougneau-Savry Matéo",
+   "clubAdv": "Bourgneuf/St-Rogatien TT",
+   "pointsAdv": 514,
+   "ecart": -74.5,
+   "points": 2.5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14726209",
+   "joueurId": "evan-williams",
+   "tournoiId": "championnat-par-equipes-jeunes-journee-1-2026-11-28",
+   "date": "2026-11-28",
+   "adversaire": "Ragougneau-Savry Matéo",
+   "clubAdv": "Bourgneuf/St-Rogatien TT",
+   "pointsAdv": 514,
+   "ecart": 40.5,
+   "points": -2.2,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14726208",
+   "joueurId": "amaury-carteau",
+   "tournoiId": "championnat-par-equipes-jeunes-journee-1-2026-11-28",
+   "date": "2026-11-28",
+   "adversaire": "Boiron Robin",
+   "clubAdv": "Bourgneuf/St-Rogatien TT",
+   "pointsAdv": 507.5,
+   "ecart": -81,
+   "points": 2.5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14726207",
+   "joueurId": "timael-lacoste",
+   "tournoiId": "championnat-par-equipes-jeunes-journee-1-2026-11-28",
+   "date": "2026-11-28",
+   "adversaire": "Moravec Foucher Nathan",
+   "clubAdv": "Marans-Courcon ALTT",
+   "pointsAdv": 455.625,
+   "ecart": -20.4,
+   "points": -2.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": true
+  },
+  {
+   "id": "14726206",
+   "joueurId": "leo-charpentier",
+   "tournoiId": "championnat-par-equipes-jeunes-journee-1-2026-11-28",
+   "date": "2026-11-28",
+   "adversaire": "Bidaubayle Simon",
+   "clubAdv": "Marans-Courcon ALTT",
+   "pointsAdv": 717.5,
+   "ecart": 187.5,
+   "points": -1,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14726204",
+   "joueurId": "leo-charpentier",
+   "tournoiId": "championnat-par-equipes-jeunes-journee-1-2026-11-28",
+   "date": "2026-11-28",
+   "adversaire": "Moravec Foucher Nathan",
+   "clubAdv": "Marans-Courcon ALTT",
+   "pointsAdv": 455.625,
+   "ecart": -74.4,
+   "points": -3.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": true
+  },
+  {
+   "id": "14726203",
+   "joueurId": "timael-lacoste",
+   "tournoiId": "championnat-par-equipes-jeunes-journee-1-2026-11-28",
+   "date": "2026-11-28",
+   "adversaire": "Bidaubayle Simon",
+   "clubAdv": "Marans-Courcon ALTT",
+   "pointsAdv": 717.5,
+   "ecart": 241.5,
+   "points": -0.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14726183",
+   "joueurId": "amaury-carteau",
+   "tournoiId": "championnat-par-equipes-jeunes-journee-1-2026-11-28",
+   "date": "2026-11-28",
+   "adversaire": "Lambert Esteban",
+   "clubAdv": "Fouras CP",
+   "pointsAdv": 500,
+   "ecart": -88.5,
+   "points": 2.5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14726182",
+   "joueurId": "evan-williams",
+   "tournoiId": "championnat-par-equipes-jeunes-journee-1-2026-11-28",
+   "date": "2026-11-28",
+   "adversaire": "Guerrot Raphaël",
+   "clubAdv": "Fouras CP",
+   "pointsAdv": 741.625,
+   "ecart": 268.1,
+   "points": -0.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14726180",
+   "joueurId": "evan-williams",
+   "tournoiId": "championnat-par-equipes-jeunes-journee-1-2026-11-28",
+   "date": "2026-11-28",
+   "adversaire": "Lambert Esteban",
+   "clubAdv": "Fouras CP",
+   "pointsAdv": 500,
+   "ecart": 26.5,
+   "points": 3.5,
+   "estime": false,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "14726179",
+   "joueurId": "amaury-carteau",
+   "tournoiId": "championnat-par-equipes-jeunes-journee-1-2026-11-28",
+   "date": "2026-11-28",
+   "adversaire": "Guerrot Raphaël",
+   "clubAdv": "Fouras CP",
+   "pointsAdv": 741.625,
+   "ecart": 153.1,
+   "points": -1,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14726163",
+   "joueurId": "timael-lacoste",
+   "tournoiId": "championnat-par-equipes-jeunes-journee-1-2026-11-28",
+   "date": "2026-11-28",
+   "adversaire": "Lesca Paul",
+   "clubAdv": "Fouras CP",
+   "pointsAdv": 500,
+   "ecart": 24,
+   "points": 3,
+   "estime": false,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "14726162",
+   "joueurId": "leo-charpentier",
+   "tournoiId": "championnat-par-equipes-jeunes-journee-1-2026-11-28",
+   "date": "2026-11-28",
+   "adversaire": "Leroy Timoté",
+   "clubAdv": "Fouras CP",
+   "pointsAdv": 539,
+   "ecart": 9,
+   "points": -2.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14726160",
+   "joueurId": "leo-charpentier",
+   "tournoiId": "championnat-par-equipes-jeunes-journee-1-2026-11-28",
+   "date": "2026-11-28",
+   "adversaire": "Lesca Paul",
+   "clubAdv": "Fouras CP",
+   "pointsAdv": 500,
+   "ecart": -30,
+   "points": 2.8,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14726159",
+   "joueurId": "timael-lacoste",
+   "tournoiId": "championnat-par-equipes-jeunes-journee-1-2026-11-28",
+   "date": "2026-11-28",
+   "adversaire": "Leroy Timoté",
+   "clubAdv": "Fouras CP",
+   "pointsAdv": 539,
+   "ecart": 63,
+   "points": -2,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14726149",
+   "joueurId": "marin-fely",
+   "tournoiId": "championnat-par-equipes-jeunes-journee-1-2026-11-28",
+   "date": "2026-11-28",
+   "adversaire": "Claveau Valentin",
+   "clubAdv": "Fouras CP",
+   "pointsAdv": 555,
+   "ecart": -8,
+   "points": -2.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": true
+  },
+  {
+   "id": "14726148",
+   "joueurId": "antonin-proust",
+   "tournoiId": "championnat-par-equipes-jeunes-journee-1-2026-11-28",
+   "date": "2026-11-28",
+   "adversaire": "Miasko Mercier Gautier",
+   "clubAdv": "Fouras CP",
+   "pointsAdv": 666.625,
+   "ecart": 166.6,
+   "points": -1,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14726146",
+   "joueurId": "antonin-proust",
+   "tournoiId": "championnat-par-equipes-jeunes-journee-1-2026-11-28",
+   "date": "2026-11-28",
+   "adversaire": "Claveau Valentin",
+   "clubAdv": "Fouras CP",
+   "pointsAdv": 555,
+   "ecart": 55,
+   "points": -2,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14726145",
+   "joueurId": "marin-fely",
+   "tournoiId": "championnat-par-equipes-jeunes-journee-1-2026-11-28",
+   "date": "2026-11-28",
+   "adversaire": "Miasko Mercier Gautier",
+   "clubAdv": "Fouras CP",
+   "pointsAdv": 666.625,
+   "ecart": 103.6,
+   "points": -1.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14726125",
+   "joueurId": "louis-butreau",
+   "tournoiId": "championnat-par-equipes-jeunes-journee-1-2026-11-28",
+   "date": "2026-11-28",
+   "adversaire": "Bernede Lorenzo",
+   "clubAdv": "Club Pongiste Rochelais",
+   "pointsAdv": 769.25,
+   "ecart": -129.5,
+   "points": 2,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14726124",
+   "joueurId": "hugo-dore",
+   "tournoiId": "championnat-par-equipes-jeunes-journee-1-2026-11-28",
+   "date": "2026-11-28",
+   "adversaire": "Beda Roman",
+   "clubAdv": "Club Pongiste Rochelais",
+   "pointsAdv": 784.75,
+   "ecart": 171.3,
+   "points": -1,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14726122",
+   "joueurId": "hugo-dore",
+   "tournoiId": "championnat-par-equipes-jeunes-journee-1-2026-11-28",
+   "date": "2026-11-28",
+   "adversaire": "Bernede Lorenzo",
+   "clubAdv": "Club Pongiste Rochelais",
+   "pointsAdv": 769.25,
+   "ecart": 155.8,
+   "points": -1,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14726121",
+   "joueurId": "louis-butreau",
+   "tournoiId": "championnat-par-equipes-jeunes-journee-1-2026-11-28",
+   "date": "2026-11-28",
+   "adversaire": "Beda Roman",
+   "clubAdv": "Club Pongiste Rochelais",
+   "pointsAdv": 784.75,
+   "ecart": -114,
+   "points": 2,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14726110",
+   "joueurId": "mathis-proux",
+   "tournoiId": "championnat-par-equipes-jeunes-journee-1-2026-11-28",
+   "date": "2026-11-28",
+   "adversaire": "Couturier-Follet Jules",
+   "clubAdv": "Club Pongiste Rochelais",
+   "pointsAdv": 500,
+   "ecart": 0,
+   "points": 3,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14726109",
+   "joueurId": "adrien-larue",
+   "tournoiId": "championnat-par-equipes-jeunes-journee-1-2026-11-28",
+   "date": "2026-11-28",
+   "adversaire": "Leterrier Lemoine Swann",
+   "clubAdv": "Club Pongiste Rochelais",
+   "pointsAdv": 500,
+   "ecart": 0,
+   "points": 3,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14726107",
+   "joueurId": "adrien-larue",
+   "tournoiId": "championnat-par-equipes-jeunes-journee-1-2026-11-28",
+   "date": "2026-11-28",
+   "adversaire": "Couturier-Follet Jules",
+   "clubAdv": "Club Pongiste Rochelais",
+   "pointsAdv": 500,
+   "ecart": 0,
+   "points": 3,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14726106",
+   "joueurId": "mathis-proux",
+   "tournoiId": "championnat-par-equipes-jeunes-journee-1-2026-11-28",
+   "date": "2026-11-28",
+   "adversaire": "Leterrier Lemoine Swann",
+   "clubAdv": "Club Pongiste Rochelais",
+   "pointsAdv": 500,
+   "ecart": 0,
+   "points": 3,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14726100",
+   "joueurId": "gabriel-nguy",
+   "tournoiId": "championnat-par-equipes-jeunes-journee-1-2026-11-28",
+   "date": "2026-11-28",
+   "adversaire": "Marion Noé",
+   "clubAdv": "Club Pongiste Rochelais",
+   "pointsAdv": 500,
+   "ecart": 0,
+   "points": -2.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14726099",
+   "joueurId": "aurele-d-hoker",
+   "tournoiId": "championnat-par-equipes-jeunes-journee-1-2026-11-28",
+   "date": "2026-11-28",
+   "adversaire": "Imekraz Arthur",
+   "clubAdv": "Club Pongiste Rochelais",
+   "pointsAdv": 504.5,
+   "ecart": 4.5,
+   "points": 3,
+   "estime": false,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "14726097",
+   "joueurId": "gabriel-nguy",
+   "tournoiId": "championnat-par-equipes-jeunes-journee-1-2026-11-28",
+   "date": "2026-11-28",
+   "adversaire": "Imekraz Arthur",
+   "clubAdv": "Club Pongiste Rochelais",
+   "pointsAdv": 504.5,
+   "ecart": 4.5,
+   "points": -2.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14726096",
+   "joueurId": "aurele-d-hoker",
+   "tournoiId": "championnat-par-equipes-jeunes-journee-1-2026-11-28",
+   "date": "2026-11-28",
+   "adversaire": "Marion Noé",
+   "clubAdv": "Club Pongiste Rochelais",
+   "pointsAdv": 500,
+   "ecart": 0,
+   "points": 3,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14726090",
+   "joueurId": "timeo-fourrier",
+   "tournoiId": "championnat-par-equipes-jeunes-journee-1-2026-11-28",
+   "date": "2026-11-28",
+   "adversaire": "Imekraz Arthur",
+   "clubAdv": "Club Pongiste Rochelais",
+   "pointsAdv": 504.5,
+   "ecart": 4.5,
+   "points": -2.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14726089",
+   "joueurId": "lucas-valin",
+   "tournoiId": "championnat-par-equipes-jeunes-journee-1-2026-11-28",
+   "date": "2026-11-28",
+   "adversaire": "Marion Noé",
+   "clubAdv": "Club Pongiste Rochelais",
+   "pointsAdv": 500,
+   "ecart": 0,
+   "points": -2.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14726087",
+   "joueurId": "lucas-valin",
+   "tournoiId": "championnat-par-equipes-jeunes-journee-1-2026-11-28",
+   "date": "2026-11-28",
+   "adversaire": "Imekraz Arthur",
+   "clubAdv": "Club Pongiste Rochelais",
+   "pointsAdv": 504.5,
+   "ecart": 4.5,
+   "points": -2.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14726086",
+   "joueurId": "timeo-fourrier",
+   "tournoiId": "championnat-par-equipes-jeunes-journee-1-2026-11-28",
+   "date": "2026-11-28",
+   "adversaire": "Marion Noé",
+   "clubAdv": "Club Pongiste Rochelais",
+   "pointsAdv": 500,
+   "ecart": 0,
+   "points": -2.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14726080",
+   "joueurId": "timael-lacoste",
+   "tournoiId": "championnat-par-equipes-jeunes-journee-1-2026-11-28",
+   "date": "2026-11-28",
+   "adversaire": "Lefever Faure Timéo",
+   "clubAdv": "Club Pongiste Rochelais",
+   "pointsAdv": 539,
+   "ecart": 63,
+   "points": -2,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14726079",
+   "joueurId": "leo-charpentier",
+   "tournoiId": "championnat-par-equipes-jeunes-journee-1-2026-11-28",
+   "date": "2026-11-28",
+   "adversaire": "Grasset Soa",
+   "clubAdv": "Club Pongiste Rochelais",
+   "pointsAdv": 521.5,
+   "ecart": -8.5,
+   "points": -2.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": true
+  },
+  {
+   "id": "14726077",
+   "joueurId": "leo-charpentier",
+   "tournoiId": "championnat-par-equipes-jeunes-journee-1-2026-11-28",
+   "date": "2026-11-28",
+   "adversaire": "Lefever Faure Timéo",
+   "clubAdv": "Club Pongiste Rochelais",
+   "pointsAdv": 539,
+   "ecart": 9,
+   "points": -2.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14726076",
+   "joueurId": "timael-lacoste",
+   "tournoiId": "championnat-par-equipes-jeunes-journee-1-2026-11-28",
+   "date": "2026-11-28",
+   "adversaire": "Grasset Soa",
+   "clubAdv": "Club Pongiste Rochelais",
+   "pointsAdv": 521.5,
+   "ecart": 45.5,
+   "points": -2.2,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14726070",
+   "joueurId": "marin-fely",
+   "tournoiId": "championnat-par-equipes-jeunes-journee-1-2026-11-28",
+   "date": "2026-11-28",
+   "adversaire": "Gay Elkaim Camille",
+   "clubAdv": "Club Pongiste Rochelais",
+   "pointsAdv": 500,
+   "ecart": -63,
+   "points": 2.5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14726069",
+   "joueurId": "ethan-renaud",
+   "tournoiId": "championnat-par-equipes-jeunes-journee-1-2026-11-28",
+   "date": "2026-11-28",
+   "adversaire": "Azizi Solan",
+   "clubAdv": "Club Pongiste Rochelais",
+   "pointsAdv": 500,
+   "ecart": 0,
+   "points": 3,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14726067",
+   "joueurId": "ethan-renaud",
+   "tournoiId": "championnat-par-equipes-jeunes-journee-1-2026-11-28",
+   "date": "2026-11-28",
+   "adversaire": "Gay Elkaim Camille",
+   "clubAdv": "Club Pongiste Rochelais",
+   "pointsAdv": 500,
+   "ecart": 0,
+   "points": 3,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14726066",
+   "joueurId": "marin-fely",
+   "tournoiId": "championnat-par-equipes-jeunes-journee-1-2026-11-28",
+   "date": "2026-11-28",
+   "adversaire": "Azizi Solan",
+   "clubAdv": "Club Pongiste Rochelais",
+   "pointsAdv": 500,
+   "ecart": -63,
+   "points": 2.5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14681832",
+   "joueurId": "julie-matheau",
+   "tournoiId": "championnat-par-equipes-journee-5-2026-11-21",
+   "date": "2026-11-22",
+   "adversaire": "Guillon Arnaud",
+   "clubAdv": "Cozes club pongiste",
+   "pointsAdv": 778.5,
+   "ecart": 61,
+   "points": -4,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14681831",
+   "joueurId": "carl-courtault",
+   "tournoiId": "championnat-par-equipes-journee-5-2026-11-21",
+   "date": "2026-11-22",
+   "adversaire": "Bizet Fabien",
+   "clubAdv": "Cozes club pongiste",
+   "pointsAdv": 719,
+   "ecart": 79,
+   "points": -4,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14681830",
+   "joueurId": "laurent-chatellier",
+   "tournoiId": "championnat-par-equipes-journee-5-2026-11-21",
+   "date": "2026-11-22",
+   "adversaire": "Thomas Gerard",
+   "clubAdv": "Cozes club pongiste",
+   "pointsAdv": 753.5,
+   "ecart": -10.5,
+   "points": 6,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14681829",
+   "joueurId": "philippe-aubertot",
+   "tournoiId": "championnat-par-equipes-journee-5-2026-11-21",
+   "date": "2026-11-22",
+   "adversaire": "Depauw Francois",
+   "clubAdv": "Cozes club pongiste",
+   "pointsAdv": 700,
+   "ecart": -155,
+   "points": 3,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14681826",
+   "joueurId": "julie-matheau",
+   "tournoiId": "championnat-par-equipes-journee-5-2026-11-21",
+   "date": "2026-11-22",
+   "adversaire": "Thomas Gerard",
+   "clubAdv": "Cozes club pongiste",
+   "pointsAdv": 753.5,
+   "ecart": 36,
+   "points": -4.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14681825",
+   "joueurId": "philippe-aubertot",
+   "tournoiId": "championnat-par-equipes-journee-5-2026-11-21",
+   "date": "2026-11-22",
+   "adversaire": "Bizet Fabien",
+   "clubAdv": "Cozes club pongiste",
+   "pointsAdv": 719,
+   "ecart": -136,
+   "points": 4,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14681824",
+   "joueurId": "laurent-chatellier",
+   "tournoiId": "championnat-par-equipes-journee-5-2026-11-21",
+   "date": "2026-11-22",
+   "adversaire": "Guillon Arnaud",
+   "clubAdv": "Cozes club pongiste",
+   "pointsAdv": 778.5,
+   "ecart": 14.5,
+   "points": 6,
+   "estime": false,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "14681823",
+   "joueurId": "carl-courtault",
+   "tournoiId": "championnat-par-equipes-journee-5-2026-11-21",
+   "date": "2026-11-22",
+   "adversaire": "Depauw Francois",
+   "clubAdv": "Cozes club pongiste",
+   "pointsAdv": 700,
+   "ecart": 60,
+   "points": 8,
+   "estime": false,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "14681822",
+   "joueurId": "julie-matheau",
+   "tournoiId": "championnat-par-equipes-journee-5-2026-11-21",
+   "date": "2026-11-22",
+   "adversaire": "Bizet Fabien",
+   "clubAdv": "Cozes club pongiste",
+   "pointsAdv": 719,
+   "ecart": 1.5,
+   "points": 6,
+   "estime": false,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "14681821",
+   "joueurId": "philippe-aubertot",
+   "tournoiId": "championnat-par-equipes-journee-5-2026-11-21",
+   "date": "2026-11-22",
+   "adversaire": "Thomas Gerard",
+   "clubAdv": "Cozes club pongiste",
+   "pointsAdv": 753.5,
+   "ecart": -101.5,
+   "points": 4,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14681820",
+   "joueurId": "carl-courtault",
+   "tournoiId": "championnat-par-equipes-journee-5-2026-11-21",
+   "date": "2026-11-22",
+   "adversaire": "Guillon Arnaud",
+   "clubAdv": "Cozes club pongiste",
+   "pointsAdv": 778.5,
+   "ecart": 138.5,
+   "points": -3,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14681819",
+   "joueurId": "laurent-chatellier",
+   "tournoiId": "championnat-par-equipes-journee-5-2026-11-21",
+   "date": "2026-11-22",
+   "adversaire": "Depauw Francois",
+   "clubAdv": "Cozes club pongiste",
+   "pointsAdv": 700,
+   "ecart": -64,
+   "points": -7,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": true
+  },
+  {
+   "id": "14681808",
+   "joueurId": "jerome-poulard",
+   "tournoiId": "championnat-par-equipes-journee-5-2026-11-21",
+   "date": "2026-11-22",
+   "adversaire": "Marcouiller Frederic",
+   "clubAdv": "Cozes club pongiste",
+   "pointsAdv": 736,
+   "ecart": 102.5,
+   "points": -3,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14681807",
+   "joueurId": "kevin-oliveira",
+   "tournoiId": "championnat-par-equipes-journee-5-2026-11-21",
+   "date": "2026-11-22",
+   "adversaire": "Vigneaud Jean-Marie",
+   "clubAdv": "Cozes club pongiste",
+   "pointsAdv": 706,
+   "ecart": -152,
+   "points": 3,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14681806",
+   "joueurId": "michel-fourneaux",
+   "tournoiId": "championnat-par-equipes-journee-5-2026-11-21",
+   "date": "2026-11-22",
+   "adversaire": "Maye Djohan",
+   "clubAdv": "Cozes club pongiste",
+   "pointsAdv": 620.5,
+   "ecart": -94.5,
+   "points": -7,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": true
+  },
+  {
+   "id": "14681805",
+   "joueurId": "pascal-lepeme",
+   "tournoiId": "championnat-par-equipes-journee-5-2026-11-21",
+   "date": "2026-11-22",
+   "adversaire": "Guillon Maxime",
+   "clubAdv": "Cozes club pongiste",
+   "pointsAdv": 776.875,
+   "ecart": 268.4,
+   "points": -1,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14681802",
+   "joueurId": "michel-fourneaux",
+   "tournoiId": "championnat-par-equipes-journee-5-2026-11-21",
+   "date": "2026-11-22",
+   "adversaire": "Marcouiller Frederic",
+   "clubAdv": "Cozes club pongiste",
+   "pointsAdv": 736,
+   "ecart": 21,
+   "points": 6,
+   "estime": false,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "14681801",
+   "joueurId": "kevin-oliveira",
+   "tournoiId": "championnat-par-equipes-journee-5-2026-11-21",
+   "date": "2026-11-22",
+   "adversaire": "Guillon Maxime",
+   "clubAdv": "Cozes club pongiste",
+   "pointsAdv": 776.875,
+   "ecart": -81.1,
+   "points": 5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14681800",
+   "joueurId": "jerome-poulard",
+   "tournoiId": "championnat-par-equipes-journee-5-2026-11-21",
+   "date": "2026-11-22",
+   "adversaire": "Maye Djohan",
+   "clubAdv": "Cozes club pongiste",
+   "pointsAdv": 620.5,
+   "ecart": -13,
+   "points": -5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": true
+  },
+  {
+   "id": "14681799",
+   "joueurId": "pascal-lepeme",
+   "tournoiId": "championnat-par-equipes-journee-5-2026-11-21",
+   "date": "2026-11-22",
+   "adversaire": "Vigneaud Jean-Marie",
+   "clubAdv": "Cozes club pongiste",
+   "pointsAdv": 706,
+   "ecart": 197.5,
+   "points": -2,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14681798",
+   "joueurId": "kevin-oliveira",
+   "tournoiId": "championnat-par-equipes-journee-5-2026-11-21",
+   "date": "2026-11-22",
+   "adversaire": "Marcouiller Frederic",
+   "clubAdv": "Cozes club pongiste",
+   "pointsAdv": 736,
+   "ecart": -122,
+   "points": 4,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14681797",
+   "joueurId": "michel-fourneaux",
+   "tournoiId": "championnat-par-equipes-journee-5-2026-11-21",
+   "date": "2026-11-22",
+   "adversaire": "Guillon Maxime",
+   "clubAdv": "Cozes club pongiste",
+   "pointsAdv": 776.875,
+   "ecart": 61.9,
+   "points": 8,
+   "estime": false,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "14681796",
+   "joueurId": "jerome-poulard",
+   "tournoiId": "championnat-par-equipes-journee-5-2026-11-21",
+   "date": "2026-11-22",
+   "adversaire": "Vigneaud Jean-Marie",
+   "clubAdv": "Cozes club pongiste",
+   "pointsAdv": 706,
+   "ecart": 72.5,
+   "points": 8,
+   "estime": false,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "14681795",
+   "joueurId": "pascal-lepeme",
+   "tournoiId": "championnat-par-equipes-journee-5-2026-11-21",
+   "date": "2026-11-22",
+   "adversaire": "Maye Djohan",
+   "clubAdv": "Cozes club pongiste",
+   "pointsAdv": 620.5,
+   "ecart": 112,
+   "points": -3,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14661095",
+   "joueurId": "amaury-carteau",
+   "tournoiId": "championnat-par-equipes-journee-5-2026-11-21",
+   "date": "2026-11-22",
+   "adversaire": "Barbe Tom",
+   "clubAdv": "Club Pongiste Nieulais",
+   "pointsAdv": 502,
+   "ecart": -86.5,
+   "points": 5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14661094",
+   "joueurId": "olivier-roy",
+   "tournoiId": "championnat-par-equipes-journee-5-2026-11-21",
+   "date": "2026-11-22",
+   "adversaire": "Descamps Hubert Mathéo",
+   "clubAdv": "Club Pongiste Nieulais",
+   "pointsAdv": 555.5,
+   "ecart": -33.2,
+   "points": -6,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": true
+  },
+  {
+   "id": "14661093",
+   "joueurId": "thomas-gaston",
+   "tournoiId": "championnat-par-equipes-journee-5-2026-11-21",
+   "date": "2026-11-22",
+   "adversaire": "Gadelle Daniele",
+   "clubAdv": "Club Pongiste Nieulais",
+   "pointsAdv": 523,
+   "ecart": -25,
+   "points": 5.5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14661092",
+   "joueurId": "alexis-dore",
+   "tournoiId": "championnat-par-equipes-journee-5-2026-11-21",
+   "date": "2026-11-22",
+   "adversaire": "Bouju Philippe",
+   "clubAdv": "Club Pongiste Nieulais",
+   "pointsAdv": 591,
+   "ecart": 11,
+   "points": 6,
+   "estime": false,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "14661089",
+   "joueurId": "thomas-gaston",
+   "tournoiId": "championnat-par-equipes-journee-5-2026-11-21",
+   "date": "2026-11-22",
+   "adversaire": "Barbe Tom",
+   "clubAdv": "Club Pongiste Nieulais",
+   "pointsAdv": 502,
+   "ecart": -46,
+   "points": 5.5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14661088",
+   "joueurId": "olivier-roy",
+   "tournoiId": "championnat-par-equipes-journee-5-2026-11-21",
+   "date": "2026-11-22",
+   "adversaire": "Bouju Philippe",
+   "clubAdv": "Club Pongiste Nieulais",
+   "pointsAdv": 591,
+   "ecart": 2.3,
+   "points": -5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14661087",
+   "joueurId": "amaury-carteau",
+   "tournoiId": "championnat-par-equipes-journee-5-2026-11-21",
+   "date": "2026-11-22",
+   "adversaire": "Gadelle Daniele",
+   "clubAdv": "Club Pongiste Nieulais",
+   "pointsAdv": 523,
+   "ecart": -65.5,
+   "points": 5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14661086",
+   "joueurId": "alexis-dore",
+   "tournoiId": "championnat-par-equipes-journee-5-2026-11-21",
+   "date": "2026-11-22",
+   "adversaire": "Descamps Hubert Mathéo",
+   "clubAdv": "Club Pongiste Nieulais",
+   "pointsAdv": 555.5,
+   "ecart": -24.5,
+   "points": -5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": true
+  },
+  {
+   "id": "14661085",
+   "joueurId": "olivier-roy",
+   "tournoiId": "championnat-par-equipes-journee-5-2026-11-21",
+   "date": "2026-11-22",
+   "adversaire": "Barbe Tom",
+   "clubAdv": "Club Pongiste Nieulais",
+   "pointsAdv": 502,
+   "ecart": -86.7,
+   "points": 5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14661084",
+   "joueurId": "thomas-gaston",
+   "tournoiId": "championnat-par-equipes-journee-5-2026-11-21",
+   "date": "2026-11-22",
+   "adversaire": "Bouju Philippe",
+   "clubAdv": "Club Pongiste Nieulais",
+   "pointsAdv": 591,
+   "ecart": 43,
+   "points": -4.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14661083",
+   "joueurId": "amaury-carteau",
+   "tournoiId": "championnat-par-equipes-journee-5-2026-11-21",
+   "date": "2026-11-22",
+   "adversaire": "Descamps Hubert Mathéo",
+   "clubAdv": "Club Pongiste Nieulais",
+   "pointsAdv": 555.5,
+   "ecart": -33,
+   "points": 5.5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14661082",
+   "joueurId": "alexis-dore",
+   "tournoiId": "championnat-par-equipes-journee-5-2026-11-21",
+   "date": "2026-11-22",
+   "adversaire": "Gadelle Daniele",
+   "clubAdv": "Club Pongiste Nieulais",
+   "pointsAdv": 523,
+   "ecart": -57,
+   "points": 5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14661033",
+   "joueurId": "alexandre-babovic",
+   "tournoiId": "championnat-par-equipes-journee-5-2026-11-21",
+   "date": "2026-11-22",
+   "adversaire": "Roy Michel",
+   "clubAdv": "La petite raq. Montils-Marignac",
+   "pointsAdv": 810,
+   "ecart": -25,
+   "points": 5.5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14661032",
+   "joueurId": "hugo-dore",
+   "tournoiId": "championnat-par-equipes-journee-5-2026-11-21",
+   "date": "2026-11-22",
+   "adversaire": "Girard Frederic",
+   "clubAdv": "La petite raq. Montils-Marignac",
+   "pointsAdv": 548.5,
+   "ecart": -65,
+   "points": -7,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": true
+  },
+  {
+   "id": "14661031",
+   "joueurId": "hubert-calvez",
+   "tournoiId": "championnat-par-equipes-journee-5-2026-11-21",
+   "date": "2026-11-22",
+   "adversaire": "Suire Gabin",
+   "clubAdv": "La petite raq. Montils-Marignac",
+   "pointsAdv": 566.5,
+   "ecart": -177.5,
+   "points": 3,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14661030",
+   "joueurId": "philippe-helaine",
+   "tournoiId": "championnat-par-equipes-journee-5-2026-11-21",
+   "date": "2026-11-22",
+   "adversaire": "Thouard Jean Guy",
+   "clubAdv": "La petite raq. Montils-Marignac",
+   "pointsAdv": 639,
+   "ecart": -15.5,
+   "points": -5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": true
+  },
+  {
+   "id": "14661027",
+   "joueurId": "hubert-calvez",
+   "tournoiId": "championnat-par-equipes-journee-5-2026-11-21",
+   "date": "2026-11-22",
+   "adversaire": "Roy Michel",
+   "clubAdv": "La petite raq. Montils-Marignac",
+   "pointsAdv": 810,
+   "ecart": 66,
+   "points": 8,
+   "estime": false,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "14661026",
+   "joueurId": "hugo-dore",
+   "tournoiId": "championnat-par-equipes-journee-5-2026-11-21",
+   "date": "2026-11-22",
+   "adversaire": "Thouard Jean Guy",
+   "clubAdv": "La petite raq. Montils-Marignac",
+   "pointsAdv": 639,
+   "ecart": 25.5,
+   "points": 7,
+   "estime": false,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "14661025",
+   "joueurId": "alexandre-babovic",
+   "tournoiId": "championnat-par-equipes-journee-5-2026-11-21",
+   "date": "2026-11-22",
+   "adversaire": "Suire Gabin",
+   "clubAdv": "La petite raq. Montils-Marignac",
+   "pointsAdv": 566.5,
+   "ecart": -268.5,
+   "points": 2,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14661024",
+   "joueurId": "philippe-helaine",
+   "tournoiId": "championnat-par-equipes-journee-5-2026-11-21",
+   "date": "2026-11-22",
+   "adversaire": "Girard Frederic",
+   "clubAdv": "La petite raq. Montils-Marignac",
+   "pointsAdv": 548.5,
+   "ecart": -106,
+   "points": 4,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14661023",
+   "joueurId": "hugo-dore",
+   "tournoiId": "championnat-par-equipes-journee-5-2026-11-21",
+   "date": "2026-11-22",
+   "adversaire": "Roy Michel",
+   "clubAdv": "La petite raq. Montils-Marignac",
+   "pointsAdv": 810,
+   "ecart": 196.5,
+   "points": 13,
+   "estime": false,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "14661022",
+   "joueurId": "hubert-calvez",
+   "tournoiId": "championnat-par-equipes-journee-5-2026-11-21",
+   "date": "2026-11-22",
+   "adversaire": "Thouard Jean Guy",
+   "clubAdv": "La petite raq. Montils-Marignac",
+   "pointsAdv": 639,
+   "ecart": -105,
+   "points": -8,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": true
+  },
+  {
+   "id": "14661021",
+   "joueurId": "alexandre-babovic",
+   "tournoiId": "championnat-par-equipes-journee-5-2026-11-21",
+   "date": "2026-11-22",
+   "adversaire": "Girard Frederic",
+   "clubAdv": "La petite raq. Montils-Marignac",
+   "pointsAdv": 548.5,
+   "ecart": -286.5,
+   "points": 2,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14661020",
+   "joueurId": "philippe-helaine",
+   "tournoiId": "championnat-par-equipes-journee-5-2026-11-21",
+   "date": "2026-11-22",
+   "adversaire": "Suire Gabin",
+   "clubAdv": "La petite raq. Montils-Marignac",
+   "pointsAdv": 566.5,
+   "ecart": -88,
+   "points": -7,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": true
+  },
+  {
+   "id": "14660943",
+   "joueurId": "james-morisse",
+   "tournoiId": "championnat-par-equipes-journee-5-2026-11-21",
+   "date": "2026-11-22",
+   "adversaire": "Goulard Laurent",
+   "clubAdv": "Club Pongiste Nieulais",
+   "pointsAdv": 709.875,
+   "ecart": -168.1,
+   "points": -10,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": true
+  },
+  {
+   "id": "14660942",
+   "joueurId": "simon-roy",
+   "tournoiId": "championnat-par-equipes-journee-5-2026-11-21",
+   "date": "2026-11-22",
+   "adversaire": "Boixiere Wilfried",
+   "clubAdv": "Club Pongiste Nieulais",
+   "pointsAdv": 732.125,
+   "ecart": -44.6,
+   "points": 5.5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14660941",
+   "joueurId": "thomas-deveaux",
+   "tournoiId": "championnat-par-equipes-journee-5-2026-11-21",
+   "date": "2026-11-22",
+   "adversaire": "Um Praneth",
+   "clubAdv": "Club Pongiste Nieulais",
+   "pointsAdv": 721,
+   "ecart": -65,
+   "points": -7,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": true
+  },
+  {
+   "id": "14660940",
+   "joueurId": "emmanuel-mary",
+   "tournoiId": "championnat-par-equipes-journee-5-2026-11-21",
+   "date": "2026-11-22",
+   "adversaire": "Vanrenterghem Laurent",
+   "clubAdv": "Club Pongiste Nieulais",
+   "pointsAdv": 730.5,
+   "ecart": -95.2,
+   "points": 5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14660937",
+   "joueurId": "thomas-deveaux",
+   "tournoiId": "championnat-par-equipes-journee-5-2026-11-21",
+   "date": "2026-11-22",
+   "adversaire": "Goulard Laurent",
+   "clubAdv": "Club Pongiste Nieulais",
+   "pointsAdv": 709.875,
+   "ecart": -76.1,
+   "points": 5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14660936",
+   "joueurId": "simon-roy",
+   "tournoiId": "championnat-par-equipes-journee-5-2026-11-21",
+   "date": "2026-11-22",
+   "adversaire": "Vanrenterghem Laurent",
+   "clubAdv": "Club Pongiste Nieulais",
+   "pointsAdv": 730.5,
+   "ecart": -46.2,
+   "points": 5.5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14660935",
+   "joueurId": "james-morisse",
+   "tournoiId": "championnat-par-equipes-journee-5-2026-11-21",
+   "date": "2026-11-22",
+   "adversaire": "Um Praneth",
+   "clubAdv": "Club Pongiste Nieulais",
+   "pointsAdv": 721,
+   "ecart": -157,
+   "points": -10,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": true
+  },
+  {
+   "id": "14660934",
+   "joueurId": "emmanuel-mary",
+   "tournoiId": "championnat-par-equipes-journee-5-2026-11-21",
+   "date": "2026-11-22",
+   "adversaire": "Boixiere Wilfried",
+   "clubAdv": "Club Pongiste Nieulais",
+   "pointsAdv": 732.125,
+   "ecart": -93.6,
+   "points": 5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14660933",
+   "joueurId": "simon-roy",
+   "tournoiId": "championnat-par-equipes-journee-5-2026-11-21",
+   "date": "2026-11-22",
+   "adversaire": "Goulard Laurent",
+   "clubAdv": "Club Pongiste Nieulais",
+   "pointsAdv": 709.875,
+   "ecart": -66.9,
+   "points": -7,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": true
+  },
+  {
+   "id": "14660932",
+   "joueurId": "thomas-deveaux",
+   "tournoiId": "championnat-par-equipes-journee-5-2026-11-21",
+   "date": "2026-11-22",
+   "adversaire": "Vanrenterghem Laurent",
+   "clubAdv": "Club Pongiste Nieulais",
+   "pointsAdv": 730.5,
+   "ecart": -55.5,
+   "points": 5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14660931",
+   "joueurId": "james-morisse",
+   "tournoiId": "championnat-par-equipes-journee-5-2026-11-21",
+   "date": "2026-11-22",
+   "adversaire": "Boixiere Wilfried",
+   "clubAdv": "Club Pongiste Nieulais",
+   "pointsAdv": 732.125,
+   "ecart": -145.9,
+   "points": 4,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14660930",
+   "joueurId": "emmanuel-mary",
+   "tournoiId": "championnat-par-equipes-journee-5-2026-11-21",
+   "date": "2026-11-22",
+   "adversaire": "Um Praneth",
+   "clubAdv": "Club Pongiste Nieulais",
+   "pointsAdv": 721,
+   "ecart": -104.7,
+   "points": 4,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14660831",
+   "joueurId": "loic-fouquet",
+   "tournoiId": "championnat-par-equipes-journee-5-2026-11-21",
+   "date": "2026-11-22",
+   "adversaire": "Lefevre Philippe",
+   "clubAdv": "Saintes USSTT",
+   "pointsAdv": 1064.5,
+   "ecart": -66.5,
+   "points": 5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14660830",
+   "joueurId": "mathieu-alves",
+   "tournoiId": "championnat-par-equipes-journee-5-2026-11-21",
+   "date": "2026-11-22",
+   "adversaire": "Daunas Eddy",
+   "clubAdv": "Saintes USSTT",
+   "pointsAdv": 976,
+   "ecart": -28,
+   "points": 5.5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14660829",
+   "joueurId": "marc-autusse",
+   "tournoiId": "championnat-par-equipes-journee-5-2026-11-21",
+   "date": "2026-11-22",
+   "adversaire": "Le Dreo Arthur",
+   "clubAdv": "Saintes USSTT",
+   "pointsAdv": 1127.5,
+   "ecart": -205.5,
+   "points": -12.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": true
+  },
+  {
+   "id": "14660828",
+   "joueurId": "jonathan-gomes",
+   "tournoiId": "championnat-par-equipes-journee-5-2026-11-21",
+   "date": "2026-11-22",
+   "adversaire": "Ricard Clement",
+   "clubAdv": "Saintes USSTT",
+   "pointsAdv": 1039,
+   "ecart": 34.5,
+   "points": -4.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14660825",
+   "joueurId": "marc-autusse",
+   "tournoiId": "championnat-par-equipes-journee-5-2026-11-21",
+   "date": "2026-11-22",
+   "adversaire": "Lefevre Philippe",
+   "clubAdv": "Saintes USSTT",
+   "pointsAdv": 1064.5,
+   "ecart": -268.5,
+   "points": 2,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14660824",
+   "joueurId": "mathieu-alves",
+   "tournoiId": "championnat-par-equipes-journee-5-2026-11-21",
+   "date": "2026-11-22",
+   "adversaire": "Ricard Clement",
+   "clubAdv": "Saintes USSTT",
+   "pointsAdv": 1039,
+   "ecart": 35,
+   "points": -4.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14660823",
+   "joueurId": "loic-fouquet",
+   "tournoiId": "championnat-par-equipes-journee-5-2026-11-21",
+   "date": "2026-11-22",
+   "adversaire": "Le Dreo Arthur",
+   "clubAdv": "Saintes USSTT",
+   "pointsAdv": 1127.5,
+   "ecart": -3.5,
+   "points": -5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": true
+  },
+  {
+   "id": "14660822",
+   "joueurId": "jonathan-gomes",
+   "tournoiId": "championnat-par-equipes-journee-5-2026-11-21",
+   "date": "2026-11-22",
+   "adversaire": "Daunas Eddy",
+   "clubAdv": "Saintes USSTT",
+   "pointsAdv": 976,
+   "ecart": -28.5,
+   "points": 5.5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14660821",
+   "joueurId": "mathieu-alves",
+   "tournoiId": "championnat-par-equipes-journee-5-2026-11-21",
+   "date": "2026-11-22",
+   "adversaire": "Lefevre Philippe",
+   "clubAdv": "Saintes USSTT",
+   "pointsAdv": 1064.5,
+   "ecart": 60.5,
+   "points": 8,
+   "estime": false,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "14660820",
+   "joueurId": "marc-autusse",
+   "tournoiId": "championnat-par-equipes-journee-5-2026-11-21",
+   "date": "2026-11-22",
+   "adversaire": "Ricard Clement",
+   "clubAdv": "Saintes USSTT",
+   "pointsAdv": 1039,
+   "ecart": -294,
+   "points": 2,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14660819",
+   "joueurId": "loic-fouquet",
+   "tournoiId": "championnat-par-equipes-journee-5-2026-11-21",
+   "date": "2026-11-22",
+   "adversaire": "Daunas Eddy",
+   "clubAdv": "Saintes USSTT",
+   "pointsAdv": 976,
+   "ecart": -155,
+   "points": 3,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14660818",
+   "joueurId": "jonathan-gomes",
+   "tournoiId": "championnat-par-equipes-journee-5-2026-11-21",
+   "date": "2026-11-22",
+   "adversaire": "Le Dreo Arthur",
+   "clubAdv": "Saintes USSTT",
+   "pointsAdv": 1127.5,
+   "ecart": 123,
+   "points": -3,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14655785",
+   "joueurId": "serge-roche",
+   "tournoiId": "championnat-par-equipes-journee-5-2026-11-21",
+   "date": "2026-11-22",
+   "adversaire": "Dony Aaron",
+   "clubAdv": "T.T. Echillais",
+   "pointsAdv": 584,
+   "ecart": 84,
+   "points": -4,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14655784",
+   "joueurId": "serge-bethus",
+   "tournoiId": "championnat-par-equipes-journee-5-2026-11-21",
+   "date": "2026-11-22",
+   "adversaire": "Lagorce Lenny",
+   "clubAdv": "T.T. Echillais",
+   "pointsAdv": 500,
+   "ecart": 8.5,
+   "points": 6,
+   "estime": false,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "14655783",
+   "joueurId": "celian-pasquet",
+   "tournoiId": "championnat-par-equipes-journee-5-2026-11-21",
+   "date": "2026-11-22",
+   "adversaire": "Porte-Herault Gabin",
+   "clubAdv": "T.T. Echillais",
+   "pointsAdv": 514,
+   "ecart": 27.5,
+   "points": -4.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14655782",
+   "joueurId": "johann-pineau",
+   "tournoiId": "championnat-par-equipes-journee-5-2026-11-21",
+   "date": "2026-11-22",
+   "adversaire": "Arnaud Maxence",
+   "clubAdv": "T.T. Echillais",
+   "pointsAdv": 563.5,
+   "ecart": -37.5,
+   "points": 5.5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14655779",
+   "joueurId": "serge-roche",
+   "tournoiId": "championnat-par-equipes-journee-5-2026-11-21",
+   "date": "2026-11-22",
+   "adversaire": "Porte-Herault Gabin",
+   "clubAdv": "T.T. Echillais",
+   "pointsAdv": 514,
+   "ecart": 14,
+   "points": -5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14655778",
+   "joueurId": "johann-pineau",
+   "tournoiId": "championnat-par-equipes-journee-5-2026-11-21",
+   "date": "2026-11-22",
+   "adversaire": "Lagorce Lenny",
+   "clubAdv": "T.T. Echillais",
+   "pointsAdv": 500,
+   "ecart": -101,
+   "points": 4,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14655777",
+   "joueurId": "celian-pasquet",
+   "tournoiId": "championnat-par-equipes-journee-5-2026-11-21",
+   "date": "2026-11-22",
+   "adversaire": "Dony Aaron",
+   "clubAdv": "T.T. Echillais",
+   "pointsAdv": 584,
+   "ecart": 97.5,
+   "points": -4,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14655776",
+   "joueurId": "serge-bethus",
+   "tournoiId": "championnat-par-equipes-journee-5-2026-11-21",
+   "date": "2026-11-22",
+   "adversaire": "Arnaud Maxence",
+   "clubAdv": "T.T. Echillais",
+   "pointsAdv": 563.5,
+   "ecart": 72,
+   "points": 8,
+   "estime": false,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "14655775",
+   "joueurId": "serge-roche",
+   "tournoiId": "championnat-par-equipes-journee-5-2026-11-21",
+   "date": "2026-11-22",
+   "adversaire": "Lagorce Lenny",
+   "clubAdv": "T.T. Echillais",
+   "pointsAdv": 500,
+   "ecart": 0,
+   "points": 6,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14655774",
+   "joueurId": "johann-pineau",
+   "tournoiId": "championnat-par-equipes-journee-5-2026-11-21",
+   "date": "2026-11-22",
+   "adversaire": "Porte-Herault Gabin",
+   "clubAdv": "T.T. Echillais",
+   "pointsAdv": 514,
+   "ecart": -87,
+   "points": 5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14655773",
+   "joueurId": "serge-bethus",
+   "tournoiId": "championnat-par-equipes-journee-5-2026-11-21",
+   "date": "2026-11-22",
+   "adversaire": "Dony Aaron",
+   "clubAdv": "T.T. Echillais",
+   "pointsAdv": 584,
+   "ecart": 92.5,
+   "points": -4,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14655772",
+   "joueurId": "celian-pasquet",
+   "tournoiId": "championnat-par-equipes-journee-5-2026-11-21",
+   "date": "2026-11-22",
+   "adversaire": "Arnaud Maxence",
+   "clubAdv": "T.T. Echillais",
+   "pointsAdv": 563.5,
+   "ecart": 77,
+   "points": 8,
+   "estime": false,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "14653702",
+   "joueurId": "yann-baland",
+   "tournoiId": "championnat-par-equipes-journee-5-2026-11-21",
+   "date": "2026-11-22",
+   "adversaire": "Mouvant Guillaume",
+   "clubAdv": "Bourgneuf/St-Rogatien TT",
+   "pointsAdv": 939,
+   "ecart": -167,
+   "points": 3,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14653701",
+   "joueurId": "stephane-bigot",
+   "tournoiId": "championnat-par-equipes-journee-5-2026-11-21",
+   "date": "2026-11-22",
+   "adversaire": "Fouliot Remi",
+   "clubAdv": "Bourgneuf/St-Rogatien TT",
+   "pointsAdv": 925,
+   "ecart": 14.3,
+   "points": -5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14653700",
+   "joueurId": "julien-beneton",
+   "tournoiId": "championnat-par-equipes-journee-5-2026-11-21",
+   "date": "2026-11-22",
+   "adversaire": "Liege-Maria Mathurin",
+   "clubAdv": "Bourgneuf/St-Rogatien TT",
+   "pointsAdv": 934.5,
+   "ecart": -158.7,
+   "points": 3,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14653699",
+   "joueurId": "louis-butreau",
+   "tournoiId": "championnat-par-equipes-journee-5-2026-11-21",
+   "date": "2026-11-22",
+   "adversaire": "Fouliot Antoine",
+   "clubAdv": "Bourgneuf/St-Rogatien TT",
+   "pointsAdv": 627,
+   "ecart": -271.7,
+   "points": 2,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14653696",
+   "joueurId": "yann-baland",
+   "tournoiId": "championnat-par-equipes-journee-5-2026-11-21",
+   "date": "2026-11-22",
+   "adversaire": "Liege-Maria Mathurin",
+   "clubAdv": "Bourgneuf/St-Rogatien TT",
+   "pointsAdv": 934.5,
+   "ecart": -171.5,
+   "points": -10,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": true
+  },
+  {
+   "id": "14653695",
+   "joueurId": "louis-butreau",
+   "tournoiId": "championnat-par-equipes-journee-5-2026-11-21",
+   "date": "2026-11-22",
+   "adversaire": "Fouliot Remi",
+   "clubAdv": "Bourgneuf/St-Rogatien TT",
+   "pointsAdv": 925,
+   "ecart": 26.3,
+   "points": 7,
+   "estime": false,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "14653694",
+   "joueurId": "julien-beneton",
+   "tournoiId": "championnat-par-equipes-journee-5-2026-11-21",
+   "date": "2026-11-22",
+   "adversaire": "Mouvant Guillaume",
+   "clubAdv": "Bourgneuf/St-Rogatien TT",
+   "pointsAdv": 939,
+   "ecart": -154.2,
+   "points": 3,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14653693",
+   "joueurId": "stephane-bigot",
+   "tournoiId": "championnat-par-equipes-journee-5-2026-11-21",
+   "date": "2026-11-22",
+   "adversaire": "Fouliot Antoine",
+   "clubAdv": "Bourgneuf/St-Rogatien TT",
+   "pointsAdv": 627,
+   "ecart": -283.7,
+   "points": 2,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14653692",
+   "joueurId": "yann-baland",
+   "tournoiId": "championnat-par-equipes-journee-5-2026-11-21",
+   "date": "2026-11-22",
+   "adversaire": "Fouliot Remi",
+   "clubAdv": "Bourgneuf/St-Rogatien TT",
+   "pointsAdv": 925,
+   "ecart": -181,
+   "points": 3,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14653691",
+   "joueurId": "louis-butreau",
+   "tournoiId": "championnat-par-equipes-journee-5-2026-11-21",
+   "date": "2026-11-22",
+   "adversaire": "Liege-Maria Mathurin",
+   "clubAdv": "Bourgneuf/St-Rogatien TT",
+   "pointsAdv": 934.5,
+   "ecart": 35.8,
+   "points": -4.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14653690",
+   "joueurId": "stephane-bigot",
+   "tournoiId": "championnat-par-equipes-journee-5-2026-11-21",
+   "date": "2026-11-22",
+   "adversaire": "Mouvant Guillaume",
+   "clubAdv": "Bourgneuf/St-Rogatien TT",
+   "pointsAdv": 939,
+   "ecart": 28.3,
+   "points": -4.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14653689",
+   "joueurId": "julien-beneton",
+   "tournoiId": "championnat-par-equipes-journee-5-2026-11-21",
+   "date": "2026-11-22",
+   "adversaire": "Fouliot Antoine",
+   "clubAdv": "Bourgneuf/St-Rogatien TT",
+   "pointsAdv": 627,
+   "ecart": -466.2,
+   "points": -20,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": true
+  },
+  {
+   "id": "14628672",
+   "joueurId": "michael-moreau",
+   "tournoiId": "championnat-par-equipes-journee-5-2026-11-21",
+   "date": "2026-11-21",
+   "adversaire": "Salmon Sylvain",
+   "clubAdv": "ASTT Dange / Les Ormes",
+   "pointsAdv": 1104,
+   "ecart": 29.5,
+   "points": -4.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14628671",
+   "joueurId": "alexandre-dang",
+   "tournoiId": "championnat-par-equipes-journee-5-2026-11-21",
+   "date": "2026-11-21",
+   "adversaire": "Moricet Tom",
+   "clubAdv": "ASTT Dange / Les Ormes",
+   "pointsAdv": 902,
+   "ecart": -300.5,
+   "points": -16,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": true
+  },
+  {
+   "id": "14628670",
+   "joueurId": "anthony-morvan",
+   "tournoiId": "championnat-par-equipes-journee-5-2026-11-21",
+   "date": "2026-11-21",
+   "adversaire": "Rabeau Cyril",
+   "clubAdv": "ASTT Dange / Les Ormes",
+   "pointsAdv": 1025,
+   "ecart": -326,
+   "points": 1,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14628669",
+   "joueurId": "maxime-abergel",
+   "tournoiId": "championnat-par-equipes-journee-5-2026-11-21",
+   "date": "2026-11-21",
+   "adversaire": "Pichon David",
+   "clubAdv": "ASTT Dange / Les Ormes",
+   "pointsAdv": 1303.5,
+   "ecart": 175,
+   "points": -2,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14628666",
+   "joueurId": "michael-moreau",
+   "tournoiId": "championnat-par-equipes-journee-5-2026-11-21",
+   "date": "2026-11-21",
+   "adversaire": "Rabeau Cyril",
+   "clubAdv": "ASTT Dange / Les Ormes",
+   "pointsAdv": 1025,
+   "ecart": -49.5,
+   "points": 5.5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14628665",
+   "joueurId": "maxime-abergel",
+   "tournoiId": "championnat-par-equipes-journee-5-2026-11-21",
+   "date": "2026-11-21",
+   "adversaire": "Moricet Tom",
+   "clubAdv": "ASTT Dange / Les Ormes",
+   "pointsAdv": 902,
+   "ecart": -226.5,
+   "points": 2,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14628664",
+   "joueurId": "anthony-morvan",
+   "tournoiId": "championnat-par-equipes-journee-5-2026-11-21",
+   "date": "2026-11-21",
+   "adversaire": "Salmon Sylvain",
+   "clubAdv": "ASTT Dange / Les Ormes",
+   "pointsAdv": 1104,
+   "ecart": -247,
+   "points": -12.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": true
+  },
+  {
+   "id": "14628663",
+   "joueurId": "alexandre-dang",
+   "tournoiId": "championnat-par-equipes-journee-5-2026-11-21",
+   "date": "2026-11-21",
+   "adversaire": "Pichon David",
+   "clubAdv": "ASTT Dange / Les Ormes",
+   "pointsAdv": 1303.5,
+   "ecart": 101,
+   "points": 10,
+   "estime": false,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "14628662",
+   "joueurId": "michael-moreau",
+   "tournoiId": "championnat-par-equipes-journee-5-2026-11-21",
+   "date": "2026-11-21",
+   "adversaire": "Moricet Tom",
+   "clubAdv": "ASTT Dange / Les Ormes",
+   "pointsAdv": 902,
+   "ecart": -172.5,
+   "points": -10,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": true
+  },
+  {
+   "id": "14628661",
+   "joueurId": "maxime-abergel",
+   "tournoiId": "championnat-par-equipes-journee-5-2026-11-21",
+   "date": "2026-11-21",
+   "adversaire": "Rabeau Cyril",
+   "clubAdv": "ASTT Dange / Les Ormes",
+   "pointsAdv": 1025,
+   "ecart": -103.5,
+   "points": 4,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14628660",
+   "joueurId": "alexandre-dang",
+   "tournoiId": "championnat-par-equipes-journee-5-2026-11-21",
+   "date": "2026-11-21",
+   "adversaire": "Salmon Sylvain",
+   "clubAdv": "ASTT Dange / Les Ormes",
+   "pointsAdv": 1104,
+   "ecart": -98.5,
+   "points": 5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14628659",
+   "joueurId": "anthony-morvan",
+   "tournoiId": "championnat-par-equipes-journee-5-2026-11-21",
+   "date": "2026-11-21",
+   "adversaire": "Pichon David",
+   "clubAdv": "ASTT Dange / Les Ormes",
+   "pointsAdv": 1303.5,
+   "ecart": -47.5,
+   "points": -6,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": true
+  },
+  {
+   "id": "14526022",
+   "joueurId": "olivier-roy",
+   "tournoiId": "criterium-federal-tour-2-2026-11-14",
+   "date": "2026-11-15",
+   "adversaire": "Bontemps Mateos",
+   "clubAdv": "Marennes Oleron CPPMO",
+   "pointsAdv": 516,
+   "ecart": -72.7,
+   "points": -10.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": true
+  },
+  {
+   "id": "14526020",
+   "joueurId": "olivier-roussely",
+   "tournoiId": "criterium-federal-tour-2-2026-11-14",
+   "date": "2026-11-15",
+   "adversaire": "Carmona Christophe",
+   "clubAdv": "Saintes USSTT",
+   "pointsAdv": 552.25,
+   "ecart": -74,
+   "points": 7.5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14526019",
+   "joueurId": "johann-pineau",
+   "tournoiId": "criterium-federal-tour-2-2026-11-14",
+   "date": "2026-11-15",
+   "adversaire": "Lebel Pascal",
+   "clubAdv": "Saintes USSTT",
+   "pointsAdv": 710.75,
+   "ecart": 109.8,
+   "points": -4.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14526018",
+   "joueurId": "alexis-herve",
+   "tournoiId": "criterium-federal-tour-2-2026-11-14",
+   "date": "2026-11-15",
+   "adversaire": "Cerf Gregory",
+   "clubAdv": "Jonzac CP",
+   "pointsAdv": 619.5,
+   "ecart": 22.5,
+   "points": -7.5,
+   "estime": true,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14526015",
+   "joueurId": "olivier-roy",
+   "tournoiId": "criterium-federal-tour-2-2026-11-14",
+   "date": "2026-11-15",
+   "adversaire": "Jama Patrick",
+   "clubAdv": "Club Pongiste Nieulais",
+   "pointsAdv": 542.75,
+   "ecart": -46,
+   "points": 8.2,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14526013",
+   "joueurId": "olivier-roussely",
+   "tournoiId": "criterium-federal-tour-2-2026-11-14",
+   "date": "2026-11-15",
+   "adversaire": "Legeron Jerome",
+   "clubAdv": "Cozes club pongiste",
+   "pointsAdv": 657.5,
+   "ecart": 31.3,
+   "points": 10.5,
+   "estime": false,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "14526011",
+   "joueurId": "alexis-herve",
+   "tournoiId": "criterium-federal-tour-2-2026-11-14",
+   "date": "2026-11-15",
+   "adversaire": "Lebel Pascal",
+   "clubAdv": "Saintes USSTT",
+   "pointsAdv": 710.75,
+   "ecart": 113.8,
+   "points": 15,
+   "estime": true,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "14526010",
+   "joueurId": "johann-pineau",
+   "tournoiId": "criterium-federal-tour-2-2026-11-14",
+   "date": "2026-11-15",
+   "adversaire": "Cerf Gregory",
+   "clubAdv": "Jonzac CP",
+   "pointsAdv": 619.5,
+   "ecart": 18.5,
+   "points": -7.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14526008",
+   "joueurId": "olivier-roy",
+   "tournoiId": "criterium-federal-tour-2-2026-11-14",
+   "date": "2026-11-15",
+   "adversaire": "Girard Yoann",
+   "clubAdv": "Corme Royal TTC",
+   "pointsAdv": 497,
+   "ecart": -91.7,
+   "points": 7.5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14526003",
+   "joueurId": "johann-pineau",
+   "tournoiId": "criterium-federal-tour-2-2026-11-14",
+   "date": "2026-11-15",
+   "adversaire": "Carmona Christophe",
+   "clubAdv": "Saintes USSTT",
+   "pointsAdv": 552.25,
+   "ecart": -48.7,
+   "points": 8.2,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14525999",
+   "joueurId": "alexis-herve",
+   "tournoiId": "criterium-federal-tour-2-2026-11-14",
+   "date": "2026-11-15",
+   "adversaire": "Girard Yoann",
+   "clubAdv": "Corme Royal TTC",
+   "pointsAdv": 497,
+   "ecart": -100,
+   "points": 6,
+   "estime": true,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14525996",
+   "joueurId": "johann-pineau",
+   "tournoiId": "criterium-federal-tour-2-2026-11-14",
+   "date": "2026-11-15",
+   "adversaire": "Belly Maxime",
+   "clubAdv": "Mirambeau MTT",
+   "pointsAdv": 578,
+   "ecart": -23,
+   "points": 9,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14525991",
+   "joueurId": "olivier-roy",
+   "tournoiId": "criterium-federal-tour-2-2026-11-14",
+   "date": "2026-11-15",
+   "adversaire": "Coppens Martine",
+   "clubAdv": "Mirambeau MTT",
+   "pointsAdv": 454,
+   "ecart": -134.7,
+   "points": 6,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14524569",
+   "joueurId": "alexis-herve",
+   "tournoiId": "criterium-federal-tour-2-2026-11-14",
+   "date": "2026-11-15",
+   "adversaire": "Belly Maxime",
+   "clubAdv": "Mirambeau MTT",
+   "pointsAdv": 578,
+   "ecart": -19,
+   "points": 9,
+   "estime": true,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14524567",
+   "joueurId": "alexis-herve",
+   "tournoiId": "criterium-federal-tour-2-2026-11-14",
+   "date": "2026-11-15",
+   "adversaire": "Bontemps Mateos",
+   "clubAdv": "Marennes Oleron CPPMO",
+   "pointsAdv": 516,
+   "ecart": -81,
+   "points": 7.5,
+   "estime": true,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14524548",
+   "joueurId": "johann-pineau",
+   "tournoiId": "criterium-federal-tour-2-2026-11-14",
+   "date": "2026-11-15",
+   "adversaire": "Girard Yoann",
+   "clubAdv": "Corme Royal TTC",
+   "pointsAdv": 497,
+   "ecart": -104,
+   "points": 6,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14524546",
+   "joueurId": "johann-pineau",
+   "tournoiId": "criterium-federal-tour-2-2026-11-14",
+   "date": "2026-11-15",
+   "adversaire": "Boisnier Cyril",
+   "clubAdv": "Burie CTT",
+   "pointsAdv": 514.5,
+   "ecart": -86.5,
+   "points": 7.5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14524544",
+   "joueurId": "olivier-roy",
+   "tournoiId": "criterium-federal-tour-2-2026-11-14",
+   "date": "2026-11-15",
+   "adversaire": "Moldovean Ioana",
+   "clubAdv": "Marans-Courcon ALTT",
+   "pointsAdv": 526.5,
+   "ecart": -62.2,
+   "points": -10.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": true
+  },
+  {
+   "id": "14524543",
+   "joueurId": "olivier-roy",
+   "tournoiId": "criterium-federal-tour-2-2026-11-14",
+   "date": "2026-11-15",
+   "adversaire": "Landrein Vitali Jean-Yves",
+   "clubAdv": "Marennes Oleron CPPMO",
+   "pointsAdv": 499,
+   "ecart": -89.7,
+   "points": 7.5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14524527",
+   "joueurId": "olivier-roussely",
+   "tournoiId": "criterium-federal-tour-2-2026-11-14",
+   "date": "2026-11-15",
+   "adversaire": "Carmona Christophe",
+   "clubAdv": "Saintes USSTT",
+   "pointsAdv": 552.25,
+   "ecart": -74,
+   "points": 7.5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14524525",
+   "joueurId": "olivier-roussely",
+   "tournoiId": "criterium-federal-tour-2-2026-11-14",
+   "date": "2026-11-15",
+   "adversaire": "Girard Yannick",
+   "clubAdv": "Corme Royal TTC",
+   "pointsAdv": 495,
+   "ecart": -131.2,
+   "points": 6,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14524205",
+   "joueurId": "simon-roy",
+   "tournoiId": "criterium-federal-tour-2-2026-11-14",
+   "date": "2026-11-15",
+   "adversaire": "Hardy Daniel",
+   "clubAdv": "Corme Royal TTC",
+   "pointsAdv": 629,
+   "ecart": -147.7,
+   "points": 6,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14524203",
+   "joueurId": "simon-roy",
+   "tournoiId": "criterium-federal-tour-2-2026-11-14",
+   "date": "2026-11-15",
+   "adversaire": "Chambre Stephanie",
+   "clubAdv": "Saintes USSTT",
+   "pointsAdv": 660.25,
+   "ecart": -116.5,
+   "points": 6,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14524202",
+   "joueurId": "simon-roy",
+   "tournoiId": "criterium-federal-tour-2-2026-11-14",
+   "date": "2026-11-15",
+   "adversaire": "Boixiere Wilfried",
+   "clubAdv": "Club Pongiste Nieulais",
+   "pointsAdv": 732.125,
+   "ecart": -44.6,
+   "points": 8.2,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14524200",
+   "joueurId": "guillaume-charpentier",
+   "tournoiId": "criterium-federal-tour-2-2026-11-14",
+   "date": "2026-11-15",
+   "adversaire": "Blondel Eric",
+   "clubAdv": "Cozes club pongiste",
+   "pointsAdv": 683,
+   "ecart": 72.8,
+   "points": -6,
+   "estime": false,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "14524197",
+   "joueurId": "guillaume-charpentier",
+   "tournoiId": "criterium-federal-tour-2-2026-11-14",
+   "date": "2026-11-15",
+   "adversaire": "Vanrenterghem Laurent",
+   "clubAdv": "Club Pongiste Nieulais",
+   "pointsAdv": 730.5,
+   "ecart": 120.3,
+   "points": -4.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14524195",
+   "joueurId": "guillaume-charpentier",
+   "tournoiId": "criterium-federal-tour-2-2026-11-14",
+   "date": "2026-11-15",
+   "adversaire": "Grenet Jean",
+   "clubAdv": "Gemozac Tennis de Table",
+   "pointsAdv": 705,
+   "ecart": 94.8,
+   "points": -6,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14524193",
+   "joueurId": "aurelien-dazy",
+   "tournoiId": "criterium-federal-tour-2-2026-11-14",
+   "date": "2026-11-15",
+   "adversaire": "Fitan Aurelien",
+   "clubAdv": "Jonzac CP",
+   "pointsAdv": 644.25,
+   "ecart": -29.2,
+   "points": 8.2,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14524192",
+   "joueurId": "aurelien-dazy",
+   "tournoiId": "criterium-federal-tour-2-2026-11-14",
+   "date": "2026-11-15",
+   "adversaire": "Chavigneau Sebastien",
+   "clubAdv": "Rochefort CRTT",
+   "pointsAdv": 762.5,
+   "ecart": 89,
+   "points": 12,
+   "estime": false,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "14524189",
+   "joueurId": "aurelien-dazy",
+   "tournoiId": "criterium-federal-tour-2-2026-11-14",
+   "date": "2026-11-15",
+   "adversaire": "Mignon Cyril",
+   "clubAdv": "St Georges des Coteaux AS",
+   "pointsAdv": 655,
+   "ecart": -18.5,
+   "points": -7.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": true
+  },
+  {
+   "id": "14524188",
+   "joueurId": "benoit-ruiz",
+   "tournoiId": "criterium-federal-tour-2-2026-11-14",
+   "date": "2026-11-15",
+   "adversaire": "Josse Thierry",
+   "clubAdv": "Jonzac CP",
+   "pointsAdv": 691.25,
+   "ecart": -273.7,
+   "points": 3,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14524186",
+   "joueurId": "benoit-ruiz",
+   "tournoiId": "criterium-federal-tour-2-2026-11-14",
+   "date": "2026-11-15",
+   "adversaire": "Silva Jérôme",
+   "clubAdv": "Corme Royal TTC",
+   "pointsAdv": 674,
+   "ecart": -291,
+   "points": 3,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14524184",
+   "joueurId": "benoit-ruiz",
+   "tournoiId": "criterium-federal-tour-2-2026-11-14",
+   "date": "2026-11-15",
+   "adversaire": "Chambre Pascal",
+   "clubAdv": "Saintes USSTT",
+   "pointsAdv": 649.5,
+   "ecart": -315.5,
+   "points": 1.5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14524178",
+   "joueurId": "benoit-ruiz",
+   "tournoiId": "criterium-federal-tour-2-2026-11-14",
+   "date": "2026-11-15",
+   "adversaire": "Chavigneau Sebastien",
+   "clubAdv": "Rochefort CRTT",
+   "pointsAdv": 762.5,
+   "ecart": -202.5,
+   "points": 3,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14524173",
+   "joueurId": "guillaume-charpentier",
+   "tournoiId": "criterium-federal-tour-2-2026-11-14",
+   "date": "2026-11-15",
+   "adversaire": "Chambre Pascal",
+   "clubAdv": "Saintes USSTT",
+   "pointsAdv": 649.5,
+   "ecart": 39.3,
+   "points": 10.5,
+   "estime": false,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "14524169",
+   "joueurId": "aurelien-dazy",
+   "tournoiId": "criterium-federal-tour-2-2026-11-14",
+   "date": "2026-11-15",
+   "adversaire": "Chavigneau Sebastien",
+   "clubAdv": "Rochefort CRTT",
+   "pointsAdv": 762.5,
+   "ecart": 89,
+   "points": 12,
+   "estime": false,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "14524166",
+   "joueurId": "guillaume-charpentier",
+   "tournoiId": "criterium-federal-tour-2-2026-11-14",
+   "date": "2026-11-15",
+   "adversaire": "Blondel Eric",
+   "clubAdv": "Cozes club pongiste",
+   "pointsAdv": 683,
+   "ecart": 72.8,
+   "points": -6,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14524162",
+   "joueurId": "benoit-ruiz",
+   "tournoiId": "criterium-federal-tour-2-2026-11-14",
+   "date": "2026-11-15",
+   "adversaire": "Mignon Cyril",
+   "clubAdv": "St Georges des Coteaux AS",
+   "pointsAdv": 655,
+   "ecart": -310,
+   "points": 1.5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14524161",
+   "joueurId": "simon-roy",
+   "tournoiId": "criterium-federal-tour-2-2026-11-14",
+   "date": "2026-11-15",
+   "adversaire": "Silva Jérôme",
+   "clubAdv": "Corme Royal TTC",
+   "pointsAdv": 674,
+   "ecart": -102.7,
+   "points": 6,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14524160",
+   "joueurId": "aurelien-dazy",
+   "tournoiId": "criterium-federal-tour-2-2026-11-14",
+   "date": "2026-11-15",
+   "adversaire": "Josse Thierry",
+   "clubAdv": "Jonzac CP",
+   "pointsAdv": 691.25,
+   "ecart": 17.8,
+   "points": 9,
+   "estime": false,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "14524157",
+   "joueurId": "guillaume-charpentier",
+   "tournoiId": "criterium-federal-tour-2-2026-11-14",
+   "date": "2026-11-15",
+   "adversaire": "Fitan Aurelien",
+   "clubAdv": "Jonzac CP",
+   "pointsAdv": 644.25,
+   "ecart": 34,
+   "points": 10.5,
+   "estime": false,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "14523792",
+   "joueurId": "julien-beneton",
+   "tournoiId": "criterium-federal-tour-2-2026-11-14",
+   "date": "2026-11-15",
+   "adversaire": "Bichon Alexandre",
+   "clubAdv": "Club Pongiste Rochelais",
+   "pointsAdv": 1283.129882813,
+   "ecart": 189.9,
+   "points": -3,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14523789",
+   "joueurId": "arnaud-pineau",
+   "tournoiId": "criterium-federal-tour-2-2026-11-14",
+   "date": "2026-11-15",
+   "adversaire": "Gennesson Valentin",
+   "clubAdv": "Marennes Oleron CPPMO",
+   "pointsAdv": 1242,
+   "ecart": 93,
+   "points": 12,
+   "estime": false,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "14523788",
+   "joueurId": "maxime-abergel",
+   "tournoiId": "criterium-federal-tour-2-2026-11-14",
+   "date": "2026-11-15",
+   "adversaire": "Lacombe-Grenier Charly",
+   "clubAdv": "Montlieu LA GARDE T T",
+   "pointsAdv": 1196.379882813,
+   "ecart": 67.9,
+   "points": -6,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14523784",
+   "joueurId": "julien-beneton",
+   "tournoiId": "criterium-federal-tour-2-2026-11-14",
+   "date": "2026-11-15",
+   "adversaire": "Arrignon Stephane",
+   "clubAdv": "Cozes club pongiste",
+   "pointsAdv": 992,
+   "ecart": -101.2,
+   "points": 6,
+   "estime": true,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14523781",
+   "joueurId": "arnaud-pineau",
+   "tournoiId": "criterium-federal-tour-2-2026-11-14",
+   "date": "2026-11-15",
+   "adversaire": "Lacombe-Grenier Charly",
+   "clubAdv": "Montlieu LA GARDE T T",
+   "pointsAdv": 1196.379882813,
+   "ecart": 47.4,
+   "points": -6.8,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14523780",
+   "joueurId": "maxime-abergel",
+   "tournoiId": "criterium-federal-tour-2-2026-11-14",
+   "date": "2026-11-15",
+   "adversaire": "Gennesson Valentin",
+   "clubAdv": "Marennes Oleron CPPMO",
+   "pointsAdv": 1242,
+   "ecart": 113.5,
+   "points": 15,
+   "estime": false,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "14523775",
+   "joueurId": "julien-beneton",
+   "tournoiId": "criterium-federal-tour-2-2026-11-14",
+   "date": "2026-11-15",
+   "adversaire": "Egretaud Amandine",
+   "clubAdv": "Fouras CP",
+   "pointsAdv": 1071.5,
+   "ecart": -21.7,
+   "points": -7.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": true
+  },
+  {
+   "id": "14523772",
+   "joueurId": "arnaud-pineau",
+   "tournoiId": "criterium-federal-tour-2-2026-11-14",
+   "date": "2026-11-15",
+   "adversaire": "Chabot Nicolas",
+   "clubAdv": "St Georges des Coteaux AS",
+   "pointsAdv": 1090.5,
+   "ecart": -58.5,
+   "points": -10.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": true
+  },
+  {
+   "id": "14523771",
+   "joueurId": "maxime-abergel",
+   "tournoiId": "criterium-federal-tour-2-2026-11-14",
+   "date": "2026-11-15",
+   "adversaire": "Piet Clement",
+   "clubAdv": "St Germain Lusignan FR",
+   "pointsAdv": 1166,
+   "ecart": 37.5,
+   "points": -6.8,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14523255",
+   "joueurId": "maxime-abergel",
+   "tournoiId": "criterium-federal-tour-2-2026-11-14",
+   "date": "2026-11-15",
+   "adversaire": "Hypach David",
+   "clubAdv": "Atlantique Tennis de Table 17",
+   "pointsAdv": 1322,
+   "ecart": 193.5,
+   "points": -3,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14523254",
+   "joueurId": "maxime-abergel",
+   "tournoiId": "criterium-federal-tour-2-2026-11-14",
+   "date": "2026-11-15",
+   "adversaire": "Arrignon Stephane",
+   "clubAdv": "Cozes club pongiste",
+   "pointsAdv": 992,
+   "ecart": -136.5,
+   "points": 6,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14523252",
+   "joueurId": "maxime-abergel",
+   "tournoiId": "criterium-federal-tour-2-2026-11-14",
+   "date": "2026-11-15",
+   "adversaire": "Boisseau Thomas",
+   "clubAdv": "Club Pongiste Rochelais",
+   "pointsAdv": 1071.5,
+   "ecart": -57,
+   "points": 7.5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14523083",
+   "joueurId": "arnaud-pineau",
+   "tournoiId": "criterium-federal-tour-2-2026-11-14",
+   "date": "2026-11-15",
+   "adversaire": "Gennesson Valentin",
+   "clubAdv": "Marennes Oleron CPPMO",
+   "pointsAdv": 1242,
+   "ecart": 93,
+   "points": 12,
+   "estime": false,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "14523082",
+   "joueurId": "arnaud-pineau",
+   "tournoiId": "criterium-federal-tour-2-2026-11-14",
+   "date": "2026-11-15",
+   "adversaire": "Bichon Alexandre",
+   "clubAdv": "Club Pongiste Rochelais",
+   "pointsAdv": 1283.129882813,
+   "ecart": 134.1,
+   "points": 15,
+   "estime": false,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "14523080",
+   "joueurId": "arnaud-pineau",
+   "tournoiId": "criterium-federal-tour-2-2026-11-14",
+   "date": "2026-11-15",
+   "adversaire": "Egretaud Amandine",
+   "clubAdv": "Fouras CP",
+   "pointsAdv": 1071.5,
+   "ecart": -77.5,
+   "points": 7.5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14523072",
+   "joueurId": "julien-beneton",
+   "tournoiId": "criterium-federal-tour-2-2026-11-14",
+   "date": "2026-11-15",
+   "adversaire": "Chabot Nicolas",
+   "clubAdv": "St Georges des Coteaux AS",
+   "pointsAdv": 1090.5,
+   "ecart": -2.7,
+   "points": -7.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": true
+  },
+  {
+   "id": "14523069",
+   "joueurId": "julien-beneton",
+   "tournoiId": "criterium-federal-tour-2-2026-11-14",
+   "date": "2026-11-15",
+   "adversaire": "Lambert Dylan",
+   "clubAdv": "Atlantique Tennis de Table 17",
+   "pointsAdv": 1349.25,
+   "ecart": 256,
+   "points": -1.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14523068",
+   "joueurId": "julien-beneton",
+   "tournoiId": "criterium-federal-tour-2-2026-11-14",
+   "date": "2026-11-15",
+   "adversaire": "Chiron Guillaume",
+   "clubAdv": "Club Pongiste Rochelais",
+   "pointsAdv": 1277.25,
+   "ecart": 184,
+   "points": -3,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14455334",
+   "joueurId": "thomas-gaston",
+   "tournoiId": "criterium-federal-tour-2-2026-11-14",
+   "date": "2026-11-14",
+   "adversaire": "Beltrand Léo",
+   "clubAdv": "Saintes USSTT",
+   "pointsAdv": 495.5,
+   "ecart": -52.5,
+   "points": 7.5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14455332",
+   "joueurId": "thomas-gaston",
+   "tournoiId": "criterium-federal-tour-2-2026-11-14",
+   "date": "2026-11-14",
+   "adversaire": "Nicolas-Fourcade Baptiste",
+   "clubAdv": "Club Pongiste Nieulais",
+   "pointsAdv": 488,
+   "ecart": -60,
+   "points": 7.5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14455330",
+   "joueurId": "thomas-gaston",
+   "tournoiId": "criterium-federal-tour-2-2026-11-14",
+   "date": "2026-11-14",
+   "adversaire": "Perraud Kalvin",
+   "clubAdv": "U.P. St Genis Champagnac",
+   "pointsAdv": 496,
+   "ecart": -52,
+   "points": 7.5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14455327",
+   "joueurId": "gaspard-majou",
+   "tournoiId": "criterium-federal-tour-2-2026-11-14",
+   "date": "2026-11-14",
+   "adversaire": "Roussel Adrien",
+   "clubAdv": "Fouras CP",
+   "pointsAdv": 516.5,
+   "ecart": 45,
+   "points": -6.8,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14455326",
+   "joueurId": "gaspard-majou",
+   "tournoiId": "criterium-federal-tour-2-2026-11-14",
+   "date": "2026-11-14",
+   "adversaire": "Salagnac Théophane",
+   "clubAdv": "Saintes USSTT",
+   "pointsAdv": 539.75,
+   "ecart": 68.3,
+   "points": -6,
+   "estime": false,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "14455323",
+   "joueurId": "gaspard-majou",
+   "tournoiId": "criterium-federal-tour-2-2026-11-14",
+   "date": "2026-11-14",
+   "adversaire": "Kestenberg Louis",
+   "clubAdv": "Club Pongiste Nieulais",
+   "pointsAdv": 497,
+   "ecart": 25.5,
+   "points": -6.8,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14455315",
+   "joueurId": "gaspard-majou",
+   "tournoiId": "criterium-federal-tour-2-2026-11-14",
+   "date": "2026-11-14",
+   "adversaire": "Beltrand Léo",
+   "clubAdv": "Saintes USSTT",
+   "pointsAdv": 495.5,
+   "ecart": 24,
+   "points": -7.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14455310",
+   "joueurId": "gaspard-majou",
+   "tournoiId": "criterium-federal-tour-2-2026-11-14",
+   "date": "2026-11-14",
+   "adversaire": "Duc Gabriel",
+   "clubAdv": "Saintes USSTT",
+   "pointsAdv": 521,
+   "ecart": 49.5,
+   "points": 12,
+   "estime": true,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "14455306",
+   "joueurId": "thomas-gaston",
+   "tournoiId": "criterium-federal-tour-2-2026-11-14",
+   "date": "2026-11-14",
+   "adversaire": "Sohier Antoine",
+   "clubAdv": "Aigrefeuille CP",
+   "pointsAdv": 486.5,
+   "ecart": -61.5,
+   "points": 7.5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14455301",
+   "joueurId": "thomas-gaston",
+   "tournoiId": "criterium-federal-tour-2-2026-11-14",
+   "date": "2026-11-14",
+   "adversaire": "Kestenberg Louis",
+   "clubAdv": "Club Pongiste Nieulais",
+   "pointsAdv": 497,
+   "ecart": -51,
+   "points": -10.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": true
+  },
+  {
+   "id": "14455300",
+   "joueurId": "gaspard-majou",
+   "tournoiId": "criterium-federal-tour-2-2026-11-14",
+   "date": "2026-11-14",
+   "adversaire": "Perraud Kalvin",
+   "clubAdv": "U.P. St Genis Champagnac",
+   "pointsAdv": 496,
+   "ecart": 24.5,
+   "points": 9,
+   "estime": false,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "14455295",
+   "joueurId": "thomas-gaston",
+   "tournoiId": "criterium-federal-tour-2-2026-11-14",
+   "date": "2026-11-14",
+   "adversaire": "Bidaubayle Alexis",
+   "clubAdv": "Marans-Courcon ALTT",
+   "pointsAdv": 480,
+   "ecart": -68,
+   "points": 7.5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14455292",
+   "joueurId": "gaspard-majou",
+   "tournoiId": "criterium-federal-tour-2-2026-11-14",
+   "date": "2026-11-14",
+   "adversaire": "Salagnac Théophane",
+   "clubAdv": "Saintes USSTT",
+   "pointsAdv": 539.75,
+   "ecart": 68.3,
+   "points": -6,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14455223",
+   "joueurId": "louis-butreau",
+   "tournoiId": "criterium-federal-tour-2-2026-11-14",
+   "date": "2026-11-14",
+   "adversaire": "Pajeau Enzo",
+   "clubAdv": "Atlantique Tennis de Table 17",
+   "pointsAdv": 565.5,
+   "ecart": -333.2,
+   "points": 1.5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14455222",
+   "joueurId": "louis-butreau",
+   "tournoiId": "criterium-federal-tour-2-2026-11-14",
+   "date": "2026-11-14",
+   "adversaire": "Fin-Hannou Zacharie",
+   "clubAdv": "Club Pongiste Rochelais",
+   "pointsAdv": 685.25,
+   "ecart": -213.5,
+   "points": 3,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14455217",
+   "joueurId": "louis-butreau",
+   "tournoiId": "criterium-federal-tour-2-2026-11-14",
+   "date": "2026-11-14",
+   "adversaire": "Courthes Enzo",
+   "clubAdv": "Saintes USSTT",
+   "pointsAdv": 783,
+   "ecart": -115.7,
+   "points": 6,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14455210",
+   "joueurId": "louis-butreau",
+   "tournoiId": "criterium-federal-tour-2-2026-11-14",
+   "date": "2026-11-14",
+   "adversaire": "Beda Roman",
+   "clubAdv": "Club Pongiste Rochelais",
+   "pointsAdv": 784.75,
+   "ecart": -114,
+   "points": 6,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14455203",
+   "joueurId": "louis-butreau",
+   "tournoiId": "criterium-federal-tour-2-2026-11-14",
+   "date": "2026-11-14",
+   "adversaire": "Barault Charles",
+   "clubAdv": "Atlantique Tennis de Table 17",
+   "pointsAdv": 838.75,
+   "ecart": -60,
+   "points": 7.5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14437181",
+   "joueurId": "evan-williams",
+   "tournoiId": "criterium-federal-tour-2-2026-11-14",
+   "date": "2026-11-14",
+   "adversaire": "Grupp Titouan",
+   "clubAdv": "Marans-Courcon ALTT",
+   "pointsAdv": 504.5,
+   "ecart": 31,
+   "points": -6.8,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14437180",
+   "joueurId": "evan-williams",
+   "tournoiId": "criterium-federal-tour-2-2026-11-14",
+   "date": "2026-11-14",
+   "adversaire": "Gaget Pablo",
+   "clubAdv": "Club Pongiste Nieulais",
+   "pointsAdv": 459.5,
+   "ecart": -14,
+   "points": -7.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": true
+  },
+  {
+   "id": "14437177",
+   "joueurId": "evan-williams",
+   "tournoiId": "criterium-federal-tour-2-2026-11-14",
+   "date": "2026-11-14",
+   "adversaire": "Marion Noé",
+   "clubAdv": "Club Pongiste Rochelais",
+   "pointsAdv": 500,
+   "ecart": 26.5,
+   "points": 10.5,
+   "estime": false,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "14437158",
+   "joueurId": "evan-williams",
+   "tournoiId": "criterium-federal-tour-2-2026-11-14",
+   "date": "2026-11-14",
+   "adversaire": "Crouvizier Alexandre",
+   "clubAdv": "Club Pongiste Rochelais",
+   "pointsAdv": 500,
+   "ecart": 26.5,
+   "points": -6.8,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14437151",
+   "joueurId": "evan-williams",
+   "tournoiId": "criterium-federal-tour-2-2026-11-14",
+   "date": "2026-11-14",
+   "adversaire": "Brosse-Rochais Baptiste",
+   "clubAdv": "Marans-Courcon ALTT",
+   "pointsAdv": 479,
+   "ecart": 5.5,
+   "points": 9,
+   "estime": false,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "14437140",
+   "joueurId": "evan-williams",
+   "tournoiId": "criterium-federal-tour-2-2026-11-14",
+   "date": "2026-11-14",
+   "adversaire": "Grupp Titouan",
+   "clubAdv": "Marans-Courcon ALTT",
+   "pointsAdv": 504.5,
+   "ecart": 31,
+   "points": -6.8,
+   "estime": false,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "14437134",
+   "joueurId": "evan-williams",
+   "tournoiId": "criterium-federal-tour-2-2026-11-14",
+   "date": "2026-11-14",
+   "adversaire": "Couturier-Follet Jules",
+   "clubAdv": "Club Pongiste Rochelais",
+   "pointsAdv": 500,
+   "ecart": 26.5,
+   "points": -6.8,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14437108",
+   "joueurId": "leo-charpentier",
+   "tournoiId": "criterium-federal-tour-2-2026-11-14",
+   "date": "2026-11-14",
+   "adversaire": "Senechal Antoine",
+   "clubAdv": "Atlantique Tennis de Table 17",
+   "pointsAdv": 487.5,
+   "ecart": -42.5,
+   "points": -9,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": true
+  },
+  {
+   "id": "14437105",
+   "joueurId": "leo-charpentier",
+   "tournoiId": "criterium-federal-tour-2-2026-11-14",
+   "date": "2026-11-14",
+   "adversaire": "Porte-Herault Gabin",
+   "clubAdv": "T.T. Echillais",
+   "pointsAdv": 514,
+   "ecart": -16,
+   "points": 9,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14437103",
+   "joueurId": "leo-charpentier",
+   "tournoiId": "criterium-federal-tour-2-2026-11-14",
+   "date": "2026-11-14",
+   "adversaire": "Gascoin César",
+   "clubAdv": "Club Pongiste Rochelais",
+   "pointsAdv": 476,
+   "ecart": -54,
+   "points": -10.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": true
+  },
+  {
+   "id": "14437101",
+   "joueurId": "timael-lacoste",
+   "tournoiId": "criterium-federal-tour-2-2026-11-14",
+   "date": "2026-11-14",
+   "adversaire": "Carnelutti Samuel",
+   "clubAdv": "Fouras CP",
+   "pointsAdv": 498,
+   "ecart": 22,
+   "points": -7.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14437100",
+   "joueurId": "timael-lacoste",
+   "tournoiId": "criterium-federal-tour-2-2026-11-14",
+   "date": "2026-11-14",
+   "adversaire": "Dutheil Marcel",
+   "clubAdv": "Club Pongiste Nieulais",
+   "pointsAdv": 636.25,
+   "ecart": 160.3,
+   "points": -3,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14437097",
+   "joueurId": "timael-lacoste",
+   "tournoiId": "criterium-federal-tour-2-2026-11-14",
+   "date": "2026-11-14",
+   "adversaire": "Lefever Faure Timéo",
+   "clubAdv": "Club Pongiste Rochelais",
+   "pointsAdv": 539,
+   "ecart": 63,
+   "points": 12,
+   "estime": false,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "14437096",
+   "joueurId": "marin-fely",
+   "tournoiId": "criterium-federal-tour-2-2026-11-14",
+   "date": "2026-11-14",
+   "adversaire": "Claveau Valentin",
+   "clubAdv": "Fouras CP",
+   "pointsAdv": 555,
+   "ecart": -8,
+   "points": -7.5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14437093",
+   "joueurId": "marin-fely",
+   "tournoiId": "criterium-federal-tour-2-2026-11-14",
+   "date": "2026-11-14",
+   "adversaire": "Ragougneau-Savry Matéo",
+   "clubAdv": "Bourgneuf/St-Rogatien TT",
+   "pointsAdv": 514,
+   "ecart": -49,
+   "points": 8.2,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14437091",
+   "joueurId": "marin-fely",
+   "tournoiId": "criterium-federal-tour-2-2026-11-14",
+   "date": "2026-11-14",
+   "adversaire": "Pinocheau Simon",
+   "clubAdv": "Club Pongiste Rochelais",
+   "pointsAdv": 583,
+   "ecart": 20,
+   "points": -7.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14437076",
+   "joueurId": "timael-lacoste",
+   "tournoiId": "criterium-federal-tour-2-2026-11-14",
+   "date": "2026-11-14",
+   "adversaire": "Grasset Soa",
+   "clubAdv": "Club Pongiste Rochelais",
+   "pointsAdv": 521.5,
+   "ecart": 45.5,
+   "points": -6.8,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14437071",
+   "joueurId": "timael-lacoste",
+   "tournoiId": "criterium-federal-tour-2-2026-11-14",
+   "date": "2026-11-14",
+   "adversaire": "Carnelutti Samuel",
+   "clubAdv": "Fouras CP",
+   "pointsAdv": 498,
+   "ecart": 22,
+   "points": -7.5,
+   "estime": false,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "14437068",
+   "joueurId": "marin-fely",
+   "tournoiId": "criterium-federal-tour-2-2026-11-14",
+   "date": "2026-11-14",
+   "adversaire": "Ragougneau-Savry Matéo",
+   "clubAdv": "Bourgneuf/St-Rogatien TT",
+   "pointsAdv": 514,
+   "ecart": -49,
+   "points": 8.2,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14437067",
+   "joueurId": "leo-charpentier",
+   "tournoiId": "criterium-federal-tour-2-2026-11-14",
+   "date": "2026-11-14",
+   "adversaire": "Guilloteau Augustin",
+   "clubAdv": "Marans-Courcon ALTT",
+   "pointsAdv": 465,
+   "ecart": -65,
+   "points": 7.5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14437062",
+   "joueurId": "timael-lacoste",
+   "tournoiId": "criterium-federal-tour-2-2026-11-14",
+   "date": "2026-11-14",
+   "adversaire": "Pinocheau Simon",
+   "clubAdv": "Club Pongiste Rochelais",
+   "pointsAdv": 583,
+   "ecart": 107,
+   "points": 15,
+   "estime": false,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "14437060",
+   "joueurId": "marin-fely",
+   "tournoiId": "criterium-federal-tour-2-2026-11-14",
+   "date": "2026-11-14",
+   "adversaire": "Claveau Valentin",
+   "clubAdv": "Fouras CP",
+   "pointsAdv": 555,
+   "ecart": -8,
+   "points": -7.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": true
+  },
+  {
+   "id": "14437058",
+   "joueurId": "leo-charpentier",
+   "tournoiId": "criterium-federal-tour-2-2026-11-14",
+   "date": "2026-11-14",
+   "adversaire": "Lefever Faure Timéo",
+   "clubAdv": "Club Pongiste Rochelais",
+   "pointsAdv": 539,
+   "ecart": 9,
+   "points": -7.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14437052",
+   "joueurId": "amaury-carteau",
+   "tournoiId": "criterium-federal-tour-2-2026-11-14",
+   "date": "2026-11-14",
+   "adversaire": "Lefevre Sacha",
+   "clubAdv": "Bourgneuf/St-Rogatien TT",
+   "pointsAdv": 503.75,
+   "ecart": -84.7,
+   "points": 7.5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14437050",
+   "joueurId": "amaury-carteau",
+   "tournoiId": "criterium-federal-tour-2-2026-11-14",
+   "date": "2026-11-14",
+   "adversaire": "Boiteux Eyden",
+   "clubAdv": "Marans-Courcon ALTT",
+   "pointsAdv": 542.5,
+   "ecart": -46,
+   "points": 8.2,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14437049",
+   "joueurId": "amaury-carteau",
+   "tournoiId": "criterium-federal-tour-2-2026-11-14",
+   "date": "2026-11-14",
+   "adversaire": "Boireau le Dorze Arthur",
+   "clubAdv": "Saintes USSTT",
+   "pointsAdv": 612.5,
+   "ecart": 24,
+   "points": -7.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14437030",
+   "joueurId": "amaury-carteau",
+   "tournoiId": "criterium-federal-tour-2-2026-11-14",
+   "date": "2026-11-14",
+   "adversaire": "Orillac Héloïse",
+   "clubAdv": "Fouras CP",
+   "pointsAdv": 578.75,
+   "ecart": -9.7,
+   "points": 9,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14437021",
+   "joueurId": "amaury-carteau",
+   "tournoiId": "criterium-federal-tour-2-2026-11-14",
+   "date": "2026-11-14",
+   "adversaire": "Grivault Julian",
+   "clubAdv": "Club Pongiste Rochelais",
+   "pointsAdv": 667.75,
+   "ecart": 79.3,
+   "points": -6,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14437016",
+   "joueurId": "amaury-carteau",
+   "tournoiId": "criterium-federal-tour-2-2026-11-14",
+   "date": "2026-11-14",
+   "adversaire": "Boireau le Dorze Arthur",
+   "clubAdv": "Saintes USSTT",
+   "pointsAdv": 612.5,
+   "ecart": 24,
+   "points": -7.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14423904",
+   "joueurId": "michael-moreau",
+   "tournoiId": "championnat-par-equipes-veterans-journee-1-2026-11-13",
+   "date": "2026-11-13",
+   "adversaire": "Chartier Yvan",
+   "clubAdv": "St Georges des Coteaux AS",
+   "pointsAdv": 1148.5,
+   "ecart": 74,
+   "points": -2,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14423903",
+   "joueurId": "kevin-oliveira",
+   "tournoiId": "championnat-par-equipes-veterans-journee-1-2026-11-13",
+   "date": "2026-11-13",
+   "adversaire": "Armand Sebastien",
+   "clubAdv": "St Georges des Coteaux AS",
+   "pointsAdv": 886.75,
+   "ecart": 28.8,
+   "points": -2.2,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14423902",
+   "joueurId": "jean-yves-louarn",
+   "tournoiId": "championnat-par-equipes-veterans-journee-1-2026-11-13",
+   "date": "2026-11-13",
+   "adversaire": "Chantoury Sylvain",
+   "clubAdv": "St Georges des Coteaux AS",
+   "pointsAdv": 1049,
+   "ecart": -285.5,
+   "points": 1,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14423901",
+   "joueurId": "kevin-oliveira",
+   "tournoiId": "championnat-par-equipes-veterans-journee-1-2026-11-13",
+   "date": "2026-11-13",
+   "adversaire": "Chartier Yvan",
+   "clubAdv": "St Georges des Coteaux AS",
+   "pointsAdv": 1148.5,
+   "ecart": 290.5,
+   "points": -0.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14423900",
+   "joueurId": "michael-moreau",
+   "tournoiId": "championnat-par-equipes-veterans-journee-1-2026-11-13",
+   "date": "2026-11-13",
+   "adversaire": "Chantoury Sylvain",
+   "clubAdv": "St Georges des Coteaux AS",
+   "pointsAdv": 1049,
+   "ecart": -25.5,
+   "points": -3,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": true
+  },
+  {
+   "id": "14423898",
+   "joueurId": "jean-yves-louarn",
+   "tournoiId": "championnat-par-equipes-veterans-journee-1-2026-11-13",
+   "date": "2026-11-13",
+   "adversaire": "Armand Sebastien",
+   "clubAdv": "St Georges des Coteaux AS",
+   "pointsAdv": 886.75,
+   "ecart": -447.7,
+   "points": 0.2,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14423897",
+   "joueurId": "kevin-oliveira",
+   "tournoiId": "championnat-par-equipes-veterans-journee-1-2026-11-13",
+   "date": "2026-11-13",
+   "adversaire": "Chantoury Sylvain",
+   "clubAdv": "St Georges des Coteaux AS",
+   "pointsAdv": 1049,
+   "ecart": 191,
+   "points": 6.5,
+   "estime": false,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "14423896",
+   "joueurId": "jean-yves-louarn",
+   "tournoiId": "championnat-par-equipes-veterans-journee-1-2026-11-13",
+   "date": "2026-11-13",
+   "adversaire": "Chartier Yvan",
+   "clubAdv": "St Georges des Coteaux AS",
+   "pointsAdv": 1148.5,
+   "ecart": -186,
+   "points": 1.5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14423895",
+   "joueurId": "michael-moreau",
+   "tournoiId": "championnat-par-equipes-veterans-journee-1-2026-11-13",
+   "date": "2026-11-13",
+   "adversaire": "Armand Sebastien",
+   "clubAdv": "St Georges des Coteaux AS",
+   "pointsAdv": 886.75,
+   "ecart": -187.7,
+   "points": -5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": true
+  },
+  {
+   "id": "14423894",
+   "joueurId": "philippe-helaine",
+   "tournoiId": "championnat-par-equipes-veterans-journee-1-2026-11-13",
+   "date": "2026-11-13",
+   "adversaire": "Fantaccino Franck",
+   "clubAdv": "Muron Tennis de Table FR",
+   "pointsAdv": 532,
+   "ecart": -122.5,
+   "points": -4,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": true
+  },
+  {
+   "id": "14423893",
+   "joueurId": "francois-pasquier",
+   "tournoiId": "championnat-par-equipes-veterans-journee-1-2026-11-13",
+   "date": "2026-11-13",
+   "adversaire": "Magne Serge",
+   "clubAdv": "Muron Tennis de Table FR",
+   "pointsAdv": 662,
+   "ecart": 64,
+   "points": 4,
+   "estime": false,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "14423892",
+   "joueurId": "hubert-calvez",
+   "tournoiId": "championnat-par-equipes-veterans-journee-1-2026-11-13",
+   "date": "2026-11-13",
+   "adversaire": "Bouard Bruno",
+   "clubAdv": "Muron Tennis de Table FR",
+   "pointsAdv": 853,
+   "ecart": 109,
+   "points": 5,
+   "estime": false,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "14423891",
+   "joueurId": "francois-pasquier",
+   "tournoiId": "championnat-par-equipes-veterans-journee-1-2026-11-13",
+   "date": "2026-11-13",
+   "adversaire": "Fantaccino Franck",
+   "clubAdv": "Muron Tennis de Table FR",
+   "pointsAdv": 532,
+   "ecart": -66,
+   "points": 2.5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14423890",
+   "joueurId": "philippe-helaine",
+   "tournoiId": "championnat-par-equipes-veterans-journee-1-2026-11-13",
+   "date": "2026-11-13",
+   "adversaire": "Bouard Bruno",
+   "clubAdv": "Muron Tennis de Table FR",
+   "pointsAdv": 853,
+   "ecart": 198.5,
+   "points": -1,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14423888",
+   "joueurId": "hubert-calvez",
+   "tournoiId": "championnat-par-equipes-veterans-journee-1-2026-11-13",
+   "date": "2026-11-13",
+   "adversaire": "Magne Serge",
+   "clubAdv": "Muron Tennis de Table FR",
+   "pointsAdv": 662,
+   "ecart": -82,
+   "points": 2.5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14423887",
+   "joueurId": "francois-pasquier",
+   "tournoiId": "championnat-par-equipes-veterans-journee-1-2026-11-13",
+   "date": "2026-11-13",
+   "adversaire": "Bouard Bruno",
+   "clubAdv": "Muron Tennis de Table FR",
+   "pointsAdv": 853,
+   "ecart": 255,
+   "points": 8.5,
+   "estime": false,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "14423886",
+   "joueurId": "hubert-calvez",
+   "tournoiId": "championnat-par-equipes-veterans-journee-1-2026-11-13",
+   "date": "2026-11-13",
+   "adversaire": "Fantaccino Franck",
+   "clubAdv": "Muron Tennis de Table FR",
+   "pointsAdv": 532,
+   "ecart": -212,
+   "points": 1,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14423885",
+   "joueurId": "philippe-helaine",
+   "tournoiId": "championnat-par-equipes-veterans-journee-1-2026-11-13",
+   "date": "2026-11-13",
+   "adversaire": "Magne Serge",
+   "clubAdv": "Muron Tennis de Table FR",
+   "pointsAdv": 662,
+   "ecart": 7.5,
+   "points": -2.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14412409",
+   "joueurId": "mathieu-alves",
+   "tournoiId": "tournoi-regional-de-saintes-2026-11-11",
+   "date": "2026-11-11",
+   "adversaire": "Chacun Anton",
+   "clubAdv": "Club Pongiste Nieulais",
+   "pointsAdv": 706,
+   "ecart": -298,
+   "points": 1,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14412408",
+   "joueurId": "mathieu-alves",
+   "tournoiId": "tournoi-regional-de-saintes-2026-11-11",
+   "date": "2026-11-11",
+   "adversaire": "Riviere Lenny",
+   "clubAdv": "Gemozac Tennis de Table",
+   "pointsAdv": 749.375,
+   "ecart": -254.6,
+   "points": 1,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14412363",
+   "joueurId": "mathieu-alves",
+   "tournoiId": "tournoi-regional-de-saintes-2026-11-11",
+   "date": "2026-11-11",
+   "adversaire": "Seugnet Kilyan",
+   "clubAdv": "T.T. Echillais",
+   "pointsAdv": 928,
+   "ecart": -76,
+   "points": 2.5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14412351",
+   "joueurId": "mathieu-alves",
+   "tournoiId": "tournoi-regional-de-saintes-2026-11-11",
+   "date": "2026-11-11",
+   "adversaire": "Pain Valerian",
+   "clubAdv": "U.P. St Genis Champagnac",
+   "pointsAdv": 846,
+   "ecart": -158,
+   "points": 1.5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14412345",
+   "joueurId": "mathieu-alves",
+   "tournoiId": "tournoi-regional-de-saintes-2026-11-11",
+   "date": "2026-11-11",
+   "adversaire": "Gutierrez Thomas",
+   "clubAdv": "U.P. St Genis Champagnac",
+   "pointsAdv": 805,
+   "ecart": -199,
+   "points": 1.5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14412342",
+   "joueurId": "mathieu-alves",
+   "tournoiId": "tournoi-regional-de-saintes-2026-11-11",
+   "date": "2026-11-11",
+   "adversaire": "Legrand Jerome",
+   "clubAdv": "UNION ATH. CADILLACAISE",
+   "pointsAdv": 1069.379882813,
+   "ecart": 65.4,
+   "points": 4,
+   "estime": false,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "14412340",
+   "joueurId": "mathieu-alves",
+   "tournoiId": "tournoi-regional-de-saintes-2026-11-11",
+   "date": "2026-11-11",
+   "adversaire": "Riquier Quentin",
+   "clubAdv": "CA BEGLAIS",
+   "pointsAdv": 1069.504882813,
+   "ecart": 65.5,
+   "points": -2,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14412329",
+   "joueurId": "mathieu-alves",
+   "tournoiId": "tournoi-regional-de-saintes-2026-11-11",
+   "date": "2026-11-11",
+   "adversaire": "Rea Axel",
+   "clubAdv": "UNION ATH. CADILLACAISE",
+   "pointsAdv": 1375.629882813,
+   "ecart": 371.6,
+   "points": -0.2,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14412328",
+   "joueurId": "mathieu-alves",
+   "tournoiId": "tournoi-regional-de-saintes-2026-11-11",
+   "date": "2026-11-11",
+   "adversaire": "Bodin Raphael",
+   "clubAdv": "US TALENCE",
+   "pointsAdv": 944.125,
+   "ecart": -59.9,
+   "points": -3.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": true
+  },
+  {
+   "id": "14412308",
+   "joueurId": "maxime-abergel",
+   "tournoiId": "tournoi-regional-de-saintes-2026-11-11",
+   "date": "2026-11-11",
+   "adversaire": "Otcep Jean-Luc",
+   "clubAdv": "E F BERGERAC",
+   "pointsAdv": 1126.379882813,
+   "ecart": -2.1,
+   "points": -2.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": true
+  },
+  {
+   "id": "14412307",
+   "joueurId": "maxime-abergel",
+   "tournoiId": "tournoi-regional-de-saintes-2026-11-11",
+   "date": "2026-11-11",
+   "adversaire": "Audebeaud Christian",
+   "clubAdv": "Saintes USSTT",
+   "pointsAdv": 775.5,
+   "ecart": -353,
+   "points": 0.5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14412299",
+   "joueurId": "arnaud-pineau",
+   "tournoiId": "tournoi-regional-de-saintes-2026-11-11",
+   "date": "2026-11-11",
+   "adversaire": "Giraud Ortega Leon",
+   "clubAdv": "Saintes USSTT",
+   "pointsAdv": 1200.625,
+   "ecart": 51.6,
+   "points": 4,
+   "estime": false,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "14412298",
+   "joueurId": "arnaud-pineau",
+   "tournoiId": "tournoi-regional-de-saintes-2026-11-11",
+   "date": "2026-11-11",
+   "adversaire": "Blondel Eric",
+   "clubAdv": "Cozes club pongiste",
+   "pointsAdv": 683,
+   "ecart": -466,
+   "points": 0.2,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14412286",
+   "joueurId": "maxime-abergel",
+   "tournoiId": "tournoi-regional-de-saintes-2026-11-11",
+   "date": "2026-11-11",
+   "adversaire": "Verdier Kaëlig",
+   "clubAdv": "A S VILLENAVE T T",
+   "pointsAdv": 1180.25,
+   "ecart": 51.8,
+   "points": -2,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14412282",
+   "joueurId": "arnaud-pineau",
+   "tournoiId": "tournoi-regional-de-saintes-2026-11-11",
+   "date": "2026-11-11",
+   "adversaire": "Cambefort Antoine",
+   "clubAdv": "Cognac UA",
+   "pointsAdv": 1138,
+   "ecart": -11,
+   "points": 3,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14412271",
+   "joueurId": "arnaud-pineau",
+   "tournoiId": "tournoi-regional-de-saintes-2026-11-11",
+   "date": "2026-11-11",
+   "adversaire": "Mohamed Obadah",
+   "clubAdv": "Poitiers TTACC 86",
+   "pointsAdv": 966.5,
+   "ecart": -182.5,
+   "points": 1.5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14412265",
+   "joueurId": "arnaud-pineau",
+   "tournoiId": "tournoi-regional-de-saintes-2026-11-11",
+   "date": "2026-11-11",
+   "adversaire": "Otcep Jean-Luc",
+   "clubAdv": "E F BERGERAC",
+   "pointsAdv": 1126.379882813,
+   "ecart": -22.6,
+   "points": 3,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14412262",
+   "joueurId": "arnaud-pineau",
+   "tournoiId": "tournoi-regional-de-saintes-2026-11-11",
+   "date": "2026-11-11",
+   "adversaire": "Grenon Pierre-Henri",
+   "clubAdv": "Surgeres ACP",
+   "pointsAdv": 1215.004882813,
+   "ecart": 66,
+   "points": -2,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14412148",
+   "joueurId": "maxime-abergel",
+   "tournoiId": "tournoi-regional-de-saintes-2026-11-11",
+   "date": "2026-11-11",
+   "adversaire": "Carmona Christophe",
+   "clubAdv": "Saintes USSTT",
+   "pointsAdv": 552.25,
+   "ecart": -576.2,
+   "points": 0,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14412147",
+   "joueurId": "maxime-abergel",
+   "tournoiId": "tournoi-regional-de-saintes-2026-11-11",
+   "date": "2026-11-11",
+   "adversaire": "Lavoine Stephane",
+   "clubAdv": "Atlantique Tennis de Table 17",
+   "pointsAdv": 928,
+   "ecart": -200.5,
+   "points": 1,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14412142",
+   "joueurId": "arnaud-pineau",
+   "tournoiId": "tournoi-regional-de-saintes-2026-11-11",
+   "date": "2026-11-11",
+   "adversaire": "Lecuier David",
+   "clubAdv": "Montlieu LA GARDE T T",
+   "pointsAdv": 674.625,
+   "ecart": -474.4,
+   "points": 0.2,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14412141",
+   "joueurId": "arnaud-pineau",
+   "tournoiId": "tournoi-regional-de-saintes-2026-11-11",
+   "date": "2026-11-11",
+   "adversaire": "Juliot Gregory",
+   "clubAdv": "Chatillon PPC",
+   "pointsAdv": 882.625,
+   "ecart": -266.4,
+   "points": 1,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14412127",
+   "joueurId": "maxime-abergel",
+   "tournoiId": "tournoi-regional-de-saintes-2026-11-11",
+   "date": "2026-11-11",
+   "adversaire": "Duzan Jerome",
+   "clubAdv": "TT CASTELNAUDAIS",
+   "pointsAdv": 702.75,
+   "ecart": -425.7,
+   "points": 0.2,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14412123",
+   "joueurId": "arnaud-pineau",
+   "tournoiId": "tournoi-regional-de-saintes-2026-11-11",
+   "date": "2026-11-11",
+   "adversaire": "Carlouet Quentin",
+   "clubAdv": "Club Pongiste Nieulais",
+   "pointsAdv": 942,
+   "ecart": -207,
+   "points": 1,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14412114",
+   "joueurId": "maxime-abergel",
+   "tournoiId": "tournoi-regional-de-saintes-2026-11-11",
+   "date": "2026-11-11",
+   "adversaire": "Cambefort Antoine",
+   "clubAdv": "Cognac UA",
+   "pointsAdv": 1138,
+   "ecart": 9.5,
+   "points": -2.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14412112",
+   "joueurId": "arnaud-pineau",
+   "tournoiId": "tournoi-regional-de-saintes-2026-11-11",
+   "date": "2026-11-11",
+   "adversaire": "Le Dreo Arthur",
+   "clubAdv": "Saintes USSTT",
+   "pointsAdv": 1127.5,
+   "ecart": -21.5,
+   "points": -2.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": true
+  },
+  {
+   "id": "14412093",
+   "joueurId": "maxime-abergel",
+   "tournoiId": "tournoi-regional-de-saintes-2026-11-11",
+   "date": "2026-11-11",
+   "adversaire": "Petit Matthias",
+   "clubAdv": "Club Pongiste Rochelais",
+   "pointsAdv": 1643.379882813,
+   "ecart": 514.9,
+   "points": 0,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14412091",
+   "joueurId": "maxime-abergel",
+   "tournoiId": "tournoi-regional-de-saintes-2026-11-11",
+   "date": "2026-11-11",
+   "adversaire": "Giraud Ortega Leon",
+   "clubAdv": "Saintes USSTT",
+   "pointsAdv": 1200.625,
+   "ecart": 72.1,
+   "points": 4,
+   "estime": false,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "14412046",
+   "joueurId": "maxime-abergel",
+   "tournoiId": "tournoi-regional-de-saintes-2026-11-11",
+   "date": "2026-11-11",
+   "adversaire": "Henri Kevin",
+   "clubAdv": "Gond Pontouvre T.T.G.P.",
+   "pointsAdv": 1671.129882813,
+   "ecart": 542.6,
+   "points": 0,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14356075",
+   "joueurId": "louis-butreau",
+   "tournoiId": "championnat-par-equipes-journee-4-2026-11-07",
+   "date": "2026-11-08",
+   "adversaire": "Carlouet Quentin",
+   "clubAdv": "Club Pongiste Nieulais",
+   "pointsAdv": 942,
+   "ecart": 43.3,
+   "points": -4.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14356074",
+   "joueurId": "yann-baland",
+   "tournoiId": "championnat-par-equipes-journee-4-2026-11-07",
+   "date": "2026-11-08",
+   "adversaire": "Venturi Theo",
+   "clubAdv": "Club Pongiste Nieulais",
+   "pointsAdv": 1043.5,
+   "ecart": -62.5,
+   "points": 5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14356073",
+   "joueurId": "benoit-ruiz",
+   "tournoiId": "championnat-par-equipes-journee-4-2026-11-07",
+   "date": "2026-11-08",
+   "adversaire": "Bonnet Jules",
+   "clubAdv": "Club Pongiste Nieulais",
+   "pointsAdv": 1045,
+   "ecart": 80,
+   "points": 8,
+   "estime": false,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "14356072",
+   "joueurId": "julien-beneton",
+   "tournoiId": "championnat-par-equipes-journee-4-2026-11-07",
+   "date": "2026-11-08",
+   "adversaire": "Bonnet Ethan",
+   "clubAdv": "Club Pongiste Nieulais",
+   "pointsAdv": 967.25,
+   "ecart": -126,
+   "points": -8,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": true
+  },
+  {
+   "id": "14356069",
+   "joueurId": "benoit-ruiz",
+   "tournoiId": "championnat-par-equipes-journee-4-2026-11-07",
+   "date": "2026-11-08",
+   "adversaire": "Carlouet Quentin",
+   "clubAdv": "Club Pongiste Nieulais",
+   "pointsAdv": 942,
+   "ecart": -23,
+   "points": 6,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14356068",
+   "joueurId": "yann-baland",
+   "tournoiId": "championnat-par-equipes-journee-4-2026-11-07",
+   "date": "2026-11-08",
+   "adversaire": "Bonnet Ethan",
+   "clubAdv": "Club Pongiste Nieulais",
+   "pointsAdv": 967.25,
+   "ecart": -138.7,
+   "points": 4,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14356067",
+   "joueurId": "louis-butreau",
+   "tournoiId": "championnat-par-equipes-journee-4-2026-11-07",
+   "date": "2026-11-08",
+   "adversaire": "Bonnet Jules",
+   "clubAdv": "Club Pongiste Nieulais",
+   "pointsAdv": 1045,
+   "ecart": 146.3,
+   "points": 10,
+   "estime": false,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "14356066",
+   "joueurId": "julien-beneton",
+   "tournoiId": "championnat-par-equipes-journee-4-2026-11-07",
+   "date": "2026-11-08",
+   "adversaire": "Venturi Theo",
+   "clubAdv": "Club Pongiste Nieulais",
+   "pointsAdv": 1043.5,
+   "ecart": -49.7,
+   "points": 5.5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14356065",
+   "joueurId": "yann-baland",
+   "tournoiId": "championnat-par-equipes-journee-4-2026-11-07",
+   "date": "2026-11-08",
+   "adversaire": "Carlouet Quentin",
+   "clubAdv": "Club Pongiste Nieulais",
+   "pointsAdv": 942,
+   "ecart": -164,
+   "points": 3,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14356064",
+   "joueurId": "benoit-ruiz",
+   "tournoiId": "championnat-par-equipes-journee-4-2026-11-07",
+   "date": "2026-11-08",
+   "adversaire": "Bonnet Ethan",
+   "clubAdv": "Club Pongiste Nieulais",
+   "pointsAdv": 967.25,
+   "ecart": 2.3,
+   "points": -5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14356063",
+   "joueurId": "louis-butreau",
+   "tournoiId": "championnat-par-equipes-journee-4-2026-11-07",
+   "date": "2026-11-08",
+   "adversaire": "Venturi Theo",
+   "clubAdv": "Club Pongiste Nieulais",
+   "pointsAdv": 1043.5,
+   "ecart": 144.8,
+   "points": 10,
+   "estime": false,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "14356062",
+   "joueurId": "julien-beneton",
+   "tournoiId": "championnat-par-equipes-journee-4-2026-11-07",
+   "date": "2026-11-08",
+   "adversaire": "Bonnet Jules",
+   "clubAdv": "Club Pongiste Nieulais",
+   "pointsAdv": 1045,
+   "ecart": -48.2,
+   "points": 5.5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14351012",
+   "joueurId": "serge-bethus",
+   "tournoiId": "championnat-par-equipes-journee-4-2026-11-07",
+   "date": "2026-11-08",
+   "adversaire": "Lambeseur Baptiste",
+   "clubAdv": "La petite raq. Montils-Marignac",
+   "pointsAdv": 493,
+   "ecart": 1.5,
+   "points": 6,
+   "estime": false,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "14351011",
+   "joueurId": "alexis-herve",
+   "tournoiId": "championnat-par-equipes-journee-4-2026-11-07",
+   "date": "2026-11-08",
+   "adversaire": "Lambeseur Paulin",
+   "clubAdv": "La petite raq. Montils-Marignac",
+   "pointsAdv": 496.5,
+   "ecart": -100.5,
+   "points": 4,
+   "estime": true,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14351010",
+   "joueurId": "serge-roche",
+   "tournoiId": "championnat-par-equipes-journee-4-2026-11-07",
+   "date": "2026-11-08",
+   "adversaire": "Lambeseur Eric",
+   "clubAdv": "La petite raq. Montils-Marignac",
+   "pointsAdv": 472.5,
+   "ecart": -27.5,
+   "points": 5.5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14351009",
+   "joueurId": "guillaume-charpentier",
+   "tournoiId": "championnat-par-equipes-journee-4-2026-11-07",
+   "date": "2026-11-08",
+   "adversaire": "Forchelet Lucas",
+   "clubAdv": "La petite raq. Montils-Marignac",
+   "pointsAdv": 463.5,
+   "ecart": -146.7,
+   "points": 4,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14351006",
+   "joueurId": "serge-roche",
+   "tournoiId": "championnat-par-equipes-journee-4-2026-11-07",
+   "date": "2026-11-08",
+   "adversaire": "Lambeseur Baptiste",
+   "clubAdv": "La petite raq. Montils-Marignac",
+   "pointsAdv": 493,
+   "ecart": -7,
+   "points": -5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": true
+  },
+  {
+   "id": "14351005",
+   "joueurId": "alexis-herve",
+   "tournoiId": "championnat-par-equipes-journee-4-2026-11-07",
+   "date": "2026-11-08",
+   "adversaire": "Forchelet Lucas",
+   "clubAdv": "La petite raq. Montils-Marignac",
+   "pointsAdv": 463.5,
+   "ecart": -133.5,
+   "points": 4,
+   "estime": true,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14351004",
+   "joueurId": "serge-bethus",
+   "tournoiId": "championnat-par-equipes-journee-4-2026-11-07",
+   "date": "2026-11-08",
+   "adversaire": "Lambeseur Eric",
+   "clubAdv": "La petite raq. Montils-Marignac",
+   "pointsAdv": 472.5,
+   "ecart": -19,
+   "points": 6,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14351003",
+   "joueurId": "guillaume-charpentier",
+   "tournoiId": "championnat-par-equipes-journee-4-2026-11-07",
+   "date": "2026-11-08",
+   "adversaire": "Lambeseur Paulin",
+   "clubAdv": "La petite raq. Montils-Marignac",
+   "pointsAdv": 496.5,
+   "ecart": -113.7,
+   "points": 4,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14351002",
+   "joueurId": "alexis-herve",
+   "tournoiId": "championnat-par-equipes-journee-4-2026-11-07",
+   "date": "2026-11-08",
+   "adversaire": "Lambeseur Baptiste",
+   "clubAdv": "La petite raq. Montils-Marignac",
+   "pointsAdv": 493,
+   "ecart": -104,
+   "points": 4,
+   "estime": true,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14351001",
+   "joueurId": "serge-roche",
+   "tournoiId": "championnat-par-equipes-journee-4-2026-11-07",
+   "date": "2026-11-08",
+   "adversaire": "Forchelet Lucas",
+   "clubAdv": "La petite raq. Montils-Marignac",
+   "pointsAdv": 463.5,
+   "ecart": -36.5,
+   "points": -6,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": true
+  },
+  {
+   "id": "14351000",
+   "joueurId": "serge-bethus",
+   "tournoiId": "championnat-par-equipes-journee-4-2026-11-07",
+   "date": "2026-11-08",
+   "adversaire": "Lambeseur Paulin",
+   "clubAdv": "La petite raq. Montils-Marignac",
+   "pointsAdv": 496.5,
+   "ecart": 5,
+   "points": 6,
+   "estime": false,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "14350999",
+   "joueurId": "guillaume-charpentier",
+   "tournoiId": "championnat-par-equipes-journee-4-2026-11-07",
+   "date": "2026-11-08",
+   "adversaire": "Lambeseur Eric",
+   "clubAdv": "La petite raq. Montils-Marignac",
+   "pointsAdv": 472.5,
+   "ecart": -137.7,
+   "points": 4,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14350731",
+   "joueurId": "aurelien-dazy",
+   "tournoiId": "championnat-par-equipes-journee-4-2026-11-07",
+   "date": "2026-11-08",
+   "adversaire": "Lignier Olivier",
+   "clubAdv": "Saintes USSTT",
+   "pointsAdv": 572,
+   "ecart": -101.5,
+   "points": 4,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14350729",
+   "joueurId": "jerome-poulard",
+   "tournoiId": "championnat-par-equipes-journee-4-2026-11-07",
+   "date": "2026-11-08",
+   "adversaire": "Carmona Christophe",
+   "clubAdv": "Saintes USSTT",
+   "pointsAdv": 552.25,
+   "ecart": -81.2,
+   "points": -7,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": true
+  },
+  {
+   "id": "14350727",
+   "joueurId": "olivier-roussely",
+   "tournoiId": "championnat-par-equipes-journee-4-2026-11-07",
+   "date": "2026-11-08",
+   "adversaire": "Vattier Gabriel",
+   "clubAdv": "Saintes USSTT",
+   "pointsAdv": 589.25,
+   "ecart": -37,
+   "points": -6,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": true
+  },
+  {
+   "id": "14350725",
+   "joueurId": "yannick-gouabault",
+   "tournoiId": "championnat-par-equipes-journee-4-2026-11-07",
+   "date": "2026-11-08",
+   "adversaire": "Cloux Philippe",
+   "clubAdv": "Saintes USSTT",
+   "pointsAdv": 544.5,
+   "ecart": -69,
+   "points": -7,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": true
+  },
+  {
+   "id": "14350717",
+   "joueurId": "olivier-roussely",
+   "tournoiId": "championnat-par-equipes-journee-4-2026-11-07",
+   "date": "2026-11-08",
+   "adversaire": "Lignier Olivier",
+   "clubAdv": "Saintes USSTT",
+   "pointsAdv": 572,
+   "ecart": -54.2,
+   "points": -7,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": true
+  },
+  {
+   "id": "14350715",
+   "joueurId": "jerome-poulard",
+   "tournoiId": "championnat-par-equipes-journee-4-2026-11-07",
+   "date": "2026-11-08",
+   "adversaire": "Cloux Philippe",
+   "clubAdv": "Saintes USSTT",
+   "pointsAdv": 544.5,
+   "ecart": -89,
+   "points": 5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14350714",
+   "joueurId": "aurelien-dazy",
+   "tournoiId": "championnat-par-equipes-journee-4-2026-11-07",
+   "date": "2026-11-08",
+   "adversaire": "Vattier Gabriel",
+   "clubAdv": "Saintes USSTT",
+   "pointsAdv": 589.25,
+   "ecart": -84.2,
+   "points": 5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14350713",
+   "joueurId": "yannick-gouabault",
+   "tournoiId": "championnat-par-equipes-journee-4-2026-11-07",
+   "date": "2026-11-08",
+   "adversaire": "Carmona Christophe",
+   "clubAdv": "Saintes USSTT",
+   "pointsAdv": 552.25,
+   "ecart": -61.2,
+   "points": 5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14350711",
+   "joueurId": "jerome-poulard",
+   "tournoiId": "championnat-par-equipes-journee-4-2026-11-07",
+   "date": "2026-11-08",
+   "adversaire": "Lignier Olivier",
+   "clubAdv": "Saintes USSTT",
+   "pointsAdv": 572,
+   "ecart": -61.5,
+   "points": -7,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": true
+  },
+  {
+   "id": "14350708",
+   "joueurId": "olivier-roussely",
+   "tournoiId": "championnat-par-equipes-journee-4-2026-11-07",
+   "date": "2026-11-08",
+   "adversaire": "Cloux Philippe",
+   "clubAdv": "Saintes USSTT",
+   "pointsAdv": 544.5,
+   "ecart": -81.7,
+   "points": 5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14350707",
+   "joueurId": "aurelien-dazy",
+   "tournoiId": "championnat-par-equipes-journee-4-2026-11-07",
+   "date": "2026-11-08",
+   "adversaire": "Carmona Christophe",
+   "clubAdv": "Saintes USSTT",
+   "pointsAdv": 552.25,
+   "ecart": -121.2,
+   "points": 4,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14350705",
+   "joueurId": "yannick-gouabault",
+   "tournoiId": "championnat-par-equipes-journee-4-2026-11-07",
+   "date": "2026-11-08",
+   "adversaire": "Vattier Gabriel",
+   "clubAdv": "Saintes USSTT",
+   "pointsAdv": 589.25,
+   "ecart": -24.2,
+   "points": 6,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14350518",
+   "joueurId": "hubert-calvez",
+   "tournoiId": "championnat-par-equipes-journee-4-2026-11-07",
+   "date": "2026-11-08",
+   "adversaire": "Georget Christian",
+   "clubAdv": "St Georges des Coteaux AS",
+   "pointsAdv": 617,
+   "ecart": -127,
+   "points": 4,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14350517",
+   "joueurId": "philippe-helaine",
+   "tournoiId": "championnat-par-equipes-journee-4-2026-11-07",
+   "date": "2026-11-08",
+   "adversaire": "Couturier Christophe",
+   "clubAdv": "St Georges des Coteaux AS",
+   "pointsAdv": 704.5,
+   "ecart": 50,
+   "points": -4,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14350516",
+   "joueurId": "alexandre-babovic",
+   "tournoiId": "championnat-par-equipes-journee-4-2026-11-07",
+   "date": "2026-11-08",
+   "adversaire": "Mignon Cyril",
+   "clubAdv": "St Georges des Coteaux AS",
+   "pointsAdv": 655,
+   "ecart": -180,
+   "points": 3,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14350515",
+   "joueurId": "carl-courtault",
+   "tournoiId": "championnat-par-equipes-journee-4-2026-11-07",
+   "date": "2026-11-08",
+   "adversaire": "Pereira Philippe",
+   "clubAdv": "St Georges des Coteaux AS",
+   "pointsAdv": 501,
+   "ecart": -139,
+   "points": 4,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14350512",
+   "joueurId": "hubert-calvez",
+   "tournoiId": "championnat-par-equipes-journee-4-2026-11-07",
+   "date": "2026-11-08",
+   "adversaire": "Mignon Cyril",
+   "clubAdv": "St Georges des Coteaux AS",
+   "pointsAdv": 655,
+   "ecart": -89,
+   "points": -7,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": true
+  },
+  {
+   "id": "14350511",
+   "joueurId": "carl-courtault",
+   "tournoiId": "championnat-par-equipes-journee-4-2026-11-07",
+   "date": "2026-11-08",
+   "adversaire": "Couturier Christophe",
+   "clubAdv": "St Georges des Coteaux AS",
+   "pointsAdv": 704.5,
+   "ecart": 64.5,
+   "points": -4,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14350510",
+   "joueurId": "alexandre-babovic",
+   "tournoiId": "championnat-par-equipes-journee-4-2026-11-07",
+   "date": "2026-11-08",
+   "adversaire": "Georget Christian",
+   "clubAdv": "St Georges des Coteaux AS",
+   "pointsAdv": 617,
+   "ecart": -218,
+   "points": 2,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14350509",
+   "joueurId": "philippe-helaine",
+   "tournoiId": "championnat-par-equipes-journee-4-2026-11-07",
+   "date": "2026-11-08",
+   "adversaire": "Pereira Philippe",
+   "clubAdv": "St Georges des Coteaux AS",
+   "pointsAdv": 501,
+   "ecart": -153.5,
+   "points": -10,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": true
+  },
+  {
+   "id": "14350508",
+   "joueurId": "hubert-calvez",
+   "tournoiId": "championnat-par-equipes-journee-4-2026-11-07",
+   "date": "2026-11-08",
+   "adversaire": "Couturier Christophe",
+   "clubAdv": "St Georges des Coteaux AS",
+   "pointsAdv": 704.5,
+   "ecart": -39.5,
+   "points": -6,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": true
+  },
+  {
+   "id": "14350507",
+   "joueurId": "carl-courtault",
+   "tournoiId": "championnat-par-equipes-journee-4-2026-11-07",
+   "date": "2026-11-08",
+   "adversaire": "Mignon Cyril",
+   "clubAdv": "St Georges des Coteaux AS",
+   "pointsAdv": 655,
+   "ecart": 15,
+   "points": 6,
+   "estime": false,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "14350506",
+   "joueurId": "philippe-helaine",
+   "tournoiId": "championnat-par-equipes-journee-4-2026-11-07",
+   "date": "2026-11-08",
+   "adversaire": "Georget Christian",
+   "clubAdv": "St Georges des Coteaux AS",
+   "pointsAdv": 617,
+   "ecart": -37.5,
+   "points": -6,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": true
+  },
+  {
+   "id": "14350505",
+   "joueurId": "alexandre-babovic",
+   "tournoiId": "championnat-par-equipes-journee-4-2026-11-07",
+   "date": "2026-11-08",
+   "adversaire": "Pereira Philippe",
+   "clubAdv": "St Georges des Coteaux AS",
+   "pointsAdv": 501,
+   "ecart": -334,
+   "points": 1,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14349450",
+   "joueurId": "kevin-oliveira",
+   "tournoiId": "championnat-par-equipes-journee-4-2026-11-07",
+   "date": "2026-11-08",
+   "adversaire": "Lopez Gabriel",
+   "clubAdv": "Saintes USSTT",
+   "pointsAdv": 752,
+   "ecart": -106,
+   "points": 4,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14349449",
+   "joueurId": "ludovic-bacque",
+   "tournoiId": "championnat-par-equipes-journee-4-2026-11-07",
+   "date": "2026-11-08",
+   "adversaire": "Salesse Mathieu",
+   "clubAdv": "Saintes USSTT",
+   "pointsAdv": 837.75,
+   "ecart": 49.8,
+   "points": 7,
+   "estime": false,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "14349448",
+   "joueurId": "philippe-aubertot",
+   "tournoiId": "championnat-par-equipes-journee-4-2026-11-07",
+   "date": "2026-11-08",
+   "adversaire": "Grelier Julien",
+   "clubAdv": "Saintes USSTT",
+   "pointsAdv": 742,
+   "ecart": -113,
+   "points": 4,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14349447",
+   "joueurId": "laurent-chatellier",
+   "tournoiId": "championnat-par-equipes-journee-4-2026-11-07",
+   "date": "2026-11-08",
+   "adversaire": "Laroche Laurent",
+   "clubAdv": "Saintes USSTT",
+   "pointsAdv": 702,
+   "ecart": -62,
+   "points": 5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14349444",
+   "joueurId": "philippe-aubertot",
+   "tournoiId": "championnat-par-equipes-journee-4-2026-11-07",
+   "date": "2026-11-08",
+   "adversaire": "Lopez Gabriel",
+   "clubAdv": "Saintes USSTT",
+   "pointsAdv": 752,
+   "ecart": -103,
+   "points": -8,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": true
+  },
+  {
+   "id": "14349443",
+   "joueurId": "ludovic-bacque",
+   "tournoiId": "championnat-par-equipes-journee-4-2026-11-07",
+   "date": "2026-11-08",
+   "adversaire": "Laroche Laurent",
+   "clubAdv": "Saintes USSTT",
+   "pointsAdv": 702,
+   "ecart": -86,
+   "points": -7,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": true
+  },
+  {
+   "id": "14349442",
+   "joueurId": "kevin-oliveira",
+   "tournoiId": "championnat-par-equipes-journee-4-2026-11-07",
+   "date": "2026-11-08",
+   "adversaire": "Grelier Julien",
+   "clubAdv": "Saintes USSTT",
+   "pointsAdv": 742,
+   "ecart": -116,
+   "points": 4,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14349441",
+   "joueurId": "laurent-chatellier",
+   "tournoiId": "championnat-par-equipes-journee-4-2026-11-07",
+   "date": "2026-11-08",
+   "adversaire": "Salesse Mathieu",
+   "clubAdv": "Saintes USSTT",
+   "pointsAdv": 837.75,
+   "ecart": 73.8,
+   "points": -4,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14349440",
+   "joueurId": "ludovic-bacque",
+   "tournoiId": "championnat-par-equipes-journee-4-2026-11-07",
+   "date": "2026-11-08",
+   "adversaire": "Lopez Gabriel",
+   "clubAdv": "Saintes USSTT",
+   "pointsAdv": 752,
+   "ecart": -36,
+   "points": 5.5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14349439",
+   "joueurId": "philippe-aubertot",
+   "tournoiId": "championnat-par-equipes-journee-4-2026-11-07",
+   "date": "2026-11-08",
+   "adversaire": "Laroche Laurent",
+   "clubAdv": "Saintes USSTT",
+   "pointsAdv": 702,
+   "ecart": -153,
+   "points": 3,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14349438",
+   "joueurId": "kevin-oliveira",
+   "tournoiId": "championnat-par-equipes-journee-4-2026-11-07",
+   "date": "2026-11-08",
+   "adversaire": "Salesse Mathieu",
+   "clubAdv": "Saintes USSTT",
+   "pointsAdv": 837.75,
+   "ecart": -20.2,
+   "points": 6,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14349437",
+   "joueurId": "laurent-chatellier",
+   "tournoiId": "championnat-par-equipes-journee-4-2026-11-07",
+   "date": "2026-11-08",
+   "adversaire": "Grelier Julien",
+   "clubAdv": "Saintes USSTT",
+   "pointsAdv": 742,
+   "ecart": -22,
+   "points": 6,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14348348",
+   "joueurId": "michael-moreau",
+   "tournoiId": "championnat-par-equipes-journee-4-2026-11-07",
+   "date": "2026-11-08",
+   "adversaire": "Moravec Mickael",
+   "clubAdv": "Marans-Courcon ALTT",
+   "pointsAdv": 1107.379882813,
+   "ecart": 32.9,
+   "points": -4.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14348347",
+   "joueurId": "loic-fouquet",
+   "tournoiId": "championnat-par-equipes-journee-4-2026-11-07",
+   "date": "2026-11-08",
+   "adversaire": "Lacoste Aribaud Florian",
+   "clubAdv": "Marans-Courcon ALTT",
+   "pointsAdv": 919.5,
+   "ecart": -211.5,
+   "points": 2,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14348346",
+   "joueurId": "jonathan-gomes",
+   "tournoiId": "championnat-par-equipes-journee-4-2026-11-07",
+   "date": "2026-11-08",
+   "adversaire": "Arnaud Antony",
+   "clubAdv": "Marans-Courcon ALTT",
+   "pointsAdv": 785,
+   "ecart": -219.5,
+   "points": 2,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14348345",
+   "joueurId": "marc-autusse",
+   "tournoiId": "championnat-par-equipes-journee-4-2026-11-07",
+   "date": "2026-11-08",
+   "adversaire": "Jouanel Olivier",
+   "clubAdv": "Marans-Courcon ALTT",
+   "pointsAdv": 960.25,
+   "ecart": -372.7,
+   "points": 1,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14348342",
+   "joueurId": "michael-moreau",
+   "tournoiId": "championnat-par-equipes-journee-4-2026-11-07",
+   "date": "2026-11-08",
+   "adversaire": "Arnaud Antony",
+   "clubAdv": "Marans-Courcon ALTT",
+   "pointsAdv": 785,
+   "ecart": -289.5,
+   "points": -12.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": true
+  },
+  {
+   "id": "14348341",
+   "joueurId": "marc-autusse",
+   "tournoiId": "championnat-par-equipes-journee-4-2026-11-07",
+   "date": "2026-11-08",
+   "adversaire": "Lacoste Aribaud Florian",
+   "clubAdv": "Marans-Courcon ALTT",
+   "pointsAdv": 919.5,
+   "ecart": -413.5,
+   "points": 0.5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14348340",
+   "joueurId": "jonathan-gomes",
+   "tournoiId": "championnat-par-equipes-journee-4-2026-11-07",
+   "date": "2026-11-08",
+   "adversaire": "Moravec Mickael",
+   "clubAdv": "Marans-Courcon ALTT",
+   "pointsAdv": 1107.379882813,
+   "ecart": 102.9,
+   "points": 10,
+   "estime": false,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "14348339",
+   "joueurId": "loic-fouquet",
+   "tournoiId": "championnat-par-equipes-journee-4-2026-11-07",
+   "date": "2026-11-08",
+   "adversaire": "Jouanel Olivier",
+   "clubAdv": "Marans-Courcon ALTT",
+   "pointsAdv": 960.25,
+   "ecart": -170.7,
+   "points": 3,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14348338",
+   "joueurId": "michael-moreau",
+   "tournoiId": "championnat-par-equipes-journee-4-2026-11-07",
+   "date": "2026-11-08",
+   "adversaire": "Lacoste Aribaud Florian",
+   "clubAdv": "Marans-Courcon ALTT",
+   "pointsAdv": 919.5,
+   "ecart": -155,
+   "points": 3,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14348337",
+   "joueurId": "marc-autusse",
+   "tournoiId": "championnat-par-equipes-journee-4-2026-11-07",
+   "date": "2026-11-08",
+   "adversaire": "Arnaud Antony",
+   "clubAdv": "Marans-Courcon ALTT",
+   "pointsAdv": 785,
+   "ecart": -548,
+   "points": 0,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14348336",
+   "joueurId": "loic-fouquet",
+   "tournoiId": "championnat-par-equipes-journee-4-2026-11-07",
+   "date": "2026-11-08",
+   "adversaire": "Moravec Mickael",
+   "clubAdv": "Marans-Courcon ALTT",
+   "pointsAdv": 1107.379882813,
+   "ecart": -23.6,
+   "points": 6,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14348335",
+   "joueurId": "jonathan-gomes",
+   "tournoiId": "championnat-par-equipes-journee-4-2026-11-07",
+   "date": "2026-11-08",
+   "adversaire": "Jouanel Olivier",
+   "clubAdv": "Marans-Courcon ALTT",
+   "pointsAdv": 960.25,
+   "ecart": -44.2,
+   "points": 5.5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14348240",
+   "joueurId": "olivier-roy",
+   "tournoiId": "championnat-par-equipes-journee-4-2026-11-07",
+   "date": "2026-11-08",
+   "adversaire": "Foucrier Eric",
+   "clubAdv": "Marans-Courcon ALTT",
+   "pointsAdv": 587.5,
+   "ecart": -1.2,
+   "points": -5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": true
+  },
+  {
+   "id": "14348239",
+   "joueurId": "thomas-gaston",
+   "tournoiId": "championnat-par-equipes-journee-4-2026-11-07",
+   "date": "2026-11-08",
+   "adversaire": "Boiteux Eyden",
+   "clubAdv": "Marans-Courcon ALTT",
+   "pointsAdv": 542.5,
+   "ecart": -5.5,
+   "points": 6,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14348238",
+   "joueurId": "amaury-carteau",
+   "tournoiId": "championnat-par-equipes-journee-4-2026-11-07",
+   "date": "2026-11-08",
+   "adversaire": "Lacoste-Aribaud Andrea",
+   "clubAdv": "Marans-Courcon ALTT",
+   "pointsAdv": 513.5,
+   "ecart": -75,
+   "points": 5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14348237",
+   "joueurId": "ludovic-carteau",
+   "tournoiId": "championnat-par-equipes-journee-4-2026-11-07",
+   "date": "2026-11-08",
+   "adversaire": "Bonneau Catherine",
+   "clubAdv": "Marans-Courcon ALTT",
+   "pointsAdv": 563.5,
+   "ecart": 63.5,
+   "points": -4,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14348234",
+   "joueurId": "amaury-carteau",
+   "tournoiId": "championnat-par-equipes-journee-4-2026-11-07",
+   "date": "2026-11-08",
+   "adversaire": "Foucrier Eric",
+   "clubAdv": "Marans-Courcon ALTT",
+   "pointsAdv": 587.5,
+   "ecart": -1,
+   "points": -5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": true
+  },
+  {
+   "id": "14348233",
+   "joueurId": "thomas-gaston",
+   "tournoiId": "championnat-par-equipes-journee-4-2026-11-07",
+   "date": "2026-11-08",
+   "adversaire": "Bonneau Catherine",
+   "clubAdv": "Marans-Courcon ALTT",
+   "pointsAdv": 563.5,
+   "ecart": 15.5,
+   "points": 6,
+   "estime": false,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "14348232",
+   "joueurId": "olivier-roy",
+   "tournoiId": "championnat-par-equipes-journee-4-2026-11-07",
+   "date": "2026-11-08",
+   "adversaire": "Lacoste-Aribaud Andrea",
+   "clubAdv": "Marans-Courcon ALTT",
+   "pointsAdv": 513.5,
+   "ecart": -75.2,
+   "points": 5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14348231",
+   "joueurId": "ludovic-carteau",
+   "tournoiId": "championnat-par-equipes-journee-4-2026-11-07",
+   "date": "2026-11-08",
+   "adversaire": "Boiteux Eyden",
+   "clubAdv": "Marans-Courcon ALTT",
+   "pointsAdv": 542.5,
+   "ecart": 42.5,
+   "points": -4.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14348230",
+   "joueurId": "thomas-gaston",
+   "tournoiId": "championnat-par-equipes-journee-4-2026-11-07",
+   "date": "2026-11-08",
+   "adversaire": "Foucrier Eric",
+   "clubAdv": "Marans-Courcon ALTT",
+   "pointsAdv": 587.5,
+   "ecart": 39.5,
+   "points": -4.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14348229",
+   "joueurId": "amaury-carteau",
+   "tournoiId": "championnat-par-equipes-journee-4-2026-11-07",
+   "date": "2026-11-08",
+   "adversaire": "Bonneau Catherine",
+   "clubAdv": "Marans-Courcon ALTT",
+   "pointsAdv": 563.5,
+   "ecart": -25,
+   "points": 5.5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14348228",
+   "joueurId": "olivier-roy",
+   "tournoiId": "championnat-par-equipes-journee-4-2026-11-07",
+   "date": "2026-11-08",
+   "adversaire": "Boiteux Eyden",
+   "clubAdv": "Marans-Courcon ALTT",
+   "pointsAdv": 542.5,
+   "ecart": -46.2,
+   "points": -6,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": true
+  },
+  {
+   "id": "14348227",
+   "joueurId": "ludovic-carteau",
+   "tournoiId": "championnat-par-equipes-journee-4-2026-11-07",
+   "date": "2026-11-08",
+   "adversaire": "Lacoste-Aribaud Andrea",
+   "clubAdv": "Marans-Courcon ALTT",
+   "pointsAdv": 513.5,
+   "ecart": 13.5,
+   "points": -5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14345822",
+   "joueurId": "olivier-renaud",
+   "tournoiId": "championnat-par-equipes-journee-4-2026-11-07",
+   "date": "2026-11-08",
+   "adversaire": "Arnaud Romaric",
+   "clubAdv": "T.T. Echillais",
+   "pointsAdv": 667.875,
+   "ecart": -187.1,
+   "points": 3,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14345821",
+   "joueurId": "james-morisse",
+   "tournoiId": "championnat-par-equipes-journee-4-2026-11-07",
+   "date": "2026-11-08",
+   "adversaire": "Rivaud Christian",
+   "clubAdv": "T.T. Echillais",
+   "pointsAdv": 583.5,
+   "ecart": -294.5,
+   "points": 2,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14345820",
+   "joueurId": "simon-roy",
+   "tournoiId": "championnat-par-equipes-journee-4-2026-11-07",
+   "date": "2026-11-08",
+   "adversaire": "Polvent Claude",
+   "clubAdv": "T.T. Echillais",
+   "pointsAdv": 788,
+   "ecart": 11.3,
+   "points": 6,
+   "estime": false,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "14345819",
+   "joueurId": "emmanuel-mary",
+   "tournoiId": "championnat-par-equipes-journee-4-2026-11-07",
+   "date": "2026-11-08",
+   "adversaire": "Dromer Rémy",
+   "clubAdv": "T.T. Echillais",
+   "pointsAdv": 874,
+   "ecart": 48.3,
+   "points": -4.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14345816",
+   "joueurId": "olivier-renaud",
+   "tournoiId": "championnat-par-equipes-journee-4-2026-11-07",
+   "date": "2026-11-08",
+   "adversaire": "Polvent Claude",
+   "clubAdv": "T.T. Echillais",
+   "pointsAdv": 788,
+   "ecart": -67,
+   "points": 5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14345815",
+   "joueurId": "emmanuel-mary",
+   "tournoiId": "championnat-par-equipes-journee-4-2026-11-07",
+   "date": "2026-11-08",
+   "adversaire": "Rivaud Christian",
+   "clubAdv": "T.T. Echillais",
+   "pointsAdv": 583.5,
+   "ecart": -242.2,
+   "points": 2,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14345814",
+   "joueurId": "simon-roy",
+   "tournoiId": "championnat-par-equipes-journee-4-2026-11-07",
+   "date": "2026-11-08",
+   "adversaire": "Arnaud Romaric",
+   "clubAdv": "T.T. Echillais",
+   "pointsAdv": 667.875,
+   "ecart": -108.9,
+   "points": 4,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14345813",
+   "joueurId": "james-morisse",
+   "tournoiId": "championnat-par-equipes-journee-4-2026-11-07",
+   "date": "2026-11-08",
+   "adversaire": "Dromer Rémy",
+   "clubAdv": "T.T. Echillais",
+   "pointsAdv": 874,
+   "ecart": -4,
+   "points": -5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": true
+  },
+  {
+   "id": "14345812",
+   "joueurId": "olivier-renaud",
+   "tournoiId": "championnat-par-equipes-journee-4-2026-11-07",
+   "date": "2026-11-08",
+   "adversaire": "Rivaud Christian",
+   "clubAdv": "T.T. Echillais",
+   "pointsAdv": 583.5,
+   "ecart": -271.5,
+   "points": 2,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14345811",
+   "joueurId": "emmanuel-mary",
+   "tournoiId": "championnat-par-equipes-journee-4-2026-11-07",
+   "date": "2026-11-08",
+   "adversaire": "Polvent Claude",
+   "clubAdv": "T.T. Echillais",
+   "pointsAdv": 788,
+   "ecart": -37.7,
+   "points": 5.5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14345810",
+   "joueurId": "james-morisse",
+   "tournoiId": "championnat-par-equipes-journee-4-2026-11-07",
+   "date": "2026-11-08",
+   "adversaire": "Arnaud Romaric",
+   "clubAdv": "T.T. Echillais",
+   "pointsAdv": 667.875,
+   "ecart": -210.1,
+   "points": 2,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14345809",
+   "joueurId": "simon-roy",
+   "tournoiId": "championnat-par-equipes-journee-4-2026-11-07",
+   "date": "2026-11-08",
+   "adversaire": "Dromer Rémy",
+   "clubAdv": "T.T. Echillais",
+   "pointsAdv": 874,
+   "ecart": 97.3,
+   "points": 8,
+   "estime": false,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "14325982",
+   "joueurId": "alexandre-dang",
+   "tournoiId": "championnat-par-equipes-journee-4-2026-11-07",
+   "date": "2026-11-07",
+   "adversaire": "De Vendeuil Remi",
+   "clubAdv": "Poitiers TTACC 86",
+   "pointsAdv": 1118,
+   "ecart": -84.5,
+   "points": -7,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": true
+  },
+  {
+   "id": "14325981",
+   "joueurId": "jean-yves-louarn",
+   "tournoiId": "championnat-par-equipes-journee-4-2026-11-07",
+   "date": "2026-11-07",
+   "adversaire": "Bellanger Elliot",
+   "clubAdv": "Poitiers TTACC 86",
+   "pointsAdv": 1009.879882813,
+   "ecart": -324.6,
+   "points": 1,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14325980",
+   "joueurId": "thierry-abgrall",
+   "tournoiId": "championnat-par-equipes-journee-4-2026-11-07",
+   "date": "2026-11-07",
+   "adversaire": "Gougis Frederique",
+   "clubAdv": "Poitiers TTACC 86",
+   "pointsAdv": 1236.129882813,
+   "ecart": -242.4,
+   "points": 2,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14325979",
+   "joueurId": "anthony-morvan",
+   "tournoiId": "championnat-par-equipes-journee-4-2026-11-07",
+   "date": "2026-11-07",
+   "adversaire": "Brossard Yohann",
+   "clubAdv": "Poitiers TTACC 86",
+   "pointsAdv": 1298.5,
+   "ecart": -52.5,
+   "points": 5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14325976",
+   "joueurId": "thierry-abgrall",
+   "tournoiId": "championnat-par-equipes-journee-4-2026-11-07",
+   "date": "2026-11-07",
+   "adversaire": "De Vendeuil Remi",
+   "clubAdv": "Poitiers TTACC 86",
+   "pointsAdv": 1118,
+   "ecart": -360.5,
+   "points": 1,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14325975",
+   "joueurId": "jean-yves-louarn",
+   "tournoiId": "championnat-par-equipes-journee-4-2026-11-07",
+   "date": "2026-11-07",
+   "adversaire": "Brossard Yohann",
+   "clubAdv": "Poitiers TTACC 86",
+   "pointsAdv": 1298.5,
+   "ecart": -36,
+   "points": 5.5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14325974",
+   "joueurId": "alexandre-dang",
+   "tournoiId": "championnat-par-equipes-journee-4-2026-11-07",
+   "date": "2026-11-07",
+   "adversaire": "Gougis Frederique",
+   "clubAdv": "Poitiers TTACC 86",
+   "pointsAdv": 1236.129882813,
+   "ecart": 33.6,
+   "points": 7,
+   "estime": false,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "14325973",
+   "joueurId": "anthony-morvan",
+   "tournoiId": "championnat-par-equipes-journee-4-2026-11-07",
+   "date": "2026-11-07",
+   "adversaire": "Bellanger Elliot",
+   "clubAdv": "Poitiers TTACC 86",
+   "pointsAdv": 1009.879882813,
+   "ecart": -341.1,
+   "points": 1,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14325972",
+   "joueurId": "jean-yves-louarn",
+   "tournoiId": "championnat-par-equipes-journee-4-2026-11-07",
+   "date": "2026-11-07",
+   "adversaire": "De Vendeuil Remi",
+   "clubAdv": "Poitiers TTACC 86",
+   "pointsAdv": 1118,
+   "ecart": -216.5,
+   "points": 2,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14325971",
+   "joueurId": "thierry-abgrall",
+   "tournoiId": "championnat-par-equipes-journee-4-2026-11-07",
+   "date": "2026-11-07",
+   "adversaire": "Brossard Yohann",
+   "clubAdv": "Poitiers TTACC 86",
+   "pointsAdv": 1298.5,
+   "ecart": -180,
+   "points": 3,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14325970",
+   "joueurId": "alexandre-dang",
+   "tournoiId": "championnat-par-equipes-journee-4-2026-11-07",
+   "date": "2026-11-07",
+   "adversaire": "Bellanger Elliot",
+   "clubAdv": "Poitiers TTACC 86",
+   "pointsAdv": 1009.879882813,
+   "ecart": -192.6,
+   "points": 3,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14325969",
+   "joueurId": "anthony-morvan",
+   "tournoiId": "championnat-par-equipes-journee-4-2026-11-07",
+   "date": "2026-11-07",
+   "adversaire": "Gougis Frederique",
+   "clubAdv": "Poitiers TTACC 86",
+   "pointsAdv": 1236.129882813,
+   "ecart": -114.9,
+   "points": 4,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14258169",
+   "joueurId": "alexis-herve",
+   "tournoiId": "tournoi-de-bazeilles-2026-10-31",
+   "date": "2026-10-31",
+   "adversaire": "Fafet Florentin",
+   "clubAdv": "FOURMIES PPC",
+   "pointsAdv": 805.375,
+   "ecart": 208.4,
+   "points": -0.7,
+   "estime": true,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14258167",
+   "joueurId": "alexis-herve",
+   "tournoiId": "tournoi-de-bazeilles-2026-10-31",
+   "date": "2026-10-31",
+   "adversaire": "Herve Sebastien",
+   "clubAdv": "SAINS RICHAUMONT TT",
+   "pointsAdv": 677.625,
+   "ecart": 80.6,
+   "points": 6,
+   "estime": true,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "14258149",
+   "joueurId": "alexis-herve",
+   "tournoiId": "tournoi-de-bazeilles-2026-10-31",
+   "date": "2026-10-31",
+   "adversaire": "Hontang Benoit",
+   "clubAdv": "Les Loups de DAMVILLERS ASTT",
+   "pointsAdv": 640.25,
+   "ecart": 43.3,
+   "points": -3.4,
+   "estime": true,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14258098",
+   "joueurId": "alexis-herve",
+   "tournoiId": "tournoi-de-bazeilles-2026-10-31",
+   "date": "2026-10-31",
+   "adversaire": "Lefebvre Matthieu",
+   "clubAdv": "SAINS RICHAUMONT TT",
+   "pointsAdv": 695.125,
+   "ecart": 98.1,
+   "points": 6,
+   "estime": true,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "14258097",
+   "joueurId": "alexis-herve",
+   "tournoiId": "tournoi-de-bazeilles-2026-10-31",
+   "date": "2026-10-31",
+   "adversaire": "Hontang Benoit",
+   "clubAdv": "Les Loups de DAMVILLERS ASTT",
+   "pointsAdv": 640.25,
+   "ecart": 43.3,
+   "points": -3.4,
+   "estime": true,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14258066",
+   "joueurId": "alexis-herve",
+   "tournoiId": "tournoi-de-bazeilles-2026-10-31",
+   "date": "2026-10-31",
+   "adversaire": "Cienki Fostier Nathalie",
+   "clubAdv": "LES MAZURES TT",
+   "pointsAdv": 635,
+   "ecart": 38,
+   "points": 5.3,
+   "estime": true,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "14258059",
+   "joueurId": "alexis-herve",
+   "tournoiId": "tournoi-de-bazeilles-2026-10-31",
+   "date": "2026-10-31",
+   "adversaire": "Batiste Quentin",
+   "clubAdv": "PING SAINT MICHEL SUR ORGE",
+   "pointsAdv": 761.75,
+   "ecart": 164.8,
+   "points": -1.5,
+   "estime": true,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14163948",
+   "joueurId": "thomas-gaston",
+   "tournoiId": "championnat-par-equipes-journee-3-2026-10-17",
+   "date": "2026-10-18",
+   "adversaire": "Michelet Guy",
+   "clubAdv": "Fouras CP",
+   "pointsAdv": 760.5,
+   "ecart": 212.5,
+   "points": -1,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14163947",
+   "joueurId": "olivier-roy",
+   "tournoiId": "championnat-par-equipes-journee-3-2026-10-17",
+   "date": "2026-10-18",
+   "adversaire": "Melle Fredy",
+   "clubAdv": "Fouras CP",
+   "pointsAdv": 511.5,
+   "ecart": -77.2,
+   "points": -8,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": true
+  },
+  {
+   "id": "14163946",
+   "joueurId": "amaury-carteau",
+   "tournoiId": "championnat-par-equipes-journee-3-2026-10-17",
+   "date": "2026-10-18",
+   "adversaire": "Carnelutti Samuel",
+   "clubAdv": "Fouras CP",
+   "pointsAdv": 498,
+   "ecart": -90.5,
+   "points": 5.5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14163945",
+   "joueurId": "alexis-dore",
+   "tournoiId": "championnat-par-equipes-journee-3-2026-10-17",
+   "date": "2026-10-18",
+   "adversaire": "Miasko Mercier Gautier",
+   "clubAdv": "Fouras CP",
+   "pointsAdv": 666.625,
+   "ecart": 86.6,
+   "points": 10,
+   "estime": false,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "14163942",
+   "joueurId": "amaury-carteau",
+   "tournoiId": "championnat-par-equipes-journee-3-2026-10-17",
+   "date": "2026-10-18",
+   "adversaire": "Michelet Guy",
+   "clubAdv": "Fouras CP",
+   "pointsAdv": 760.5,
+   "ecart": 172,
+   "points": 17,
+   "estime": false,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "14163941",
+   "joueurId": "olivier-roy",
+   "tournoiId": "championnat-par-equipes-journee-3-2026-10-17",
+   "date": "2026-10-18",
+   "adversaire": "Miasko Mercier Gautier",
+   "clubAdv": "Fouras CP",
+   "pointsAdv": 666.625,
+   "ecart": 77.9,
+   "points": -4,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14163940",
+   "joueurId": "thomas-gaston",
+   "tournoiId": "championnat-par-equipes-journee-3-2026-10-17",
+   "date": "2026-10-18",
+   "adversaire": "Carnelutti Samuel",
+   "clubAdv": "Fouras CP",
+   "pointsAdv": 498,
+   "ecart": -50,
+   "points": 6,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14163939",
+   "joueurId": "alexis-dore",
+   "tournoiId": "championnat-par-equipes-journee-3-2026-10-17",
+   "date": "2026-10-18",
+   "adversaire": "Melle Fredy",
+   "clubAdv": "Fouras CP",
+   "pointsAdv": 511.5,
+   "ecart": -68.5,
+   "points": 5.5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14163938",
+   "joueurId": "olivier-roy",
+   "tournoiId": "championnat-par-equipes-journee-3-2026-10-17",
+   "date": "2026-10-18",
+   "adversaire": "Michelet Guy",
+   "clubAdv": "Fouras CP",
+   "pointsAdv": 760.5,
+   "ecart": 171.8,
+   "points": -2,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14163937",
+   "joueurId": "amaury-carteau",
+   "tournoiId": "championnat-par-equipes-journee-3-2026-10-17",
+   "date": "2026-10-18",
+   "adversaire": "Miasko Mercier Gautier",
+   "clubAdv": "Fouras CP",
+   "pointsAdv": 666.625,
+   "ecart": 78.1,
+   "points": 13,
+   "estime": false,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "14163936",
+   "joueurId": "thomas-gaston",
+   "tournoiId": "championnat-par-equipes-journee-3-2026-10-17",
+   "date": "2026-10-18",
+   "adversaire": "Melle Fredy",
+   "clubAdv": "Fouras CP",
+   "pointsAdv": 511.5,
+   "ecart": -36.5,
+   "points": -5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": true
+  },
+  {
+   "id": "14163935",
+   "joueurId": "alexis-dore",
+   "tournoiId": "championnat-par-equipes-journee-3-2026-10-17",
+   "date": "2026-10-18",
+   "adversaire": "Carnelutti Samuel",
+   "clubAdv": "Fouras CP",
+   "pointsAdv": 498,
+   "ecart": -82,
+   "points": 5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14163916",
+   "joueurId": "philippe-helaine",
+   "tournoiId": "championnat-par-equipes-journee-3-2026-10-17",
+   "date": "2026-10-18",
+   "adversaire": "Marcq Didier",
+   "clubAdv": "Atlantique Tennis de Table 17",
+   "pointsAdv": 645,
+   "ecart": -9.5,
+   "points": -6,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": true
+  },
+  {
+   "id": "14163915",
+   "joueurId": "hubert-calvez",
+   "tournoiId": "championnat-par-equipes-journee-3-2026-10-17",
+   "date": "2026-10-18",
+   "adversaire": "Corgnac Julien",
+   "clubAdv": "Atlantique Tennis de Table 17",
+   "pointsAdv": 777,
+   "ecart": 33,
+   "points": 6,
+   "estime": false,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "14163914",
+   "joueurId": "alexandre-babovic",
+   "tournoiId": "championnat-par-equipes-journee-3-2026-10-17",
+   "date": "2026-10-18",
+   "adversaire": "Guiot Célestin",
+   "clubAdv": "Atlantique Tennis de Table 17",
+   "pointsAdv": 714,
+   "ecart": -121,
+   "points": -10,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": true
+  },
+  {
+   "id": "14163913",
+   "joueurId": "hugo-dore",
+   "tournoiId": "championnat-par-equipes-journee-3-2026-10-17",
+   "date": "2026-10-18",
+   "adversaire": "Micheaud Christian",
+   "clubAdv": "Atlantique Tennis de Table 17",
+   "pointsAdv": 640,
+   "ecart": 26.5,
+   "points": 6,
+   "estime": false,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "14163910",
+   "joueurId": "alexandre-babovic",
+   "tournoiId": "championnat-par-equipes-journee-3-2026-10-17",
+   "date": "2026-10-18",
+   "adversaire": "Marcq Didier",
+   "clubAdv": "Atlantique Tennis de Table 17",
+   "pointsAdv": 645,
+   "ecart": -190,
+   "points": 2,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14163909",
+   "joueurId": "hubert-calvez",
+   "tournoiId": "championnat-par-equipes-journee-3-2026-10-17",
+   "date": "2026-10-18",
+   "adversaire": "Micheaud Christian",
+   "clubAdv": "Atlantique Tennis de Table 17",
+   "pointsAdv": 640,
+   "ecart": -104,
+   "points": -8,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": true
+  },
+  {
+   "id": "14163908",
+   "joueurId": "philippe-helaine",
+   "tournoiId": "championnat-par-equipes-journee-3-2026-10-17",
+   "date": "2026-10-18",
+   "adversaire": "Guiot Célestin",
+   "clubAdv": "Atlantique Tennis de Table 17",
+   "pointsAdv": 714,
+   "ecart": 59.5,
+   "points": -5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14163907",
+   "joueurId": "hugo-dore",
+   "tournoiId": "championnat-par-equipes-journee-3-2026-10-17",
+   "date": "2026-10-18",
+   "adversaire": "Corgnac Julien",
+   "clubAdv": "Atlantique Tennis de Table 17",
+   "pointsAdv": 777,
+   "ecart": 163.5,
+   "points": -2,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14163906",
+   "joueurId": "hubert-calvez",
+   "tournoiId": "championnat-par-equipes-journee-3-2026-10-17",
+   "date": "2026-10-18",
+   "adversaire": "Marcq Didier",
+   "clubAdv": "Atlantique Tennis de Table 17",
+   "pointsAdv": 645,
+   "ecart": -99,
+   "points": -8,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": true
+  },
+  {
+   "id": "14163905",
+   "joueurId": "alexandre-babovic",
+   "tournoiId": "championnat-par-equipes-journee-3-2026-10-17",
+   "date": "2026-10-18",
+   "adversaire": "Micheaud Christian",
+   "clubAdv": "Atlantique Tennis de Table 17",
+   "pointsAdv": 640,
+   "ecart": -195,
+   "points": 2,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14163904",
+   "joueurId": "philippe-helaine",
+   "tournoiId": "championnat-par-equipes-journee-3-2026-10-17",
+   "date": "2026-10-18",
+   "adversaire": "Corgnac Julien",
+   "clubAdv": "Atlantique Tennis de Table 17",
+   "pointsAdv": 777,
+   "ecart": 122.5,
+   "points": -3,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14163903",
+   "joueurId": "hugo-dore",
+   "tournoiId": "championnat-par-equipes-journee-3-2026-10-17",
+   "date": "2026-10-18",
+   "adversaire": "Guiot Célestin",
+   "clubAdv": "Atlantique Tennis de Table 17",
+   "pointsAdv": 714,
+   "ecart": 100.5,
+   "points": -4,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14163902",
+   "joueurId": "james-morisse",
+   "tournoiId": "championnat-par-equipes-journee-3-2026-10-17",
+   "date": "2026-10-18",
+   "adversaire": "Fettu Patrick",
+   "clubAdv": "Atlantique Tennis de Table 17",
+   "pointsAdv": 709,
+   "ecart": -169,
+   "points": 4,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14163901",
+   "joueurId": "simon-roy",
+   "tournoiId": "championnat-par-equipes-journee-3-2026-10-17",
+   "date": "2026-10-18",
+   "adversaire": "Stouvenot Bruno",
+   "clubAdv": "Atlantique Tennis de Table 17",
+   "pointsAdv": 643.5,
+   "ecart": -133.2,
+   "points": 5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14163900",
+   "joueurId": "olivier-renaud",
+   "tournoiId": "championnat-par-equipes-journee-3-2026-10-17",
+   "date": "2026-10-18",
+   "adversaire": "Ternoir Christian",
+   "clubAdv": "Atlantique Tennis de Table 17",
+   "pointsAdv": 772.5,
+   "ecart": -82.5,
+   "points": 5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14163899",
+   "joueurId": "thomas-deveaux",
+   "tournoiId": "championnat-par-equipes-journee-3-2026-10-17",
+   "date": "2026-10-18",
+   "adversaire": "Leblond Mathilde",
+   "clubAdv": "Atlantique Tennis de Table 17",
+   "pointsAdv": 629,
+   "ecart": -157,
+   "points": 4,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14163896",
+   "joueurId": "james-morisse",
+   "tournoiId": "championnat-par-equipes-journee-3-2026-10-17",
+   "date": "2026-10-18",
+   "adversaire": "Ternoir Christian",
+   "clubAdv": "Atlantique Tennis de Table 17",
+   "pointsAdv": 772.5,
+   "ecart": -105.5,
+   "points": 5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14163895",
+   "joueurId": "thomas-deveaux",
+   "tournoiId": "championnat-par-equipes-journee-3-2026-10-17",
+   "date": "2026-10-18",
+   "adversaire": "Stouvenot Bruno",
+   "clubAdv": "Atlantique Tennis de Table 17",
+   "pointsAdv": 643.5,
+   "ecart": -142.5,
+   "points": 5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14163894",
+   "joueurId": "olivier-renaud",
+   "tournoiId": "championnat-par-equipes-journee-3-2026-10-17",
+   "date": "2026-10-18",
+   "adversaire": "Fettu Patrick",
+   "clubAdv": "Atlantique Tennis de Table 17",
+   "pointsAdv": 709,
+   "ecart": -146,
+   "points": 4,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14163893",
+   "joueurId": "simon-roy",
+   "tournoiId": "championnat-par-equipes-journee-3-2026-10-17",
+   "date": "2026-10-18",
+   "adversaire": "Leblond Mathilde",
+   "clubAdv": "Atlantique Tennis de Table 17",
+   "pointsAdv": 629,
+   "ecart": -147.7,
+   "points": -8,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": true
+  },
+  {
+   "id": "14163892",
+   "joueurId": "james-morisse",
+   "tournoiId": "championnat-par-equipes-journee-3-2026-10-17",
+   "date": "2026-10-18",
+   "adversaire": "Stouvenot Bruno",
+   "clubAdv": "Atlantique Tennis de Table 17",
+   "pointsAdv": 643.5,
+   "ecart": -234.5,
+   "points": 3,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14163891",
+   "joueurId": "thomas-deveaux",
+   "tournoiId": "championnat-par-equipes-journee-3-2026-10-17",
+   "date": "2026-10-18",
+   "adversaire": "Ternoir Christian",
+   "clubAdv": "Atlantique Tennis de Table 17",
+   "pointsAdv": 772.5,
+   "ecart": -13.5,
+   "points": 7,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14163890",
+   "joueurId": "simon-roy",
+   "tournoiId": "championnat-par-equipes-journee-3-2026-10-17",
+   "date": "2026-10-18",
+   "adversaire": "Fettu Patrick",
+   "clubAdv": "Atlantique Tennis de Table 17",
+   "pointsAdv": 709,
+   "ecart": -67.7,
+   "points": 6,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14163889",
+   "joueurId": "olivier-renaud",
+   "tournoiId": "championnat-par-equipes-journee-3-2026-10-17",
+   "date": "2026-10-18",
+   "adversaire": "Leblond Mathilde",
+   "clubAdv": "Atlantique Tennis de Table 17",
+   "pointsAdv": 629,
+   "ecart": -226,
+   "points": 2,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14163860",
+   "joueurId": "mathieu-alves",
+   "tournoiId": "championnat-par-equipes-journee-3-2026-10-17",
+   "date": "2026-10-18",
+   "adversaire": "Courson Alain",
+   "clubAdv": "Aigrefeuille CP",
+   "pointsAdv": 756,
+   "ecart": -248,
+   "points": 2,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14163859",
+   "joueurId": "loic-fouquet",
+   "tournoiId": "championnat-par-equipes-journee-3-2026-10-17",
+   "date": "2026-10-18",
+   "adversaire": "Maupu Mathis",
+   "clubAdv": "Aigrefeuille CP",
+   "pointsAdv": 559.25,
+   "ecart": -571.7,
+   "points": 0,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14163858",
+   "joueurId": "arnaud-pineau",
+   "tournoiId": "championnat-par-equipes-journee-3-2026-10-17",
+   "date": "2026-10-18",
+   "adversaire": "Alenda Jerome",
+   "clubAdv": "Aigrefeuille CP",
+   "pointsAdv": 995,
+   "ecart": -154,
+   "points": 5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14163857",
+   "joueurId": "jonathan-gomes",
+   "tournoiId": "championnat-par-equipes-journee-3-2026-10-17",
+   "date": "2026-10-18",
+   "adversaire": "Gauzy Valentin",
+   "clubAdv": "Aigrefeuille CP",
+   "pointsAdv": 1200,
+   "ecart": 195.5,
+   "points": -2,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14163854",
+   "joueurId": "mathieu-alves",
+   "tournoiId": "championnat-par-equipes-journee-3-2026-10-17",
+   "date": "2026-10-18",
+   "adversaire": "Alenda Jerome",
+   "clubAdv": "Aigrefeuille CP",
+   "pointsAdv": 995,
+   "ecart": -9,
+   "points": 6,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14163853",
+   "joueurId": "jonathan-gomes",
+   "tournoiId": "championnat-par-equipes-journee-3-2026-10-17",
+   "date": "2026-10-18",
+   "adversaire": "Maupu Mathis",
+   "clubAdv": "Aigrefeuille CP",
+   "pointsAdv": 559.25,
+   "ecart": -445.2,
+   "points": 0.5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14163852",
+   "joueurId": "arnaud-pineau",
+   "tournoiId": "championnat-par-equipes-journee-3-2026-10-17",
+   "date": "2026-10-18",
+   "adversaire": "Courson Alain",
+   "clubAdv": "Aigrefeuille CP",
+   "pointsAdv": 756,
+   "ecart": -393,
+   "points": 1,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14163851",
+   "joueurId": "loic-fouquet",
+   "tournoiId": "championnat-par-equipes-journee-3-2026-10-17",
+   "date": "2026-10-18",
+   "adversaire": "Gauzy Valentin",
+   "clubAdv": "Aigrefeuille CP",
+   "pointsAdv": 1200,
+   "ecart": 69,
+   "points": -4,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14163850",
+   "joueurId": "mathieu-alves",
+   "tournoiId": "championnat-par-equipes-journee-3-2026-10-17",
+   "date": "2026-10-18",
+   "adversaire": "Maupu Mathis",
+   "clubAdv": "Aigrefeuille CP",
+   "pointsAdv": 559.25,
+   "ecart": -444.7,
+   "points": 0.5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14163849",
+   "joueurId": "jonathan-gomes",
+   "tournoiId": "championnat-par-equipes-journee-3-2026-10-17",
+   "date": "2026-10-18",
+   "adversaire": "Alenda Jerome",
+   "clubAdv": "Aigrefeuille CP",
+   "pointsAdv": 995,
+   "ecart": -9.5,
+   "points": -5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": true
+  },
+  {
+   "id": "14163848",
+   "joueurId": "loic-fouquet",
+   "tournoiId": "championnat-par-equipes-journee-3-2026-10-17",
+   "date": "2026-10-18",
+   "adversaire": "Courson Alain",
+   "clubAdv": "Aigrefeuille CP",
+   "pointsAdv": 756,
+   "ecart": -375,
+   "points": 1,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14163847",
+   "joueurId": "arnaud-pineau",
+   "tournoiId": "championnat-par-equipes-journee-3-2026-10-17",
+   "date": "2026-10-18",
+   "adversaire": "Gauzy Valentin",
+   "clubAdv": "Aigrefeuille CP",
+   "pointsAdv": 1200,
+   "ecart": 51,
+   "points": -3,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14149969",
+   "joueurId": "guillaume-charpentier",
+   "tournoiId": "championnat-par-equipes-journee-3-2026-10-17",
+   "date": "2026-10-18",
+   "adversaire": "Chat Bernard",
+   "clubAdv": "Fouras CP",
+   "pointsAdv": 529,
+   "ecart": -81.2,
+   "points": 6,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14149968",
+   "joueurId": "celian-pasquet",
+   "tournoiId": "championnat-par-equipes-journee-3-2026-10-17",
+   "date": "2026-10-18",
+   "adversaire": "Sauvage François",
+   "clubAdv": "Fouras CP",
+   "pointsAdv": 546.5,
+   "ecart": 60,
+   "points": -4.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14149967",
+   "joueurId": "johann-pineau",
+   "tournoiId": "championnat-par-equipes-journee-3-2026-10-17",
+   "date": "2026-10-18",
+   "adversaire": "Cote Benoit",
+   "clubAdv": "Fouras CP",
+   "pointsAdv": 487,
+   "ecart": -114,
+   "points": 5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14149966",
+   "joueurId": "alexis-herve",
+   "tournoiId": "championnat-par-equipes-journee-3-2026-10-17",
+   "date": "2026-10-18",
+   "adversaire": "Bleusez Bertrand",
+   "clubAdv": "Fouras CP",
+   "pointsAdv": 528,
+   "ecart": -69,
+   "points": 5,
+   "estime": true,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14149963",
+   "joueurId": "guillaume-charpentier",
+   "tournoiId": "championnat-par-equipes-journee-3-2026-10-17",
+   "date": "2026-10-18",
+   "adversaire": "Cote Benoit",
+   "clubAdv": "Fouras CP",
+   "pointsAdv": 487,
+   "ecart": -123.2,
+   "points": 5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14149962",
+   "joueurId": "alexis-herve",
+   "tournoiId": "championnat-par-equipes-journee-3-2026-10-17",
+   "date": "2026-10-18",
+   "adversaire": "Sauvage François",
+   "clubAdv": "Fouras CP",
+   "pointsAdv": 546.5,
+   "ecart": -50.5,
+   "points": 5,
+   "estime": true,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14149961",
+   "joueurId": "johann-pineau",
+   "tournoiId": "championnat-par-equipes-journee-3-2026-10-17",
+   "date": "2026-10-18",
+   "adversaire": "Chat Bernard",
+   "clubAdv": "Fouras CP",
+   "pointsAdv": 529,
+   "ecart": -72,
+   "points": 5.5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14149960",
+   "joueurId": "celian-pasquet",
+   "tournoiId": "championnat-par-equipes-journee-3-2026-10-17",
+   "date": "2026-10-18",
+   "adversaire": "Bleusez Bertrand",
+   "clubAdv": "Fouras CP",
+   "pointsAdv": 528,
+   "ecart": 41.5,
+   "points": -4.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14149959",
+   "joueurId": "guillaume-charpentier",
+   "tournoiId": "championnat-par-equipes-journee-3-2026-10-17",
+   "date": "2026-10-18",
+   "adversaire": "Sauvage François",
+   "clubAdv": "Fouras CP",
+   "pointsAdv": 546.5,
+   "ecart": -63.7,
+   "points": -5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": true
+  },
+  {
+   "id": "14149958",
+   "joueurId": "alexis-herve",
+   "tournoiId": "championnat-par-equipes-journee-3-2026-10-17",
+   "date": "2026-10-18",
+   "adversaire": "Cote Benoit",
+   "clubAdv": "Fouras CP",
+   "pointsAdv": 487,
+   "ecart": -110,
+   "points": 4,
+   "estime": true,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14149957",
+   "joueurId": "celian-pasquet",
+   "tournoiId": "championnat-par-equipes-journee-3-2026-10-17",
+   "date": "2026-10-18",
+   "adversaire": "Chat Bernard",
+   "clubAdv": "Fouras CP",
+   "pointsAdv": 529,
+   "ecart": 42.5,
+   "points": -4.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14149956",
+   "joueurId": "johann-pineau",
+   "tournoiId": "championnat-par-equipes-journee-3-2026-10-17",
+   "date": "2026-10-18",
+   "adversaire": "Bleusez Bertrand",
+   "clubAdv": "Fouras CP",
+   "pointsAdv": 528,
+   "ecart": -73,
+   "points": 5.5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14149891",
+   "joueurId": "philippe-aubertot",
+   "tournoiId": "championnat-par-equipes-journee-3-2026-10-17",
+   "date": "2026-10-18",
+   "adversaire": "Margat Patricia",
+   "clubAdv": "Fouras CP",
+   "pointsAdv": 749.5,
+   "ecart": -105.5,
+   "points": 5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14149890",
+   "joueurId": "ludovic-bacque",
+   "tournoiId": "championnat-par-equipes-journee-3-2026-10-17",
+   "date": "2026-10-18",
+   "adversaire": "Parenteau Dominique",
+   "clubAdv": "Fouras CP",
+   "pointsAdv": 747,
+   "ecart": -41,
+   "points": 5.5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14149889",
+   "joueurId": "julie-matheau",
+   "tournoiId": "championnat-par-equipes-journee-3-2026-10-17",
+   "date": "2026-10-18",
+   "adversaire": "Hillairet Eric",
+   "clubAdv": "Fouras CP",
+   "pointsAdv": 897.5,
+   "ecart": 180,
+   "points": -2,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14149888",
+   "joueurId": "christophe-noulin",
+   "tournoiId": "championnat-par-equipes-journee-3-2026-10-17",
+   "date": "2026-10-18",
+   "adversaire": "Alexandre Dominique",
+   "clubAdv": "Fouras CP",
+   "pointsAdv": 671,
+   "ecart": -313,
+   "points": 1,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14149885",
+   "joueurId": "julie-matheau",
+   "tournoiId": "championnat-par-equipes-journee-3-2026-10-17",
+   "date": "2026-10-18",
+   "adversaire": "Margat Patricia",
+   "clubAdv": "Fouras CP",
+   "pointsAdv": 749.5,
+   "ecart": 32,
+   "points": -5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14149884",
+   "joueurId": "ludovic-bacque",
+   "tournoiId": "championnat-par-equipes-journee-3-2026-10-17",
+   "date": "2026-10-18",
+   "adversaire": "Alexandre Dominique",
+   "clubAdv": "Fouras CP",
+   "pointsAdv": 671,
+   "ecart": -117,
+   "points": 5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14149883",
+   "joueurId": "philippe-aubertot",
+   "tournoiId": "championnat-par-equipes-journee-3-2026-10-17",
+   "date": "2026-10-18",
+   "adversaire": "Hillairet Eric",
+   "clubAdv": "Fouras CP",
+   "pointsAdv": 897.5,
+   "ecart": 42.5,
+   "points": -4.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14149882",
+   "joueurId": "christophe-noulin",
+   "tournoiId": "championnat-par-equipes-journee-3-2026-10-17",
+   "date": "2026-10-18",
+   "adversaire": "Parenteau Dominique",
+   "clubAdv": "Fouras CP",
+   "pointsAdv": 747,
+   "ecart": -237,
+   "points": 2,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14149881",
+   "joueurId": "ludovic-bacque",
+   "tournoiId": "championnat-par-equipes-journee-3-2026-10-17",
+   "date": "2026-10-18",
+   "adversaire": "Margat Patricia",
+   "clubAdv": "Fouras CP",
+   "pointsAdv": 749.5,
+   "ecart": -38.5,
+   "points": -6,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": true
+  },
+  {
+   "id": "14149880",
+   "joueurId": "julie-matheau",
+   "tournoiId": "championnat-par-equipes-journee-3-2026-10-17",
+   "date": "2026-10-18",
+   "adversaire": "Alexandre Dominique",
+   "clubAdv": "Fouras CP",
+   "pointsAdv": 671,
+   "ecart": -46.5,
+   "points": 5.5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14149879",
+   "joueurId": "philippe-aubertot",
+   "tournoiId": "championnat-par-equipes-journee-3-2026-10-17",
+   "date": "2026-10-18",
+   "adversaire": "Parenteau Dominique",
+   "clubAdv": "Fouras CP",
+   "pointsAdv": 747,
+   "ecart": -108,
+   "points": 5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14149878",
+   "joueurId": "christophe-noulin",
+   "tournoiId": "championnat-par-equipes-journee-3-2026-10-17",
+   "date": "2026-10-18",
+   "adversaire": "Hillairet Eric",
+   "clubAdv": "Fouras CP",
+   "pointsAdv": 897.5,
+   "ecart": -86.5,
+   "points": -8,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": true
+  },
+  {
+   "id": "14149173",
+   "joueurId": "aurelien-dazy",
+   "tournoiId": "championnat-par-equipes-journee-3-2026-10-17",
+   "date": "2026-10-18",
+   "adversaire": "Torres Bruno",
+   "clubAdv": "Angoulins TT",
+   "pointsAdv": 746,
+   "ecart": 72.5,
+   "points": -4,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14149172",
+   "joueurId": "pascal-lepeme",
+   "tournoiId": "championnat-par-equipes-journee-3-2026-10-17",
+   "date": "2026-10-18",
+   "adversaire": "Levert Marc",
+   "clubAdv": "Angoulins TT",
+   "pointsAdv": 524.5,
+   "ecart": 16,
+   "points": 7,
+   "estime": false,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "14149171",
+   "joueurId": "yannick-gouabault",
+   "tournoiId": "championnat-par-equipes-journee-3-2026-10-17",
+   "date": "2026-10-18",
+   "adversaire": "Brunet Gerard",
+   "clubAdv": "Angoulins TT",
+   "pointsAdv": 483,
+   "ecart": -130.5,
+   "points": 5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14149169",
+   "joueurId": "olivier-roussely",
+   "tournoiId": "championnat-par-equipes-journee-3-2026-10-17",
+   "date": "2026-10-18",
+   "adversaire": "Savidan Christian",
+   "clubAdv": "Angoulins TT",
+   "pointsAdv": 561,
+   "ecart": -65.2,
+   "points": 5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14149162",
+   "joueurId": "aurelien-dazy",
+   "tournoiId": "championnat-par-equipes-journee-3-2026-10-17",
+   "date": "2026-10-18",
+   "adversaire": "Brunet Gerard",
+   "clubAdv": "Angoulins TT",
+   "pointsAdv": 483,
+   "ecart": -190.5,
+   "points": 3,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14149161",
+   "joueurId": "olivier-roussely",
+   "tournoiId": "championnat-par-equipes-journee-3-2026-10-17",
+   "date": "2026-10-18",
+   "adversaire": "Levert Marc",
+   "clubAdv": "Angoulins TT",
+   "pointsAdv": 524.5,
+   "ecart": -101.7,
+   "points": 5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14149159",
+   "joueurId": "yannick-gouabault",
+   "tournoiId": "championnat-par-equipes-journee-3-2026-10-17",
+   "date": "2026-10-18",
+   "adversaire": "Torres Bruno",
+   "clubAdv": "Angoulins TT",
+   "pointsAdv": 746,
+   "ecart": 132.5,
+   "points": -3,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14149157",
+   "joueurId": "pascal-lepeme",
+   "tournoiId": "championnat-par-equipes-journee-3-2026-10-17",
+   "date": "2026-10-18",
+   "adversaire": "Savidan Christian",
+   "clubAdv": "Angoulins TT",
+   "pointsAdv": 561,
+   "ecart": 52.5,
+   "points": -4,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14149153",
+   "joueurId": "aurelien-dazy",
+   "tournoiId": "championnat-par-equipes-journee-3-2026-10-17",
+   "date": "2026-10-18",
+   "adversaire": "Levert Marc",
+   "clubAdv": "Angoulins TT",
+   "pointsAdv": 524.5,
+   "ecart": -149,
+   "points": 4,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14149151",
+   "joueurId": "olivier-roussely",
+   "tournoiId": "championnat-par-equipes-journee-3-2026-10-17",
+   "date": "2026-10-18",
+   "adversaire": "Brunet Gerard",
+   "clubAdv": "Angoulins TT",
+   "pointsAdv": 483,
+   "ecart": -143.2,
+   "points": 4,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14149149",
+   "joueurId": "pascal-lepeme",
+   "tournoiId": "championnat-par-equipes-journee-3-2026-10-17",
+   "date": "2026-10-18",
+   "adversaire": "Torres Bruno",
+   "clubAdv": "Angoulins TT",
+   "pointsAdv": 746,
+   "ecart": 237.5,
+   "points": -1,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14149147",
+   "joueurId": "yannick-gouabault",
+   "tournoiId": "championnat-par-equipes-journee-3-2026-10-17",
+   "date": "2026-10-18",
+   "adversaire": "Savidan Christian",
+   "clubAdv": "Angoulins TT",
+   "pointsAdv": 561,
+   "ecart": -52.5,
+   "points": 5.5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14148353",
+   "joueurId": "louis-butreau",
+   "tournoiId": "championnat-par-equipes-journee-3-2026-10-17",
+   "date": "2026-10-18",
+   "adversaire": "Bertal Emmanuel",
+   "clubAdv": "Surgeres ACP",
+   "pointsAdv": 1104,
+   "ecart": 205.3,
+   "points": -1,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14148352",
+   "joueurId": "stephane-bigot",
+   "tournoiId": "championnat-par-equipes-journee-3-2026-10-17",
+   "date": "2026-10-18",
+   "adversaire": "Azais Marc-Alexis",
+   "clubAdv": "Surgeres ACP",
+   "pointsAdv": 1008,
+   "ecart": 97.3,
+   "points": -4,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14148351",
+   "joueurId": "julien-beneton",
+   "tournoiId": "championnat-par-equipes-journee-3-2026-10-17",
+   "date": "2026-10-18",
+   "adversaire": "Guillon Sébastien",
+   "clubAdv": "Surgeres ACP",
+   "pointsAdv": 1025.5,
+   "ecart": -67.7,
+   "points": -7,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": true
+  },
+  {
+   "id": "14148350",
+   "joueurId": "benoit-ruiz",
+   "tournoiId": "championnat-par-equipes-journee-3-2026-10-17",
+   "date": "2026-10-18",
+   "adversaire": "Chauveau Hervé",
+   "clubAdv": "Surgeres ACP",
+   "pointsAdv": 1165.5,
+   "ecart": 200.5,
+   "points": 17,
+   "estime": false,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "14148347",
+   "joueurId": "louis-butreau",
+   "tournoiId": "championnat-par-equipes-journee-3-2026-10-17",
+   "date": "2026-10-18",
+   "adversaire": "Guillon Sébastien",
+   "clubAdv": "Surgeres ACP",
+   "pointsAdv": 1025.5,
+   "ecart": 126.8,
+   "points": 10,
+   "estime": false,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "14148346",
+   "joueurId": "benoit-ruiz",
+   "tournoiId": "championnat-par-equipes-journee-3-2026-10-17",
+   "date": "2026-10-18",
+   "adversaire": "Azais Marc-Alexis",
+   "clubAdv": "Surgeres ACP",
+   "pointsAdv": 1008,
+   "ecart": 43,
+   "points": -4,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14148345",
+   "joueurId": "julien-beneton",
+   "tournoiId": "championnat-par-equipes-journee-3-2026-10-17",
+   "date": "2026-10-18",
+   "adversaire": "Bertal Emmanuel",
+   "clubAdv": "Surgeres ACP",
+   "pointsAdv": 1104,
+   "ecart": 10.8,
+   "points": 6,
+   "estime": false,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "14148344",
+   "joueurId": "stephane-bigot",
+   "tournoiId": "championnat-par-equipes-journee-3-2026-10-17",
+   "date": "2026-10-18",
+   "adversaire": "Chauveau Hervé",
+   "clubAdv": "Surgeres ACP",
+   "pointsAdv": 1165.5,
+   "ecart": 254.8,
+   "points": -1,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14148343",
+   "joueurId": "louis-butreau",
+   "tournoiId": "championnat-par-equipes-journee-3-2026-10-17",
+   "date": "2026-10-18",
+   "adversaire": "Azais Marc-Alexis",
+   "clubAdv": "Surgeres ACP",
+   "pointsAdv": 1008,
+   "ecart": 109.3,
+   "points": -3,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14148342",
+   "joueurId": "benoit-ruiz",
+   "tournoiId": "championnat-par-equipes-journee-3-2026-10-17",
+   "date": "2026-10-18",
+   "adversaire": "Guillon Sébastien",
+   "clubAdv": "Surgeres ACP",
+   "pointsAdv": 1025.5,
+   "ecart": 60.5,
+   "points": 8,
+   "estime": false,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "14148341",
+   "joueurId": "stephane-bigot",
+   "tournoiId": "championnat-par-equipes-journee-3-2026-10-17",
+   "date": "2026-10-18",
+   "adversaire": "Bertal Emmanuel",
+   "clubAdv": "Surgeres ACP",
+   "pointsAdv": 1104,
+   "ecart": 193.3,
+   "points": -2,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14148340",
+   "joueurId": "julien-beneton",
+   "tournoiId": "championnat-par-equipes-journee-3-2026-10-17",
+   "date": "2026-10-18",
+   "adversaire": "Chauveau Hervé",
+   "clubAdv": "Surgeres ACP",
+   "pointsAdv": 1165.5,
+   "ecart": 72.3,
+   "points": -4,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14123884",
+   "joueurId": "anthony-morvan",
+   "tournoiId": "championnat-par-equipes-journee-3-2026-10-17",
+   "date": "2026-10-17",
+   "adversaire": "Jardet Stephane",
+   "clubAdv": "La Mothe St Heray ACMTT",
+   "pointsAdv": 1061.5,
+   "ecart": -289.5,
+   "points": 2,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14123883",
+   "joueurId": "maxime-abergel",
+   "tournoiId": "championnat-par-equipes-journee-3-2026-10-17",
+   "date": "2026-10-17",
+   "adversaire": "Magnen Kevin",
+   "clubAdv": "La Mothe St Heray ACMTT",
+   "pointsAdv": 1417.5,
+   "ecart": 289,
+   "points": -0.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14123882",
+   "joueurId": "thierry-abgrall",
+   "tournoiId": "championnat-par-equipes-journee-3-2026-10-17",
+   "date": "2026-10-17",
+   "adversaire": "Fournier Cyril",
+   "clubAdv": "La Mothe St Heray ACMTT",
+   "pointsAdv": 1676,
+   "ecart": 197.5,
+   "points": 17,
+   "estime": false,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "14123881",
+   "joueurId": "jean-yves-louarn",
+   "tournoiId": "championnat-par-equipes-journee-3-2026-10-17",
+   "date": "2026-10-17",
+   "adversaire": "Vion Julien",
+   "clubAdv": "La Mothe St Heray ACMTT",
+   "pointsAdv": 686,
+   "ecart": -648.5,
+   "points": 0,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14123878",
+   "joueurId": "thierry-abgrall",
+   "tournoiId": "championnat-par-equipes-journee-3-2026-10-17",
+   "date": "2026-10-17",
+   "adversaire": "Jardet Stephane",
+   "clubAdv": "La Mothe St Heray ACMTT",
+   "pointsAdv": 1061.5,
+   "ecart": -417,
+   "points": 0.5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14123877",
+   "joueurId": "maxime-abergel",
+   "tournoiId": "championnat-par-equipes-journee-3-2026-10-17",
+   "date": "2026-10-17",
+   "adversaire": "Vion Julien",
+   "clubAdv": "La Mothe St Heray ACMTT",
+   "pointsAdv": 686,
+   "ecart": -442.5,
+   "points": 1,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14123876",
+   "joueurId": "anthony-morvan",
+   "tournoiId": "championnat-par-equipes-journee-3-2026-10-17",
+   "date": "2026-10-17",
+   "adversaire": "Fournier Cyril",
+   "clubAdv": "La Mothe St Heray ACMTT",
+   "pointsAdv": 1676,
+   "ecart": 325,
+   "points": -0.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14123875",
+   "joueurId": "jean-yves-louarn",
+   "tournoiId": "championnat-par-equipes-journee-3-2026-10-17",
+   "date": "2026-10-17",
+   "adversaire": "Magnen Kevin",
+   "clubAdv": "La Mothe St Heray ACMTT",
+   "pointsAdv": 1417.5,
+   "ecart": 83,
+   "points": 10,
+   "estime": false,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "14123874",
+   "joueurId": "maxime-abergel",
+   "tournoiId": "championnat-par-equipes-journee-3-2026-10-17",
+   "date": "2026-10-17",
+   "adversaire": "Jardet Stephane",
+   "clubAdv": "La Mothe St Heray ACMTT",
+   "pointsAdv": 1061.5,
+   "ecart": -67,
+   "points": -5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": true
+  },
+  {
+   "id": "14123873",
+   "joueurId": "thierry-abgrall",
+   "tournoiId": "championnat-par-equipes-journee-3-2026-10-17",
+   "date": "2026-10-17",
+   "adversaire": "Vion Julien",
+   "clubAdv": "La Mothe St Heray ACMTT",
+   "pointsAdv": 686,
+   "ecart": -792.5,
+   "points": 0,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14123872",
+   "joueurId": "anthony-morvan",
+   "tournoiId": "championnat-par-equipes-journee-3-2026-10-17",
+   "date": "2026-10-17",
+   "adversaire": "Magnen Kevin",
+   "clubAdv": "La Mothe St Heray ACMTT",
+   "pointsAdv": 1417.5,
+   "ecart": 66.5,
+   "points": -4,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14123871",
+   "joueurId": "jean-yves-louarn",
+   "tournoiId": "championnat-par-equipes-journee-3-2026-10-17",
+   "date": "2026-10-17",
+   "adversaire": "Fournier Cyril",
+   "clubAdv": "La Mothe St Heray ACMTT",
+   "pointsAdv": 1676,
+   "ecart": 341.5,
+   "points": -0.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14052600",
+   "joueurId": "emmanuel-mary",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-11",
+   "adversaire": "Salesse Mathieu",
+   "clubAdv": "Saintes USSTT",
+   "pointsAdv": 837.75,
+   "ecart": 12,
+   "points": 9,
+   "estime": false,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "14052598",
+   "joueurId": "stephane-bigot",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-11",
+   "adversaire": "Salesse Mathieu",
+   "clubAdv": "Saintes USSTT",
+   "pointsAdv": 837.75,
+   "ecart": -73,
+   "points": -12,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": true
+  },
+  {
+   "id": "14037710",
+   "joueurId": "johann-pineau",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-11",
+   "adversaire": "Girard Yannick",
+   "clubAdv": "Corme Royal TTC",
+   "pointsAdv": 495,
+   "ecart": -106,
+   "points": 8.2,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14037707",
+   "joueurId": "johann-pineau",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-11",
+   "adversaire": "Arrignon Virginie",
+   "clubAdv": "Cozes club pongiste",
+   "pointsAdv": 444.25,
+   "ecart": -156.7,
+   "points": 7.5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14037703",
+   "joueurId": "johann-pineau",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-11",
+   "adversaire": "Glenisson-Choppin Théo",
+   "clubAdv": "Gemozac Tennis de Table",
+   "pointsAdv": 592.25,
+   "ecart": -8.7,
+   "points": -7.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": true
+  },
+  {
+   "id": "14037702",
+   "joueurId": "johann-pineau",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-11",
+   "adversaire": "Bauchere Matthieu",
+   "clubAdv": "Fouras CP",
+   "pointsAdv": 635,
+   "ecart": 34,
+   "points": 15,
+   "estime": false,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "14037699",
+   "joueurId": "guillaume-charpentier",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-11",
+   "adversaire": "Brossette Yves-Francis",
+   "clubAdv": "Atlantique Tennis de Table 17",
+   "pointsAdv": 585,
+   "ecart": -25.2,
+   "points": 0,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14037696",
+   "joueurId": "guillaume-charpentier",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-11",
+   "adversaire": "Raaberg Dominique",
+   "clubAdv": "Royan Gazelec Sports",
+   "pointsAdv": 588.5,
+   "ecart": -21.7,
+   "points": 12,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14037693",
+   "joueurId": "guillaume-charpentier",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-11",
+   "adversaire": "Maye Djohan",
+   "clubAdv": "Cozes club pongiste",
+   "pointsAdv": 620.5,
+   "ecart": 10.3,
+   "points": 12,
+   "estime": false,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "14037691",
+   "joueurId": "guillaume-charpentier",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-11",
+   "adversaire": "Girard Yoann",
+   "clubAdv": "Corme Royal TTC",
+   "pointsAdv": 497,
+   "ecart": -113.2,
+   "points": -10.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": true
+  },
+  {
+   "id": "14037689",
+   "joueurId": "olivier-roy",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-11",
+   "adversaire": "Josse Thierry",
+   "clubAdv": "Jonzac CP",
+   "pointsAdv": 691.25,
+   "ecart": 102.5,
+   "points": -7.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14037685",
+   "joueurId": "olivier-roy",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-11",
+   "adversaire": "Belly Maxime",
+   "clubAdv": "Mirambeau MTT",
+   "pointsAdv": 578,
+   "ecart": -10.7,
+   "points": -10.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": true
+  },
+  {
+   "id": "14037682",
+   "joueurId": "olivier-roy",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-11",
+   "adversaire": "Hardy Tony",
+   "clubAdv": "Corme Royal TTC",
+   "pointsAdv": 466,
+   "ecart": -122.7,
+   "points": 6,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14037680",
+   "joueurId": "olivier-roy",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-11",
+   "adversaire": "Lecuier David",
+   "clubAdv": "Montlieu LA GARDE T T",
+   "pointsAdv": 674.625,
+   "ecart": 85.9,
+   "points": -7.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14037678",
+   "joueurId": "olivier-roy",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-11",
+   "adversaire": "Legeron Jerome",
+   "clubAdv": "Cozes club pongiste",
+   "pointsAdv": 657.5,
+   "ecart": 68.8,
+   "points": -6.8,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14037673",
+   "joueurId": "alexis-herve",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-11",
+   "adversaire": "Dubard Dimitri",
+   "clubAdv": "Corme Royal TTC",
+   "pointsAdv": 629,
+   "ecart": 32,
+   "points": -6.7,
+   "estime": true,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14037671",
+   "joueurId": "alexis-herve",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-11",
+   "adversaire": "Carmona Christophe",
+   "clubAdv": "Saintes USSTT",
+   "pointsAdv": 552.25,
+   "ecart": -44.7,
+   "points": 8.3,
+   "estime": true,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14037669",
+   "joueurId": "alexis-herve",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-11",
+   "adversaire": "Cerf Gregory",
+   "clubAdv": "Jonzac CP",
+   "pointsAdv": 619.5,
+   "ecart": 22.5,
+   "points": 9,
+   "estime": true,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "14037665",
+   "joueurId": "alexis-herve",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-11",
+   "adversaire": "Jama Patrick",
+   "clubAdv": "Club Pongiste Nieulais",
+   "pointsAdv": 542.75,
+   "ecart": -54.2,
+   "points": 7.5,
+   "estime": true,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14037661",
+   "joueurId": "alexis-herve",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-11",
+   "adversaire": "Coppens Martine",
+   "clubAdv": "Mirambeau MTT",
+   "pointsAdv": 454,
+   "ecart": -143,
+   "points": 6,
+   "estime": true,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14037658",
+   "joueurId": "johann-pineau",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-11",
+   "adversaire": "Legeron Jerome",
+   "clubAdv": "Cozes club pongiste",
+   "pointsAdv": 657.5,
+   "ecart": 56.5,
+   "points": 12,
+   "estime": false,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "14037657",
+   "joueurId": "alexis-herve",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-11",
+   "adversaire": "Bauchere Matthieu",
+   "clubAdv": "Fouras CP",
+   "pointsAdv": 635,
+   "ecart": 38,
+   "points": 10.5,
+   "estime": true,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "14037655",
+   "joueurId": "johann-pineau",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-11",
+   "adversaire": "Josse Thierry",
+   "clubAdv": "Jonzac CP",
+   "pointsAdv": 691.25,
+   "ecart": 90.3,
+   "points": -6.8,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14037648",
+   "joueurId": "guillaume-charpentier",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-11",
+   "adversaire": "Josse Thierry",
+   "clubAdv": "Jonzac CP",
+   "pointsAdv": 691.25,
+   "ecart": 81,
+   "points": -6.8,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14037645",
+   "joueurId": "guillaume-charpentier",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-11",
+   "adversaire": "Maye Djohan",
+   "clubAdv": "Cozes club pongiste",
+   "pointsAdv": 620.5,
+   "ecart": 10.3,
+   "points": 12,
+   "estime": false,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "14037644",
+   "joueurId": "johann-pineau",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-11",
+   "adversaire": "Dubard Dimitri",
+   "clubAdv": "Corme Royal TTC",
+   "pointsAdv": 629,
+   "ecart": 28,
+   "points": -7.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14037638",
+   "joueurId": "olivier-roy",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-11",
+   "adversaire": "Girard Yannick",
+   "clubAdv": "Corme Royal TTC",
+   "pointsAdv": 495,
+   "ecart": -93.7,
+   "points": 7.5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14037634",
+   "joueurId": "olivier-roy",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-11",
+   "adversaire": "Hardy Tony",
+   "clubAdv": "Corme Royal TTC",
+   "pointsAdv": 466,
+   "ecart": -122.7,
+   "points": 6,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14037630",
+   "joueurId": "olivier-roy",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-11",
+   "adversaire": "Belly Maxime",
+   "clubAdv": "Mirambeau MTT",
+   "pointsAdv": 578,
+   "ecart": -10.7,
+   "points": -10.5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14037626",
+   "joueurId": "simon-roy",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-11",
+   "adversaire": "Blondel Eric",
+   "clubAdv": "Cozes club pongiste",
+   "pointsAdv": 683,
+   "ecart": -93.7,
+   "points": -10.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": true
+  },
+  {
+   "id": "14037624",
+   "joueurId": "simon-roy",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-11",
+   "adversaire": "Chambre Pascal",
+   "clubAdv": "Saintes USSTT",
+   "pointsAdv": 649.5,
+   "ecart": -127.2,
+   "points": 7.5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14037622",
+   "joueurId": "simon-roy",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-11",
+   "adversaire": "Hardy Daniel",
+   "clubAdv": "Corme Royal TTC",
+   "pointsAdv": 629,
+   "ecart": -147.7,
+   "points": 7.5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14037620",
+   "joueurId": "olivier-roussely",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-11",
+   "adversaire": "Svrzic Tom",
+   "clubAdv": "Saintes USSTT",
+   "pointsAdv": 708,
+   "ecart": 81.8,
+   "points": -7.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14037618",
+   "joueurId": "olivier-roussely",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-11",
+   "adversaire": "Dubard Gabriel",
+   "clubAdv": "Corme Royal TTC",
+   "pointsAdv": 745,
+   "ecart": 118.8,
+   "points": -6.8,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14037616",
+   "joueurId": "olivier-roussely",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-11",
+   "adversaire": "Vanrenterghem Laurent",
+   "clubAdv": "Club Pongiste Nieulais",
+   "pointsAdv": 730.5,
+   "ecart": 104.3,
+   "points": -4.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14037613",
+   "joueurId": "aurelien-dazy",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-11",
+   "adversaire": "Fitan Aurelien",
+   "clubAdv": "Jonzac CP",
+   "pointsAdv": 644.25,
+   "ecart": -29.2,
+   "points": -9,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": true
+  },
+  {
+   "id": "14037612",
+   "joueurId": "aurelien-dazy",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-11",
+   "adversaire": "Chambre Stephanie",
+   "clubAdv": "Saintes USSTT",
+   "pointsAdv": 660.25,
+   "ecart": -13.2,
+   "points": 9,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14037609",
+   "joueurId": "aurelien-dazy",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-11",
+   "adversaire": "Mignon Cyril",
+   "clubAdv": "St Georges des Coteaux AS",
+   "pointsAdv": 655,
+   "ecart": -18.5,
+   "points": -7.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": true
+  },
+  {
+   "id": "14037601",
+   "joueurId": "aurelien-dazy",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-11",
+   "adversaire": "Dubard Gabriel",
+   "clubAdv": "Corme Royal TTC",
+   "pointsAdv": 745,
+   "ecart": 71.5,
+   "points": -7.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14037599",
+   "joueurId": "simon-roy",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-11",
+   "adversaire": "Grenet Jean",
+   "clubAdv": "Gemozac Tennis de Table",
+   "pointsAdv": 705,
+   "ecart": -71.7,
+   "points": 8.2,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14037596",
+   "joueurId": "aurelien-dazy",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-11",
+   "adversaire": "Moldovean Ioana",
+   "clubAdv": "Marans-Courcon ALTT",
+   "pointsAdv": 526.5,
+   "ecart": -147,
+   "points": 6,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14037595",
+   "joueurId": "olivier-roussely",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-11",
+   "adversaire": "Silva Jérôme",
+   "clubAdv": "Corme Royal TTC",
+   "pointsAdv": 674,
+   "ecart": 47.8,
+   "points": -7.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14037592",
+   "joueurId": "simon-roy",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-11",
+   "adversaire": "Svrzic Tom",
+   "clubAdv": "Saintes USSTT",
+   "pointsAdv": 708,
+   "ecart": -68.7,
+   "points": -10.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": true
+  },
+  {
+   "id": "14037588",
+   "joueurId": "simon-roy",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-11",
+   "adversaire": "Fitan Aurelien",
+   "clubAdv": "Jonzac CP",
+   "pointsAdv": 644.25,
+   "ecart": -132.5,
+   "points": 7.5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14037586",
+   "joueurId": "aurelien-dazy",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-11",
+   "adversaire": "Hardy Daniel",
+   "clubAdv": "Corme Royal TTC",
+   "pointsAdv": 629,
+   "ecart": -44.5,
+   "points": 9,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14037583",
+   "joueurId": "olivier-roussely",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-11",
+   "adversaire": "Chambre Stephanie",
+   "clubAdv": "Saintes USSTT",
+   "pointsAdv": 660.25,
+   "ecart": 34,
+   "points": -7.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14037580",
+   "joueurId": "simon-roy",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-11",
+   "adversaire": "Vanrenterghem Laurent",
+   "clubAdv": "Club Pongiste Nieulais",
+   "pointsAdv": 730.5,
+   "ecart": -46.2,
+   "points": 9,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14037578",
+   "joueurId": "aurelien-dazy",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-11",
+   "adversaire": "Silva Jérôme",
+   "clubAdv": "Corme Royal TTC",
+   "pointsAdv": 674,
+   "ecart": 0.5,
+   "points": 9,
+   "estime": false,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "14037575",
+   "joueurId": "olivier-roussely",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-11",
+   "adversaire": "Moldovean Ioana",
+   "clubAdv": "Marans-Courcon ALTT",
+   "pointsAdv": 526.5,
+   "ecart": -99.7,
+   "points": 7.5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14037567",
+   "joueurId": "stephane-bigot",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-11",
+   "adversaire": "Lavoine Stephane",
+   "clubAdv": "Atlantique Tennis de Table 17",
+   "pointsAdv": 928,
+   "ecart": 17.3,
+   "points": -9,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14037565",
+   "joueurId": "stephane-bigot",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-11",
+   "adversaire": "Briteau Nicolas",
+   "clubAdv": "Surgeres ACP",
+   "pointsAdv": 935.25,
+   "ecart": 24.5,
+   "points": 8.2,
+   "estime": false,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "14037564",
+   "joueurId": "stephane-bigot",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-11",
+   "adversaire": "Venturi Theo",
+   "clubAdv": "Club Pongiste Nieulais",
+   "pointsAdv": 1043.5,
+   "ecart": 132.8,
+   "points": -6,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14037562",
+   "joueurId": "emmanuel-mary",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-11",
+   "adversaire": "Maturana Diego",
+   "clubAdv": "Saintes USSTT",
+   "pointsAdv": 987,
+   "ecart": 161.3,
+   "points": -6,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14037561",
+   "joueurId": "emmanuel-mary",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-11",
+   "adversaire": "Armand Sebastien",
+   "clubAdv": "St Georges des Coteaux AS",
+   "pointsAdv": 886.75,
+   "ecart": 61,
+   "points": 15,
+   "estime": false,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "14037552",
+   "joueurId": "emmanuel-mary",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-11",
+   "adversaire": "Lavoine Stephane",
+   "clubAdv": "Atlantique Tennis de Table 17",
+   "pointsAdv": 928,
+   "ecart": 102.3,
+   "points": -6,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14037546",
+   "joueurId": "emmanuel-mary",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-11",
+   "adversaire": "Chavigneau Sebastien",
+   "clubAdv": "Rochefort CRTT",
+   "pointsAdv": 762.5,
+   "ecart": -63.2,
+   "points": 8.2,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14037540",
+   "joueurId": "emmanuel-mary",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-11",
+   "adversaire": "Marot Nicolas",
+   "clubAdv": "Club Pongiste Nieulais",
+   "pointsAdv": 938.875,
+   "ecart": 113.1,
+   "points": -3,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14037531",
+   "joueurId": "maxime-abergel",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-11",
+   "adversaire": "Boisseau Thomas",
+   "clubAdv": "Club Pongiste Rochelais",
+   "pointsAdv": 1071.5,
+   "ecart": -57,
+   "points": 9,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14037529",
+   "joueurId": "maxime-abergel",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-11",
+   "adversaire": "Beaugy Thomas",
+   "clubAdv": "St Germain Lusignan FR",
+   "pointsAdv": 980.75,
+   "ecart": -147.7,
+   "points": 7.5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14037528",
+   "joueurId": "maxime-abergel",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-11",
+   "adversaire": "Hypach David",
+   "clubAdv": "Atlantique Tennis de Table 17",
+   "pointsAdv": 1322,
+   "ecart": 193.5,
+   "points": -1.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14037525",
+   "joueurId": "arnaud-pineau",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-11",
+   "adversaire": "Bourieau Maxime",
+   "clubAdv": "Surgeres ACP",
+   "pointsAdv": 1078,
+   "ecart": -71,
+   "points": 10.5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14037524",
+   "joueurId": "arnaud-pineau",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-11",
+   "adversaire": "Roulaud Nicolas",
+   "clubAdv": "St Georges des Coteaux AS",
+   "pointsAdv": 1301,
+   "ecart": 152,
+   "points": -1.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14037521",
+   "joueurId": "arnaud-pineau",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-11",
+   "adversaire": "Jouanel Olivier",
+   "clubAdv": "Marans-Courcon ALTT",
+   "pointsAdv": 960.25,
+   "ecart": -188.7,
+   "points": 6,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14037519",
+   "joueurId": "julien-beneton",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-11",
+   "adversaire": "Chiron Guillaume",
+   "clubAdv": "Club Pongiste Rochelais",
+   "pointsAdv": 1277.25,
+   "ecart": 184,
+   "points": -3,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14037518",
+   "joueurId": "julien-beneton",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-11",
+   "adversaire": "Labbe Mickael",
+   "clubAdv": "Aigrefeuille CP",
+   "pointsAdv": 1191.5,
+   "ecart": 98.3,
+   "points": 19.5,
+   "estime": false,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "14037515",
+   "joueurId": "julien-beneton",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-11",
+   "adversaire": "Egretaud Amandine",
+   "clubAdv": "Fouras CP",
+   "pointsAdv": 1071.5,
+   "ecart": -21.7,
+   "points": 7.5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14037507",
+   "joueurId": "arnaud-pineau",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-11",
+   "adversaire": "Labbe Mickael",
+   "clubAdv": "Aigrefeuille CP",
+   "pointsAdv": 1191.5,
+   "ecart": 42.5,
+   "points": 19.5,
+   "estime": false,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "14037506",
+   "joueurId": "julien-beneton",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-11",
+   "adversaire": "Jouanel Olivier",
+   "clubAdv": "Marans-Courcon ALTT",
+   "pointsAdv": 960.25,
+   "ecart": -133,
+   "points": 4.5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14037505",
+   "joueurId": "maxime-abergel",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-11",
+   "adversaire": "Trinh Quang Dao",
+   "clubAdv": "Club Pongiste Rochelais",
+   "pointsAdv": 1208,
+   "ecart": 79.5,
+   "points": 12,
+   "estime": true,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "14037504",
+   "joueurId": "arnaud-pineau",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-11",
+   "adversaire": "Hypach David",
+   "clubAdv": "Atlantique Tennis de Table 17",
+   "pointsAdv": 1322,
+   "ecart": 173,
+   "points": -1.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14037500",
+   "joueurId": "julien-beneton",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-11",
+   "adversaire": "Lacombe-Grenier Charly",
+   "clubAdv": "Montlieu LA GARDE T T",
+   "pointsAdv": 1196.379882813,
+   "ecart": 103.1,
+   "points": -6.8,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14037498",
+   "joueurId": "maxime-abergel",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-11",
+   "adversaire": "Roulaud Nicolas",
+   "clubAdv": "St Georges des Coteaux AS",
+   "pointsAdv": 1301,
+   "ecart": 172.5,
+   "points": 25.5,
+   "estime": false,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "14037493",
+   "joueurId": "maxime-abergel",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-11",
+   "adversaire": "Gennesson Valentin",
+   "clubAdv": "Marennes Oleron CPPMO",
+   "pointsAdv": 1242,
+   "ecart": 113.5,
+   "points": -3,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14037487",
+   "joueurId": "maxime-abergel",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-11",
+   "adversaire": "Hypach David",
+   "clubAdv": "Atlantique Tennis de Table 17",
+   "pointsAdv": 1322,
+   "ecart": 193.5,
+   "points": -1.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14037486",
+   "joueurId": "arnaud-pineau",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-11",
+   "adversaire": "Roulaud Nicolas",
+   "clubAdv": "St Georges des Coteaux AS",
+   "pointsAdv": 1301,
+   "ecart": 152,
+   "points": -1.5,
+   "estime": false,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "14037485",
+   "joueurId": "julien-beneton",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-11",
+   "adversaire": "Chiron Guillaume",
+   "clubAdv": "Club Pongiste Rochelais",
+   "pointsAdv": 1277.25,
+   "ecart": 184,
+   "points": -3,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13942344",
+   "joueurId": "thomas-gaston",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-10",
+   "adversaire": "Leblanc Matéo",
+   "clubAdv": "Marans-Courcon ALTT",
+   "pointsAdv": 538,
+   "ecart": -10,
+   "points": -7.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": true
+  },
+  {
+   "id": "13942342",
+   "joueurId": "thomas-gaston",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-10",
+   "adversaire": "Lafite Néo",
+   "clubAdv": "Atlantique Tennis de Table 17",
+   "pointsAdv": 479,
+   "ecart": -69,
+   "points": 9,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13942341",
+   "joueurId": "thomas-gaston",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-10",
+   "adversaire": "Plot Clovis",
+   "clubAdv": "Muron Tennis de Table FR",
+   "pointsAdv": 456.5,
+   "ecart": -91.5,
+   "points": 9,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13942338",
+   "joueurId": "gaspard-majou",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-10",
+   "adversaire": "Nicolas-Fourcade Baptiste",
+   "clubAdv": "Club Pongiste Nieulais",
+   "pointsAdv": 488,
+   "ecart": 16.5,
+   "points": -7.5,
+   "estime": true,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13942337",
+   "joueurId": "gaspard-majou",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-10",
+   "adversaire": "Roussel Adrien",
+   "clubAdv": "Fouras CP",
+   "pointsAdv": 516.5,
+   "ecart": 45,
+   "points": -7.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13942334",
+   "joueurId": "gaspard-majou",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-10",
+   "adversaire": "Duc Gabriel",
+   "clubAdv": "Saintes USSTT",
+   "pointsAdv": 521,
+   "ecart": 49.5,
+   "points": -7.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13942324",
+   "joueurId": "thomas-gaston",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-10",
+   "adversaire": "Bidaubayle Alexis",
+   "clubAdv": "Marans-Courcon ALTT",
+   "pointsAdv": 480,
+   "ecart": -68,
+   "points": 9,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13942319",
+   "joueurId": "thomas-gaston",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-10",
+   "adversaire": "Duc Gabriel",
+   "clubAdv": "Saintes USSTT",
+   "pointsAdv": 521,
+   "ecart": -27,
+   "points": 9,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13942314",
+   "joueurId": "gaspard-majou",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-10",
+   "adversaire": "Plot Clovis",
+   "clubAdv": "Muron Tennis de Table FR",
+   "pointsAdv": 456.5,
+   "ecart": -15,
+   "points": 9,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13942310",
+   "joueurId": "thomas-gaston",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-10",
+   "adversaire": "Grandjean Lohan",
+   "clubAdv": "Marans-Courcon ALTT",
+   "pointsAdv": 540.5,
+   "ecart": -7.5,
+   "points": -7.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": true
+  },
+  {
+   "id": "13942308",
+   "joueurId": "gaspard-majou",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-10",
+   "adversaire": "Bidaubayle Alexis",
+   "clubAdv": "Marans-Courcon ALTT",
+   "pointsAdv": 480,
+   "ecart": 8.5,
+   "points": -7.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13942305",
+   "joueurId": "thomas-gaston",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-10",
+   "adversaire": "Salagnac Théophane",
+   "clubAdv": "Saintes USSTT",
+   "pointsAdv": 539.75,
+   "ecart": -8.2,
+   "points": 9,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13942301",
+   "joueurId": "gaspard-majou",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-10",
+   "adversaire": "Nicolas-Fourcade Baptiste",
+   "clubAdv": "Club Pongiste Nieulais",
+   "pointsAdv": 488,
+   "ecart": 16.5,
+   "points": -7.5,
+   "estime": true,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13942235",
+   "joueurId": "louis-butreau",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-10",
+   "adversaire": "Cerf Axel",
+   "clubAdv": "Jonzac CP",
+   "pointsAdv": 593.5,
+   "ecart": -305.2,
+   "points": 3,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13942233",
+   "joueurId": "louis-butreau",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-10",
+   "adversaire": "Bonnard Fevre Timéo",
+   "clubAdv": "Club Pongiste Rochelais",
+   "pointsAdv": 779,
+   "ecart": -119.7,
+   "points": -15,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": true
+  },
+  {
+   "id": "13942231",
+   "joueurId": "louis-butreau",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-10",
+   "adversaire": "Barault Charles",
+   "clubAdv": "Atlantique Tennis de Table 17",
+   "pointsAdv": 838.75,
+   "ecart": -60,
+   "points": 8.2,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13942222",
+   "joueurId": "louis-butreau",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-10",
+   "adversaire": "Dony Aaron",
+   "clubAdv": "T.T. Echillais",
+   "pointsAdv": 584,
+   "ecart": -314.7,
+   "points": 1.5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13942219",
+   "joueurId": "louis-butreau",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-10",
+   "adversaire": "Iskandar Mano",
+   "clubAdv": "Club Pongiste Rochelais",
+   "pointsAdv": 884.5,
+   "ecart": -14.2,
+   "points": 9,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13942211",
+   "joueurId": "louis-butreau",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-10",
+   "adversaire": "Leroy Thomas",
+   "clubAdv": "Club Pongiste Nieulais",
+   "pointsAdv": 1052.5,
+   "ecart": 153.8,
+   "points": -4.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13942202",
+   "joueurId": "louis-butreau",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-10",
+   "adversaire": "Bonnard Fevre Timéo",
+   "clubAdv": "Club Pongiste Rochelais",
+   "pointsAdv": 779,
+   "ecart": -119.7,
+   "points": -15,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13911085",
+   "joueurId": "evan-williams",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-10",
+   "adversaire": "Grupp Titouan",
+   "clubAdv": "Marans-Courcon ALTT",
+   "pointsAdv": 504.5,
+   "ecart": 31,
+   "points": -7.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13911083",
+   "joueurId": "evan-williams",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-10",
+   "adversaire": "Carrere Max",
+   "clubAdv": "Saintes USSTT",
+   "pointsAdv": 514,
+   "ecart": 40.5,
+   "points": -7.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13911081",
+   "joueurId": "evan-williams",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-10",
+   "adversaire": "Maccotta Warren",
+   "clubAdv": "Bourgneuf/St-Rogatien TT",
+   "pointsAdv": 488,
+   "ecart": 14.5,
+   "points": -7.5,
+   "estime": false,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "13911065",
+   "joueurId": "evan-williams",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-10",
+   "adversaire": "Masse Fleury Louis",
+   "clubAdv": "Saintes USSTT",
+   "pointsAdv": 530,
+   "ecart": 56.5,
+   "points": -7.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13911052",
+   "joueurId": "evan-williams",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-10",
+   "adversaire": "Grupp Titouan",
+   "clubAdv": "Marans-Courcon ALTT",
+   "pointsAdv": 504.5,
+   "ecart": 31,
+   "points": -7.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13911044",
+   "joueurId": "evan-williams",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-10",
+   "adversaire": "Maccotta Warren",
+   "clubAdv": "Bourgneuf/St-Rogatien TT",
+   "pointsAdv": 488,
+   "ecart": 14.5,
+   "points": -7.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13911042",
+   "joueurId": "leo-charpentier",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-10",
+   "adversaire": "Lefever Faure Timéo",
+   "clubAdv": "Club Pongiste Rochelais",
+   "pointsAdv": 539,
+   "ecart": 9,
+   "points": -7.5,
+   "estime": false,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "13911039",
+   "joueurId": "leo-charpentier",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-10",
+   "adversaire": "Billaudel Jules",
+   "clubAdv": "St Germain Lusignan FR",
+   "pointsAdv": 447.5,
+   "ecart": -82.5,
+   "points": 9,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13911036",
+   "joueurId": "leo-charpentier",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-10",
+   "adversaire": "Chantoiseau Noah",
+   "clubAdv": "Saintes USSTT",
+   "pointsAdv": 480.5,
+   "ecart": -49.5,
+   "points": 9,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13911033",
+   "joueurId": "leo-charpentier",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-10",
+   "adversaire": "Held-Prieto Gaëtan",
+   "clubAdv": "Saintes USSTT",
+   "pointsAdv": 480.5,
+   "ecart": -49.5,
+   "points": 9,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13911030",
+   "joueurId": "leo-charpentier",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-10",
+   "adversaire": "Floret Charlély",
+   "clubAdv": "Cozes club pongiste",
+   "pointsAdv": 513.5,
+   "ecart": -16.5,
+   "points": 9,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13911027",
+   "joueurId": "marin-fely",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-10",
+   "adversaire": "Leblanc Lucas",
+   "clubAdv": "Marans-Courcon ALTT",
+   "pointsAdv": 506,
+   "ecart": -57,
+   "points": 9,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13911023",
+   "joueurId": "marin-fely",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-10",
+   "adversaire": "Leroy Timoté",
+   "clubAdv": "Fouras CP",
+   "pointsAdv": 539,
+   "ecart": -24,
+   "points": 9,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13911019",
+   "joueurId": "marin-fely",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-10",
+   "adversaire": "Labarthe Ugo",
+   "clubAdv": "Aigrefeuille CP",
+   "pointsAdv": 489.5,
+   "ecart": -73.5,
+   "points": 9,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13911016",
+   "joueurId": "marin-fely",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-10",
+   "adversaire": "Zbairi Adem",
+   "clubAdv": "Saintes USSTT",
+   "pointsAdv": 480.5,
+   "ecart": -82.5,
+   "points": 9,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13911014",
+   "joueurId": "marin-fely",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-10",
+   "adversaire": "Chantoury Charlie",
+   "clubAdv": "Saintes USSTT",
+   "pointsAdv": 497,
+   "ecart": -66,
+   "points": 9,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13911008",
+   "joueurId": "marin-fely",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-10",
+   "adversaire": "Lefever Faure Timéo",
+   "clubAdv": "Club Pongiste Rochelais",
+   "pointsAdv": 539,
+   "ecart": -24,
+   "points": 9,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13911005",
+   "joueurId": "leo-charpentier",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-10",
+   "adversaire": "Leroy Timoté",
+   "clubAdv": "Fouras CP",
+   "pointsAdv": 539,
+   "ecart": 9,
+   "points": -7.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13911004",
+   "joueurId": "marin-fely",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-10",
+   "adversaire": "Leroy Timoté",
+   "clubAdv": "Fouras CP",
+   "pointsAdv": 539,
+   "ecart": -24,
+   "points": 9,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13911003",
+   "joueurId": "leo-charpentier",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-10",
+   "adversaire": "Lefever Faure Timéo",
+   "clubAdv": "Club Pongiste Rochelais",
+   "pointsAdv": 539,
+   "ecart": 9,
+   "points": -7.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13910986",
+   "joueurId": "timael-lacoste",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-10",
+   "adversaire": "Ragougneau-Savry Matéo",
+   "clubAdv": "Bourgneuf/St-Rogatien TT",
+   "pointsAdv": 514,
+   "ecart": 38,
+   "points": -7.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13910983",
+   "joueurId": "timael-lacoste",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-10",
+   "adversaire": "Carnelutti Samuel",
+   "clubAdv": "Fouras CP",
+   "pointsAdv": 498,
+   "ecart": 22,
+   "points": -7.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13910981",
+   "joueurId": "timael-lacoste",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-10",
+   "adversaire": "Porte-Herault Gabin",
+   "clubAdv": "T.T. Echillais",
+   "pointsAdv": 514,
+   "ecart": 38,
+   "points": -7.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13910979",
+   "joueurId": "timael-lacoste",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-10",
+   "adversaire": "Fasquelle Martin",
+   "clubAdv": "Club Pongiste Rochelais",
+   "pointsAdv": 669.75,
+   "ecart": 193.8,
+   "points": -4.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13910975",
+   "joueurId": "timael-lacoste",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-10",
+   "adversaire": "Grasset Soa",
+   "clubAdv": "Club Pongiste Rochelais",
+   "pointsAdv": 521.5,
+   "ecart": 45.5,
+   "points": -7.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13910971",
+   "joueurId": "timael-lacoste",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-10",
+   "adversaire": "Guilloteau Augustin",
+   "clubAdv": "Marans-Courcon ALTT",
+   "pointsAdv": 465,
+   "ecart": -11,
+   "points": 9,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13910968",
+   "joueurId": "timael-lacoste",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-10",
+   "adversaire": "Carnelutti Samuel",
+   "clubAdv": "Fouras CP",
+   "pointsAdv": 498,
+   "ecart": 22,
+   "points": -7.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13910962",
+   "joueurId": "timael-lacoste",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-10",
+   "adversaire": "Gascoin César",
+   "clubAdv": "Club Pongiste Rochelais",
+   "pointsAdv": 476,
+   "ecart": 0,
+   "points": 9,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13910943",
+   "joueurId": "amaury-carteau",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-10",
+   "adversaire": "Lefevre Sacha",
+   "clubAdv": "Bourgneuf/St-Rogatien TT",
+   "pointsAdv": 503.75,
+   "ecart": -84.7,
+   "points": 9,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13910941",
+   "joueurId": "amaury-carteau",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-10",
+   "adversaire": "Touillet Mahé",
+   "clubAdv": "Saintes USSTT",
+   "pointsAdv": 488,
+   "ecart": -100.5,
+   "points": 9,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13910939",
+   "joueurId": "amaury-carteau",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-10",
+   "adversaire": "Duprez Nolan",
+   "clubAdv": "T.T. Echillais",
+   "pointsAdv": 530,
+   "ecart": -58.5,
+   "points": 9,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13910929",
+   "joueurId": "amaury-carteau",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-10",
+   "adversaire": "Grivault Julian",
+   "clubAdv": "Club Pongiste Rochelais",
+   "pointsAdv": 667.75,
+   "ecart": 79.3,
+   "points": -4.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13910924",
+   "joueurId": "amaury-carteau",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-10",
+   "adversaire": "Parnaudeau Paul",
+   "clubAdv": "Saintes USSTT",
+   "pointsAdv": 551.5,
+   "ecart": -37,
+   "points": -7.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": true
+  },
+  {
+   "id": "13910914",
+   "joueurId": "amaury-carteau",
+   "tournoiId": "criterium-federal-tour-1-2026-10-10",
+   "date": "2026-10-10",
+   "adversaire": "Guilloteau Louis",
+   "clubAdv": "Marans-Courcon ALTT",
+   "pointsAdv": 499.5,
+   "ecart": -89,
+   "points": 9,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13893565",
+   "joueurId": "jerome-poulard",
+   "tournoiId": "championnat-par-equipes-journee-2-2026-10-04",
+   "date": "2026-10-04",
+   "adversaire": "Poiraudeau Felicia",
+   "clubAdv": "U.P. St Genis Champagnac",
+   "pointsAdv": 537,
+   "ecart": -96.5,
+   "points": 5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13893564",
+   "joueurId": "aurelien-dazy",
+   "tournoiId": "championnat-par-equipes-journee-2-2026-10-04",
+   "date": "2026-10-04",
+   "adversaire": "Solana Florian",
+   "clubAdv": "U.P. St Genis Champagnac",
+   "pointsAdv": 767.5,
+   "ecart": 94,
+   "points": -4,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13893563",
+   "joueurId": "yannick-gouabault",
+   "tournoiId": "championnat-par-equipes-journee-2-2026-10-04",
+   "date": "2026-10-04",
+   "adversaire": "Diet Jonathan",
+   "clubAdv": "U.P. St Genis Champagnac",
+   "pointsAdv": 528,
+   "ecart": -85.5,
+   "points": 5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13893562",
+   "joueurId": "laurent-chatellier",
+   "tournoiId": "championnat-par-equipes-journee-2-2026-10-04",
+   "date": "2026-10-04",
+   "adversaire": "Gutierrez Thomas",
+   "clubAdv": "U.P. St Genis Champagnac",
+   "pointsAdv": 805,
+   "ecart": 41,
+   "points": -5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13893559",
+   "joueurId": "yannick-gouabault",
+   "tournoiId": "championnat-par-equipes-journee-2-2026-10-04",
+   "date": "2026-10-04",
+   "adversaire": "Poiraudeau Felicia",
+   "clubAdv": "U.P. St Genis Champagnac",
+   "pointsAdv": 537,
+   "ecart": -76.5,
+   "points": 5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13893558",
+   "joueurId": "aurelien-dazy",
+   "tournoiId": "championnat-par-equipes-journee-2-2026-10-04",
+   "date": "2026-10-04",
+   "adversaire": "Gutierrez Thomas",
+   "clubAdv": "U.P. St Genis Champagnac",
+   "pointsAdv": 805,
+   "ecart": 131.5,
+   "points": -3,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13893557",
+   "joueurId": "jerome-poulard",
+   "tournoiId": "championnat-par-equipes-journee-2-2026-10-04",
+   "date": "2026-10-04",
+   "adversaire": "Diet Jonathan",
+   "clubAdv": "U.P. St Genis Champagnac",
+   "pointsAdv": 528,
+   "ecart": -105.5,
+   "points": 5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13893556",
+   "joueurId": "laurent-chatellier",
+   "tournoiId": "championnat-par-equipes-journee-2-2026-10-04",
+   "date": "2026-10-04",
+   "adversaire": "Solana Florian",
+   "clubAdv": "U.P. St Genis Champagnac",
+   "pointsAdv": 767.5,
+   "ecart": 3.5,
+   "points": 6,
+   "estime": false,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "13893555",
+   "joueurId": "aurelien-dazy",
+   "tournoiId": "championnat-par-equipes-journee-2-2026-10-04",
+   "date": "2026-10-04",
+   "adversaire": "Poiraudeau Felicia",
+   "clubAdv": "U.P. St Genis Champagnac",
+   "pointsAdv": 537,
+   "ecart": -136.5,
+   "points": 4,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13893554",
+   "joueurId": "yannick-gouabault",
+   "tournoiId": "championnat-par-equipes-journee-2-2026-10-04",
+   "date": "2026-10-04",
+   "adversaire": "Gutierrez Thomas",
+   "clubAdv": "U.P. St Genis Champagnac",
+   "pointsAdv": 805,
+   "ecart": 191.5,
+   "points": -2,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13893553",
+   "joueurId": "jerome-poulard",
+   "tournoiId": "championnat-par-equipes-journee-2-2026-10-04",
+   "date": "2026-10-04",
+   "adversaire": "Solana Florian",
+   "clubAdv": "U.P. St Genis Champagnac",
+   "pointsAdv": 767.5,
+   "ecart": 134,
+   "points": -3,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13893552",
+   "joueurId": "laurent-chatellier",
+   "tournoiId": "championnat-par-equipes-journee-2-2026-10-04",
+   "date": "2026-10-04",
+   "adversaire": "Diet Jonathan",
+   "clubAdv": "U.P. St Genis Champagnac",
+   "pointsAdv": 528,
+   "ecart": -236,
+   "points": 2,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13893551",
+   "joueurId": "johann-pineau",
+   "tournoiId": "championnat-par-equipes-journee-2-2026-10-04",
+   "date": "2026-10-04",
+   "adversaire": "Morice Kélyann",
+   "clubAdv": "Marennes Oleron CPPMO",
+   "pointsAdv": 652,
+   "ecart": 51,
+   "points": -4,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13893550",
+   "joueurId": "serge-bethus",
+   "tournoiId": "championnat-par-equipes-journee-2-2026-10-04",
+   "date": "2026-10-04",
+   "adversaire": "Bontemps Mateos",
+   "clubAdv": "Marennes Oleron CPPMO",
+   "pointsAdv": 516,
+   "ecart": 24.5,
+   "points": -5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13893549",
+   "joueurId": "alexis-herve",
+   "tournoiId": "championnat-par-equipes-journee-2-2026-10-04",
+   "date": "2026-10-04",
+   "adversaire": "Lanneau Laujac Djendsy",
+   "clubAdv": "Marennes Oleron CPPMO",
+   "pointsAdv": 504,
+   "ecart": -93,
+   "points": 5,
+   "estime": true,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13893548",
+   "joueurId": "guillaume-charpentier",
+   "tournoiId": "championnat-par-equipes-journee-2-2026-10-04",
+   "date": "2026-10-04",
+   "adversaire": "Daza Nicolas",
+   "clubAdv": "Marennes Oleron CPPMO",
+   "pointsAdv": 817.5,
+   "ecart": 207.3,
+   "points": 17,
+   "estime": false,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "13893545",
+   "joueurId": "alexis-herve",
+   "tournoiId": "championnat-par-equipes-journee-2-2026-10-04",
+   "date": "2026-10-04",
+   "adversaire": "Morice Kélyann",
+   "clubAdv": "Marennes Oleron CPPMO",
+   "pointsAdv": 652,
+   "ecart": 55,
+   "points": -4,
+   "estime": true,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13893544",
+   "joueurId": "serge-bethus",
+   "tournoiId": "championnat-par-equipes-journee-2-2026-10-04",
+   "date": "2026-10-04",
+   "adversaire": "Daza Nicolas",
+   "clubAdv": "Marennes Oleron CPPMO",
+   "pointsAdv": 817.5,
+   "ecart": 326,
+   "points": -0.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13893543",
+   "joueurId": "johann-pineau",
+   "tournoiId": "championnat-par-equipes-journee-2-2026-10-04",
+   "date": "2026-10-04",
+   "adversaire": "Lanneau Laujac Djendsy",
+   "clubAdv": "Marennes Oleron CPPMO",
+   "pointsAdv": 504,
+   "ecart": -97,
+   "points": 6,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13893542",
+   "joueurId": "guillaume-charpentier",
+   "tournoiId": "championnat-par-equipes-journee-2-2026-10-04",
+   "date": "2026-10-04",
+   "adversaire": "Bontemps Mateos",
+   "clubAdv": "Marennes Oleron CPPMO",
+   "pointsAdv": 516,
+   "ecart": -94.2,
+   "points": 5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13893541",
+   "joueurId": "serge-bethus",
+   "tournoiId": "championnat-par-equipes-journee-2-2026-10-04",
+   "date": "2026-10-04",
+   "adversaire": "Morice Kélyann",
+   "clubAdv": "Marennes Oleron CPPMO",
+   "pointsAdv": 652,
+   "ecart": 160.5,
+   "points": -3,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13893540",
+   "joueurId": "alexis-herve",
+   "tournoiId": "championnat-par-equipes-journee-2-2026-10-04",
+   "date": "2026-10-04",
+   "adversaire": "Daza Nicolas",
+   "clubAdv": "Marennes Oleron CPPMO",
+   "pointsAdv": 817.5,
+   "ecart": 220.5,
+   "points": -1,
+   "estime": true,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13893539",
+   "joueurId": "johann-pineau",
+   "tournoiId": "championnat-par-equipes-journee-2-2026-10-04",
+   "date": "2026-10-04",
+   "adversaire": "Bontemps Mateos",
+   "clubAdv": "Marennes Oleron CPPMO",
+   "pointsAdv": 516,
+   "ecart": -85,
+   "points": 5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13893538",
+   "joueurId": "guillaume-charpentier",
+   "tournoiId": "championnat-par-equipes-journee-2-2026-10-04",
+   "date": "2026-10-04",
+   "adversaire": "Lanneau Laujac Djendsy",
+   "clubAdv": "Marennes Oleron CPPMO",
+   "pointsAdv": 504,
+   "ecart": -106.2,
+   "points": 6,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13893481",
+   "joueurId": "philippe-aubertot",
+   "tournoiId": "championnat-par-equipes-journee-2-2026-10-04",
+   "date": "2026-10-04",
+   "adversaire": "Sorlut Thomas",
+   "clubAdv": "Jonzac CP",
+   "pointsAdv": 812,
+   "ecart": -43,
+   "points": 5.5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13893480",
+   "joueurId": "ludovic-bacque",
+   "tournoiId": "championnat-par-equipes-journee-2-2026-10-04",
+   "date": "2026-10-04",
+   "adversaire": "Tremel Eric",
+   "clubAdv": "Jonzac CP",
+   "pointsAdv": 855,
+   "ecart": 67,
+   "points": 8,
+   "estime": false,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "13893479",
+   "joueurId": "julie-matheau",
+   "tournoiId": "championnat-par-equipes-journee-2-2026-10-04",
+   "date": "2026-10-04",
+   "adversaire": "Cerf Axel",
+   "clubAdv": "Jonzac CP",
+   "pointsAdv": 593.5,
+   "ecart": -124,
+   "points": 4,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13893478",
+   "joueurId": "simon-roy",
+   "tournoiId": "championnat-par-equipes-journee-2-2026-10-04",
+   "date": "2026-10-04",
+   "adversaire": "Boisnard Killian",
+   "clubAdv": "Jonzac CP",
+   "pointsAdv": 848.5,
+   "ecart": 71.8,
+   "points": 10,
+   "estime": false,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "13893475",
+   "joueurId": "julie-matheau",
+   "tournoiId": "championnat-par-equipes-journee-2-2026-10-04",
+   "date": "2026-10-04",
+   "adversaire": "Sorlut Thomas",
+   "clubAdv": "Jonzac CP",
+   "pointsAdv": 812,
+   "ecart": 94.5,
+   "points": -4,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13893474",
+   "joueurId": "ludovic-bacque",
+   "tournoiId": "championnat-par-equipes-journee-2-2026-10-04",
+   "date": "2026-10-04",
+   "adversaire": "Boisnard Killian",
+   "clubAdv": "Jonzac CP",
+   "pointsAdv": 848.5,
+   "ecart": 60.5,
+   "points": -4.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13893473",
+   "joueurId": "philippe-aubertot",
+   "tournoiId": "championnat-par-equipes-journee-2-2026-10-04",
+   "date": "2026-10-04",
+   "adversaire": "Cerf Axel",
+   "clubAdv": "Jonzac CP",
+   "pointsAdv": 593.5,
+   "ecart": -261.5,
+   "points": 2,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13893472",
+   "joueurId": "simon-roy",
+   "tournoiId": "championnat-par-equipes-journee-2-2026-10-04",
+   "date": "2026-10-04",
+   "adversaire": "Tremel Eric",
+   "clubAdv": "Jonzac CP",
+   "pointsAdv": 855,
+   "ecart": 78.3,
+   "points": 10,
+   "estime": false,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "13893471",
+   "joueurId": "ludovic-bacque",
+   "tournoiId": "championnat-par-equipes-journee-2-2026-10-04",
+   "date": "2026-10-04",
+   "adversaire": "Sorlut Thomas",
+   "clubAdv": "Jonzac CP",
+   "pointsAdv": 812,
+   "ecart": 24,
+   "points": -5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13893470",
+   "joueurId": "julie-matheau",
+   "tournoiId": "championnat-par-equipes-journee-2-2026-10-04",
+   "date": "2026-10-04",
+   "adversaire": "Boisnard Killian",
+   "clubAdv": "Jonzac CP",
+   "pointsAdv": 848.5,
+   "ecart": 131,
+   "points": -3,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13893469",
+   "joueurId": "philippe-aubertot",
+   "tournoiId": "championnat-par-equipes-journee-2-2026-10-04",
+   "date": "2026-10-04",
+   "adversaire": "Tremel Eric",
+   "clubAdv": "Jonzac CP",
+   "pointsAdv": 855,
+   "ecart": 0,
+   "points": 7,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13893468",
+   "joueurId": "simon-roy",
+   "tournoiId": "championnat-par-equipes-journee-2-2026-10-04",
+   "date": "2026-10-04",
+   "adversaire": "Cerf Axel",
+   "clubAdv": "Jonzac CP",
+   "pointsAdv": 593.5,
+   "ecart": -183.2,
+   "points": 4,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13893409",
+   "joueurId": "benoit-ruiz",
+   "tournoiId": "championnat-par-equipes-journee-2-2026-10-04",
+   "date": "2026-10-04",
+   "adversaire": "Ferrand Clement",
+   "clubAdv": "Aigrefeuille CP",
+   "pointsAdv": 898,
+   "ecart": -67,
+   "points": -7,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": true
+  },
+  {
+   "id": "13893408",
+   "joueurId": "yann-baland",
+   "tournoiId": "championnat-par-equipes-journee-2-2026-10-04",
+   "date": "2026-10-04",
+   "adversaire": "Pizon Aurelien",
+   "clubAdv": "Aigrefeuille CP",
+   "pointsAdv": 916,
+   "ecart": -190,
+   "points": 3,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13893407",
+   "joueurId": "stephane-bigot",
+   "tournoiId": "championnat-par-equipes-journee-2-2026-10-04",
+   "date": "2026-10-04",
+   "adversaire": "Zini Benjamin",
+   "clubAdv": "Aigrefeuille CP",
+   "pointsAdv": 1073.5,
+   "ecart": 162.8,
+   "points": -3,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13893406",
+   "joueurId": "julien-beneton",
+   "tournoiId": "championnat-par-equipes-journee-2-2026-10-04",
+   "date": "2026-10-04",
+   "adversaire": "Labbe Mickael",
+   "clubAdv": "Aigrefeuille CP",
+   "pointsAdv": 1191.5,
+   "ecart": 98.3,
+   "points": -2,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13893403",
+   "joueurId": "stephane-bigot",
+   "tournoiId": "championnat-par-equipes-journee-2-2026-10-04",
+   "date": "2026-10-04",
+   "adversaire": "Ferrand Clement",
+   "clubAdv": "Aigrefeuille CP",
+   "pointsAdv": 898,
+   "ecart": -12.7,
+   "points": -7,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": true
+  },
+  {
+   "id": "13893402",
+   "joueurId": "yann-baland",
+   "tournoiId": "championnat-par-equipes-journee-2-2026-10-04",
+   "date": "2026-10-04",
+   "adversaire": "Labbe Mickael",
+   "clubAdv": "Aigrefeuille CP",
+   "pointsAdv": 1191.5,
+   "ecart": 85.5,
+   "points": 13,
+   "estime": false,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "13893401",
+   "joueurId": "benoit-ruiz",
+   "tournoiId": "championnat-par-equipes-journee-2-2026-10-04",
+   "date": "2026-10-04",
+   "adversaire": "Zini Benjamin",
+   "clubAdv": "Aigrefeuille CP",
+   "pointsAdv": 1073.5,
+   "ecart": 108.5,
+   "points": 10,
+   "estime": false,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "13893400",
+   "joueurId": "julien-beneton",
+   "tournoiId": "championnat-par-equipes-journee-2-2026-10-04",
+   "date": "2026-10-04",
+   "adversaire": "Pizon Aurelien",
+   "clubAdv": "Aigrefeuille CP",
+   "pointsAdv": 916,
+   "ecart": -177.2,
+   "points": 3,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13893399",
+   "joueurId": "yann-baland",
+   "tournoiId": "championnat-par-equipes-journee-2-2026-10-04",
+   "date": "2026-10-04",
+   "adversaire": "Ferrand Clement",
+   "clubAdv": "Aigrefeuille CP",
+   "pointsAdv": 898,
+   "ecart": -208,
+   "points": 2,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13893398",
+   "joueurId": "stephane-bigot",
+   "tournoiId": "championnat-par-equipes-journee-2-2026-10-04",
+   "date": "2026-10-04",
+   "adversaire": "Labbe Mickael",
+   "clubAdv": "Aigrefeuille CP",
+   "pointsAdv": 1191.5,
+   "ecart": 280.8,
+   "points": -0.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13893397",
+   "joueurId": "benoit-ruiz",
+   "tournoiId": "championnat-par-equipes-journee-2-2026-10-04",
+   "date": "2026-10-04",
+   "adversaire": "Pizon Aurelien",
+   "clubAdv": "Aigrefeuille CP",
+   "pointsAdv": 916,
+   "ecart": -49,
+   "points": -6,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": true
+  },
+  {
+   "id": "13893396",
+   "joueurId": "julien-beneton",
+   "tournoiId": "championnat-par-equipes-journee-2-2026-10-04",
+   "date": "2026-10-04",
+   "adversaire": "Zini Benjamin",
+   "clubAdv": "Aigrefeuille CP",
+   "pointsAdv": 1073.5,
+   "ecart": -19.7,
+   "points": -6,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": true
+  },
+  {
+   "id": "13891853",
+   "joueurId": "maxime-abergel",
+   "tournoiId": "championnat-par-equipes-journee-2-2026-10-04",
+   "date": "2026-10-04",
+   "adversaire": "Megnent Alexis",
+   "clubAdv": "St Sauveur asp",
+   "pointsAdv": 1213,
+   "ecart": 84.5,
+   "points": 13,
+   "estime": false,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "13891852",
+   "joueurId": "jean-yves-louarn",
+   "tournoiId": "championnat-par-equipes-journee-2-2026-10-04",
+   "date": "2026-10-04",
+   "adversaire": "Sigogneau Kenzo",
+   "clubAdv": "St Sauveur asp",
+   "pointsAdv": 1029,
+   "ecart": -305.5,
+   "points": 2,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13891851",
+   "joueurId": "anthony-morvan",
+   "tournoiId": "championnat-par-equipes-journee-2-2026-10-04",
+   "date": "2026-10-04",
+   "adversaire": "Renaud Romain",
+   "clubAdv": "St Sauveur asp",
+   "pointsAdv": 1325.375,
+   "ecart": -25.6,
+   "points": 5.5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13891850",
+   "joueurId": "thierry-abgrall",
+   "tournoiId": "championnat-par-equipes-journee-2-2026-10-04",
+   "date": "2026-10-04",
+   "adversaire": "Moreau Mathis",
+   "clubAdv": "St Sauveur asp",
+   "pointsAdv": 1352.5,
+   "ecart": -126,
+   "points": 4,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13891847",
+   "joueurId": "maxime-abergel",
+   "tournoiId": "championnat-par-equipes-journee-2-2026-10-04",
+   "date": "2026-10-04",
+   "adversaire": "Renaud Romain",
+   "clubAdv": "St Sauveur asp",
+   "pointsAdv": 1325.375,
+   "ecart": 196.9,
+   "points": 17,
+   "estime": false,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "13891846",
+   "joueurId": "thierry-abgrall",
+   "tournoiId": "championnat-par-equipes-journee-2-2026-10-04",
+   "date": "2026-10-04",
+   "adversaire": "Sigogneau Kenzo",
+   "clubAdv": "St Sauveur asp",
+   "pointsAdv": 1029,
+   "ecart": -449.5,
+   "points": 0.5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13891845",
+   "joueurId": "anthony-morvan",
+   "tournoiId": "championnat-par-equipes-journee-2-2026-10-04",
+   "date": "2026-10-04",
+   "adversaire": "Megnent Alexis",
+   "clubAdv": "St Sauveur asp",
+   "pointsAdv": 1213,
+   "ecart": -138,
+   "points": -8,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": true
+  },
+  {
+   "id": "13891844",
+   "joueurId": "jean-yves-louarn",
+   "tournoiId": "championnat-par-equipes-journee-2-2026-10-04",
+   "date": "2026-10-04",
+   "adversaire": "Moreau Mathis",
+   "clubAdv": "St Sauveur asp",
+   "pointsAdv": 1352.5,
+   "ecart": 18,
+   "points": 7,
+   "estime": false,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "13891843",
+   "joueurId": "maxime-abergel",
+   "tournoiId": "championnat-par-equipes-journee-2-2026-10-04",
+   "date": "2026-10-04",
+   "adversaire": "Sigogneau Kenzo",
+   "clubAdv": "St Sauveur asp",
+   "pointsAdv": 1029,
+   "ecart": -99.5,
+   "points": -5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": true
+  },
+  {
+   "id": "13891842",
+   "joueurId": "thierry-abgrall",
+   "tournoiId": "championnat-par-equipes-journee-2-2026-10-04",
+   "date": "2026-10-04",
+   "adversaire": "Renaud Romain",
+   "clubAdv": "St Sauveur asp",
+   "pointsAdv": 1325.375,
+   "ecart": -153.1,
+   "points": -8,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": true
+  },
+  {
+   "id": "13891841",
+   "joueurId": "jean-yves-louarn",
+   "tournoiId": "championnat-par-equipes-journee-2-2026-10-04",
+   "date": "2026-10-04",
+   "adversaire": "Megnent Alexis",
+   "clubAdv": "St Sauveur asp",
+   "pointsAdv": 1213,
+   "ecart": -121.5,
+   "points": 5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13891840",
+   "joueurId": "anthony-morvan",
+   "tournoiId": "championnat-par-equipes-journee-2-2026-10-04",
+   "date": "2026-10-04",
+   "adversaire": "Moreau Mathis",
+   "clubAdv": "St Sauveur asp",
+   "pointsAdv": 1352.5,
+   "ecart": 1.5,
+   "points": 6,
+   "estime": false,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "13887681",
+   "joueurId": "olivier-renaud",
+   "tournoiId": "championnat-par-equipes-journee-2-2026-10-04",
+   "date": "2026-10-04",
+   "adversaire": "Renaud Kylian",
+   "clubAdv": "Rochefort CRTT",
+   "pointsAdv": 519.5,
+   "ecart": -335.5,
+   "points": 1,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13887680",
+   "joueurId": "thomas-deveaux",
+   "tournoiId": "championnat-par-equipes-journee-2-2026-10-04",
+   "date": "2026-10-04",
+   "adversaire": "Coussy Alain",
+   "clubAdv": "Rochefort CRTT",
+   "pointsAdv": 600.5,
+   "ecart": -185.5,
+   "points": 3,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13887679",
+   "joueurId": "emmanuel-mary",
+   "tournoiId": "championnat-par-equipes-journee-2-2026-10-04",
+   "date": "2026-10-04",
+   "adversaire": "Chavigneau Sebastien",
+   "clubAdv": "Rochefort CRTT",
+   "pointsAdv": 762.5,
+   "ecart": -63.2,
+   "points": 5.5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13887678",
+   "joueurId": "james-morisse",
+   "tournoiId": "championnat-par-equipes-journee-2-2026-10-04",
+   "date": "2026-10-04",
+   "adversaire": "Renaud Morgan",
+   "clubAdv": "Rochefort CRTT",
+   "pointsAdv": 942.25,
+   "ecart": 64.3,
+   "points": 7,
+   "estime": false,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "13887675",
+   "joueurId": "olivier-renaud",
+   "tournoiId": "championnat-par-equipes-journee-2-2026-10-04",
+   "date": "2026-10-04",
+   "adversaire": "Chavigneau Sebastien",
+   "clubAdv": "Rochefort CRTT",
+   "pointsAdv": 762.5,
+   "ecart": -92.5,
+   "points": -7,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": true
+  },
+  {
+   "id": "13887674",
+   "joueurId": "james-morisse",
+   "tournoiId": "championnat-par-equipes-journee-2-2026-10-04",
+   "date": "2026-10-04",
+   "adversaire": "Coussy Alain",
+   "clubAdv": "Rochefort CRTT",
+   "pointsAdv": 600.5,
+   "ecart": -277.5,
+   "points": 2,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13887673",
+   "joueurId": "emmanuel-mary",
+   "tournoiId": "championnat-par-equipes-journee-2-2026-10-04",
+   "date": "2026-10-04",
+   "adversaire": "Renaud Kylian",
+   "clubAdv": "Rochefort CRTT",
+   "pointsAdv": 519.5,
+   "ecart": -306.2,
+   "points": -16,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": true
+  },
+  {
+   "id": "13887672",
+   "joueurId": "thomas-deveaux",
+   "tournoiId": "championnat-par-equipes-journee-2-2026-10-04",
+   "date": "2026-10-04",
+   "adversaire": "Renaud Morgan",
+   "clubAdv": "Rochefort CRTT",
+   "pointsAdv": 942.25,
+   "ecart": 156.3,
+   "points": 10,
+   "estime": false,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "13887671",
+   "joueurId": "olivier-renaud",
+   "tournoiId": "championnat-par-equipes-journee-2-2026-10-04",
+   "date": "2026-10-04",
+   "adversaire": "Coussy Alain",
+   "clubAdv": "Rochefort CRTT",
+   "pointsAdv": 600.5,
+   "ecart": -254.5,
+   "points": 2,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13887670",
+   "joueurId": "james-morisse",
+   "tournoiId": "championnat-par-equipes-journee-2-2026-10-04",
+   "date": "2026-10-04",
+   "adversaire": "Chavigneau Sebastien",
+   "clubAdv": "Rochefort CRTT",
+   "pointsAdv": 762.5,
+   "ecart": -115.5,
+   "points": 5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13887669",
+   "joueurId": "thomas-deveaux",
+   "tournoiId": "championnat-par-equipes-journee-2-2026-10-04",
+   "date": "2026-10-04",
+   "adversaire": "Renaud Kylian",
+   "clubAdv": "Rochefort CRTT",
+   "pointsAdv": 519.5,
+   "ecart": -266.5,
+   "points": 2,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13887668",
+   "joueurId": "emmanuel-mary",
+   "tournoiId": "championnat-par-equipes-journee-2-2026-10-04",
+   "date": "2026-10-04",
+   "adversaire": "Renaud Morgan",
+   "clubAdv": "Rochefort CRTT",
+   "pointsAdv": 942.25,
+   "ecart": 116.5,
+   "points": -4,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13852631",
+   "joueurId": "philippe-helaine",
+   "tournoiId": "championnat-par-equipes-journee-2-2026-10-04",
+   "date": "2026-10-04",
+   "adversaire": "Ballet Gerard",
+   "clubAdv": "Jonzac CP",
+   "pointsAdv": 849,
+   "ecart": 194.5,
+   "points": -2,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13852630",
+   "joueurId": "hubert-calvez",
+   "tournoiId": "championnat-par-equipes-journee-2-2026-10-04",
+   "date": "2026-10-04",
+   "adversaire": "Malige Didier",
+   "clubAdv": "Jonzac CP",
+   "pointsAdv": 518,
+   "ecart": -226,
+   "points": 2,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13852629",
+   "joueurId": "alexandre-babovic",
+   "tournoiId": "championnat-par-equipes-journee-2-2026-10-04",
+   "date": "2026-10-04",
+   "adversaire": "Geron Mickael",
+   "clubAdv": "Jonzac CP",
+   "pointsAdv": 683,
+   "ecart": -152,
+   "points": 3,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13852628",
+   "joueurId": "hugo-dore",
+   "tournoiId": "championnat-par-equipes-journee-2-2026-10-04",
+   "date": "2026-10-04",
+   "adversaire": "Fitan Aurelien",
+   "clubAdv": "Jonzac CP",
+   "pointsAdv": 644.25,
+   "ecart": 30.8,
+   "points": -4.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13852625",
+   "joueurId": "philippe-helaine",
+   "tournoiId": "championnat-par-equipes-journee-2-2026-10-04",
+   "date": "2026-10-04",
+   "adversaire": "Geron Mickael",
+   "clubAdv": "Jonzac CP",
+   "pointsAdv": 683,
+   "ecart": 28.5,
+   "points": -5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13852624",
+   "joueurId": "hugo-dore",
+   "tournoiId": "championnat-par-equipes-journee-2-2026-10-04",
+   "date": "2026-10-04",
+   "adversaire": "Malige Didier",
+   "clubAdv": "Jonzac CP",
+   "pointsAdv": 518,
+   "ecart": -95.5,
+   "points": 5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13852623",
+   "joueurId": "alexandre-babovic",
+   "tournoiId": "championnat-par-equipes-journee-2-2026-10-04",
+   "date": "2026-10-04",
+   "adversaire": "Ballet Gerard",
+   "clubAdv": "Jonzac CP",
+   "pointsAdv": 849,
+   "ecart": 14,
+   "points": 6,
+   "estime": false,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "13852622",
+   "joueurId": "hubert-calvez",
+   "tournoiId": "championnat-par-equipes-journee-2-2026-10-04",
+   "date": "2026-10-04",
+   "adversaire": "Fitan Aurelien",
+   "clubAdv": "Jonzac CP",
+   "pointsAdv": 644.25,
+   "ecart": -99.7,
+   "points": -8,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": true
+  },
+  {
+   "id": "13852621",
+   "joueurId": "philippe-helaine",
+   "tournoiId": "championnat-par-equipes-journee-2-2026-10-04",
+   "date": "2026-10-04",
+   "adversaire": "Malige Didier",
+   "clubAdv": "Jonzac CP",
+   "pointsAdv": 518,
+   "ecart": -136.5,
+   "points": 4,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13852620",
+   "joueurId": "hugo-dore",
+   "tournoiId": "championnat-par-equipes-journee-2-2026-10-04",
+   "date": "2026-10-04",
+   "adversaire": "Geron Mickael",
+   "clubAdv": "Jonzac CP",
+   "pointsAdv": 683,
+   "ecart": 69.5,
+   "points": 8,
+   "estime": false,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "13852619",
+   "joueurId": "hubert-calvez",
+   "tournoiId": "championnat-par-equipes-journee-2-2026-10-04",
+   "date": "2026-10-04",
+   "adversaire": "Ballet Gerard",
+   "clubAdv": "Jonzac CP",
+   "pointsAdv": 849,
+   "ecart": 105,
+   "points": -4,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13852618",
+   "joueurId": "alexandre-babovic",
+   "tournoiId": "championnat-par-equipes-journee-2-2026-10-04",
+   "date": "2026-10-04",
+   "adversaire": "Fitan Aurelien",
+   "clubAdv": "Jonzac CP",
+   "pointsAdv": 644.25,
+   "ecart": -190.7,
+   "points": 3,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13850705",
+   "joueurId": "amaury-carteau",
+   "tournoiId": "championnat-par-equipes-journee-2-2026-10-04",
+   "date": "2026-10-04",
+   "adversaire": "Poncelet Stephane",
+   "clubAdv": "Aigrefeuille CP",
+   "pointsAdv": 497,
+   "ecart": -91.5,
+   "points": -6,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": true
+  },
+  {
+   "id": "13850704",
+   "joueurId": "olivier-roy",
+   "tournoiId": "championnat-par-equipes-journee-2-2026-10-04",
+   "date": "2026-10-04",
+   "adversaire": "Jousset Alain",
+   "clubAdv": "Aigrefeuille CP",
+   "pointsAdv": 473.5,
+   "ecart": -115.2,
+   "points": 4,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13850703",
+   "joueurId": "alexis-dore",
+   "tournoiId": "championnat-par-equipes-journee-2-2026-10-04",
+   "date": "2026-10-04",
+   "adversaire": "Pailler Patrice",
+   "clubAdv": "Aigrefeuille CP",
+   "pointsAdv": 460,
+   "ecart": -120,
+   "points": 5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13850702",
+   "joueurId": "thomas-gaston",
+   "tournoiId": "championnat-par-equipes-journee-2-2026-10-04",
+   "date": "2026-10-04",
+   "adversaire": "Bris Joel",
+   "clubAdv": "Aigrefeuille CP",
+   "pointsAdv": 611.5,
+   "ecart": 63.5,
+   "points": -4,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13850699",
+   "joueurId": "alexis-dore",
+   "tournoiId": "championnat-par-equipes-journee-2-2026-10-04",
+   "date": "2026-10-04",
+   "adversaire": "Poncelet Stephane",
+   "clubAdv": "Aigrefeuille CP",
+   "pointsAdv": 497,
+   "ecart": -83,
+   "points": 5.5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13850698",
+   "joueurId": "olivier-roy",
+   "tournoiId": "championnat-par-equipes-journee-2-2026-10-04",
+   "date": "2026-10-04",
+   "adversaire": "Bris Joel",
+   "clubAdv": "Aigrefeuille CP",
+   "pointsAdv": 611.5,
+   "ecart": 22.8,
+   "points": -5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13850697",
+   "joueurId": "amaury-carteau",
+   "tournoiId": "championnat-par-equipes-journee-2-2026-10-04",
+   "date": "2026-10-04",
+   "adversaire": "Pailler Patrice",
+   "clubAdv": "Aigrefeuille CP",
+   "pointsAdv": 460,
+   "ecart": -128.5,
+   "points": 5.5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13850696",
+   "joueurId": "thomas-gaston",
+   "tournoiId": "championnat-par-equipes-journee-2-2026-10-04",
+   "date": "2026-10-04",
+   "adversaire": "Jousset Alain",
+   "clubAdv": "Aigrefeuille CP",
+   "pointsAdv": 473.5,
+   "ecart": -74.5,
+   "points": 6,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13850695",
+   "joueurId": "olivier-roy",
+   "tournoiId": "championnat-par-equipes-journee-2-2026-10-04",
+   "date": "2026-10-04",
+   "adversaire": "Poncelet Stephane",
+   "clubAdv": "Aigrefeuille CP",
+   "pointsAdv": 497,
+   "ecart": -91.7,
+   "points": 4,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13850694",
+   "joueurId": "alexis-dore",
+   "tournoiId": "championnat-par-equipes-journee-2-2026-10-04",
+   "date": "2026-10-04",
+   "adversaire": "Bris Joel",
+   "clubAdv": "Aigrefeuille CP",
+   "pointsAdv": 611.5,
+   "ecart": 31.5,
+   "points": 8,
+   "estime": false,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "13850693",
+   "joueurId": "amaury-carteau",
+   "tournoiId": "championnat-par-equipes-journee-2-2026-10-04",
+   "date": "2026-10-04",
+   "adversaire": "Jousset Alain",
+   "clubAdv": "Aigrefeuille CP",
+   "pointsAdv": 473.5,
+   "ecart": -115,
+   "points": 5.5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13850692",
+   "joueurId": "thomas-gaston",
+   "tournoiId": "championnat-par-equipes-journee-2-2026-10-04",
+   "date": "2026-10-04",
+   "adversaire": "Pailler Patrice",
+   "clubAdv": "Aigrefeuille CP",
+   "pointsAdv": 460,
+   "ecart": -88,
+   "points": 6,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13849575",
+   "joueurId": "michael-moreau",
+   "tournoiId": "championnat-par-equipes-journee-2-2026-10-04",
+   "date": "2026-10-04",
+   "adversaire": "Grellier Philippe",
+   "clubAdv": "Marennes Oleron CPPMO",
+   "pointsAdv": 696.5,
+   "ecart": -378,
+   "points": 1,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13849574",
+   "joueurId": "loic-fouquet",
+   "tournoiId": "championnat-par-equipes-journee-2-2026-10-04",
+   "date": "2026-10-04",
+   "adversaire": "Dutreuil Jean-Gabriel",
+   "clubAdv": "Marennes Oleron CPPMO",
+   "pointsAdv": 691.5,
+   "ecart": -439.5,
+   "points": 0.5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13849573",
+   "joueurId": "louis-butreau",
+   "tournoiId": "championnat-par-equipes-journee-2-2026-10-04",
+   "date": "2026-10-04",
+   "adversaire": "Lechat Anthony",
+   "clubAdv": "Marennes Oleron CPPMO",
+   "pointsAdv": 876,
+   "ecart": -22.7,
+   "points": -5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": true
+  },
+  {
+   "id": "13849572",
+   "joueurId": "marc-autusse",
+   "tournoiId": "championnat-par-equipes-journee-2-2026-10-04",
+   "date": "2026-10-04",
+   "adversaire": "Roge Antoine",
+   "clubAdv": "Marennes Oleron CPPMO",
+   "pointsAdv": 926.5,
+   "ecart": -406.5,
+   "points": 1,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13849569",
+   "joueurId": "michael-moreau",
+   "tournoiId": "championnat-par-equipes-journee-2-2026-10-04",
+   "date": "2026-10-04",
+   "adversaire": "Lechat Anthony",
+   "clubAdv": "Marennes Oleron CPPMO",
+   "pointsAdv": 876,
+   "ecart": -198.5,
+   "points": 3,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13849568",
+   "joueurId": "marc-autusse",
+   "tournoiId": "championnat-par-equipes-journee-2-2026-10-04",
+   "date": "2026-10-04",
+   "adversaire": "Dutreuil Jean-Gabriel",
+   "clubAdv": "Marennes Oleron CPPMO",
+   "pointsAdv": 691.5,
+   "ecart": -641.5,
+   "points": 0,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13849567",
+   "joueurId": "louis-butreau",
+   "tournoiId": "championnat-par-equipes-journee-2-2026-10-04",
+   "date": "2026-10-04",
+   "adversaire": "Grellier Philippe",
+   "clubAdv": "Marennes Oleron CPPMO",
+   "pointsAdv": 696.5,
+   "ecart": -202.2,
+   "points": 3,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13849566",
+   "joueurId": "loic-fouquet",
+   "tournoiId": "championnat-par-equipes-journee-2-2026-10-04",
+   "date": "2026-10-04",
+   "adversaire": "Roge Antoine",
+   "clubAdv": "Marennes Oleron CPPMO",
+   "pointsAdv": 926.5,
+   "ecart": -204.5,
+   "points": 3,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13849565",
+   "joueurId": "michael-moreau",
+   "tournoiId": "championnat-par-equipes-journee-2-2026-10-04",
+   "date": "2026-10-04",
+   "adversaire": "Dutreuil Jean-Gabriel",
+   "clubAdv": "Marennes Oleron CPPMO",
+   "pointsAdv": 691.5,
+   "ecart": -383,
+   "points": 1,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13849564",
+   "joueurId": "marc-autusse",
+   "tournoiId": "championnat-par-equipes-journee-2-2026-10-04",
+   "date": "2026-10-04",
+   "adversaire": "Lechat Anthony",
+   "clubAdv": "Marennes Oleron CPPMO",
+   "pointsAdv": 876,
+   "ecart": -457,
+   "points": 0.5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13849563",
+   "joueurId": "loic-fouquet",
+   "tournoiId": "championnat-par-equipes-journee-2-2026-10-04",
+   "date": "2026-10-04",
+   "adversaire": "Grellier Philippe",
+   "clubAdv": "Marennes Oleron CPPMO",
+   "pointsAdv": 696.5,
+   "ecart": -434.5,
+   "points": 0.5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13849562",
+   "joueurId": "louis-butreau",
+   "tournoiId": "championnat-par-equipes-journee-2-2026-10-04",
+   "date": "2026-10-04",
+   "adversaire": "Roge Antoine",
+   "clubAdv": "Marennes Oleron CPPMO",
+   "pointsAdv": 926.5,
+   "ecart": 27.8,
+   "points": 8,
+   "estime": false,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "13736111",
+   "joueurId": "louis-butreau",
+   "tournoiId": "top-8-departemental-2026-09-27",
+   "date": "2026-09-27",
+   "adversaire": "Bonnet Jules",
+   "clubAdv": "Club Pongiste Nieulais",
+   "pointsAdv": 1045,
+   "ecart": 146.3,
+   "points": -2.2,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13736107",
+   "joueurId": "louis-butreau",
+   "tournoiId": "top-8-departemental-2026-09-27",
+   "date": "2026-09-27",
+   "adversaire": "Bonnet Ethan",
+   "clubAdv": "Club Pongiste Nieulais",
+   "pointsAdv": 967.25,
+   "ecart": 68.5,
+   "points": 6,
+   "estime": false,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "13736102",
+   "joueurId": "louis-butreau",
+   "tournoiId": "top-8-departemental-2026-09-27",
+   "date": "2026-09-27",
+   "adversaire": "Leroy Thomas",
+   "clubAdv": "Club Pongiste Nieulais",
+   "pointsAdv": 1052.5,
+   "ecart": 153.8,
+   "points": -1.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13736097",
+   "joueurId": "louis-butreau",
+   "tournoiId": "top-8-departemental-2026-09-27",
+   "date": "2026-09-27",
+   "adversaire": "Masteau Camille",
+   "clubAdv": "Atlantique Tennis de Table 17",
+   "pointsAdv": 1107.25,
+   "ecart": 208.5,
+   "points": -2.2,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13736092",
+   "joueurId": "louis-butreau",
+   "tournoiId": "top-8-departemental-2026-09-27",
+   "date": "2026-09-27",
+   "adversaire": "Lagoueyte Raphael",
+   "clubAdv": "Club Pongiste Rochelais",
+   "pointsAdv": 1355.629882813,
+   "ecart": 456.9,
+   "points": 0,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13736089",
+   "joueurId": "louis-butreau",
+   "tournoiId": "top-8-departemental-2026-09-27",
+   "date": "2026-09-27",
+   "adversaire": "Gallois Tyloan",
+   "clubAdv": "Club Pongiste Rochelais",
+   "pointsAdv": 1170.379882813,
+   "ecart": 271.6,
+   "points": -1.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13736086",
+   "joueurId": "louis-butreau",
+   "tournoiId": "top-8-departemental-2026-09-27",
+   "date": "2026-09-27",
+   "adversaire": "Ricard Clement",
+   "clubAdv": "Saintes USSTT",
+   "pointsAdv": 1039,
+   "ecart": 140.3,
+   "points": -1.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13698785",
+   "joueurId": "philippe-aubertot",
+   "tournoiId": "championnat-par-equipes-journee-1-2026-09-19",
+   "date": "2026-09-20",
+   "adversaire": "Letot Leonard",
+   "clubAdv": "Club Pongiste Rochelais",
+   "pointsAdv": 934.5,
+   "ecart": 79.5,
+   "points": -4,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13698784",
+   "joueurId": "carl-courtault",
+   "tournoiId": "championnat-par-equipes-journee-1-2026-09-19",
+   "date": "2026-09-20",
+   "adversaire": "Rivas Alexandre",
+   "clubAdv": "Club Pongiste Rochelais",
+   "pointsAdv": 701,
+   "ecart": 61,
+   "points": -4,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13698783",
+   "joueurId": "laurent-chatellier",
+   "tournoiId": "championnat-par-equipes-journee-1-2026-09-19",
+   "date": "2026-09-20",
+   "adversaire": "Tran Minh Tam",
+   "clubAdv": "Club Pongiste Rochelais",
+   "pointsAdv": 886,
+   "ecart": 122,
+   "points": -3,
+   "estime": true,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13698782",
+   "joueurId": "julie-matheau",
+   "tournoiId": "championnat-par-equipes-journee-1-2026-09-19",
+   "date": "2026-09-20",
+   "adversaire": "Gouron Mathis",
+   "clubAdv": "Club Pongiste Rochelais",
+   "pointsAdv": 890,
+   "ecart": 172.5,
+   "points": -2,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13698779",
+   "joueurId": "philippe-aubertot",
+   "tournoiId": "championnat-par-equipes-journee-1-2026-09-19",
+   "date": "2026-09-20",
+   "adversaire": "Tran Minh Tam",
+   "clubAdv": "Club Pongiste Rochelais",
+   "pointsAdv": 886,
+   "ecart": 31,
+   "points": 7,
+   "estime": true,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "13698778",
+   "joueurId": "julie-matheau",
+   "tournoiId": "championnat-par-equipes-journee-1-2026-09-19",
+   "date": "2026-09-20",
+   "adversaire": "Rivas Alexandre",
+   "clubAdv": "Club Pongiste Rochelais",
+   "pointsAdv": 701,
+   "ecart": -16.5,
+   "points": 6,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13698777",
+   "joueurId": "laurent-chatellier",
+   "tournoiId": "championnat-par-equipes-journee-1-2026-09-19",
+   "date": "2026-09-20",
+   "adversaire": "Letot Leonard",
+   "clubAdv": "Club Pongiste Rochelais",
+   "pointsAdv": 934.5,
+   "ecart": 170.5,
+   "points": 10,
+   "estime": false,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "13698776",
+   "joueurId": "carl-courtault",
+   "tournoiId": "championnat-par-equipes-journee-1-2026-09-19",
+   "date": "2026-09-20",
+   "adversaire": "Gouron Mathis",
+   "clubAdv": "Club Pongiste Rochelais",
+   "pointsAdv": 890,
+   "ecart": 250,
+   "points": -1,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13698775",
+   "joueurId": "philippe-aubertot",
+   "tournoiId": "championnat-par-equipes-journee-1-2026-09-19",
+   "date": "2026-09-20",
+   "adversaire": "Rivas Alexandre",
+   "clubAdv": "Club Pongiste Rochelais",
+   "pointsAdv": 701,
+   "ecart": -154,
+   "points": 4,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13698774",
+   "joueurId": "julie-matheau",
+   "tournoiId": "championnat-par-equipes-journee-1-2026-09-19",
+   "date": "2026-09-20",
+   "adversaire": "Tran Minh Tam",
+   "clubAdv": "Club Pongiste Rochelais",
+   "pointsAdv": 886,
+   "ecart": 168.5,
+   "points": -2,
+   "estime": true,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13698773",
+   "joueurId": "carl-courtault",
+   "tournoiId": "championnat-par-equipes-journee-1-2026-09-19",
+   "date": "2026-09-20",
+   "adversaire": "Letot Leonard",
+   "clubAdv": "Club Pongiste Rochelais",
+   "pointsAdv": 934.5,
+   "ecart": 294.5,
+   "points": -1,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13698772",
+   "joueurId": "laurent-chatellier",
+   "tournoiId": "championnat-par-equipes-journee-1-2026-09-19",
+   "date": "2026-09-20",
+   "adversaire": "Gouron Mathis",
+   "clubAdv": "Club Pongiste Rochelais",
+   "pointsAdv": 890,
+   "ecart": 126,
+   "points": -3,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13671503",
+   "joueurId": "mathieu-alves",
+   "tournoiId": "championnat-par-equipes-journee-1-2026-09-19",
+   "date": "2026-09-20",
+   "adversaire": "Nauleau Guillaume",
+   "clubAdv": "Club Pongiste Nieulais",
+   "pointsAdv": 920.5,
+   "ecart": -83.5,
+   "points": 5.5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13671502",
+   "joueurId": "michael-moreau",
+   "tournoiId": "championnat-par-equipes-journee-1-2026-09-19",
+   "date": "2026-09-20",
+   "adversaire": "El Ganari Idriss",
+   "clubAdv": "Club Pongiste Nieulais",
+   "pointsAdv": 979,
+   "ecart": -95.5,
+   "points": 4,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13671501",
+   "joueurId": "marc-autusse",
+   "tournoiId": "championnat-par-equipes-journee-1-2026-09-19",
+   "date": "2026-09-20",
+   "adversaire": "Chagneau Mathieu",
+   "clubAdv": "Club Pongiste Nieulais",
+   "pointsAdv": 795.5,
+   "ecart": -537.5,
+   "points": 0,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13671500",
+   "joueurId": "loic-fouquet",
+   "tournoiId": "championnat-par-equipes-journee-1-2026-09-19",
+   "date": "2026-09-20",
+   "adversaire": "Chagneau Pauline",
+   "clubAdv": "Club Pongiste Nieulais",
+   "pointsAdv": 843,
+   "ecart": -288,
+   "points": 1,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13671497",
+   "joueurId": "marc-autusse",
+   "tournoiId": "championnat-par-equipes-journee-1-2026-09-19",
+   "date": "2026-09-20",
+   "adversaire": "Nauleau Guillaume",
+   "clubAdv": "Club Pongiste Nieulais",
+   "pointsAdv": 920.5,
+   "ecart": -412.5,
+   "points": 0.5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13671496",
+   "joueurId": "michael-moreau",
+   "tournoiId": "championnat-par-equipes-journee-1-2026-09-19",
+   "date": "2026-09-20",
+   "adversaire": "Chagneau Pauline",
+   "clubAdv": "Club Pongiste Nieulais",
+   "pointsAdv": 843,
+   "ecart": -231.5,
+   "points": -12.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": true
+  },
+  {
+   "id": "13671495",
+   "joueurId": "mathieu-alves",
+   "tournoiId": "championnat-par-equipes-journee-1-2026-09-19",
+   "date": "2026-09-20",
+   "adversaire": "Chagneau Mathieu",
+   "clubAdv": "Club Pongiste Nieulais",
+   "pointsAdv": 795.5,
+   "ecart": -208.5,
+   "points": 3,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13671494",
+   "joueurId": "loic-fouquet",
+   "tournoiId": "championnat-par-equipes-journee-1-2026-09-19",
+   "date": "2026-09-20",
+   "adversaire": "El Ganari Idriss",
+   "clubAdv": "Club Pongiste Nieulais",
+   "pointsAdv": 979,
+   "ecart": -152,
+   "points": 4,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13671493",
+   "joueurId": "michael-moreau",
+   "tournoiId": "championnat-par-equipes-journee-1-2026-09-19",
+   "date": "2026-09-20",
+   "adversaire": "Nauleau Guillaume",
+   "clubAdv": "Club Pongiste Nieulais",
+   "pointsAdv": 920.5,
+   "ecart": -154,
+   "points": -10,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": true
+  },
+  {
+   "id": "13671492",
+   "joueurId": "marc-autusse",
+   "tournoiId": "championnat-par-equipes-journee-1-2026-09-19",
+   "date": "2026-09-20",
+   "adversaire": "Chagneau Pauline",
+   "clubAdv": "Club Pongiste Nieulais",
+   "pointsAdv": 843,
+   "ecart": -490,
+   "points": 0,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13671491",
+   "joueurId": "mathieu-alves",
+   "tournoiId": "championnat-par-equipes-journee-1-2026-09-19",
+   "date": "2026-09-20",
+   "adversaire": "El Ganari Idriss",
+   "clubAdv": "Club Pongiste Nieulais",
+   "pointsAdv": 979,
+   "ecart": -25,
+   "points": 6,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13671490",
+   "joueurId": "loic-fouquet",
+   "tournoiId": "championnat-par-equipes-journee-1-2026-09-19",
+   "date": "2026-09-20",
+   "adversaire": "Chagneau Mathieu",
+   "clubAdv": "Club Pongiste Nieulais",
+   "pointsAdv": 795.5,
+   "ecart": -335.5,
+   "points": 1,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13671461",
+   "joueurId": "simon-roy",
+   "tournoiId": "championnat-par-equipes-journee-1-2026-09-19",
+   "date": "2026-09-20",
+   "adversaire": "Legeron Jerome",
+   "clubAdv": "Cozes club pongiste",
+   "pointsAdv": 657.5,
+   "ecart": -119.2,
+   "points": 5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13671460",
+   "joueurId": "olivier-renaud",
+   "tournoiId": "championnat-par-equipes-journee-1-2026-09-19",
+   "date": "2026-09-20",
+   "adversaire": "Guillon Charlie",
+   "clubAdv": "Cozes club pongiste",
+   "pointsAdv": 751.5,
+   "ecart": -103.5,
+   "points": -8,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": true
+  },
+  {
+   "id": "13671459",
+   "joueurId": "aurelien-dazy",
+   "tournoiId": "championnat-par-equipes-journee-1-2026-09-19",
+   "date": "2026-09-20",
+   "adversaire": "Dalle Piagge Yves",
+   "clubAdv": "Cozes club pongiste",
+   "pointsAdv": 1039,
+   "ecart": 365.5,
+   "points": -0.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13671458",
+   "joueurId": "james-morisse",
+   "tournoiId": "championnat-par-equipes-journee-1-2026-09-19",
+   "date": "2026-09-20",
+   "adversaire": "Blondel Eric",
+   "clubAdv": "Cozes club pongiste",
+   "pointsAdv": 683,
+   "ecart": -195,
+   "points": 3,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13671455",
+   "joueurId": "aurelien-dazy",
+   "tournoiId": "championnat-par-equipes-journee-1-2026-09-19",
+   "date": "2026-09-20",
+   "adversaire": "Legeron Jerome",
+   "clubAdv": "Cozes club pongiste",
+   "pointsAdv": 657.5,
+   "ecart": -16,
+   "points": -5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": true
+  },
+  {
+   "id": "13671454",
+   "joueurId": "olivier-renaud",
+   "tournoiId": "championnat-par-equipes-journee-1-2026-09-19",
+   "date": "2026-09-20",
+   "adversaire": "Blondel Eric",
+   "clubAdv": "Cozes club pongiste",
+   "pointsAdv": 683,
+   "ecart": -172,
+   "points": 3,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13671453",
+   "joueurId": "simon-roy",
+   "tournoiId": "championnat-par-equipes-journee-1-2026-09-19",
+   "date": "2026-09-20",
+   "adversaire": "Dalle Piagge Yves",
+   "clubAdv": "Cozes club pongiste",
+   "pointsAdv": 1039,
+   "ecart": 262.3,
+   "points": -1,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13671452",
+   "joueurId": "james-morisse",
+   "tournoiId": "championnat-par-equipes-journee-1-2026-09-19",
+   "date": "2026-09-20",
+   "adversaire": "Guillon Charlie",
+   "clubAdv": "Cozes club pongiste",
+   "pointsAdv": 751.5,
+   "ecart": -126.5,
+   "points": 4,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13671451",
+   "joueurId": "olivier-renaud",
+   "tournoiId": "championnat-par-equipes-journee-1-2026-09-19",
+   "date": "2026-09-20",
+   "adversaire": "Legeron Jerome",
+   "clubAdv": "Cozes club pongiste",
+   "pointsAdv": 657.5,
+   "ecart": -197.5,
+   "points": 3,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13671450",
+   "joueurId": "aurelien-dazy",
+   "tournoiId": "championnat-par-equipes-journee-1-2026-09-19",
+   "date": "2026-09-20",
+   "adversaire": "Blondel Eric",
+   "clubAdv": "Cozes club pongiste",
+   "pointsAdv": 683,
+   "ecart": 9.5,
+   "points": 6,
+   "estime": false,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "13671449",
+   "joueurId": "simon-roy",
+   "tournoiId": "championnat-par-equipes-journee-1-2026-09-19",
+   "date": "2026-09-20",
+   "adversaire": "Guillon Charlie",
+   "clubAdv": "Cozes club pongiste",
+   "pointsAdv": 751.5,
+   "ecart": -25.2,
+   "points": -5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": true
+  },
+  {
+   "id": "13671448",
+   "joueurId": "james-morisse",
+   "tournoiId": "championnat-par-equipes-journee-1-2026-09-19",
+   "date": "2026-09-20",
+   "adversaire": "Dalle Piagge Yves",
+   "clubAdv": "Cozes club pongiste",
+   "pointsAdv": 1039,
+   "ecart": 161,
+   "points": -2,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13671433",
+   "joueurId": "philippe-helaine",
+   "tournoiId": "championnat-par-equipes-journee-1-2026-09-19",
+   "date": "2026-09-20",
+   "adversaire": "Gonny Muriel",
+   "clubAdv": "Saintes USSTT",
+   "pointsAdv": 597,
+   "ecart": -57.5,
+   "points": 5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13671432",
+   "joueurId": "hubert-calvez",
+   "tournoiId": "championnat-par-equipes-journee-1-2026-09-19",
+   "date": "2026-09-20",
+   "adversaire": "Carrere Max",
+   "clubAdv": "Saintes USSTT",
+   "pointsAdv": 514,
+   "ecart": -230,
+   "points": 2,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13671431",
+   "joueurId": "hugo-dore",
+   "tournoiId": "championnat-par-equipes-journee-1-2026-09-19",
+   "date": "2026-09-20",
+   "adversaire": "Bensa Lucas",
+   "clubAdv": "Saintes USSTT",
+   "pointsAdv": 726.5,
+   "ecart": 113,
+   "points": 10,
+   "estime": false,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "13671430",
+   "joueurId": "alexandre-babovic",
+   "tournoiId": "championnat-par-equipes-journee-1-2026-09-19",
+   "date": "2026-09-20",
+   "adversaire": "Bonhomme Didier",
+   "clubAdv": "Saintes USSTT",
+   "pointsAdv": 589,
+   "ecart": -246,
+   "points": 2,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13671427",
+   "joueurId": "hugo-dore",
+   "tournoiId": "championnat-par-equipes-journee-1-2026-09-19",
+   "date": "2026-09-20",
+   "adversaire": "Gonny Muriel",
+   "clubAdv": "Saintes USSTT",
+   "pointsAdv": 597,
+   "ecart": -16.5,
+   "points": 7,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13671426",
+   "joueurId": "hubert-calvez",
+   "tournoiId": "championnat-par-equipes-journee-1-2026-09-19",
+   "date": "2026-09-20",
+   "adversaire": "Bonhomme Didier",
+   "clubAdv": "Saintes USSTT",
+   "pointsAdv": 589,
+   "ecart": -155,
+   "points": 3,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13671425",
+   "joueurId": "philippe-helaine",
+   "tournoiId": "championnat-par-equipes-journee-1-2026-09-19",
+   "date": "2026-09-20",
+   "adversaire": "Bensa Lucas",
+   "clubAdv": "Saintes USSTT",
+   "pointsAdv": 726.5,
+   "ecart": 72,
+   "points": -4.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13671424",
+   "joueurId": "alexandre-babovic",
+   "tournoiId": "championnat-par-equipes-journee-1-2026-09-19",
+   "date": "2026-09-20",
+   "adversaire": "Carrere Max",
+   "clubAdv": "Saintes USSTT",
+   "pointsAdv": 514,
+   "ecart": -321,
+   "points": 1,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13671423",
+   "joueurId": "hubert-calvez",
+   "tournoiId": "championnat-par-equipes-journee-1-2026-09-19",
+   "date": "2026-09-20",
+   "adversaire": "Gonny Muriel",
+   "clubAdv": "Saintes USSTT",
+   "pointsAdv": 597,
+   "ecart": -147,
+   "points": -10,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": true
+  },
+  {
+   "id": "13671422",
+   "joueurId": "hugo-dore",
+   "tournoiId": "championnat-par-equipes-journee-1-2026-09-19",
+   "date": "2026-09-20",
+   "adversaire": "Bonhomme Didier",
+   "clubAdv": "Saintes USSTT",
+   "pointsAdv": 589,
+   "ecart": -24.5,
+   "points": 7,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13671421",
+   "joueurId": "philippe-helaine",
+   "tournoiId": "championnat-par-equipes-journee-1-2026-09-19",
+   "date": "2026-09-20",
+   "adversaire": "Carrere Max",
+   "clubAdv": "Saintes USSTT",
+   "pointsAdv": 514,
+   "ecart": -140.5,
+   "points": 3,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13671420",
+   "joueurId": "alexandre-babovic",
+   "tournoiId": "championnat-par-equipes-journee-1-2026-09-19",
+   "date": "2026-09-20",
+   "adversaire": "Bensa Lucas",
+   "clubAdv": "Saintes USSTT",
+   "pointsAdv": 726.5,
+   "ecart": -108.5,
+   "points": -8,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": true
+  },
+  {
+   "id": "13663314",
+   "joueurId": "louis-butreau",
+   "tournoiId": "championnat-par-equipes-journee-1-2026-09-19",
+   "date": "2026-09-20",
+   "adversaire": "Lignier Olivier",
+   "clubAdv": "Saintes USSTT",
+   "pointsAdv": 572,
+   "ecart": -326.7,
+   "points": 1,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13663313",
+   "joueurId": "arnaud-pineau",
+   "tournoiId": "championnat-par-equipes-journee-1-2026-09-19",
+   "date": "2026-09-20",
+   "adversaire": "Audebeau Jean",
+   "clubAdv": "Saintes USSTT",
+   "pointsAdv": 607,
+   "ecart": -542,
+   "points": 0.5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13663312",
+   "joueurId": "julien-beneton",
+   "tournoiId": "championnat-par-equipes-journee-1-2026-09-19",
+   "date": "2026-09-20",
+   "adversaire": "Jedat Gunter",
+   "clubAdv": "Saintes USSTT",
+   "pointsAdv": 899,
+   "ecart": -194.2,
+   "points": 3,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13663311",
+   "joueurId": "maxime-abergel",
+   "tournoiId": "championnat-par-equipes-journee-1-2026-09-19",
+   "date": "2026-09-20",
+   "adversaire": "Combaud Loann",
+   "clubAdv": "Saintes USSTT",
+   "pointsAdv": 838.75,
+   "ecart": -289.7,
+   "points": 2,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13663308",
+   "joueurId": "louis-butreau",
+   "tournoiId": "championnat-par-equipes-journee-1-2026-09-19",
+   "date": "2026-09-20",
+   "adversaire": "Jedat Gunter",
+   "clubAdv": "Saintes USSTT",
+   "pointsAdv": 899,
+   "ecart": 0.3,
+   "points": 7,
+   "estime": false,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "13663307",
+   "joueurId": "maxime-abergel",
+   "tournoiId": "championnat-par-equipes-journee-1-2026-09-19",
+   "date": "2026-09-20",
+   "adversaire": "Audebeau Jean",
+   "clubAdv": "Saintes USSTT",
+   "pointsAdv": 607,
+   "ecart": -521.5,
+   "points": 0.5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13663306",
+   "joueurId": "julien-beneton",
+   "tournoiId": "championnat-par-equipes-journee-1-2026-09-19",
+   "date": "2026-09-20",
+   "adversaire": "Lignier Olivier",
+   "clubAdv": "Saintes USSTT",
+   "pointsAdv": 572,
+   "ecart": -521.2,
+   "points": 0,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13663305",
+   "joueurId": "arnaud-pineau",
+   "tournoiId": "championnat-par-equipes-journee-1-2026-09-19",
+   "date": "2026-09-20",
+   "adversaire": "Combaud Loann",
+   "clubAdv": "Saintes USSTT",
+   "pointsAdv": 838.75,
+   "ecart": -310.2,
+   "points": 2,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13663304",
+   "joueurId": "louis-butreau",
+   "tournoiId": "championnat-par-equipes-journee-1-2026-09-19",
+   "date": "2026-09-20",
+   "adversaire": "Audebeau Jean",
+   "clubAdv": "Saintes USSTT",
+   "pointsAdv": 607,
+   "ecart": -291.7,
+   "points": 2,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13663303",
+   "joueurId": "maxime-abergel",
+   "tournoiId": "championnat-par-equipes-journee-1-2026-09-19",
+   "date": "2026-09-20",
+   "adversaire": "Jedat Gunter",
+   "clubAdv": "Saintes USSTT",
+   "pointsAdv": 899,
+   "ecart": -229.5,
+   "points": 4,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13663302",
+   "joueurId": "arnaud-pineau",
+   "tournoiId": "championnat-par-equipes-journee-1-2026-09-19",
+   "date": "2026-09-20",
+   "adversaire": "Lignier Olivier",
+   "clubAdv": "Saintes USSTT",
+   "pointsAdv": 572,
+   "ecart": -577,
+   "points": 0,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13663301",
+   "joueurId": "julien-beneton",
+   "tournoiId": "championnat-par-equipes-journee-1-2026-09-19",
+   "date": "2026-09-20",
+   "adversaire": "Combaud Loann",
+   "clubAdv": "Saintes USSTT",
+   "pointsAdv": 838.75,
+   "ecart": -254.5,
+   "points": 2,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13661623",
+   "joueurId": "yannick-gouabault",
+   "tournoiId": "championnat-par-equipes-journee-1-2026-09-19",
+   "date": "2026-09-20",
+   "adversaire": "Douteau Philippe",
+   "clubAdv": "Club Pongiste Nieulais",
+   "pointsAdv": 1021.5,
+   "ecart": 408,
+   "points": 0,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13661622",
+   "joueurId": "olivier-roussely",
+   "tournoiId": "championnat-par-equipes-journee-1-2026-09-19",
+   "date": "2026-09-20",
+   "adversaire": "Brochec Alain",
+   "clubAdv": "Club Pongiste Nieulais",
+   "pointsAdv": 826,
+   "ecart": 199.8,
+   "points": -2,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13661621",
+   "joueurId": "jerome-poulard",
+   "tournoiId": "championnat-par-equipes-journee-1-2026-09-19",
+   "date": "2026-09-20",
+   "adversaire": "Jornet Colin",
+   "clubAdv": "Club Pongiste Nieulais",
+   "pointsAdv": 544,
+   "ecart": -89.5,
+   "points": 5.5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13661620",
+   "joueurId": "pascal-lepeme",
+   "tournoiId": "championnat-par-equipes-journee-1-2026-09-19",
+   "date": "2026-09-20",
+   "adversaire": "Chacun Anton",
+   "clubAdv": "Club Pongiste Nieulais",
+   "pointsAdv": 706,
+   "ecart": 197.5,
+   "points": -2,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13661617",
+   "joueurId": "yannick-gouabault",
+   "tournoiId": "championnat-par-equipes-journee-1-2026-09-19",
+   "date": "2026-09-20",
+   "adversaire": "Jornet Colin",
+   "clubAdv": "Club Pongiste Nieulais",
+   "pointsAdv": 544,
+   "ecart": -69.5,
+   "points": 6,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13661616",
+   "joueurId": "pascal-lepeme",
+   "tournoiId": "championnat-par-equipes-journee-1-2026-09-19",
+   "date": "2026-09-20",
+   "adversaire": "Brochec Alain",
+   "clubAdv": "Club Pongiste Nieulais",
+   "pointsAdv": 826,
+   "ecart": 317.5,
+   "points": -0.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13661615",
+   "joueurId": "jerome-poulard",
+   "tournoiId": "championnat-par-equipes-journee-1-2026-09-19",
+   "date": "2026-09-20",
+   "adversaire": "Douteau Philippe",
+   "clubAdv": "Club Pongiste Nieulais",
+   "pointsAdv": 1021.5,
+   "ecart": 388,
+   "points": -0.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13661614",
+   "joueurId": "olivier-roussely",
+   "tournoiId": "championnat-par-equipes-journee-1-2026-09-19",
+   "date": "2026-09-20",
+   "adversaire": "Chacun Anton",
+   "clubAdv": "Club Pongiste Nieulais",
+   "pointsAdv": 706,
+   "ecart": 79.8,
+   "points": 7,
+   "estime": false,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "13661613",
+   "joueurId": "yannick-gouabault",
+   "tournoiId": "championnat-par-equipes-journee-1-2026-09-19",
+   "date": "2026-09-20",
+   "adversaire": "Brochec Alain",
+   "clubAdv": "Club Pongiste Nieulais",
+   "pointsAdv": 826,
+   "ecart": 212.5,
+   "points": -1,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13661612",
+   "joueurId": "pascal-lepeme",
+   "tournoiId": "championnat-par-equipes-journee-1-2026-09-19",
+   "date": "2026-09-20",
+   "adversaire": "Jornet Colin",
+   "clubAdv": "Club Pongiste Nieulais",
+   "pointsAdv": 544,
+   "ecart": 35.5,
+   "points": 8,
+   "estime": false,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "13661611",
+   "joueurId": "olivier-roussely",
+   "tournoiId": "championnat-par-equipes-journee-1-2026-09-19",
+   "date": "2026-09-20",
+   "adversaire": "Douteau Philippe",
+   "clubAdv": "Club Pongiste Nieulais",
+   "pointsAdv": 1021.5,
+   "ecart": 395.3,
+   "points": -0.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13661610",
+   "joueurId": "jerome-poulard",
+   "tournoiId": "championnat-par-equipes-journee-1-2026-09-19",
+   "date": "2026-09-20",
+   "adversaire": "Chacun Anton",
+   "clubAdv": "Club Pongiste Nieulais",
+   "pointsAdv": 706,
+   "ecart": 72.5,
+   "points": -4.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13646147",
+   "joueurId": "jean-yves-louarn",
+   "tournoiId": "championnat-par-equipes-journee-1-2026-09-19",
+   "date": "2026-09-19",
+   "adversaire": "Martin Romain",
+   "clubAdv": "Club Pongiste Rochelais",
+   "pointsAdv": 1226,
+   "ecart": -108.5,
+   "points": 5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13646146",
+   "joueurId": "alexandre-dang",
+   "tournoiId": "championnat-par-equipes-journee-1-2026-09-19",
+   "date": "2026-09-19",
+   "adversaire": "Gallois Tyloan",
+   "clubAdv": "Club Pongiste Rochelais",
+   "pointsAdv": 1170.379882813,
+   "ecart": -32.1,
+   "points": -10,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": true
+  },
+  {
+   "id": "13646145",
+   "joueurId": "anthony-morvan",
+   "tournoiId": "championnat-par-equipes-journee-1-2026-09-19",
+   "date": "2026-09-19",
+   "adversaire": "Babeau Jean-Luc",
+   "clubAdv": "Club Pongiste Rochelais",
+   "pointsAdv": 1279.5,
+   "ecart": -71.5,
+   "points": -7,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": true
+  },
+  {
+   "id": "13646144",
+   "joueurId": "thierry-abgrall",
+   "tournoiId": "championnat-par-equipes-journee-1-2026-09-19",
+   "date": "2026-09-19",
+   "adversaire": "Petit Matthias",
+   "clubAdv": "Club Pongiste Rochelais",
+   "pointsAdv": 1643.379882813,
+   "ecart": 164.9,
+   "points": -3,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13646141",
+   "joueurId": "jean-yves-louarn",
+   "tournoiId": "championnat-par-equipes-journee-1-2026-09-19",
+   "date": "2026-09-19",
+   "adversaire": "Babeau Jean-Luc",
+   "clubAdv": "Club Pongiste Rochelais",
+   "pointsAdv": 1279.5,
+   "ecart": -55,
+   "points": 6,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13646140",
+   "joueurId": "thierry-abgrall",
+   "tournoiId": "championnat-par-equipes-journee-1-2026-09-19",
+   "date": "2026-09-19",
+   "adversaire": "Gallois Tyloan",
+   "clubAdv": "Club Pongiste Rochelais",
+   "pointsAdv": 1170.379882813,
+   "ecart": -308.1,
+   "points": 0.5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13646139",
+   "joueurId": "anthony-morvan",
+   "tournoiId": "championnat-par-equipes-journee-1-2026-09-19",
+   "date": "2026-09-19",
+   "adversaire": "Martin Romain",
+   "clubAdv": "Club Pongiste Rochelais",
+   "pointsAdv": 1226,
+   "ecart": -125,
+   "points": 4,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13646138",
+   "joueurId": "alexandre-dang",
+   "tournoiId": "championnat-par-equipes-journee-1-2026-09-19",
+   "date": "2026-09-19",
+   "adversaire": "Petit Matthias",
+   "clubAdv": "Club Pongiste Rochelais",
+   "pointsAdv": 1643.379882813,
+   "ecart": 440.9,
+   "points": -0.5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13646137",
+   "joueurId": "jean-yves-louarn",
+   "tournoiId": "championnat-par-equipes-journee-1-2026-09-19",
+   "date": "2026-09-19",
+   "adversaire": "Gallois Tyloan",
+   "clubAdv": "Club Pongiste Rochelais",
+   "pointsAdv": 1170.379882813,
+   "ecart": -164.1,
+   "points": 2,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13646136",
+   "joueurId": "thierry-abgrall",
+   "tournoiId": "championnat-par-equipes-journee-1-2026-09-19",
+   "date": "2026-09-19",
+   "adversaire": "Babeau Jean-Luc",
+   "clubAdv": "Club Pongiste Rochelais",
+   "pointsAdv": 1279.5,
+   "ecart": -199,
+   "points": 3,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13646135",
+   "joueurId": "alexandre-dang",
+   "tournoiId": "championnat-par-equipes-journee-1-2026-09-19",
+   "date": "2026-09-19",
+   "adversaire": "Martin Romain",
+   "clubAdv": "Club Pongiste Rochelais",
+   "pointsAdv": 1226,
+   "ecart": 23.5,
+   "points": -5,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13646134",
+   "joueurId": "anthony-morvan",
+   "tournoiId": "championnat-par-equipes-journee-1-2026-09-19",
+   "date": "2026-09-19",
+   "adversaire": "Petit Matthias",
+   "clubAdv": "Club Pongiste Rochelais",
+   "pointsAdv": 1643.379882813,
+   "ecart": 292.4,
+   "points": -1,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13595594",
+   "joueurId": "mathieu-alves",
+   "tournoiId": "tournoi-de-fontenay-le-comte-2026-09-12",
+   "date": "2026-09-12",
+   "adversaire": "N'Guyen Vesnah",
+   "clubAdv": "NANTES ST MEDARD DOULON",
+   "pointsAdv": 1633.75,
+   "ecart": 629.8,
+   "points": 0,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13595592",
+   "joueurId": "mathieu-alves",
+   "tournoiId": "tournoi-de-fontenay-le-comte-2026-09-12",
+   "date": "2026-09-12",
+   "adversaire": "Metais Sylvain",
+   "clubAdv": "TT GENETOUZE / VENANSAULT",
+   "pointsAdv": 1447.879882813,
+   "ecart": 443.9,
+   "points": 0,
+   "estime": false,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13595565",
+   "joueurId": "mathieu-alves",
+   "tournoiId": "tournoi-de-fontenay-le-comte-2026-09-12",
+   "date": "2026-09-12",
+   "adversaire": "Diep Guillaume",
+   "clubAdv": "NANTES TENNIS DE TABLE",
+   "pointsAdv": 828.75,
+   "ecart": -175.2,
+   "points": 1.5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13595564",
+   "joueurId": "mathieu-alves",
+   "tournoiId": "tournoi-de-fontenay-le-comte-2026-09-12",
+   "date": "2026-09-12",
+   "adversaire": "Boixiere Wilfried",
+   "clubAdv": "Club Pongiste Nieulais",
+   "pointsAdv": 732.125,
+   "ecart": -271.9,
+   "points": 1.5,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13595522",
+   "joueurId": "mathieu-alves",
+   "tournoiId": "tournoi-de-fontenay-le-comte-2026-09-12",
+   "date": "2026-09-12",
+   "adversaire": "Fosse Steven",
+   "clubAdv": "COQS PEUJARDAIS",
+   "pointsAdv": 826.375,
+   "ecart": -177.6,
+   "points": 2.2,
+   "estime": false,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "13595513",
+   "joueurId": "mathieu-alves",
+   "tournoiId": "tournoi-de-fontenay-le-comte-2026-09-12",
+   "date": "2026-09-12",
+   "adversaire": "Humbert Matisse",
+   "clubAdv": "MACHECOUL GDRTT",
+   "pointsAdv": 1014.375,
+   "ecart": 10.4,
+   "points": 3,
+   "estime": false,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "13595508",
+   "joueurId": "mathieu-alves",
+   "tournoiId": "tournoi-de-fontenay-le-comte-2026-09-12",
+   "date": "2026-09-12",
+   "adversaire": "Venturi Theo",
+   "clubAdv": "Club Pongiste Nieulais",
+   "pointsAdv": 1043.5,
+   "ecart": 39.5,
+   "points": 5.2,
+   "estime": false,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "13595505",
+   "joueurId": "mathieu-alves",
+   "tournoiId": "tournoi-de-fontenay-le-comte-2026-09-12",
+   "date": "2026-09-12",
+   "adversaire": "Vanpoucke Antonin",
+   "clubAdv": "Marans-Courcon ALTT",
+   "pointsAdv": 1046.25,
+   "ecart": 42.3,
+   "points": 5.2,
+   "estime": false,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "13595504",
+   "joueurId": "mathieu-alves",
+   "tournoiId": "tournoi-de-fontenay-le-comte-2026-09-12",
+   "date": "2026-09-12",
+   "adversaire": "Naudin Bastien",
+   "clubAdv": "SAINTE-MAURE TENNIS DE TABLE",
+   "pointsAdv": 1020,
+   "ecart": 16,
+   "points": 5.2,
+   "estime": false,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  }
+ ]
+};

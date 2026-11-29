@@ -1,0 +1,8 @@
+.fftt-secret.json
+publication/
+tools/data-*.json
+assets/js/data.js.bak
+node_modules/
+.netlify-secret.json
+.github-secret.json
+data/
