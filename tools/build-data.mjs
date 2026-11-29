@@ -92,6 +92,13 @@ const lignesJoueurs = lireJoueurs(db);
 const lignesParties = lireParties(db);
 const adversaires = lireAdversaires(db);
 
+// Garde-fou : si la base est vide (récupération échouée), on n'écrase pas le site.
+if (!lignesJoueurs.length) {
+  console.error("Base vide : génération annulée, le site précédent est conservé.");
+  db.close();
+  process.exit(1);
+}
+
 const joueurs = [];
 const parLicence = new Map();
 const ids = new Set();
