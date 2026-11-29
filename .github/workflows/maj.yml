@@ -55,6 +55,8 @@ jobs:
           touch publication/.nojekyll
 
       - uses: actions/configure-pages@v5
+        with:
+          enablement: true
 
       - uses: actions/upload-pages-artifact@v3
         with:
@@ -64,4 +66,5 @@ jobs:
         id: deployment
 
       - name: Adresse du site
-        run: echo "Site en ligne : ${{ steps.deployment.outputs.page_url }}"
+        run: |
+          echo "Site en ligne : ${{ steps.deployment.outputs.page_url }}"
