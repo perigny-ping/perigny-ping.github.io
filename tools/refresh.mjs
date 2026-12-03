@@ -10,9 +10,12 @@
 //   node tools/refresh.mjs --complet          tout revérifier
 //   node tools/refresh.mjs --avec-navigateur  compléter aussi via PingPocket (Chrome)
 
-import { appel, historiqueClassement, parseListe, partiesMysql } from "./fftt.mjs";
 import {
-  compter, ignorer, lireIgnorees, lireJoueurs, lireMeta, majMeta, ouvrir, upsertAdversaire, upsertHistorique, upsertJoueur, upsertPartie
+  appel, detailRencontre, equipesClub, historiqueClassement, parseListe, partiesMysql, paramsLien, rencontresPoule
+} from "./fftt.mjs";
+import {
+  compter, ignorer, lireIgnorees, lireJoueurs, lireMeta, majMeta, majSets, marquerRencontre, ouvrir,
+  rencontresFaites, upsertAdversaire, upsertHistorique, upsertJoueur, upsertPartie
 } from "./db.mjs";
 
 const CLUB = "10170042";
@@ -229,7 +232,78 @@ if (AVEC_NAVIGATEUR && restants.length) {
   }
 }
 
-/* 5. Points des adversaires inconnus ------------------------------------ */
+/* 5. Sets des rencontres par équipes ------------------------------------
+   L'API ne donne le détail des sets que par rencontre (xml_chp_renc).
+   On parcourt donc les poules des équipes du club, une fois par rencontre. */
+const sansAccent = (s) =>
+  String(s || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z]+/g, " ").trim();
+
+const licencesParNom = new Map();
+for (const j of lireJoueurs(db)) licencesParNom.set(sansAccent(`${j.nom} ${j.prenom}`), j.licence);
+
+const dejaVues = rencontresFaites(db);
+const chercherPartie = db.prepare("SELECT id, adversaire FROM parties WHERE licence = ? AND date = ?");
+let setsAjoutes = 0, rencontresLues = 0;
+
+try {
+  const equipes = await equipesClub(CLUB);
+  appelsApi++;
+  for (const e of equipes) {
+    await pause();
+    let rencontres;
+    try {
+      rencontres = await rencontresPoule(e.liendivision);
+      appelsApi++;
+    } catch {
+      continue;
+    }
+    for (const t of rencontres) {
+      if (!/perigny/i.test(sansAccent(t.equa)) && !/perigny/i.test(sansAccent(t.equb))) continue;
+      const p = paramsLien(t.lien);
+      if (!p.renc_id || dejaVues.has(p.renc_id)) continue;
+
+      const m = String(t.libelle).match(/(\d{2})\/(\d{2})\/(\d{4})/);
+      const date = m ? `${m[3]}-${m[2]}-${m[1]}` : null;
+      if (!date) continue;
+
+      await pause();
+      let parties;
+      try {
+        parties = await detailRencontre(t.lien);
+        appelsApi++;
+      } catch {
+        continue;
+      }
+      rencontresLues++;
+
+      for (const pt of parties) {
+        if (!pt.detail) continue;
+        const adversaire = pt.jb && pt.ja ? (/ et /i.test(pt.ja) ? pt.jb : pt.ja) : null;
+        const jaNotre = licencesParNom.get(sansAccent(pt.ja));
+        const jbNotre = licencesParNom.get(sansAccent(pt.jb));
+        if (!jaNotre && !jbNotre) continue;
+        if (/ et /i.test(pt.ja) || / et /i.test(pt.jb)) continue; // double : pas une partie individuelle
+        if (!adversaire) continue;
+
+        const licence = jaNotre || jbNotre;
+        const nomAdv = jaNotre ? pt.jb : pt.ja;
+        const candidates = chercherPartie.all(licence, date);
+        const cible = candidates.find((c) => sansAccent(c.adversaire).startsWith(sansAccent(nomAdv).split(" ").slice(0, 2).join(" ")));
+        if (cible) {
+          majSets(db, cible.id, String(pt.detail).trim(), jaNotre ? "ja" : "jb");
+          setsAjoutes++;
+        }
+      }
+      marquerRencontre(db, p.renc_id, date);
+      dejaVues.add(p.renc_id);
+    }
+  }
+} catch (e) {
+  erreurs.push(`sets: ${e.message}`);
+}
+if (rencontresLues) console.log(`→ ${rencontresLues} rencontre(s) lue(s), ${setsAjoutes} partie(s) avec le détail des sets`);
+
+/* 6. Points des adversaires inconnus ------------------------------------ */
 const inconnus = db
   .prepare(
     `SELECT DISTINCT p.adv_licence FROM parties p

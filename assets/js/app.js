@@ -423,11 +423,26 @@
   }
 
   function ligneMatch(m) {
+    var setsHtml = "";
+    if (m.sets && m.sets.length) {
+      var details = m.sets
+        .map(function (s) {
+          var gagne = s[0] > s[1];
+          return '<span style="color:' + (gagne ? "var(--ok)" : "var(--bad)") + '">' + s[0] + "-" + s[1] + "</span>";
+        })
+        .join(" ");
+      setsHtml =
+        '<div style="font-size:11.5px;color:var(--ink-3);margin-top:3px" title="Détail des sets">' +
+        (m.setsScore ? '<strong style="color:var(--ink-2)">' + m.setsScore + "</strong> · " : "") +
+        details +
+        "</div>";
+    }
     return (
       '<tr class="' + (m.perf ? "perf-row" : "") + '">' +
       "<td><strong>" + esc(m.adversaire) + "</strong>" +
       (m.perf ? ' <span class="badge-perf">perf</span>' : "") +
-      (m.contrePerf ? ' <span class="badge-cp">contre</span>' : "") + "</td>" +
+      (m.contrePerf ? ' <span class="badge-cp">contre</span>' : "") +
+      setsHtml + "</td>" +
       '<td style="color:var(--ink-3);font-size:12px">' + esc(m.clubAdv || "—") + "</td>" +
       '<td class="center num">' + (m.pointsAdv != null ? fp(m.pointsAdv) : "—") + "</td>" +
       '<td class="center num" style="color:' + (m.ecart > 0 ? "var(--ok)" : "var(--ink-3)") + '">' +

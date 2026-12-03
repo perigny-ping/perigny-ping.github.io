@@ -138,6 +138,35 @@ export async function partiesMysql(licence) {
   });
 }
 
+/* ------------------- rencontres par équipes (sets) --------------------- */
+
+// Les liens renvoyés par l'API sont de la forme « !![CDATA[a=1&b=2]]> ».
+export function paramsLien(lien) {
+  return Object.fromEntries(
+    String(lien || "")
+      .replace(/^!\[CDATA\[|\]\]>$/g, "")
+      .split("&")
+      .filter((p) => p.includes("="))
+      .map((p) => p.split("="))
+  );
+}
+
+export async function equipesClub(club) {
+  return parseListe((await appel("xml_equipe", { numclu: club })).texte, "equipe");
+}
+
+// Rencontres d'une poule : [{ libelle, equa, equb, scorea, scoreb, lien }]
+export async function rencontresPoule(lienDivision) {
+  return parseListe((await appel("xml_result_equ", paramsLien(lienDivision))).texte, "tour");
+}
+
+// Partie d'une rencontre : [{ ja, jb, scorea, scoreb, detail }]
+// « detail » donne les sets du point de vue de ja : « 03 -07 09 06 » = 11-3, 7-11, 11-9, 11-6
+// (le nombre est le score du perdant du set, précédé de « - » quand ja perd le set).
+export async function detailRencontre(lienRencontre) {
+  return parseListe((await appel("xml_chp_renc", paramsLien(lienRencontre))).texte, "partie");
+}
+
 if (process.argv[1] && process.argv[1].endsWith("fftt.mjs") && process.argv[2]) {
   const [endpoint, q] = process.argv.slice(2);
   const params = {};

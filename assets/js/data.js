@@ -7952,7 +7952,26 @@ window.PP_DATA = {
    "pointsAdv": 488,
    "ecart": -92,
    "points": 2.5,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     13,
+     11
+    ],
+    [
+     11,
+     8
+    ],
+    [
+     10,
+     12
+    ],
+    [
+     11,
+     6
+    ]
+   ],
+   "setsScore": "3-1",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -7967,7 +7986,26 @@ window.PP_DATA = {
    "pointsAdv": 497,
    "ecart": 25.5,
    "points": -2.2,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     2,
+     11
+    ],
+    [
+     11,
+     8
+    ],
+    [
+     2,
+     11
+    ],
+    [
+     3,
+     11
+    ]
+   ],
+   "setsScore": "1-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -7982,7 +8020,26 @@ window.PP_DATA = {
    "pointsAdv": 488,
    "ecart": 16.5,
    "points": -2.5,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     8,
+     11
+    ],
+    [
+     6,
+     11
+    ],
+    [
+     11,
+     4
+    ],
+    [
+     6,
+     11
+    ]
+   ],
+   "setsScore": "1-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -7997,7 +8054,22 @@ window.PP_DATA = {
    "pointsAdv": 497,
    "ecart": -83,
    "points": -3.5,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     8,
+     11
+    ],
+    [
+     3,
+     11
+    ],
+    [
+     12,
+     14
+    ]
+   ],
+   "setsScore": "0-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": true
@@ -8012,7 +8084,22 @@ window.PP_DATA = {
    "pointsAdv": 504,
    "ecart": -76,
    "points": 2.5,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     9
+    ],
+    [
+     11,
+     8
+    ],
+    [
+     11,
+     5
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -8027,7 +8114,22 @@ window.PP_DATA = {
    "pointsAdv": 497,
    "ecart": -3,
    "points": -2.5,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     4,
+     11
+    ],
+    [
+     3,
+     11
+    ],
+    [
+     5,
+     11
+    ]
+   ],
+   "setsScore": "0-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": true
@@ -8042,7 +8144,22 @@ window.PP_DATA = {
    "pointsAdv": 504,
    "ecart": 4,
    "points": -2.5,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     1,
+     11
+    ],
+    [
+     2,
+     11
+    ],
+    [
+     4,
+     11
+    ]
+   ],
+   "setsScore": "0-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -8057,7 +8174,30 @@ window.PP_DATA = {
    "pointsAdv": 497,
    "ecart": -83,
    "points": 2.5,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     7
+    ],
+    [
+     6,
+     11
+    ],
+    [
+     11,
+     3
+    ],
+    [
+     5,
+     11
+    ],
+    [
+     11,
+     9
+    ]
+   ],
+   "setsScore": "3-2",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -8072,7 +8212,22 @@ window.PP_DATA = {
    "pointsAdv": 500,
    "ecart": 0,
    "points": -2.5,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     8,
+     11
+    ],
+    [
+     5,
+     11
+    ],
+    [
+     1,
+     11
+    ]
+   ],
+   "setsScore": "0-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -8087,7 +8242,22 @@ window.PP_DATA = {
    "pointsAdv": 500,
    "ecart": 28.5,
    "points": 3.5,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     6
+    ],
+    [
+     11,
+     7
+    ],
+    [
+     18,
+     16
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": true,
    "contrePerf": false
@@ -8102,7 +8272,22 @@ window.PP_DATA = {
    "pointsAdv": 500,
    "ecart": 0,
    "points": -2.5,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     6,
+     11
+    ],
+    [
+     8,
+     11
+    ],
+    [
+     7,
+     11
+    ]
+   ],
+   "setsScore": "0-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -8117,7 +8302,22 @@ window.PP_DATA = {
    "pointsAdv": 500,
    "ecart": 28.5,
    "points": 3.5,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     12,
+     10
+    ],
+    [
+     11,
+     3
+    ],
+    [
+     11,
+     7
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": true,
    "contrePerf": false
@@ -8132,7 +8332,30 @@ window.PP_DATA = {
    "pointsAdv": 671,
    "ecart": 57.5,
    "points": -2,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     9,
+     11
+    ],
+    [
+     11,
+     8
+    ],
+    [
+     11,
+     3
+    ],
+    [
+     9,
+     11
+    ],
+    [
+     8,
+     11
+    ]
+   ],
+   "setsScore": "2-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -8147,7 +8370,22 @@ window.PP_DATA = {
    "pointsAdv": 612.875,
    "ecart": -285.9,
    "points": 1,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     4
+    ],
+    [
+     11,
+     6
+    ],
+    [
+     11,
+     8
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -8162,7 +8400,22 @@ window.PP_DATA = {
    "pointsAdv": 612.875,
    "ecart": -0.6,
    "points": 3,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     5
+    ],
+    [
+     11,
+     6
+    ],
+    [
+     11,
+     7
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -8177,7 +8430,26 @@ window.PP_DATA = {
    "pointsAdv": 671,
    "ecart": -227.7,
    "points": 1,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     7,
+     11
+    ],
+    [
+     11,
+     4
+    ],
+    [
+     11,
+     4
+    ],
+    [
+     11,
+     8
+    ]
+   ],
+   "setsScore": "3-1",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -8192,7 +8464,26 @@ window.PP_DATA = {
    "pointsAdv": 584,
    "ecart": -29.5,
    "points": 2.8,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     7
+    ],
+    [
+     9,
+     11
+    ],
+    [
+     11,
+     6
+    ],
+    [
+     11,
+     1
+    ]
+   ],
+   "setsScore": "3-1",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -8207,7 +8498,22 @@ window.PP_DATA = {
    "pointsAdv": 500,
    "ecart": -398.7,
    "points": 0.5,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     3
+    ],
+    [
+     11,
+     4
+    ],
+    [
+     11,
+     3
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -8222,7 +8528,26 @@ window.PP_DATA = {
    "pointsAdv": 500,
    "ecart": -113.5,
    "points": 2,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     7
+    ],
+    [
+     10,
+     12
+    ],
+    [
+     11,
+     6
+    ],
+    [
+     11,
+     5
+    ]
+   ],
+   "setsScore": "3-1",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -8237,7 +8562,22 @@ window.PP_DATA = {
    "pointsAdv": 584,
    "ecart": -314.7,
    "points": 0.5,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     9
+    ],
+    [
+     11,
+     7
+    ],
+    [
+     11,
+     7
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -8252,7 +8592,22 @@ window.PP_DATA = {
    "pointsAdv": 500,
    "ecart": 0,
    "points": 3,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     4
+    ],
+    [
+     11,
+     4
+    ],
+    [
+     13,
+     11
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -8267,7 +8622,22 @@ window.PP_DATA = {
    "pointsAdv": 500,
    "ecart": 0,
    "points": 3,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     4
+    ],
+    [
+     11,
+     4
+    ],
+    [
+     12,
+     10
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -8282,7 +8652,22 @@ window.PP_DATA = {
    "pointsAdv": 500,
    "ecart": 0,
    "points": 3,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     4
+    ],
+    [
+     11,
+     7
+    ],
+    [
+     11,
+     6
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -8297,7 +8682,22 @@ window.PP_DATA = {
    "pointsAdv": 500,
    "ecart": 0,
    "points": 3,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     6
+    ],
+    [
+     11,
+     5
+    ],
+    [
+     11,
+     4
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -8312,7 +8712,22 @@ window.PP_DATA = {
    "pointsAdv": 500,
    "ecart": 0,
    "points": 3,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     7
+    ],
+    [
+     11,
+     8
+    ],
+    [
+     11,
+     5
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -8327,7 +8742,26 @@ window.PP_DATA = {
    "pointsAdv": 500,
    "ecart": 0,
    "points": 3,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     8
+    ],
+    [
+     11,
+     4
+    ],
+    [
+     7,
+     11
+    ],
+    [
+     11,
+     4
+    ]
+   ],
+   "setsScore": "3-1",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -8342,7 +8776,26 @@ window.PP_DATA = {
    "pointsAdv": 500,
    "ecart": 0,
    "points": 3,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     4
+    ],
+    [
+     9,
+     11
+    ],
+    [
+     11,
+     8
+    ],
+    [
+     11,
+     8
+    ]
+   ],
+   "setsScore": "3-1",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -8357,7 +8810,22 @@ window.PP_DATA = {
    "pointsAdv": 500,
    "ecart": 0,
    "points": 3,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     5
+    ],
+    [
+     11,
+     5
+    ],
+    [
+     11,
+     3
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -8372,7 +8840,22 @@ window.PP_DATA = {
    "pointsAdv": 513.5,
    "ecart": 13.5,
    "points": -2.5,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     7,
+     11
+    ],
+    [
+     0,
+     11
+    ],
+    [
+     7,
+     11
+    ]
+   ],
+   "setsScore": "0-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -8387,7 +8870,22 @@ window.PP_DATA = {
    "pointsAdv": 486,
    "ecart": -14,
    "points": -2.5,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     7,
+     11
+    ],
+    [
+     1,
+     11
+    ],
+    [
+     0,
+     11
+    ]
+   ],
+   "setsScore": "0-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": true
@@ -8402,7 +8900,26 @@ window.PP_DATA = {
    "pointsAdv": 513.5,
    "ecart": 13.5,
    "points": -2.5,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     7,
+     11
+    ],
+    [
+     6,
+     11
+    ],
+    [
+     11,
+     9
+    ],
+    [
+     1,
+     11
+    ]
+   ],
+   "setsScore": "1-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -8417,7 +8934,26 @@ window.PP_DATA = {
    "pointsAdv": 486,
    "ecart": -14,
    "points": -2.5,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     4,
+     11
+    ],
+    [
+     11,
+     9
+    ],
+    [
+     7,
+     11
+    ],
+    [
+     7,
+     11
+    ]
+   ],
+   "setsScore": "1-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": true
@@ -8433,6 +8969,21 @@ window.PP_DATA = {
    "ecart": 0,
    "points": 3,
    "estime": true,
+   "sets": [
+    [
+     11,
+     1
+    ],
+    [
+     11,
+     4
+    ],
+    [
+     11,
+     8
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -8447,7 +8998,26 @@ window.PP_DATA = {
    "pointsAdv": 512,
    "ecart": 12,
    "points": 3,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     7
+    ],
+    [
+     11,
+     7
+    ],
+    [
+     9,
+     11
+    ],
+    [
+     12,
+     10
+    ]
+   ],
+   "setsScore": "3-1",
    "resultat": "V",
    "perf": true,
    "contrePerf": false
@@ -8462,7 +9032,22 @@ window.PP_DATA = {
    "pointsAdv": 486,
    "ecart": -14,
    "points": -2.5,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     12,
+     14
+    ],
+    [
+     4,
+     11
+    ],
+    [
+     7,
+     11
+    ]
+   ],
+   "setsScore": "0-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": true
@@ -8477,7 +9062,26 @@ window.PP_DATA = {
    "pointsAdv": 512,
    "ecart": 12,
    "points": -2.5,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     9,
+     11
+    ],
+    [
+     6,
+     11
+    ],
+    [
+     11,
+     8
+    ],
+    [
+     7,
+     11
+    ]
+   ],
+   "setsScore": "1-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -8492,7 +9096,22 @@ window.PP_DATA = {
    "pointsAdv": 486,
    "ecart": -14,
    "points": -2.5,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     10,
+     12
+    ],
+    [
+     4,
+     11
+    ],
+    [
+     7,
+     11
+    ]
+   ],
+   "setsScore": "0-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": true
@@ -8507,7 +9126,26 @@ window.PP_DATA = {
    "pointsAdv": 499.5,
    "ecart": 26,
    "points": -2.2,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     9
+    ],
+    [
+     4,
+     11
+    ],
+    [
+     5,
+     11
+    ],
+    [
+     7,
+     11
+    ]
+   ],
+   "setsScore": "1-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -8522,7 +9160,26 @@ window.PP_DATA = {
    "pointsAdv": 542.5,
    "ecart": -46,
    "points": 2.8,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     16,
+     14
+    ],
+    [
+     15,
+     13
+    ],
+    [
+     8,
+     11
+    ],
+    [
+     11,
+     9
+    ]
+   ],
+   "setsScore": "3-1",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -8537,7 +9194,22 @@ window.PP_DATA = {
    "pointsAdv": 542.5,
    "ecart": 69,
    "points": -2,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     6,
+     11
+    ],
+    [
+     1,
+     11
+    ],
+    [
+     5,
+     11
+    ]
+   ],
+   "setsScore": "0-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -8552,7 +9224,22 @@ window.PP_DATA = {
    "pointsAdv": 499.5,
    "ecart": -89,
    "points": -3.5,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     9,
+     11
+    ],
+    [
+     9,
+     11
+    ],
+    [
+     5,
+     11
+    ]
+   ],
+   "setsScore": "0-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": true
@@ -8567,7 +9254,22 @@ window.PP_DATA = {
    "pointsAdv": 507.5,
    "ecart": 34,
    "points": 3.5,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     8
+    ],
+    [
+     11,
+     9
+    ],
+    [
+     11,
+     4
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": true,
    "contrePerf": false
@@ -8582,7 +9284,26 @@ window.PP_DATA = {
    "pointsAdv": 514,
    "ecart": -74.5,
    "points": 2.5,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     8
+    ],
+    [
+     13,
+     11
+    ],
+    [
+     9,
+     11
+    ],
+    [
+     11,
+     4
+    ]
+   ],
+   "setsScore": "3-1",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -8597,7 +9318,26 @@ window.PP_DATA = {
    "pointsAdv": 514,
    "ecart": 40.5,
    "points": -2.2,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     5,
+     11
+    ],
+    [
+     7,
+     11
+    ],
+    [
+     11,
+     9
+    ],
+    [
+     10,
+     12
+    ]
+   ],
+   "setsScore": "1-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -8612,7 +9352,22 @@ window.PP_DATA = {
    "pointsAdv": 507.5,
    "ecart": -81,
    "points": 2.5,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     7
+    ],
+    [
+     11,
+     7
+    ],
+    [
+     11,
+     3
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -8627,7 +9382,26 @@ window.PP_DATA = {
    "pointsAdv": 455.625,
    "ecart": -20.4,
    "points": -2.5,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     6,
+     11
+    ],
+    [
+     8,
+     11
+    ],
+    [
+     11,
+     8
+    ],
+    [
+     6,
+     11
+    ]
+   ],
+   "setsScore": "1-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": true
@@ -8642,7 +9416,22 @@ window.PP_DATA = {
    "pointsAdv": 717.5,
    "ecart": 187.5,
    "points": -1,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     2,
+     11
+    ],
+    [
+     1,
+     11
+    ],
+    [
+     6,
+     11
+    ]
+   ],
+   "setsScore": "0-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -8657,7 +9446,26 @@ window.PP_DATA = {
    "pointsAdv": 455.625,
    "ecart": -74.4,
    "points": -3.5,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     6,
+     11
+    ],
+    [
+     11,
+     9
+    ],
+    [
+     6,
+     11
+    ],
+    [
+     10,
+     12
+    ]
+   ],
+   "setsScore": "1-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": true
@@ -8672,7 +9480,22 @@ window.PP_DATA = {
    "pointsAdv": 717.5,
    "ecart": 241.5,
    "points": -0.5,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     6,
+     11
+    ],
+    [
+     4,
+     11
+    ],
+    [
+     6,
+     11
+    ]
+   ],
+   "setsScore": "0-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -8687,7 +9510,22 @@ window.PP_DATA = {
    "pointsAdv": 500,
    "ecart": -88.5,
    "points": 2.5,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     5
+    ],
+    [
+     11,
+     9
+    ],
+    [
+     11,
+     6
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -8702,7 +9540,22 @@ window.PP_DATA = {
    "pointsAdv": 741.625,
    "ecart": 268.1,
    "points": -0.5,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     2,
+     11
+    ],
+    [
+     3,
+     11
+    ],
+    [
+     6,
+     11
+    ]
+   ],
+   "setsScore": "0-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -8717,7 +9570,22 @@ window.PP_DATA = {
    "pointsAdv": 500,
    "ecart": 26.5,
    "points": 3.5,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     7
+    ],
+    [
+     11,
+     3
+    ],
+    [
+     11,
+     8
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": true,
    "contrePerf": false
@@ -8732,7 +9600,22 @@ window.PP_DATA = {
    "pointsAdv": 741.625,
    "ecart": 153.1,
    "points": -1,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     13
+    ],
+    [
+     5,
+     11
+    ],
+    [
+     4,
+     11
+    ]
+   ],
+   "setsScore": "0-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -8747,7 +9630,26 @@ window.PP_DATA = {
    "pointsAdv": 500,
    "ecart": 24,
    "points": 3,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     9
+    ],
+    [
+     10,
+     12
+    ],
+    [
+     11,
+     6
+    ],
+    [
+     11,
+     7
+    ]
+   ],
+   "setsScore": "3-1",
    "resultat": "V",
    "perf": true,
    "contrePerf": false
@@ -8762,7 +9664,22 @@ window.PP_DATA = {
    "pointsAdv": 539,
    "ecart": 9,
    "points": -2.5,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     9,
+     11
+    ],
+    [
+     12,
+     14
+    ],
+    [
+     6,
+     11
+    ]
+   ],
+   "setsScore": "0-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -8777,7 +9694,26 @@ window.PP_DATA = {
    "pointsAdv": 500,
    "ecart": -30,
    "points": 2.8,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     13
+    ],
+    [
+     11,
+     3
+    ],
+    [
+     11,
+     8
+    ],
+    [
+     11,
+     8
+    ]
+   ],
+   "setsScore": "3-1",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -8792,7 +9728,26 @@ window.PP_DATA = {
    "pointsAdv": 539,
    "ecart": 63,
    "points": -2,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     9,
+     11
+    ],
+    [
+     7,
+     11
+    ],
+    [
+     11,
+     9
+    ],
+    [
+     5,
+     11
+    ]
+   ],
+   "setsScore": "1-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -8807,7 +9762,22 @@ window.PP_DATA = {
    "pointsAdv": 555,
    "ecart": -8,
    "points": -2.5,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     4,
+     11
+    ],
+    [
+     6,
+     11
+    ],
+    [
+     3,
+     11
+    ]
+   ],
+   "setsScore": "0-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": true
@@ -8822,7 +9792,22 @@ window.PP_DATA = {
    "pointsAdv": 666.625,
    "ecart": 166.6,
    "points": -1,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     3,
+     11
+    ],
+    [
+     4,
+     11
+    ],
+    [
+     2,
+     11
+    ]
+   ],
+   "setsScore": "0-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -8837,7 +9822,22 @@ window.PP_DATA = {
    "pointsAdv": 555,
    "ecart": 55,
    "points": -2,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     3,
+     11
+    ],
+    [
+     6,
+     11
+    ],
+    [
+     3,
+     11
+    ]
+   ],
+   "setsScore": "0-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -8852,7 +9852,22 @@ window.PP_DATA = {
    "pointsAdv": 666.625,
    "ecart": 103.6,
    "points": -1.5,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     12,
+     14
+    ],
+    [
+     5,
+     11
+    ],
+    [
+     6,
+     11
+    ]
+   ],
+   "setsScore": "0-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -8867,7 +9882,26 @@ window.PP_DATA = {
    "pointsAdv": 769.25,
    "ecart": -129.5,
    "points": 2,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     3
+    ],
+    [
+     11,
+     5
+    ],
+    [
+     7,
+     11
+    ],
+    [
+     11,
+     5
+    ]
+   ],
+   "setsScore": "3-1",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -8882,7 +9916,30 @@ window.PP_DATA = {
    "pointsAdv": 784.75,
    "ecart": 171.3,
    "points": -1,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     5
+    ],
+    [
+     7,
+     11
+    ],
+    [
+     7,
+     11
+    ],
+    [
+     11,
+     7
+    ],
+    [
+     7,
+     11
+    ]
+   ],
+   "setsScore": "2-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -8897,7 +9954,22 @@ window.PP_DATA = {
    "pointsAdv": 769.25,
    "ecart": 155.8,
    "points": -1,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     6,
+     11
+    ],
+    [
+     7,
+     11
+    ],
+    [
+     6,
+     11
+    ]
+   ],
+   "setsScore": "0-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -8912,7 +9984,22 @@ window.PP_DATA = {
    "pointsAdv": 784.75,
    "ecart": -114,
    "points": 2,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     12,
+     10
+    ],
+    [
+     11,
+     7
+    ],
+    [
+     11,
+     3
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -8927,7 +10014,22 @@ window.PP_DATA = {
    "pointsAdv": 500,
    "ecart": 0,
    "points": 3,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     5
+    ],
+    [
+     11,
+     6
+    ],
+    [
+     11,
+     4
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -8942,7 +10044,22 @@ window.PP_DATA = {
    "pointsAdv": 500,
    "ecart": 0,
    "points": 3,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     1
+    ],
+    [
+     11,
+     4
+    ],
+    [
+     11,
+     5
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -8957,7 +10074,26 @@ window.PP_DATA = {
    "pointsAdv": 500,
    "ecart": 0,
    "points": 3,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     6
+    ],
+    [
+     11,
+     6
+    ],
+    [
+     10,
+     12
+    ],
+    [
+     11,
+     6
+    ]
+   ],
+   "setsScore": "3-1",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -8972,7 +10108,22 @@ window.PP_DATA = {
    "pointsAdv": 500,
    "ecart": 0,
    "points": 3,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     4
+    ],
+    [
+     11,
+     1
+    ],
+    [
+     11,
+     8
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -8987,7 +10138,26 @@ window.PP_DATA = {
    "pointsAdv": 500,
    "ecart": 0,
    "points": -2.5,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     7
+    ],
+    [
+     8,
+     11
+    ],
+    [
+     9,
+     11
+    ],
+    [
+     5,
+     11
+    ]
+   ],
+   "setsScore": "1-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -9002,7 +10172,26 @@ window.PP_DATA = {
    "pointsAdv": 504.5,
    "ecart": 4.5,
    "points": 3,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     8,
+     11
+    ],
+    [
+     11,
+     8
+    ],
+    [
+     11,
+     8
+    ],
+    [
+     11,
+     7
+    ]
+   ],
+   "setsScore": "3-1",
    "resultat": "V",
    "perf": true,
    "contrePerf": false
@@ -9017,7 +10206,22 @@ window.PP_DATA = {
    "pointsAdv": 504.5,
    "ecart": 4.5,
    "points": -2.5,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     6,
+     11
+    ],
+    [
+     8,
+     11
+    ],
+    [
+     6,
+     11
+    ]
+   ],
+   "setsScore": "0-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -9032,7 +10236,22 @@ window.PP_DATA = {
    "pointsAdv": 500,
    "ecart": 0,
    "points": 3,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     3
+    ],
+    [
+     11,
+     5
+    ],
+    [
+     11,
+     3
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -9047,7 +10266,22 @@ window.PP_DATA = {
    "pointsAdv": 504.5,
    "ecart": 4.5,
    "points": -2.5,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     8,
+     11
+    ],
+    [
+     8,
+     11
+    ],
+    [
+     4,
+     11
+    ]
+   ],
+   "setsScore": "0-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -9062,7 +10296,22 @@ window.PP_DATA = {
    "pointsAdv": 500,
    "ecart": 0,
    "points": -2.5,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     10,
+     12
+    ],
+    [
+     7,
+     11
+    ],
+    [
+     10,
+     12
+    ]
+   ],
+   "setsScore": "0-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -9077,7 +10326,22 @@ window.PP_DATA = {
    "pointsAdv": 504.5,
    "ecart": 4.5,
    "points": -2.5,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     3,
+     11
+    ],
+    [
+     5,
+     11
+    ],
+    [
+     2,
+     11
+    ]
+   ],
+   "setsScore": "0-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -9092,7 +10356,30 @@ window.PP_DATA = {
    "pointsAdv": 500,
    "ecart": 0,
    "points": -2.5,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     7
+    ],
+    [
+     8,
+     11
+    ],
+    [
+     11,
+     9
+    ],
+    [
+     4,
+     11
+    ],
+    [
+     7,
+     11
+    ]
+   ],
+   "setsScore": "2-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -9107,7 +10394,30 @@ window.PP_DATA = {
    "pointsAdv": 539,
    "ecart": 63,
    "points": -2,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     9
+    ],
+    [
+     7,
+     11
+    ],
+    [
+     11,
+     9
+    ],
+    [
+     7,
+     11
+    ],
+    [
+     10,
+     12
+    ]
+   ],
+   "setsScore": "2-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -9122,7 +10432,22 @@ window.PP_DATA = {
    "pointsAdv": 521.5,
    "ecart": -8.5,
    "points": -2.5,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     6,
+     11
+    ],
+    [
+     4,
+     11
+    ],
+    [
+     5,
+     11
+    ]
+   ],
+   "setsScore": "0-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": true
@@ -9137,7 +10462,22 @@ window.PP_DATA = {
    "pointsAdv": 539,
    "ecart": 9,
    "points": -2.5,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     5,
+     11
+    ],
+    [
+     7,
+     11
+    ],
+    [
+     5,
+     11
+    ]
+   ],
+   "setsScore": "0-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -9152,7 +10492,30 @@ window.PP_DATA = {
    "pointsAdv": 521.5,
    "ecart": 45.5,
    "points": -2.2,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     13,
+     11
+    ],
+    [
+     6,
+     11
+    ],
+    [
+     6,
+     11
+    ],
+    [
+     11,
+     9
+    ],
+    [
+     5,
+     11
+    ]
+   ],
+   "setsScore": "2-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -9167,7 +10530,22 @@ window.PP_DATA = {
    "pointsAdv": 500,
    "ecart": -63,
    "points": 2.5,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     2
+    ],
+    [
+     11,
+     2
+    ],
+    [
+     11,
+     2
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -9182,7 +10560,30 @@ window.PP_DATA = {
    "pointsAdv": 500,
    "ecart": 0,
    "points": 3,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     7
+    ],
+    [
+     11,
+     6
+    ],
+    [
+     10,
+     12
+    ],
+    [
+     9,
+     11
+    ],
+    [
+     11,
+     6
+    ]
+   ],
+   "setsScore": "3-2",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -9197,7 +10598,22 @@ window.PP_DATA = {
    "pointsAdv": 500,
    "ecart": 0,
    "points": 3,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     4
+    ],
+    [
+     11,
+     5
+    ],
+    [
+     11,
+     4
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -9212,7 +10628,22 @@ window.PP_DATA = {
    "pointsAdv": 500,
    "ecart": -63,
    "points": 2.5,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     3
+    ],
+    [
+     11,
+     7
+    ],
+    [
+     11,
+     8
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -9227,7 +10658,26 @@ window.PP_DATA = {
    "pointsAdv": 778.5,
    "ecart": 61,
    "points": -4,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     1
+    ],
+    [
+     9,
+     11
+    ],
+    [
+     9,
+     11
+    ],
+    [
+     4,
+     11
+    ]
+   ],
+   "setsScore": "1-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -9242,7 +10692,30 @@ window.PP_DATA = {
    "pointsAdv": 719,
    "ecart": 79,
    "points": -4,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     3,
+     11
+    ],
+    [
+     7,
+     11
+    ],
+    [
+     12,
+     10
+    ],
+    [
+     11,
+     8
+    ],
+    [
+     8,
+     11
+    ]
+   ],
+   "setsScore": "2-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -9257,7 +10730,30 @@ window.PP_DATA = {
    "pointsAdv": 753.5,
    "ecart": -10.5,
    "points": 6,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     3,
+     11
+    ],
+    [
+     14,
+     12
+    ],
+    [
+     6,
+     11
+    ],
+    [
+     11,
+     9
+    ],
+    [
+     15,
+     13
+    ]
+   ],
+   "setsScore": "3-2",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -9272,7 +10768,30 @@ window.PP_DATA = {
    "pointsAdv": 700,
    "ecart": -155,
    "points": 3,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     13,
+     11
+    ],
+    [
+     8,
+     11
+    ],
+    [
+     7,
+     11
+    ],
+    [
+     11,
+     4
+    ],
+    [
+     11,
+     6
+    ]
+   ],
+   "setsScore": "3-2",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -9287,7 +10806,22 @@ window.PP_DATA = {
    "pointsAdv": 753.5,
    "ecart": 36,
    "points": -4.5,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     5,
+     11
+    ],
+    [
+     8,
+     11
+    ],
+    [
+     2,
+     11
+    ]
+   ],
+   "setsScore": "0-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -9302,7 +10836,26 @@ window.PP_DATA = {
    "pointsAdv": 719,
    "ecart": -136,
    "points": 4,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     14,
+     12
+    ],
+    [
+     11,
+     8
+    ],
+    [
+     10,
+     12
+    ],
+    [
+     11,
+     6
+    ]
+   ],
+   "setsScore": "3-1",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -9317,7 +10870,30 @@ window.PP_DATA = {
    "pointsAdv": 778.5,
    "ecart": 14.5,
    "points": 6,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     7,
+     11
+    ],
+    [
+     11,
+     5
+    ],
+    [
+     8,
+     11
+    ],
+    [
+     11,
+     8
+    ],
+    [
+     11,
+     9
+    ]
+   ],
+   "setsScore": "3-2",
    "resultat": "V",
    "perf": true,
    "contrePerf": false
@@ -9332,7 +10908,26 @@ window.PP_DATA = {
    "pointsAdv": 700,
    "ecart": 60,
    "points": 8,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     9
+    ],
+    [
+     7,
+     11
+    ],
+    [
+     12,
+     10
+    ],
+    [
+     11,
+     7
+    ]
+   ],
+   "setsScore": "3-1",
    "resultat": "V",
    "perf": true,
    "contrePerf": false
@@ -9347,7 +10942,30 @@ window.PP_DATA = {
    "pointsAdv": 719,
    "ecart": 1.5,
    "points": 6,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     12,
+     10
+    ],
+    [
+     6,
+     11
+    ],
+    [
+     11,
+     7
+    ],
+    [
+     10,
+     12
+    ],
+    [
+     11,
+     6
+    ]
+   ],
+   "setsScore": "3-2",
    "resultat": "V",
    "perf": true,
    "contrePerf": false
@@ -9362,7 +10980,22 @@ window.PP_DATA = {
    "pointsAdv": 753.5,
    "ecart": -101.5,
    "points": 4,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     3
+    ],
+    [
+     11,
+     5
+    ],
+    [
+     13,
+     11
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -9377,7 +11010,22 @@ window.PP_DATA = {
    "pointsAdv": 778.5,
    "ecart": 138.5,
    "points": -3,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     6,
+     11
+    ],
+    [
+     6,
+     11
+    ],
+    [
+     4,
+     11
+    ]
+   ],
+   "setsScore": "0-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -9392,7 +11040,30 @@ window.PP_DATA = {
    "pointsAdv": 700,
    "ecart": -64,
    "points": -7,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     2
+    ],
+    [
+     8,
+     11
+    ],
+    [
+     11,
+     7
+    ],
+    [
+     9,
+     11
+    ],
+    [
+     8,
+     11
+    ]
+   ],
+   "setsScore": "2-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": true
@@ -9407,7 +11078,30 @@ window.PP_DATA = {
    "pointsAdv": 736,
    "ecart": 102.5,
    "points": -3,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     10,
+     12
+    ],
+    [
+     13,
+     11
+    ],
+    [
+     11,
+     9
+    ],
+    [
+     8,
+     11
+    ],
+    [
+     8,
+     11
+    ]
+   ],
+   "setsScore": "2-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -9422,7 +11116,22 @@ window.PP_DATA = {
    "pointsAdv": 706,
    "ecart": -152,
    "points": 3,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     7
+    ],
+    [
+     11,
+     7
+    ],
+    [
+     12,
+     10
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -9437,7 +11146,26 @@ window.PP_DATA = {
    "pointsAdv": 620.5,
    "ecart": -94.5,
    "points": -7,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     7
+    ],
+    [
+     7,
+     11
+    ],
+    [
+     7,
+     11
+    ],
+    [
+     9,
+     11
+    ]
+   ],
+   "setsScore": "1-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": true
@@ -9452,7 +11180,26 @@ window.PP_DATA = {
    "pointsAdv": 776.875,
    "ecart": 268.4,
    "points": -1,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     5,
+     11
+    ],
+    [
+     8,
+     11
+    ],
+    [
+     11,
+     9
+    ],
+    [
+     10,
+     12
+    ]
+   ],
+   "setsScore": "1-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -9467,7 +11214,22 @@ window.PP_DATA = {
    "pointsAdv": 736,
    "ecart": 21,
    "points": 6,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     7
+    ],
+    [
+     12,
+     10
+    ],
+    [
+     11,
+     9
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": true,
    "contrePerf": false
@@ -9482,7 +11244,30 @@ window.PP_DATA = {
    "pointsAdv": 776.875,
    "ecart": -81.1,
    "points": 5,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     8,
+     11
+    ],
+    [
+     8,
+     11
+    ],
+    [
+     11,
+     7
+    ],
+    [
+     11,
+     8
+    ],
+    [
+     11,
+     6
+    ]
+   ],
+   "setsScore": "3-2",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -9497,7 +11282,26 @@ window.PP_DATA = {
    "pointsAdv": 620.5,
    "ecart": -13,
    "points": -5,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     8,
+     11
+    ],
+    [
+     11,
+     13
+    ],
+    [
+     11,
+     4
+    ],
+    [
+     7,
+     11
+    ]
+   ],
+   "setsScore": "1-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": true
@@ -9512,7 +11316,26 @@ window.PP_DATA = {
    "pointsAdv": 706,
    "ecart": 197.5,
    "points": -2,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     8
+    ],
+    [
+     10,
+     12
+    ],
+    [
+     10,
+     12
+    ],
+    [
+     6,
+     11
+    ]
+   ],
+   "setsScore": "1-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -9527,7 +11350,26 @@ window.PP_DATA = {
    "pointsAdv": 736,
    "ecart": -122,
    "points": 4,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     5
+    ],
+    [
+     8,
+     11
+    ],
+    [
+     11,
+     2
+    ],
+    [
+     15,
+     13
+    ]
+   ],
+   "setsScore": "3-1",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -9542,7 +11384,30 @@ window.PP_DATA = {
    "pointsAdv": 776.875,
    "ecart": 61.9,
    "points": 8,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     5
+    ],
+    [
+     7,
+     11
+    ],
+    [
+     11,
+     9
+    ],
+    [
+     12,
+     14
+    ],
+    [
+     11,
+     3
+    ]
+   ],
+   "setsScore": "3-2",
    "resultat": "V",
    "perf": true,
    "contrePerf": false
@@ -9557,7 +11422,22 @@ window.PP_DATA = {
    "pointsAdv": 706,
    "ecart": 72.5,
    "points": 8,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     12,
+     10
+    ],
+    [
+     11,
+     6
+    ],
+    [
+     12,
+     10
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": true,
    "contrePerf": false
@@ -9572,7 +11452,26 @@ window.PP_DATA = {
    "pointsAdv": 620.5,
    "ecart": 112,
    "points": -3,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     3,
+     11
+    ],
+    [
+     5,
+     11
+    ],
+    [
+     11,
+     9
+    ],
+    [
+     6,
+     11
+    ]
+   ],
+   "setsScore": "1-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -9587,7 +11486,26 @@ window.PP_DATA = {
    "pointsAdv": 502,
    "ecart": -86.5,
    "points": 5,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     8,
+     11
+    ],
+    [
+     11,
+     9
+    ],
+    [
+     11,
+     5
+    ],
+    [
+     11,
+     7
+    ]
+   ],
+   "setsScore": "3-1",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -9602,7 +11520,22 @@ window.PP_DATA = {
    "pointsAdv": 555.5,
    "ecart": -33.2,
    "points": -6,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     5,
+     11
+    ],
+    [
+     9,
+     11
+    ],
+    [
+     8,
+     11
+    ]
+   ],
+   "setsScore": "0-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": true
@@ -9617,7 +11550,30 @@ window.PP_DATA = {
    "pointsAdv": 523,
    "ecart": -25,
    "points": 5.5,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     14,
+     12
+    ],
+    [
+     8,
+     11
+    ],
+    [
+     11,
+     9
+    ],
+    [
+     11,
+     13
+    ],
+    [
+     12,
+     10
+    ]
+   ],
+   "setsScore": "3-2",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -9632,7 +11588,30 @@ window.PP_DATA = {
    "pointsAdv": 591,
    "ecart": 11,
    "points": 6,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     7,
+     11
+    ],
+    [
+     11,
+     8
+    ],
+    [
+     9,
+     11
+    ],
+    [
+     11,
+     8
+    ],
+    [
+     11,
+     4
+    ]
+   ],
+   "setsScore": "3-2",
    "resultat": "V",
    "perf": true,
    "contrePerf": false
@@ -9647,7 +11626,22 @@ window.PP_DATA = {
    "pointsAdv": 502,
    "ecart": -46,
    "points": 5.5,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     8
+    ],
+    [
+     11,
+     3
+    ],
+    [
+     11,
+     1
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -9662,7 +11656,30 @@ window.PP_DATA = {
    "pointsAdv": 591,
    "ecart": 2.3,
    "points": -5,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     7,
+     11
+    ],
+    [
+     4,
+     11
+    ],
+    [
+     11,
+     5
+    ],
+    [
+     11,
+     8
+    ],
+    [
+     8,
+     11
+    ]
+   ],
+   "setsScore": "2-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -9677,7 +11694,22 @@ window.PP_DATA = {
    "pointsAdv": 523,
    "ecart": -65.5,
    "points": 5,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     5
+    ],
+    [
+     11,
+     8
+    ],
+    [
+     11,
+     9
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -9691,8 +11723,31 @@ window.PP_DATA = {
    "clubAdv": "Club Pongiste Nieulais",
    "pointsAdv": 555.5,
    "ecart": -24.5,
-   "points": -6,
-   "estime": true,
+   "points": -5,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     8
+    ],
+    [
+     10,
+     12
+    ],
+    [
+     11,
+     7
+    ],
+    [
+     10,
+     12
+    ],
+    [
+     8,
+     11
+    ]
+   ],
+   "setsScore": "2-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": true
@@ -9707,7 +11762,22 @@ window.PP_DATA = {
    "pointsAdv": 502,
    "ecart": -86.7,
    "points": 5,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     13,
+     11
+    ],
+    [
+     11,
+     6
+    ],
+    [
+     11,
+     7
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -9722,7 +11792,22 @@ window.PP_DATA = {
    "pointsAdv": 591,
    "ecart": 43,
    "points": -4.5,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     8,
+     11
+    ],
+    [
+     8,
+     11
+    ],
+    [
+     6,
+     11
+    ]
+   ],
+   "setsScore": "0-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -9737,7 +11822,30 @@ window.PP_DATA = {
    "pointsAdv": 555.5,
    "ecart": -33,
    "points": 5.5,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     8,
+     11
+    ],
+    [
+     11,
+     6
+    ],
+    [
+     8,
+     11
+    ],
+    [
+     11,
+     2
+    ],
+    [
+     11,
+     9
+    ]
+   ],
+   "setsScore": "3-2",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -9752,7 +11860,26 @@ window.PP_DATA = {
    "pointsAdv": 523,
    "ecart": -57,
    "points": 5,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     13
+    ],
+    [
+     11,
+     0
+    ],
+    [
+     11,
+     7
+    ],
+    [
+     11,
+     5
+    ]
+   ],
+   "setsScore": "3-1",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -9767,7 +11894,26 @@ window.PP_DATA = {
    "pointsAdv": 810,
    "ecart": -25,
    "points": 5.5,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     8
+    ],
+    [
+     11,
+     2
+    ],
+    [
+     11,
+     13
+    ],
+    [
+     11,
+     8
+    ]
+   ],
+   "setsScore": "3-1",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -9782,7 +11928,30 @@ window.PP_DATA = {
    "pointsAdv": 548.5,
    "ecart": -65,
    "points": -7,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     8,
+     11
+    ],
+    [
+     11,
+     3
+    ],
+    [
+     8,
+     11
+    ],
+    [
+     11,
+     9
+    ],
+    [
+     6,
+     11
+    ]
+   ],
+   "setsScore": "2-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": true
@@ -9797,7 +11966,22 @@ window.PP_DATA = {
    "pointsAdv": 566.5,
    "ecart": -177.5,
    "points": 3,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     9
+    ],
+    [
+     11,
+     8
+    ],
+    [
+     11,
+     5
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -9812,7 +11996,22 @@ window.PP_DATA = {
    "pointsAdv": 639,
    "ecart": -15.5,
    "points": -5,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     7,
+     11
+    ],
+    [
+     8,
+     11
+    ],
+    [
+     5,
+     11
+    ]
+   ],
+   "setsScore": "0-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": true
@@ -9827,7 +12026,22 @@ window.PP_DATA = {
    "pointsAdv": 810,
    "ecart": 66,
    "points": 8,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     13,
+     11
+    ],
+    [
+     11,
+     8
+    ],
+    [
+     11,
+     7
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": true,
    "contrePerf": false
@@ -9842,7 +12056,30 @@ window.PP_DATA = {
    "pointsAdv": 639,
    "ecart": 25.5,
    "points": 7,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     9,
+     11
+    ],
+    [
+     14,
+     12
+    ],
+    [
+     12,
+     10
+    ],
+    [
+     7,
+     11
+    ],
+    [
+     11,
+     2
+    ]
+   ],
+   "setsScore": "3-2",
    "resultat": "V",
    "perf": true,
    "contrePerf": false
@@ -9857,7 +12094,26 @@ window.PP_DATA = {
    "pointsAdv": 566.5,
    "ecart": -268.5,
    "points": 2,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     8
+    ],
+    [
+     10,
+     12
+    ],
+    [
+     11,
+     9
+    ],
+    [
+     11,
+     2
+    ]
+   ],
+   "setsScore": "3-1",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -9872,7 +12128,30 @@ window.PP_DATA = {
    "pointsAdv": 548.5,
    "ecart": -106,
    "points": 4,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     8
+    ],
+    [
+     15,
+     13
+    ],
+    [
+     7,
+     11
+    ],
+    [
+     7,
+     11
+    ],
+    [
+     11,
+     9
+    ]
+   ],
+   "setsScore": "3-2",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -9887,7 +12166,30 @@ window.PP_DATA = {
    "pointsAdv": 810,
    "ecart": 196.5,
    "points": 13,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     5,
+     11
+    ],
+    [
+     6,
+     11
+    ],
+    [
+     11,
+     6
+    ],
+    [
+     12,
+     10
+    ],
+    [
+     11,
+     6
+    ]
+   ],
+   "setsScore": "3-2",
    "resultat": "V",
    "perf": true,
    "contrePerf": false
@@ -9902,7 +12204,30 @@ window.PP_DATA = {
    "pointsAdv": 639,
    "ecart": -105,
    "points": -8,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     12,
+     10
+    ],
+    [
+     11,
+     8
+    ],
+    [
+     12,
+     14
+    ],
+    [
+     8,
+     11
+    ],
+    [
+     7,
+     11
+    ]
+   ],
+   "setsScore": "2-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": true
@@ -9917,7 +12242,22 @@ window.PP_DATA = {
    "pointsAdv": 548.5,
    "ecart": -286.5,
    "points": 2,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     4
+    ],
+    [
+     11,
+     8
+    ],
+    [
+     11,
+     5
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -9932,7 +12272,22 @@ window.PP_DATA = {
    "pointsAdv": 566.5,
    "ecart": -88,
    "points": -7,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     8,
+     11
+    ],
+    [
+     8,
+     11
+    ],
+    [
+     8,
+     11
+    ]
+   ],
+   "setsScore": "0-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": true
@@ -9947,7 +12302,26 @@ window.PP_DATA = {
    "pointsAdv": 709.875,
    "ecart": -168.1,
    "points": -10,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     4,
+     11
+    ],
+    [
+     8,
+     11
+    ],
+    [
+     12,
+     10
+    ],
+    [
+     8,
+     11
+    ]
+   ],
+   "setsScore": "1-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": true
@@ -9962,7 +12336,26 @@ window.PP_DATA = {
    "pointsAdv": 732.125,
    "ecart": -44.6,
    "points": 5.5,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     6
+    ],
+    [
+     6,
+     11
+    ],
+    [
+     11,
+     3
+    ],
+    [
+     15,
+     13
+    ]
+   ],
+   "setsScore": "3-1",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -9977,7 +12370,30 @@ window.PP_DATA = {
    "pointsAdv": 721,
    "ecart": -65,
    "points": -7,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     6
+    ],
+    [
+     11,
+     6
+    ],
+    [
+     11,
+     13
+    ],
+    [
+     9,
+     11
+    ],
+    [
+     12,
+     14
+    ]
+   ],
+   "setsScore": "2-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": true
@@ -9992,7 +12408,26 @@ window.PP_DATA = {
    "pointsAdv": 730.5,
    "ecart": -95.2,
    "points": 5,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     9
+    ],
+    [
+     11,
+     7
+    ],
+    [
+     7,
+     11
+    ],
+    [
+     11,
+     4
+    ]
+   ],
+   "setsScore": "3-1",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -10007,7 +12442,26 @@ window.PP_DATA = {
    "pointsAdv": 709.875,
    "ecart": -76.1,
    "points": 5,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     7,
+     11
+    ],
+    [
+     11,
+     4
+    ],
+    [
+     11,
+     5
+    ],
+    [
+     12,
+     10
+    ]
+   ],
+   "setsScore": "3-1",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -10022,7 +12476,26 @@ window.PP_DATA = {
    "pointsAdv": 730.5,
    "ecart": -46.2,
    "points": 5.5,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     12,
+     10
+    ],
+    [
+     8,
+     11
+    ],
+    [
+     11,
+     8
+    ],
+    [
+     11,
+     9
+    ]
+   ],
+   "setsScore": "3-1",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -10037,7 +12510,22 @@ window.PP_DATA = {
    "pointsAdv": 721,
    "ecart": -157,
    "points": -10,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     9,
+     11
+    ],
+    [
+     9,
+     11
+    ],
+    [
+     9,
+     11
+    ]
+   ],
+   "setsScore": "0-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": true
@@ -10052,7 +12540,30 @@ window.PP_DATA = {
    "pointsAdv": 732.125,
    "ecart": -93.6,
    "points": 5,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     9,
+     11
+    ],
+    [
+     12,
+     10
+    ],
+    [
+     11,
+     7
+    ],
+    [
+     6,
+     11
+    ],
+    [
+     11,
+     8
+    ]
+   ],
+   "setsScore": "3-2",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -10067,7 +12578,26 @@ window.PP_DATA = {
    "pointsAdv": 709.875,
    "ecart": -66.9,
    "points": -7,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     2,
+     11
+    ],
+    [
+     5,
+     11
+    ],
+    [
+     11,
+     7
+    ],
+    [
+     6,
+     11
+    ]
+   ],
+   "setsScore": "1-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": true
@@ -10082,7 +12612,22 @@ window.PP_DATA = {
    "pointsAdv": 730.5,
    "ecart": -55.5,
    "points": 5,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     9
+    ],
+    [
+     16,
+     14
+    ],
+    [
+     11,
+     8
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -10097,7 +12642,30 @@ window.PP_DATA = {
    "pointsAdv": 732.125,
    "ecart": -145.9,
    "points": 4,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     10,
+     12
+    ],
+    [
+     11,
+     9
+    ],
+    [
+     7,
+     11
+    ],
+    [
+     11,
+     6
+    ],
+    [
+     11,
+     7
+    ]
+   ],
+   "setsScore": "3-2",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -10112,7 +12680,26 @@ window.PP_DATA = {
    "pointsAdv": 721,
    "ecart": -104.7,
    "points": 4,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     9,
+     11
+    ],
+    [
+     13,
+     11
+    ],
+    [
+     11,
+     3
+    ],
+    [
+     11,
+     6
+    ]
+   ],
+   "setsScore": "3-1",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -10127,7 +12714,30 @@ window.PP_DATA = {
    "pointsAdv": 1064.5,
    "ecart": -66.5,
    "points": 5,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     5
+    ],
+    [
+     11,
+     8
+    ],
+    [
+     4,
+     11
+    ],
+    [
+     5,
+     11
+    ],
+    [
+     11,
+     3
+    ]
+   ],
+   "setsScore": "3-2",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -10142,7 +12752,22 @@ window.PP_DATA = {
    "pointsAdv": 976,
    "ecart": -28,
    "points": 5.5,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     4
+    ],
+    [
+     11,
+     8
+    ],
+    [
+     11,
+     5
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -10157,7 +12782,26 @@ window.PP_DATA = {
    "pointsAdv": 1127.5,
    "ecart": -205.5,
    "points": -12.5,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     7
+    ],
+    [
+     10,
+     12
+    ],
+    [
+     8,
+     11
+    ],
+    [
+     5,
+     11
+    ]
+   ],
+   "setsScore": "1-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": true
@@ -10172,7 +12816,26 @@ window.PP_DATA = {
    "pointsAdv": 1039,
    "ecart": 34.5,
    "points": -4.5,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     8,
+     11
+    ],
+    [
+     4,
+     11
+    ],
+    [
+     11,
+     8
+    ],
+    [
+     6,
+     11
+    ]
+   ],
+   "setsScore": "1-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -10187,7 +12850,22 @@ window.PP_DATA = {
    "pointsAdv": 1064.5,
    "ecart": -268.5,
    "points": 2,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     6
+    ],
+    [
+     11,
+     6
+    ],
+    [
+     11,
+     8
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -10202,7 +12880,30 @@ window.PP_DATA = {
    "pointsAdv": 1039,
    "ecart": 35,
    "points": -4.5,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     7,
+     11
+    ],
+    [
+     6,
+     11
+    ],
+    [
+     11,
+     9
+    ],
+    [
+     13,
+     11
+    ],
+    [
+     6,
+     11
+    ]
+   ],
+   "setsScore": "2-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -10217,7 +12918,22 @@ window.PP_DATA = {
    "pointsAdv": 1127.5,
    "ecart": -3.5,
    "points": -5,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     7,
+     11
+    ],
+    [
+     11,
+     13
+    ],
+    [
+     8,
+     11
+    ]
+   ],
+   "setsScore": "0-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": true
@@ -10232,7 +12948,22 @@ window.PP_DATA = {
    "pointsAdv": 976,
    "ecart": -28.5,
    "points": 5.5,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     5
+    ],
+    [
+     11,
+     9
+    ],
+    [
+     11,
+     8
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -10247,7 +12978,30 @@ window.PP_DATA = {
    "pointsAdv": 1064.5,
    "ecart": 60.5,
    "points": 8,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     9,
+     11
+    ],
+    [
+     11,
+     5
+    ],
+    [
+     9,
+     11
+    ],
+    [
+     11,
+     5
+    ],
+    [
+     12,
+     10
+    ]
+   ],
+   "setsScore": "3-2",
    "resultat": "V",
    "perf": true,
    "contrePerf": false
@@ -10262,7 +13016,26 @@ window.PP_DATA = {
    "pointsAdv": 1039,
    "ecart": -294,
    "points": 2,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     6
+    ],
+    [
+     11,
+     7
+    ],
+    [
+     8,
+     11
+    ],
+    [
+     14,
+     12
+    ]
+   ],
+   "setsScore": "3-1",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -10277,7 +13050,26 @@ window.PP_DATA = {
    "pointsAdv": 976,
    "ecart": -155,
    "points": 3,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     8
+    ],
+    [
+     8,
+     11
+    ],
+    [
+     11,
+     4
+    ],
+    [
+     11,
+     6
+    ]
+   ],
+   "setsScore": "3-1",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -10292,7 +13084,22 @@ window.PP_DATA = {
    "pointsAdv": 1127.5,
    "ecart": 123,
    "points": -3,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     9,
+     11
+    ],
+    [
+     8,
+     11
+    ],
+    [
+     9,
+     11
+    ]
+   ],
+   "setsScore": "0-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -10307,7 +13114,26 @@ window.PP_DATA = {
    "pointsAdv": 584,
    "ecart": 84,
    "points": -4,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     8
+    ],
+    [
+     8,
+     11
+    ],
+    [
+     4,
+     11
+    ],
+    [
+     5,
+     11
+    ]
+   ],
+   "setsScore": "1-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -10322,7 +13148,22 @@ window.PP_DATA = {
    "pointsAdv": 500,
    "ecart": 8.5,
    "points": 6,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     7
+    ],
+    [
+     11,
+     9
+    ],
+    [
+     12,
+     10
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": true,
    "contrePerf": false
@@ -10337,7 +13178,26 @@ window.PP_DATA = {
    "pointsAdv": 514,
    "ecart": 27.5,
    "points": -4.5,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     8
+    ],
+    [
+     4,
+     11
+    ],
+    [
+     4,
+     11
+    ],
+    [
+     4,
+     11
+    ]
+   ],
+   "setsScore": "1-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -10352,7 +13212,26 @@ window.PP_DATA = {
    "pointsAdv": 563.5,
    "ecart": -37.5,
    "points": 5.5,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     10,
+     12
+    ],
+    [
+     11,
+     6
+    ],
+    [
+     11,
+     1
+    ],
+    [
+     13,
+     11
+    ]
+   ],
+   "setsScore": "3-1",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -10367,7 +13246,30 @@ window.PP_DATA = {
    "pointsAdv": 514,
    "ecart": 14,
    "points": -5,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     12,
+     14
+    ],
+    [
+     7,
+     11
+    ],
+    [
+     11,
+     4
+    ],
+    [
+     11,
+     3
+    ],
+    [
+     9,
+     11
+    ]
+   ],
+   "setsScore": "2-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -10382,7 +13284,22 @@ window.PP_DATA = {
    "pointsAdv": 500,
    "ecart": -101,
    "points": 4,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     8
+    ],
+    [
+     11,
+     6
+    ],
+    [
+     11,
+     8
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -10397,7 +13314,22 @@ window.PP_DATA = {
    "pointsAdv": 584,
    "ecart": 97.5,
    "points": -4,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     5,
+     11
+    ],
+    [
+     4,
+     11
+    ],
+    [
+     6,
+     11
+    ]
+   ],
+   "setsScore": "0-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -10412,7 +13344,22 @@ window.PP_DATA = {
    "pointsAdv": 563.5,
    "ecart": 72,
    "points": 8,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     9
+    ],
+    [
+     11,
+     9
+    ],
+    [
+     11,
+     7
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": true,
    "contrePerf": false
@@ -10427,7 +13374,22 @@ window.PP_DATA = {
    "pointsAdv": 500,
    "ecart": 0,
    "points": 6,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     8
+    ],
+    [
+     11,
+     3
+    ],
+    [
+     11,
+     8
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -10442,7 +13404,26 @@ window.PP_DATA = {
    "pointsAdv": 514,
    "ecart": -87,
    "points": 5,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     7
+    ],
+    [
+     11,
+     5
+    ],
+    [
+     5,
+     11
+    ],
+    [
+     11,
+     9
+    ]
+   ],
+   "setsScore": "3-1",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -10457,7 +13438,26 @@ window.PP_DATA = {
    "pointsAdv": 584,
    "ecart": 92.5,
    "points": -4,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     9
+    ],
+    [
+     3,
+     11
+    ],
+    [
+     8,
+     11
+    ],
+    [
+     1,
+     11
+    ]
+   ],
+   "setsScore": "1-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -10472,7 +13472,30 @@ window.PP_DATA = {
    "pointsAdv": 563.5,
    "ecart": 77,
    "points": 8,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     13
+    ],
+    [
+     11,
+     3
+    ],
+    [
+     9,
+     11
+    ],
+    [
+     11,
+     8
+    ],
+    [
+     12,
+     10
+    ]
+   ],
+   "setsScore": "3-2",
    "resultat": "V",
    "perf": true,
    "contrePerf": false
@@ -10487,7 +13510,26 @@ window.PP_DATA = {
    "pointsAdv": 939,
    "ecart": -167,
    "points": 3,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     8,
+     11
+    ],
+    [
+     12,
+     10
+    ],
+    [
+     11,
+     6
+    ],
+    [
+     11,
+     8
+    ]
+   ],
+   "setsScore": "3-1",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -10502,7 +13544,22 @@ window.PP_DATA = {
    "pointsAdv": 925,
    "ecart": 14.3,
    "points": -5,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     9,
+     11
+    ],
+    [
+     9,
+     11
+    ],
+    [
+     12,
+     14
+    ]
+   ],
+   "setsScore": "0-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -10517,7 +13574,30 @@ window.PP_DATA = {
    "pointsAdv": 934.5,
    "ecart": -158.7,
    "points": 3,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     7,
+     11
+    ],
+    [
+     11,
+     6
+    ],
+    [
+     9,
+     11
+    ],
+    [
+     11,
+     5
+    ],
+    [
+     11,
+     3
+    ]
+   ],
+   "setsScore": "3-2",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -10532,7 +13612,30 @@ window.PP_DATA = {
    "pointsAdv": 627,
    "ecart": -271.7,
    "points": 2,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     4,
+     11
+    ],
+    [
+     11,
+     8
+    ],
+    [
+     9,
+     11
+    ],
+    [
+     12,
+     10
+    ],
+    [
+     11,
+     7
+    ]
+   ],
+   "setsScore": "3-2",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -10547,7 +13650,22 @@ window.PP_DATA = {
    "pointsAdv": 934.5,
    "ecart": -171.5,
    "points": -10,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     8,
+     11
+    ],
+    [
+     7,
+     11
+    ],
+    [
+     8,
+     11
+    ]
+   ],
+   "setsScore": "0-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": true
@@ -10562,7 +13680,26 @@ window.PP_DATA = {
    "pointsAdv": 925,
    "ecart": 26.3,
    "points": 7,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     13
+    ],
+    [
+     11,
+     8
+    ],
+    [
+     11,
+     8
+    ],
+    [
+     11,
+     7
+    ]
+   ],
+   "setsScore": "3-1",
    "resultat": "V",
    "perf": true,
    "contrePerf": false
@@ -10577,7 +13714,30 @@ window.PP_DATA = {
    "pointsAdv": 939,
    "ecart": -154.2,
    "points": 3,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     9
+    ],
+    [
+     12,
+     10
+    ],
+    [
+     9,
+     11
+    ],
+    [
+     9,
+     11
+    ],
+    [
+     11,
+     7
+    ]
+   ],
+   "setsScore": "3-2",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -10592,7 +13752,22 @@ window.PP_DATA = {
    "pointsAdv": 627,
    "ecart": -283.7,
    "points": 2,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     4
+    ],
+    [
+     11,
+     8
+    ],
+    [
+     11,
+     8
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -10607,7 +13782,26 @@ window.PP_DATA = {
    "pointsAdv": 925,
    "ecart": -181,
    "points": 3,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     12,
+     10
+    ],
+    [
+     8,
+     11
+    ],
+    [
+     11,
+     7
+    ],
+    [
+     11,
+     9
+    ]
+   ],
+   "setsScore": "3-1",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -10622,7 +13816,22 @@ window.PP_DATA = {
    "pointsAdv": 934.5,
    "ecart": 35.8,
    "points": -4.5,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     8,
+     11
+    ],
+    [
+     10,
+     12
+    ],
+    [
+     10,
+     12
+    ]
+   ],
+   "setsScore": "0-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -10637,7 +13846,26 @@ window.PP_DATA = {
    "pointsAdv": 939,
    "ecart": 28.3,
    "points": -4.5,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     8,
+     11
+    ],
+    [
+     11,
+     9
+    ],
+    [
+     3,
+     11
+    ],
+    [
+     4,
+     11
+    ]
+   ],
+   "setsScore": "1-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -10652,7 +13880,26 @@ window.PP_DATA = {
    "pointsAdv": 627,
    "ecart": -466.2,
    "points": -20,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     6,
+     11
+    ],
+    [
+     12,
+     10
+    ],
+    [
+     11,
+     13
+    ],
+    [
+     7,
+     11
+    ]
+   ],
+   "setsScore": "1-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": true
@@ -10667,7 +13914,26 @@ window.PP_DATA = {
    "pointsAdv": 1104,
    "ecart": 29.5,
    "points": -4.5,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     7,
+     11
+    ],
+    [
+     8,
+     11
+    ],
+    [
+     11,
+     9
+    ],
+    [
+     9,
+     11
+    ]
+   ],
+   "setsScore": "1-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -10682,7 +13948,22 @@ window.PP_DATA = {
    "pointsAdv": 902,
    "ecart": -300.5,
    "points": -16,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     10,
+     12
+    ],
+    [
+     4,
+     11
+    ],
+    [
+     9,
+     11
+    ]
+   ],
+   "setsScore": "0-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": true
@@ -10697,7 +13978,22 @@ window.PP_DATA = {
    "pointsAdv": 1025,
    "ecart": -326,
    "points": 1,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     13,
+     11
+    ],
+    [
+     11,
+     6
+    ],
+    [
+     11,
+     6
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -10712,7 +14008,30 @@ window.PP_DATA = {
    "pointsAdv": 1303.5,
    "ecart": 175,
    "points": -2,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     9
+    ],
+    [
+     6,
+     11
+    ],
+    [
+     11,
+     5
+    ],
+    [
+     8,
+     11
+    ],
+    [
+     6,
+     11
+    ]
+   ],
+   "setsScore": "2-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -10726,8 +14045,23 @@ window.PP_DATA = {
    "clubAdv": "ASTT Dange / Les Ormes",
    "pointsAdv": 1025,
    "ecart": -49.5,
-   "points": 5,
-   "estime": true,
+   "points": 5.5,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     9
+    ],
+    [
+     11,
+     9
+    ],
+    [
+     11,
+     8
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -10742,7 +14076,30 @@ window.PP_DATA = {
    "pointsAdv": 902,
    "ecart": -226.5,
    "points": 2,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     9,
+     11
+    ],
+    [
+     10,
+     12
+    ],
+    [
+     11,
+     5
+    ],
+    [
+     11,
+     5
+    ],
+    [
+     11,
+     4
+    ]
+   ],
+   "setsScore": "3-2",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -10757,7 +14114,30 @@ window.PP_DATA = {
    "pointsAdv": 1104,
    "ecart": -247,
    "points": -12.5,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     5
+    ],
+    [
+     11,
+     6
+    ],
+    [
+     10,
+     12
+    ],
+    [
+     0,
+     11
+    ],
+    [
+     8,
+     11
+    ]
+   ],
+   "setsScore": "2-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": true
@@ -10772,7 +14152,26 @@ window.PP_DATA = {
    "pointsAdv": 1303.5,
    "ecart": 101,
    "points": 10,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     6,
+     11
+    ],
+    [
+     11,
+     5
+    ],
+    [
+     11,
+     5
+    ],
+    [
+     11,
+     9
+    ]
+   ],
+   "setsScore": "3-1",
    "resultat": "V",
    "perf": true,
    "contrePerf": false
@@ -10787,7 +14186,22 @@ window.PP_DATA = {
    "pointsAdv": 902,
    "ecart": -172.5,
    "points": -10,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     9,
+     11
+    ],
+    [
+     10,
+     12
+    ],
+    [
+     6,
+     11
+    ]
+   ],
+   "setsScore": "0-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": true
@@ -10802,7 +14216,26 @@ window.PP_DATA = {
    "pointsAdv": 1025,
    "ecart": -103.5,
    "points": 4,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     13
+    ],
+    [
+     11,
+     5
+    ],
+    [
+     15,
+     13
+    ],
+    [
+     11,
+     6
+    ]
+   ],
+   "setsScore": "3-1",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -10817,7 +14250,30 @@ window.PP_DATA = {
    "pointsAdv": 1104,
    "ecart": -98.5,
    "points": 5,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     6,
+     11
+    ],
+    [
+     3,
+     11
+    ],
+    [
+     11,
+     9
+    ],
+    [
+     11,
+     8
+    ],
+    [
+     11,
+     2
+    ]
+   ],
+   "setsScore": "3-2",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -10832,7 +14288,26 @@ window.PP_DATA = {
    "pointsAdv": 1303.5,
    "ecart": -47.5,
    "points": -6,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     7,
+     11
+    ],
+    [
+     9,
+     11
+    ],
+    [
+     11,
+     5
+    ],
+    [
+     9,
+     11
+    ]
+   ],
+   "setsScore": "1-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": true
@@ -10847,7 +14322,9 @@ window.PP_DATA = {
    "pointsAdv": 516,
    "ecart": -72.7,
    "points": -10.5,
-   "estime": true,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "D",
    "perf": false,
    "contrePerf": true
@@ -10862,7 +14339,9 @@ window.PP_DATA = {
    "pointsAdv": 552.25,
    "ecart": -74,
    "points": 7.5,
-   "estime": true,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -10877,7 +14356,9 @@ window.PP_DATA = {
    "pointsAdv": 710.75,
    "ecart": 109.8,
    "points": -4.5,
-   "estime": true,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -10893,6 +14374,8 @@ window.PP_DATA = {
    "ecart": 22.5,
    "points": -7.5,
    "estime": true,
+   "sets": null,
+   "setsScore": null,
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -10906,8 +14389,10 @@ window.PP_DATA = {
    "clubAdv": "Club Pongiste Nieulais",
    "pointsAdv": 542.75,
    "ecart": -46,
-   "points": 8.3,
-   "estime": true,
+   "points": 8.2,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -10922,7 +14407,9 @@ window.PP_DATA = {
    "pointsAdv": 657.5,
    "ecart": 31.3,
    "points": 10.5,
-   "estime": true,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": true,
    "contrePerf": false
@@ -10938,6 +14425,8 @@ window.PP_DATA = {
    "ecart": 113.8,
    "points": 15,
    "estime": true,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": true,
    "contrePerf": false
@@ -10952,7 +14441,9 @@ window.PP_DATA = {
    "pointsAdv": 619.5,
    "ecart": 18.5,
    "points": -7.5,
-   "estime": true,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -10967,7 +14458,9 @@ window.PP_DATA = {
    "pointsAdv": 497,
    "ecart": -91.7,
    "points": 7.5,
-   "estime": true,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -10981,8 +14474,10 @@ window.PP_DATA = {
    "clubAdv": "Saintes USSTT",
    "pointsAdv": 552.25,
    "ecart": -48.7,
-   "points": 8.3,
-   "estime": true,
+   "points": 8.2,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -10998,6 +14493,8 @@ window.PP_DATA = {
    "ecart": -100,
    "points": 6,
    "estime": true,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -11013,6 +14510,8 @@ window.PP_DATA = {
    "ecart": -37.5,
    "points": 8.3,
    "estime": true,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -11027,7 +14526,9 @@ window.PP_DATA = {
    "pointsAdv": 578,
    "ecart": -23,
    "points": 9,
-   "estime": true,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -11042,7 +14543,9 @@ window.PP_DATA = {
    "pointsAdv": 454,
    "ecart": -134.7,
    "points": 6,
-   "estime": true,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -11058,6 +14561,8 @@ window.PP_DATA = {
    "ecart": -19,
    "points": 9,
    "estime": true,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -11073,6 +14578,8 @@ window.PP_DATA = {
    "ecart": -81,
    "points": 7.5,
    "estime": true,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -11087,7 +14594,9 @@ window.PP_DATA = {
    "pointsAdv": 497,
    "ecart": -104,
    "points": 6,
-   "estime": true,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -11102,7 +14611,9 @@ window.PP_DATA = {
    "pointsAdv": 514.5,
    "ecart": -86.5,
    "points": 7.5,
-   "estime": true,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -11117,7 +14628,9 @@ window.PP_DATA = {
    "pointsAdv": 526.5,
    "ecart": -62.2,
    "points": -10.5,
-   "estime": true,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "D",
    "perf": false,
    "contrePerf": true
@@ -11132,7 +14645,9 @@ window.PP_DATA = {
    "pointsAdv": 499,
    "ecart": -89.7,
    "points": 7.5,
-   "estime": true,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -11147,7 +14662,9 @@ window.PP_DATA = {
    "pointsAdv": 552.25,
    "ecart": -74,
    "points": 7.5,
-   "estime": true,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -11162,7 +14679,9 @@ window.PP_DATA = {
    "pointsAdv": 495,
    "ecart": -131.2,
    "points": 6,
-   "estime": true,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -11177,7 +14696,9 @@ window.PP_DATA = {
    "pointsAdv": 629,
    "ecart": -147.7,
    "points": 6,
-   "estime": true,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -11192,7 +14713,9 @@ window.PP_DATA = {
    "pointsAdv": 660.25,
    "ecart": -116.5,
    "points": 6,
-   "estime": true,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -11206,8 +14729,10 @@ window.PP_DATA = {
    "clubAdv": "Club Pongiste Nieulais",
    "pointsAdv": 732.125,
    "ecart": -44.6,
-   "points": 8.3,
-   "estime": true,
+   "points": 8.2,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -11221,8 +14746,10 @@ window.PP_DATA = {
    "clubAdv": "Cozes club pongiste",
    "pointsAdv": 683,
    "ecart": 72.8,
-   "points": 12,
-   "estime": true,
+   "points": -6,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": true,
    "contrePerf": false
@@ -11237,7 +14764,9 @@ window.PP_DATA = {
    "pointsAdv": 730.5,
    "ecart": 120.3,
    "points": -4.5,
-   "estime": true,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -11252,7 +14781,9 @@ window.PP_DATA = {
    "pointsAdv": 705,
    "ecart": 94.8,
    "points": -6,
-   "estime": true,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -11266,8 +14797,10 @@ window.PP_DATA = {
    "clubAdv": "Jonzac CP",
    "pointsAdv": 644.25,
    "ecart": -29.2,
-   "points": 8.3,
-   "estime": true,
+   "points": 8.2,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -11282,7 +14815,9 @@ window.PP_DATA = {
    "pointsAdv": 762.5,
    "ecart": 89,
    "points": 12,
-   "estime": true,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": true,
    "contrePerf": false
@@ -11297,7 +14832,9 @@ window.PP_DATA = {
    "pointsAdv": 655,
    "ecart": -18.5,
    "points": -7.5,
-   "estime": true,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "D",
    "perf": false,
    "contrePerf": true
@@ -11312,7 +14849,9 @@ window.PP_DATA = {
    "pointsAdv": 691.25,
    "ecart": -273.7,
    "points": 3,
-   "estime": true,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -11327,7 +14866,9 @@ window.PP_DATA = {
    "pointsAdv": 674,
    "ecart": -291,
    "points": 3,
-   "estime": true,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -11342,7 +14883,9 @@ window.PP_DATA = {
    "pointsAdv": 649.5,
    "ecart": -315.5,
    "points": 1.5,
-   "estime": true,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -11357,7 +14900,9 @@ window.PP_DATA = {
    "pointsAdv": 762.5,
    "ecart": -202.5,
    "points": 3,
-   "estime": true,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -11372,7 +14917,9 @@ window.PP_DATA = {
    "pointsAdv": 649.5,
    "ecart": 39.3,
    "points": 10.5,
-   "estime": true,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": true,
    "contrePerf": false
@@ -11388,6 +14935,8 @@ window.PP_DATA = {
    "ecart": 188.3,
    "points": -3,
    "estime": true,
+   "sets": null,
+   "setsScore": null,
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -11402,7 +14951,9 @@ window.PP_DATA = {
    "pointsAdv": 762.5,
    "ecart": 89,
    "points": 12,
-   "estime": true,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": true,
    "contrePerf": false
@@ -11417,7 +14968,9 @@ window.PP_DATA = {
    "pointsAdv": 683,
    "ecart": 72.8,
    "points": -6,
-   "estime": true,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -11432,7 +14985,9 @@ window.PP_DATA = {
    "pointsAdv": 655,
    "ecart": -310,
    "points": 1.5,
-   "estime": true,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -11447,7 +15002,9 @@ window.PP_DATA = {
    "pointsAdv": 674,
    "ecart": -102.7,
    "points": 6,
-   "estime": true,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -11462,7 +15019,9 @@ window.PP_DATA = {
    "pointsAdv": 691.25,
    "ecart": 17.8,
    "points": 9,
-   "estime": true,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": true,
    "contrePerf": false
@@ -11477,7 +15036,9 @@ window.PP_DATA = {
    "pointsAdv": 644.25,
    "ecart": 34,
    "points": 10.5,
-   "estime": true,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": true,
    "contrePerf": false
@@ -11492,7 +15053,9 @@ window.PP_DATA = {
    "pointsAdv": 1283.129882813,
    "ecart": 189.9,
    "points": -3,
-   "estime": true,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -11507,7 +15070,9 @@ window.PP_DATA = {
    "pointsAdv": 1242,
    "ecart": 93,
    "points": 12,
-   "estime": true,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": true,
    "contrePerf": false
@@ -11522,7 +15087,9 @@ window.PP_DATA = {
    "pointsAdv": 1196.379882813,
    "ecart": 67.9,
    "points": -6,
-   "estime": true,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -11538,6 +15105,8 @@ window.PP_DATA = {
    "ecart": -101.2,
    "points": 6,
    "estime": true,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -11551,8 +15120,10 @@ window.PP_DATA = {
    "clubAdv": "Montlieu LA GARDE T T",
    "pointsAdv": 1196.379882813,
    "ecart": 47.4,
-   "points": -6.7,
-   "estime": true,
+   "points": -6.8,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -11567,7 +15138,9 @@ window.PP_DATA = {
    "pointsAdv": 1242,
    "ecart": 113.5,
    "points": 15,
-   "estime": true,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": true,
    "contrePerf": false
@@ -11582,7 +15155,9 @@ window.PP_DATA = {
    "pointsAdv": 1071.5,
    "ecart": -21.7,
    "points": -7.5,
-   "estime": true,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "D",
    "perf": false,
    "contrePerf": true
@@ -11597,7 +15172,9 @@ window.PP_DATA = {
    "pointsAdv": 1090.5,
    "ecart": -58.5,
    "points": -10.5,
-   "estime": true,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "D",
    "perf": false,
    "contrePerf": true
@@ -11611,8 +15188,10 @@ window.PP_DATA = {
    "clubAdv": "St Germain Lusignan FR",
    "pointsAdv": 1166,
    "ecart": 37.5,
-   "points": -6.7,
-   "estime": true,
+   "points": -6.8,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -11627,7 +15206,9 @@ window.PP_DATA = {
    "pointsAdv": 1322,
    "ecart": 193.5,
    "points": -3,
-   "estime": true,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -11642,7 +15223,9 @@ window.PP_DATA = {
    "pointsAdv": 992,
    "ecart": -136.5,
    "points": 6,
-   "estime": true,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -11657,7 +15240,9 @@ window.PP_DATA = {
    "pointsAdv": 1071.5,
    "ecart": -57,
    "points": 7.5,
-   "estime": true,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -11672,7 +15257,9 @@ window.PP_DATA = {
    "pointsAdv": 1242,
    "ecart": 93,
    "points": 12,
-   "estime": true,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": true,
    "contrePerf": false
@@ -11687,7 +15274,9 @@ window.PP_DATA = {
    "pointsAdv": 1283.129882813,
    "ecart": 134.1,
    "points": 15,
-   "estime": true,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": true,
    "contrePerf": false
@@ -11702,7 +15291,9 @@ window.PP_DATA = {
    "pointsAdv": 1071.5,
    "ecart": -77.5,
    "points": 7.5,
-   "estime": true,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -11717,7 +15308,9 @@ window.PP_DATA = {
    "pointsAdv": 1090.5,
    "ecart": -2.7,
    "points": -7.5,
-   "estime": true,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "D",
    "perf": false,
    "contrePerf": true
@@ -11732,7 +15325,9 @@ window.PP_DATA = {
    "pointsAdv": 1349.25,
    "ecart": 256,
    "points": -1.5,
-   "estime": true,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -11747,7 +15342,9 @@ window.PP_DATA = {
    "pointsAdv": 1277.25,
    "ecart": 184,
    "points": -3,
-   "estime": true,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -11762,7 +15359,9 @@ window.PP_DATA = {
    "pointsAdv": 495.5,
    "ecart": -52.5,
    "points": 7.5,
-   "estime": true,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -11777,7 +15376,9 @@ window.PP_DATA = {
    "pointsAdv": 488,
    "ecart": -60,
    "points": 7.5,
-   "estime": true,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -11792,7 +15393,9 @@ window.PP_DATA = {
    "pointsAdv": 496,
    "ecart": -52,
    "points": 7.5,
-   "estime": true,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -11806,8 +15409,10 @@ window.PP_DATA = {
    "clubAdv": "Fouras CP",
    "pointsAdv": 516.5,
    "ecart": 45,
-   "points": -6.7,
-   "estime": true,
+   "points": -6.8,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -11821,8 +15426,10 @@ window.PP_DATA = {
    "clubAdv": "Saintes USSTT",
    "pointsAdv": 539.75,
    "ecart": 68.3,
-   "points": 12,
-   "estime": true,
+   "points": -6,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": true,
    "contrePerf": false
@@ -11836,8 +15443,10 @@ window.PP_DATA = {
    "clubAdv": "Club Pongiste Nieulais",
    "pointsAdv": 497,
    "ecart": 25.5,
-   "points": -6.7,
-   "estime": true,
+   "points": -6.8,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -11852,7 +15461,9 @@ window.PP_DATA = {
    "pointsAdv": 495.5,
    "ecart": 24,
    "points": -7.5,
-   "estime": true,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -11868,6 +15479,8 @@ window.PP_DATA = {
    "ecart": 49.5,
    "points": 12,
    "estime": true,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": true,
    "contrePerf": false
@@ -11882,7 +15495,9 @@ window.PP_DATA = {
    "pointsAdv": 486.5,
    "ecart": -61.5,
    "points": 7.5,
-   "estime": true,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -11897,7 +15512,9 @@ window.PP_DATA = {
    "pointsAdv": 497,
    "ecart": -51,
    "points": -10.5,
-   "estime": true,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "D",
    "perf": false,
    "contrePerf": true
@@ -11911,8 +15528,10 @@ window.PP_DATA = {
    "clubAdv": "U.P. St Genis Champagnac",
    "pointsAdv": 496,
    "ecart": 24.5,
-   "points": 10.5,
-   "estime": true,
+   "points": 9,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": true,
    "contrePerf": false
@@ -11927,7 +15546,9 @@ window.PP_DATA = {
    "pointsAdv": 480,
    "ecart": -68,
    "points": 7.5,
-   "estime": true,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -11942,7 +15563,9 @@ window.PP_DATA = {
    "pointsAdv": 539.75,
    "ecart": 68.3,
    "points": -6,
-   "estime": true,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -11957,7 +15580,9 @@ window.PP_DATA = {
    "pointsAdv": 565.5,
    "ecart": -333.2,
    "points": 1.5,
-   "estime": true,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -11972,7 +15597,9 @@ window.PP_DATA = {
    "pointsAdv": 685.25,
    "ecart": -213.5,
    "points": 3,
-   "estime": true,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -11987,7 +15614,9 @@ window.PP_DATA = {
    "pointsAdv": 783,
    "ecart": -115.7,
    "points": 6,
-   "estime": true,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -12002,7 +15631,9 @@ window.PP_DATA = {
    "pointsAdv": 784.75,
    "ecart": -114,
    "points": 6,
-   "estime": true,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -12017,7 +15648,9 @@ window.PP_DATA = {
    "pointsAdv": 838.75,
    "ecart": -60,
    "points": 7.5,
-   "estime": true,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -12031,8 +15664,10 @@ window.PP_DATA = {
    "clubAdv": "Marans-Courcon ALTT",
    "pointsAdv": 504.5,
    "ecart": 31,
-   "points": -6.7,
-   "estime": true,
+   "points": -6.8,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -12047,7 +15682,9 @@ window.PP_DATA = {
    "pointsAdv": 459.5,
    "ecart": -14,
    "points": -7.5,
-   "estime": true,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "D",
    "perf": false,
    "contrePerf": true
@@ -12062,7 +15699,9 @@ window.PP_DATA = {
    "pointsAdv": 500,
    "ecart": 26.5,
    "points": 10.5,
-   "estime": true,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": true,
    "contrePerf": false
@@ -12076,8 +15715,10 @@ window.PP_DATA = {
    "clubAdv": "Club Pongiste Rochelais",
    "pointsAdv": 500,
    "ecart": 26.5,
-   "points": -6.7,
-   "estime": true,
+   "points": -6.8,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -12092,7 +15733,9 @@ window.PP_DATA = {
    "pointsAdv": 479,
    "ecart": 5.5,
    "points": 9,
-   "estime": true,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": true,
    "contrePerf": false
@@ -12106,8 +15749,10 @@ window.PP_DATA = {
    "clubAdv": "Marans-Courcon ALTT",
    "pointsAdv": 504.5,
    "ecart": 31,
-   "points": 10.5,
-   "estime": true,
+   "points": -6.8,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": true,
    "contrePerf": false
@@ -12121,8 +15766,10 @@ window.PP_DATA = {
    "clubAdv": "Club Pongiste Rochelais",
    "pointsAdv": 500,
    "ecart": 26.5,
-   "points": -6.7,
-   "estime": true,
+   "points": -6.8,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -12137,7 +15784,9 @@ window.PP_DATA = {
    "pointsAdv": 487.5,
    "ecart": -42.5,
    "points": -9,
-   "estime": true,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "D",
    "perf": false,
    "contrePerf": true
@@ -12152,7 +15801,9 @@ window.PP_DATA = {
    "pointsAdv": 514,
    "ecart": -16,
    "points": 9,
-   "estime": true,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -12167,7 +15818,9 @@ window.PP_DATA = {
    "pointsAdv": 476,
    "ecart": -54,
    "points": -10.5,
-   "estime": true,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "D",
    "perf": false,
    "contrePerf": true
@@ -12182,7 +15835,9 @@ window.PP_DATA = {
    "pointsAdv": 498,
    "ecart": 22,
    "points": -7.5,
-   "estime": true,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -12197,7 +15852,9 @@ window.PP_DATA = {
    "pointsAdv": 636.25,
    "ecart": 160.3,
    "points": -3,
-   "estime": true,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -12212,7 +15869,9 @@ window.PP_DATA = {
    "pointsAdv": 539,
    "ecart": 63,
    "points": 12,
-   "estime": true,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": true,
    "contrePerf": false
@@ -12226,8 +15885,10 @@ window.PP_DATA = {
    "clubAdv": "Fouras CP",
    "pointsAdv": 555,
    "ecart": -8,
-   "points": 9,
-   "estime": true,
+   "points": -7.5,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -12241,8 +15902,10 @@ window.PP_DATA = {
    "clubAdv": "Bourgneuf/St-Rogatien TT",
    "pointsAdv": 514,
    "ecart": -49,
-   "points": 8.3,
-   "estime": true,
+   "points": 8.2,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -12257,7 +15920,9 @@ window.PP_DATA = {
    "pointsAdv": 583,
    "ecart": 20,
    "points": -7.5,
-   "estime": true,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -12273,6 +15938,8 @@ window.PP_DATA = {
    "ecart": -87,
    "points": -10.5,
    "estime": true,
+   "sets": null,
+   "setsScore": null,
    "resultat": "D",
    "perf": false,
    "contrePerf": true
@@ -12286,8 +15953,10 @@ window.PP_DATA = {
    "clubAdv": "Club Pongiste Rochelais",
    "pointsAdv": 521.5,
    "ecart": 45.5,
-   "points": -6.7,
-   "estime": true,
+   "points": -6.8,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -12303,6 +15972,8 @@ window.PP_DATA = {
    "ecart": 33,
    "points": -6.7,
    "estime": true,
+   "sets": null,
+   "setsScore": null,
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -12316,8 +15987,10 @@ window.PP_DATA = {
    "clubAdv": "Fouras CP",
    "pointsAdv": 498,
    "ecart": 22,
-   "points": 9,
-   "estime": true,
+   "points": -7.5,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": true,
    "contrePerf": false
@@ -12331,8 +16004,10 @@ window.PP_DATA = {
    "clubAdv": "Bourgneuf/St-Rogatien TT",
    "pointsAdv": 514,
    "ecart": -49,
-   "points": 8.3,
-   "estime": true,
+   "points": 8.2,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -12347,7 +16022,9 @@ window.PP_DATA = {
    "pointsAdv": 465,
    "ecart": -65,
    "points": 7.5,
-   "estime": true,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -12362,7 +16039,9 @@ window.PP_DATA = {
    "pointsAdv": 583,
    "ecart": 107,
    "points": 15,
-   "estime": true,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": true,
    "contrePerf": false
@@ -12377,7 +16056,9 @@ window.PP_DATA = {
    "pointsAdv": 555,
    "ecart": -8,
    "points": -7.5,
-   "estime": true,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "D",
    "perf": false,
    "contrePerf": true
@@ -12392,7 +16073,9 @@ window.PP_DATA = {
    "pointsAdv": 539,
    "ecart": 9,
    "points": -7.5,
-   "estime": true,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -12407,7 +16090,9 @@ window.PP_DATA = {
    "pointsAdv": 503.75,
    "ecart": -84.7,
    "points": 7.5,
-   "estime": true,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -12421,8 +16106,10 @@ window.PP_DATA = {
    "clubAdv": "Marans-Courcon ALTT",
    "pointsAdv": 542.5,
    "ecart": -46,
-   "points": 8.3,
-   "estime": true,
+   "points": 8.2,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -12437,7 +16124,9 @@ window.PP_DATA = {
    "pointsAdv": 612.5,
    "ecart": 24,
    "points": -7.5,
-   "estime": true,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -12452,7 +16141,9 @@ window.PP_DATA = {
    "pointsAdv": 578.75,
    "ecart": -9.7,
    "points": 9,
-   "estime": true,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -12467,7 +16158,9 @@ window.PP_DATA = {
    "pointsAdv": 667.75,
    "ecart": 79.3,
    "points": -6,
-   "estime": true,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -12482,7 +16175,9 @@ window.PP_DATA = {
    "pointsAdv": 612.5,
    "ecart": 24,
    "points": -7.5,
-   "estime": true,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -12497,7 +16192,26 @@ window.PP_DATA = {
    "pointsAdv": 1148.5,
    "ecart": 74,
    "points": -2,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     8
+    ],
+    [
+     7,
+     11
+    ],
+    [
+     7,
+     11
+    ],
+    [
+     8,
+     11
+    ]
+   ],
+   "setsScore": "1-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -12512,7 +16226,30 @@ window.PP_DATA = {
    "pointsAdv": 886.75,
    "ecart": 28.8,
    "points": -2.2,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     9
+    ],
+    [
+     11,
+     6
+    ],
+    [
+     13,
+     15
+    ],
+    [
+     9,
+     11
+    ],
+    [
+     2,
+     11
+    ]
+   ],
+   "setsScore": "2-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -12527,7 +16264,26 @@ window.PP_DATA = {
    "pointsAdv": 1049,
    "ecart": -285.5,
    "points": 1,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     5
+    ],
+    [
+     9,
+     11
+    ],
+    [
+     11,
+     7
+    ],
+    [
+     11,
+     9
+    ]
+   ],
+   "setsScore": "3-1",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -12542,7 +16298,26 @@ window.PP_DATA = {
    "pointsAdv": 1148.5,
    "ecart": 290.5,
    "points": -0.5,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     4,
+     11
+    ],
+    [
+     9,
+     11
+    ],
+    [
+     11,
+     5
+    ],
+    [
+     9,
+     11
+    ]
+   ],
+   "setsScore": "1-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -12557,7 +16332,22 @@ window.PP_DATA = {
    "pointsAdv": 1049,
    "ecart": -25.5,
    "points": -3,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     7,
+     11
+    ],
+    [
+     8,
+     11
+    ],
+    [
+     1,
+     11
+    ]
+   ],
+   "setsScore": "0-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": true
@@ -12571,8 +16361,27 @@ window.PP_DATA = {
    "clubAdv": "St Georges des Coteaux AS",
    "pointsAdv": 886.75,
    "ecart": -447.7,
-   "points": 0.3,
-   "estime": true,
+   "points": 0.2,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     7
+    ],
+    [
+     9,
+     11
+    ],
+    [
+     11,
+     7
+    ],
+    [
+     11,
+     8
+    ]
+   ],
+   "setsScore": "3-1",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -12587,7 +16396,30 @@ window.PP_DATA = {
    "pointsAdv": 1049,
    "ecart": 191,
    "points": 6.5,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     7
+    ],
+    [
+     2,
+     11
+    ],
+    [
+     7,
+     11
+    ],
+    [
+     11,
+     9
+    ],
+    [
+     11,
+     9
+    ]
+   ],
+   "setsScore": "3-2",
    "resultat": "V",
    "perf": true,
    "contrePerf": false
@@ -12602,7 +16434,22 @@ window.PP_DATA = {
    "pointsAdv": 1148.5,
    "ecart": -186,
    "points": 1.5,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     9
+    ],
+    [
+     11,
+     8
+    ],
+    [
+     11,
+     8
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -12617,7 +16464,26 @@ window.PP_DATA = {
    "pointsAdv": 886.75,
    "ecart": -187.7,
    "points": -5,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     4
+    ],
+    [
+     11,
+     13
+    ],
+    [
+     11,
+     13
+    ],
+    [
+     2,
+     11
+    ]
+   ],
+   "setsScore": "1-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": true
@@ -12632,7 +16498,30 @@ window.PP_DATA = {
    "pointsAdv": 532,
    "ecart": -122.5,
    "points": -4,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     3
+    ],
+    [
+     5,
+     11
+    ],
+    [
+     7,
+     11
+    ],
+    [
+     11,
+     8
+    ],
+    [
+     8,
+     11
+    ]
+   ],
+   "setsScore": "2-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": true
@@ -12647,7 +16536,22 @@ window.PP_DATA = {
    "pointsAdv": 662,
    "ecart": 64,
    "points": 4,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     9
+    ],
+    [
+     11,
+     5
+    ],
+    [
+     11,
+     3
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": true,
    "contrePerf": false
@@ -12662,7 +16566,30 @@ window.PP_DATA = {
    "pointsAdv": 853,
    "ecart": 109,
    "points": 5,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     4,
+     11
+    ],
+    [
+     8,
+     11
+    ],
+    [
+     11,
+     4
+    ],
+    [
+     11,
+     8
+    ],
+    [
+     11,
+     7
+    ]
+   ],
+   "setsScore": "3-2",
    "resultat": "V",
    "perf": true,
    "contrePerf": false
@@ -12677,7 +16604,22 @@ window.PP_DATA = {
    "pointsAdv": 532,
    "ecart": -66,
    "points": 2.5,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     2
+    ],
+    [
+     12,
+     10
+    ],
+    [
+     12,
+     10
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -12692,7 +16634,22 @@ window.PP_DATA = {
    "pointsAdv": 853,
    "ecart": 198.5,
    "points": -1,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     7,
+     11
+    ],
+    [
+     5,
+     11
+    ],
+    [
+     7,
+     11
+    ]
+   ],
+   "setsScore": "0-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -12707,7 +16664,30 @@ window.PP_DATA = {
    "pointsAdv": 662,
    "ecart": -82,
    "points": 2.5,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     8
+    ],
+    [
+     3,
+     11
+    ],
+    [
+     11,
+     7
+    ],
+    [
+     11,
+     13
+    ],
+    [
+     11,
+     2
+    ]
+   ],
+   "setsScore": "3-2",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -12722,7 +16702,26 @@ window.PP_DATA = {
    "pointsAdv": 853,
    "ecart": 255,
    "points": 8.5,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     9
+    ],
+    [
+     8,
+     11
+    ],
+    [
+     11,
+     5
+    ],
+    [
+     11,
+     7
+    ]
+   ],
+   "setsScore": "3-1",
    "resultat": "V",
    "perf": true,
    "contrePerf": false
@@ -12737,7 +16736,22 @@ window.PP_DATA = {
    "pointsAdv": 532,
    "ecart": -212,
    "points": 1,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     9
+    ],
+    [
+     11,
+     9
+    ],
+    [
+     12,
+     10
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -12752,7 +16766,26 @@ window.PP_DATA = {
    "pointsAdv": 662,
    "ecart": 7.5,
    "points": -2.5,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     4
+    ],
+    [
+     8,
+     11
+    ],
+    [
+     2,
+     11
+    ],
+    [
+     10,
+     12
+    ]
+   ],
+   "setsScore": "1-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -12767,7 +16800,9 @@ window.PP_DATA = {
    "pointsAdv": 706,
    "ecart": -298,
    "points": 1,
-   "estime": true,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -12782,7 +16817,9 @@ window.PP_DATA = {
    "pointsAdv": 749.375,
    "ecart": -254.6,
    "points": 1,
-   "estime": true,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -12797,7 +16834,9 @@ window.PP_DATA = {
    "pointsAdv": 928,
    "ecart": -76,
    "points": 2.5,
-   "estime": true,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -12812,7 +16851,9 @@ window.PP_DATA = {
    "pointsAdv": 846,
    "ecart": -158,
    "points": 1.5,
-   "estime": true,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -12827,7 +16868,9 @@ window.PP_DATA = {
    "pointsAdv": 805,
    "ecart": -199,
    "points": 1.5,
-   "estime": true,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -12842,7 +16885,9 @@ window.PP_DATA = {
    "pointsAdv": 1069.379882813,
    "ecart": 65.4,
    "points": 4,
-   "estime": true,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": true,
    "contrePerf": false
@@ -12857,7 +16902,9 @@ window.PP_DATA = {
    "pointsAdv": 1069.504882813,
    "ecart": 65.5,
    "points": -2,
-   "estime": true,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -12872,7 +16919,9 @@ window.PP_DATA = {
    "pointsAdv": 1375.629882813,
    "ecart": 371.6,
    "points": -0.2,
-   "estime": true,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -12887,7 +16936,9 @@ window.PP_DATA = {
    "pointsAdv": 944.125,
    "ecart": -59.9,
    "points": -3.5,
-   "estime": true,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "D",
    "perf": false,
    "contrePerf": true
@@ -12902,7 +16953,9 @@ window.PP_DATA = {
    "pointsAdv": 1126.379882813,
    "ecart": -2.1,
    "points": -2.5,
-   "estime": true,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "D",
    "perf": false,
    "contrePerf": true
@@ -12917,7 +16970,9 @@ window.PP_DATA = {
    "pointsAdv": 775.5,
    "ecart": -353,
    "points": 0.5,
-   "estime": true,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -12932,7 +16987,9 @@ window.PP_DATA = {
    "pointsAdv": 1200.625,
    "ecart": 51.6,
    "points": 4,
-   "estime": true,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": true,
    "contrePerf": false
@@ -12946,8 +17003,10 @@ window.PP_DATA = {
    "clubAdv": "Cozes club pongiste",
    "pointsAdv": 683,
    "ecart": -466,
-   "points": 0.3,
-   "estime": true,
+   "points": 0.2,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -12962,7 +17021,9 @@ window.PP_DATA = {
    "pointsAdv": 1180.25,
    "ecart": 51.8,
    "points": -2,
-   "estime": true,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -12977,7 +17038,9 @@ window.PP_DATA = {
    "pointsAdv": 1138,
    "ecart": -11,
    "points": 3,
-   "estime": true,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -12992,7 +17055,9 @@ window.PP_DATA = {
    "pointsAdv": 966.5,
    "ecart": -182.5,
    "points": 1.5,
-   "estime": true,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -13007,7 +17072,9 @@ window.PP_DATA = {
    "pointsAdv": 1126.379882813,
    "ecart": -22.6,
    "points": 3,
-   "estime": true,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -13022,7 +17089,9 @@ window.PP_DATA = {
    "pointsAdv": 1215.004882813,
    "ecart": 66,
    "points": -2,
-   "estime": true,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -13037,7 +17106,9 @@ window.PP_DATA = {
    "pointsAdv": 552.25,
    "ecart": -576.2,
    "points": 0,
-   "estime": true,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -13052,7 +17123,9 @@ window.PP_DATA = {
    "pointsAdv": 928,
    "ecart": -200.5,
    "points": 1,
-   "estime": true,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -13066,8 +17139,10 @@ window.PP_DATA = {
    "clubAdv": "Montlieu LA GARDE T T",
    "pointsAdv": 674.625,
    "ecart": -474.4,
-   "points": 0.3,
-   "estime": true,
+   "points": 0.2,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -13082,7 +17157,9 @@ window.PP_DATA = {
    "pointsAdv": 882.625,
    "ecart": -266.4,
    "points": 1,
-   "estime": true,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -13096,8 +17173,10 @@ window.PP_DATA = {
    "clubAdv": "TT CASTELNAUDAIS",
    "pointsAdv": 702.75,
    "ecart": -425.7,
-   "points": 0.3,
-   "estime": true,
+   "points": 0.2,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -13112,7 +17191,9 @@ window.PP_DATA = {
    "pointsAdv": 942,
    "ecart": -207,
    "points": 1,
-   "estime": true,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -13127,7 +17208,9 @@ window.PP_DATA = {
    "pointsAdv": 1138,
    "ecart": 9.5,
    "points": -2.5,
-   "estime": true,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -13142,7 +17225,9 @@ window.PP_DATA = {
    "pointsAdv": 1127.5,
    "ecart": -21.5,
    "points": -2.5,
-   "estime": true,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "D",
    "perf": false,
    "contrePerf": true
@@ -13157,7 +17242,9 @@ window.PP_DATA = {
    "pointsAdv": 1643.379882813,
    "ecart": 514.9,
    "points": 0,
-   "estime": true,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -13172,7 +17259,9 @@ window.PP_DATA = {
    "pointsAdv": 1200.625,
    "ecart": 72.1,
    "points": 4,
-   "estime": true,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": true,
    "contrePerf": false
@@ -13187,7 +17276,9 @@ window.PP_DATA = {
    "pointsAdv": 1671.129882813,
    "ecart": 542.6,
    "points": 0,
-   "estime": true,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -13202,7 +17293,26 @@ window.PP_DATA = {
    "pointsAdv": 942,
    "ecart": 43.3,
    "points": -4.5,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     9,
+     11
+    ],
+    [
+     11,
+     8
+    ],
+    [
+     7,
+     11
+    ],
+    [
+     10,
+     12
+    ]
+   ],
+   "setsScore": "1-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -13217,7 +17327,22 @@ window.PP_DATA = {
    "pointsAdv": 1043.5,
    "ecart": -62.5,
    "points": 5,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     4
+    ],
+    [
+     11,
+     6
+    ],
+    [
+     11,
+     3
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -13232,7 +17357,26 @@ window.PP_DATA = {
    "pointsAdv": 1045,
    "ecart": 80,
    "points": 8,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     5
+    ],
+    [
+     3,
+     11
+    ],
+    [
+     11,
+     9
+    ],
+    [
+     11,
+     7
+    ]
+   ],
+   "setsScore": "3-1",
    "resultat": "V",
    "perf": true,
    "contrePerf": false
@@ -13247,7 +17391,26 @@ window.PP_DATA = {
    "pointsAdv": 967.25,
    "ecart": -126,
    "points": -8,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     9
+    ],
+    [
+     5,
+     11
+    ],
+    [
+     11,
+     13
+    ],
+    [
+     13,
+     15
+    ]
+   ],
+   "setsScore": "1-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": true
@@ -13262,7 +17425,26 @@ window.PP_DATA = {
    "pointsAdv": 942,
    "ecart": -23,
    "points": 6,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     9
+    ],
+    [
+     11,
+     3
+    ],
+    [
+     11,
+     13
+    ],
+    [
+     11,
+     5
+    ]
+   ],
+   "setsScore": "3-1",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -13277,7 +17459,22 @@ window.PP_DATA = {
    "pointsAdv": 967.25,
    "ecart": -138.7,
    "points": 4,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     5
+    ],
+    [
+     11,
+     6
+    ],
+    [
+     14,
+     12
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -13292,7 +17489,22 @@ window.PP_DATA = {
    "pointsAdv": 1045,
    "ecart": 146.3,
    "points": 10,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     12,
+     10
+    ],
+    [
+     11,
+     7
+    ],
+    [
+     12,
+     10
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": true,
    "contrePerf": false
@@ -13306,8 +17518,27 @@ window.PP_DATA = {
    "clubAdv": "Club Pongiste Nieulais",
    "pointsAdv": 1043.5,
    "ecart": -49.7,
-   "points": 5,
-   "estime": true,
+   "points": 5.5,
+   "estime": false,
+   "sets": [
+    [
+     12,
+     10
+    ],
+    [
+     9,
+     11
+    ],
+    [
+     12,
+     10
+    ],
+    [
+     11,
+     4
+    ]
+   ],
+   "setsScore": "3-1",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -13322,7 +17553,26 @@ window.PP_DATA = {
    "pointsAdv": 942,
    "ecart": -164,
    "points": 3,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     5
+    ],
+    [
+     11,
+     13
+    ],
+    [
+     11,
+     5
+    ],
+    [
+     11,
+     6
+    ]
+   ],
+   "setsScore": "3-1",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -13337,7 +17587,22 @@ window.PP_DATA = {
    "pointsAdv": 967.25,
    "ecart": 2.3,
    "points": -5,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     8,
+     11
+    ],
+    [
+     9,
+     11
+    ],
+    [
+     6,
+     11
+    ]
+   ],
+   "setsScore": "0-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -13352,7 +17617,30 @@ window.PP_DATA = {
    "pointsAdv": 1043.5,
    "ecart": 144.8,
    "points": 10,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     12,
+     14
+    ],
+    [
+     11,
+     7
+    ],
+    [
+     11,
+     6
+    ],
+    [
+     7,
+     11
+    ],
+    [
+     11,
+     7
+    ]
+   ],
+   "setsScore": "3-2",
    "resultat": "V",
    "perf": true,
    "contrePerf": false
@@ -13367,7 +17655,26 @@ window.PP_DATA = {
    "pointsAdv": 1045,
    "ecart": -48.2,
    "points": 5.5,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     5
+    ],
+    [
+     10,
+     12
+    ],
+    [
+     11,
+     5
+    ],
+    [
+     11,
+     9
+    ]
+   ],
+   "setsScore": "3-1",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -13382,7 +17689,22 @@ window.PP_DATA = {
    "pointsAdv": 493,
    "ecart": 1.5,
    "points": 6,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     9
+    ],
+    [
+     11,
+     4
+    ],
+    [
+     11,
+     5
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": true,
    "contrePerf": false
@@ -13398,6 +17720,21 @@ window.PP_DATA = {
    "ecart": -100.5,
    "points": 4,
    "estime": true,
+   "sets": [
+    [
+     11,
+     8
+    ],
+    [
+     14,
+     12
+    ],
+    [
+     16,
+     14
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -13412,7 +17749,22 @@ window.PP_DATA = {
    "pointsAdv": 472.5,
    "ecart": -27.5,
    "points": 5.5,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     4
+    ],
+    [
+     11,
+     3
+    ],
+    [
+     11,
+     6
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -13427,7 +17779,22 @@ window.PP_DATA = {
    "pointsAdv": 463.5,
    "ecart": -146.7,
    "points": 4,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     6
+    ],
+    [
+     11,
+     6
+    ],
+    [
+     11,
+     3
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -13442,7 +17809,30 @@ window.PP_DATA = {
    "pointsAdv": 493,
    "ecart": -7,
    "points": -5,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     7
+    ],
+    [
+     12,
+     10
+    ],
+    [
+     11,
+     13
+    ],
+    [
+     7,
+     11
+    ],
+    [
+     7,
+     11
+    ]
+   ],
+   "setsScore": "2-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": true
@@ -13458,6 +17848,21 @@ window.PP_DATA = {
    "ecart": -133.5,
    "points": 4,
    "estime": true,
+   "sets": [
+    [
+     12,
+     10
+    ],
+    [
+     11,
+     9
+    ],
+    [
+     11,
+     5
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -13472,7 +17877,22 @@ window.PP_DATA = {
    "pointsAdv": 472.5,
    "ecart": -19,
    "points": 6,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     12,
+     10
+    ],
+    [
+     12,
+     10
+    ],
+    [
+     11,
+     5
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -13487,7 +17907,22 @@ window.PP_DATA = {
    "pointsAdv": 496.5,
    "ecart": -113.7,
    "points": 4,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     7
+    ],
+    [
+     11,
+     8
+    ],
+    [
+     11,
+     5
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -13503,6 +17938,25 @@ window.PP_DATA = {
    "ecart": -104,
    "points": 4,
    "estime": true,
+   "sets": [
+    [
+     11,
+     8
+    ],
+    [
+     12,
+     10
+    ],
+    [
+     7,
+     11
+    ],
+    [
+     11,
+     8
+    ]
+   ],
+   "setsScore": "3-1",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -13517,7 +17971,30 @@ window.PP_DATA = {
    "pointsAdv": 463.5,
    "ecart": -36.5,
    "points": -6,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     5
+    ],
+    [
+     9,
+     11
+    ],
+    [
+     6,
+     11
+    ],
+    [
+     11,
+     3
+    ],
+    [
+     12,
+     14
+    ]
+   ],
+   "setsScore": "2-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": true
@@ -13532,7 +18009,22 @@ window.PP_DATA = {
    "pointsAdv": 496.5,
    "ecart": 5,
    "points": 6,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     5
+    ],
+    [
+     11,
+     4
+    ],
+    [
+     11,
+     9
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": true,
    "contrePerf": false
@@ -13547,7 +18039,22 @@ window.PP_DATA = {
    "pointsAdv": 472.5,
    "ecart": -137.7,
    "points": 4,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     8
+    ],
+    [
+     11,
+     3
+    ],
+    [
+     11,
+     0
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -13562,7 +18069,30 @@ window.PP_DATA = {
    "pointsAdv": 572,
    "ecart": -101.5,
    "points": 4,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     9
+    ],
+    [
+     7,
+     11
+    ],
+    [
+     6,
+     11
+    ],
+    [
+     11,
+     7
+    ],
+    [
+     11,
+     8
+    ]
+   ],
+   "setsScore": "3-2",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -13577,7 +18107,26 @@ window.PP_DATA = {
    "pointsAdv": 552.25,
    "ecart": -81.2,
    "points": -7,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     12,
+     10
+    ],
+    [
+     7,
+     11
+    ],
+    [
+     11,
+     13
+    ],
+    [
+     8,
+     11
+    ]
+   ],
+   "setsScore": "1-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": true
@@ -13592,7 +18141,26 @@ window.PP_DATA = {
    "pointsAdv": 589.25,
    "ecart": -37,
    "points": -6,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     3,
+     11
+    ],
+    [
+     11,
+     8
+    ],
+    [
+     8,
+     11
+    ],
+    [
+     4,
+     11
+    ]
+   ],
+   "setsScore": "1-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": true
@@ -13607,7 +18175,30 @@ window.PP_DATA = {
    "pointsAdv": 544.5,
    "ecart": -69,
    "points": -7,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     8,
+     11
+    ],
+    [
+     11,
+     8
+    ],
+    [
+     5,
+     11
+    ],
+    [
+     11,
+     9
+    ],
+    [
+     9,
+     11
+    ]
+   ],
+   "setsScore": "2-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": true
@@ -13622,7 +18213,22 @@ window.PP_DATA = {
    "pointsAdv": 572,
    "ecart": -54.2,
    "points": -7,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     6,
+     11
+    ],
+    [
+     8,
+     11
+    ],
+    [
+     8,
+     11
+    ]
+   ],
+   "setsScore": "0-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": true
@@ -13637,7 +18243,26 @@ window.PP_DATA = {
    "pointsAdv": 544.5,
    "ecart": -89,
    "points": 5,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     13
+    ],
+    [
+     11,
+     6
+    ],
+    [
+     11,
+     9
+    ],
+    [
+     11,
+     6
+    ]
+   ],
+   "setsScore": "3-1",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -13652,7 +18277,22 @@ window.PP_DATA = {
    "pointsAdv": 589.25,
    "ecart": -84.2,
    "points": 5,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     14,
+     12
+    ],
+    [
+     11,
+     6
+    ],
+    [
+     11,
+     7
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -13667,7 +18307,30 @@ window.PP_DATA = {
    "pointsAdv": 552.25,
    "ecart": -61.2,
    "points": 5,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     9
+    ],
+    [
+     11,
+     8
+    ],
+    [
+     12,
+     14
+    ],
+    [
+     10,
+     12
+    ],
+    [
+     11,
+     9
+    ]
+   ],
+   "setsScore": "3-2",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -13682,7 +18345,30 @@ window.PP_DATA = {
    "pointsAdv": 572,
    "ecart": -61.5,
    "points": -7,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     4,
+     11
+    ],
+    [
+     12,
+     10
+    ],
+    [
+     11,
+     9
+    ],
+    [
+     3,
+     11
+    ],
+    [
+     8,
+     11
+    ]
+   ],
+   "setsScore": "2-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": true
@@ -13697,7 +18383,22 @@ window.PP_DATA = {
    "pointsAdv": 544.5,
    "ecart": -81.7,
    "points": 5,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     2
+    ],
+    [
+     11,
+     8
+    ],
+    [
+     11,
+     7
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -13712,7 +18413,22 @@ window.PP_DATA = {
    "pointsAdv": 552.25,
    "ecart": -121.2,
    "points": 4,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     13,
+     11
+    ],
+    [
+     11,
+     4
+    ],
+    [
+     11,
+     7
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -13726,8 +18442,23 @@ window.PP_DATA = {
    "clubAdv": "Saintes USSTT",
    "pointsAdv": 589.25,
    "ecart": -24.2,
-   "points": 5.5,
-   "estime": true,
+   "points": 6,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     2
+    ],
+    [
+     11,
+     8
+    ],
+    [
+     11,
+     8
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -13742,7 +18473,22 @@ window.PP_DATA = {
    "pointsAdv": 617,
    "ecart": -127,
    "points": 4,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     1
+    ],
+    [
+     11,
+     5
+    ],
+    [
+     11,
+     3
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -13757,7 +18503,22 @@ window.PP_DATA = {
    "pointsAdv": 704.5,
    "ecart": 50,
    "points": -4,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     9,
+     11
+    ],
+    [
+     4,
+     11
+    ],
+    [
+     7,
+     11
+    ]
+   ],
+   "setsScore": "0-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -13772,7 +18533,30 @@ window.PP_DATA = {
    "pointsAdv": 655,
    "ecart": -180,
    "points": 3,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     4,
+     11
+    ],
+    [
+     6,
+     11
+    ],
+    [
+     11,
+     6
+    ],
+    [
+     11,
+     3
+    ],
+    [
+     11,
+     9
+    ]
+   ],
+   "setsScore": "3-2",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -13787,7 +18571,22 @@ window.PP_DATA = {
    "pointsAdv": 501,
    "ecart": -139,
    "points": 4,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     6
+    ],
+    [
+     13,
+     11
+    ],
+    [
+     11,
+     7
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -13802,7 +18601,26 @@ window.PP_DATA = {
    "pointsAdv": 655,
    "ecart": -89,
    "points": -7,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     6,
+     11
+    ],
+    [
+     2,
+     11
+    ],
+    [
+     11,
+     3
+    ],
+    [
+     9,
+     11
+    ]
+   ],
+   "setsScore": "1-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": true
@@ -13817,7 +18635,26 @@ window.PP_DATA = {
    "pointsAdv": 704.5,
    "ecart": 64.5,
    "points": -4,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     12,
+     10
+    ],
+    [
+     7,
+     11
+    ],
+    [
+     5,
+     11
+    ],
+    [
+     12,
+     14
+    ]
+   ],
+   "setsScore": "1-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -13832,7 +18669,26 @@ window.PP_DATA = {
    "pointsAdv": 617,
    "ecart": -218,
    "points": 2,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     1
+    ],
+    [
+     9,
+     11
+    ],
+    [
+     11,
+     5
+    ],
+    [
+     11,
+     4
+    ]
+   ],
+   "setsScore": "3-1",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -13847,7 +18703,30 @@ window.PP_DATA = {
    "pointsAdv": 501,
    "ecart": -153.5,
    "points": -10,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     3
+    ],
+    [
+     5,
+     11
+    ],
+    [
+     11,
+     3
+    ],
+    [
+     11,
+     13
+    ],
+    [
+     12,
+     14
+    ]
+   ],
+   "setsScore": "2-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": true
@@ -13862,7 +18741,22 @@ window.PP_DATA = {
    "pointsAdv": 704.5,
    "ecart": -39.5,
    "points": -6,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     4,
+     11
+    ],
+    [
+     2,
+     11
+    ],
+    [
+     2,
+     11
+    ]
+   ],
+   "setsScore": "0-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": true
@@ -13877,7 +18771,26 @@ window.PP_DATA = {
    "pointsAdv": 655,
    "ecart": 15,
    "points": 6,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     9
+    ],
+    [
+     6,
+     11
+    ],
+    [
+     11,
+     5
+    ],
+    [
+     11,
+     9
+    ]
+   ],
+   "setsScore": "3-1",
    "resultat": "V",
    "perf": true,
    "contrePerf": false
@@ -13892,7 +18805,30 @@ window.PP_DATA = {
    "pointsAdv": 617,
    "ecart": -37.5,
    "points": -6,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     8,
+     11
+    ],
+    [
+     3,
+     11
+    ],
+    [
+     11,
+     5
+    ],
+    [
+     11,
+     6
+    ],
+    [
+     9,
+     11
+    ]
+   ],
+   "setsScore": "2-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": true
@@ -13907,7 +18843,22 @@ window.PP_DATA = {
    "pointsAdv": 501,
    "ecart": -334,
    "points": 1,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     9
+    ],
+    [
+     11,
+     5
+    ],
+    [
+     11,
+     8
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -13922,7 +18873,22 @@ window.PP_DATA = {
    "pointsAdv": 752,
    "ecart": -106,
    "points": 4,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     7
+    ],
+    [
+     12,
+     10
+    ],
+    [
+     11,
+     7
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -13936,8 +18902,23 @@ window.PP_DATA = {
    "clubAdv": "Saintes USSTT",
    "pointsAdv": 837.75,
    "ecart": 49.8,
-   "points": 8,
-   "estime": true,
+   "points": 7,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     6
+    ],
+    [
+     11,
+     6
+    ],
+    [
+     11,
+     6
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": true,
    "contrePerf": false
@@ -13952,7 +18933,30 @@ window.PP_DATA = {
    "pointsAdv": 742,
    "ecart": -113,
    "points": 4,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     13
+    ],
+    [
+     11,
+     8
+    ],
+    [
+     9,
+     11
+    ],
+    [
+     11,
+     6
+    ],
+    [
+     11,
+     9
+    ]
+   ],
+   "setsScore": "3-2",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -13967,7 +18971,26 @@ window.PP_DATA = {
    "pointsAdv": 702,
    "ecart": -62,
    "points": 5,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     5
+    ],
+    [
+     8,
+     11
+    ],
+    [
+     12,
+     10
+    ],
+    [
+     11,
+     4
+    ]
+   ],
+   "setsScore": "3-1",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -13982,7 +19005,26 @@ window.PP_DATA = {
    "pointsAdv": 752,
    "ecart": -103,
    "points": -8,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     10,
+     12
+    ],
+    [
+     11,
+     7
+    ],
+    [
+     8,
+     11
+    ],
+    [
+     8,
+     11
+    ]
+   ],
+   "setsScore": "1-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": true
@@ -13997,7 +19039,22 @@ window.PP_DATA = {
    "pointsAdv": 702,
    "ecart": -86,
    "points": -7,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     8,
+     11
+    ],
+    [
+     8,
+     11
+    ],
+    [
+     10,
+     12
+    ]
+   ],
+   "setsScore": "0-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": true
@@ -14012,7 +19069,22 @@ window.PP_DATA = {
    "pointsAdv": 742,
    "ecart": -116,
    "points": 4,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     3
+    ],
+    [
+     11,
+     6
+    ],
+    [
+     11,
+     4
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -14027,7 +19099,26 @@ window.PP_DATA = {
    "pointsAdv": 837.75,
    "ecart": 73.8,
    "points": -4,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     9
+    ],
+    [
+     6,
+     11
+    ],
+    [
+     6,
+     11
+    ],
+    [
+     7,
+     11
+    ]
+   ],
+   "setsScore": "1-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -14042,7 +19133,22 @@ window.PP_DATA = {
    "pointsAdv": 752,
    "ecart": -36,
    "points": 5.5,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     13,
+     11
+    ],
+    [
+     11,
+     6
+    ],
+    [
+     11,
+     8
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -14057,7 +19163,30 @@ window.PP_DATA = {
    "pointsAdv": 702,
    "ecart": -153,
    "points": 3,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     6
+    ],
+    [
+     11,
+     8
+    ],
+    [
+     9,
+     11
+    ],
+    [
+     7,
+     11
+    ],
+    [
+     12,
+     10
+    ]
+   ],
+   "setsScore": "3-2",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -14072,7 +19201,26 @@ window.PP_DATA = {
    "pointsAdv": 837.75,
    "ecart": -20.2,
    "points": 6,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     2
+    ],
+    [
+     9,
+     11
+    ],
+    [
+     11,
+     8
+    ],
+    [
+     11,
+     9
+    ]
+   ],
+   "setsScore": "3-1",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -14087,7 +19235,26 @@ window.PP_DATA = {
    "pointsAdv": 742,
    "ecart": -22,
    "points": 6,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     5
+    ],
+    [
+     8,
+     11
+    ],
+    [
+     11,
+     5
+    ],
+    [
+     11,
+     7
+    ]
+   ],
+   "setsScore": "3-1",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -14102,7 +19269,22 @@ window.PP_DATA = {
    "pointsAdv": 1107.379882813,
    "ecart": 32.9,
    "points": -4.5,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     7,
+     11
+    ],
+    [
+     8,
+     11
+    ],
+    [
+     8,
+     11
+    ]
+   ],
+   "setsScore": "0-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -14117,7 +19299,22 @@ window.PP_DATA = {
    "pointsAdv": 919.5,
    "ecart": -211.5,
    "points": 2,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     7
+    ],
+    [
+     11,
+     5
+    ],
+    [
+     11,
+     8
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -14132,7 +19329,26 @@ window.PP_DATA = {
    "pointsAdv": 785,
    "ecart": -219.5,
    "points": 2,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     2
+    ],
+    [
+     10,
+     12
+    ],
+    [
+     11,
+     6
+    ],
+    [
+     11,
+     5
+    ]
+   ],
+   "setsScore": "3-1",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -14147,7 +19363,22 @@ window.PP_DATA = {
    "pointsAdv": 960.25,
    "ecart": -372.7,
    "points": 1,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     2
+    ],
+    [
+     11,
+     7
+    ],
+    [
+     11,
+     6
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -14162,7 +19393,26 @@ window.PP_DATA = {
    "pointsAdv": 785,
    "ecart": -289.5,
    "points": -12.5,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     9,
+     11
+    ],
+    [
+     11,
+     5
+    ],
+    [
+     9,
+     11
+    ],
+    [
+     4,
+     11
+    ]
+   ],
+   "setsScore": "1-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": true
@@ -14177,7 +19427,22 @@ window.PP_DATA = {
    "pointsAdv": 919.5,
    "ecart": -413.5,
    "points": 0.5,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     4
+    ],
+    [
+     11,
+     6
+    ],
+    [
+     11,
+     6
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -14192,7 +19457,26 @@ window.PP_DATA = {
    "pointsAdv": 1107.379882813,
    "ecart": 102.9,
    "points": 10,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     10,
+     12
+    ],
+    [
+     11,
+     5
+    ],
+    [
+     11,
+     6
+    ],
+    [
+     11,
+     3
+    ]
+   ],
+   "setsScore": "3-1",
    "resultat": "V",
    "perf": true,
    "contrePerf": false
@@ -14207,7 +19491,30 @@ window.PP_DATA = {
    "pointsAdv": 960.25,
    "ecart": -170.7,
    "points": 3,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     5
+    ],
+    [
+     6,
+     11
+    ],
+    [
+     7,
+     11
+    ],
+    [
+     11,
+     9
+    ],
+    [
+     14,
+     12
+    ]
+   ],
+   "setsScore": "3-2",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -14222,7 +19529,30 @@ window.PP_DATA = {
    "pointsAdv": 919.5,
    "ecart": -155,
    "points": 3,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     7,
+     11
+    ],
+    [
+     11,
+     3
+    ],
+    [
+     8,
+     11
+    ],
+    [
+     11,
+     3
+    ],
+    [
+     12,
+     10
+    ]
+   ],
+   "setsScore": "3-2",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -14237,7 +19567,22 @@ window.PP_DATA = {
    "pointsAdv": 785,
    "ecart": -548,
    "points": 0,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     8
+    ],
+    [
+     14,
+     12
+    ],
+    [
+     11,
+     2
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -14252,7 +19597,26 @@ window.PP_DATA = {
    "pointsAdv": 1107.379882813,
    "ecart": -23.6,
    "points": 6,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     9
+    ],
+    [
+     7,
+     11
+    ],
+    [
+     11,
+     9
+    ],
+    [
+     12,
+     10
+    ]
+   ],
+   "setsScore": "3-1",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -14267,7 +19631,22 @@ window.PP_DATA = {
    "pointsAdv": 960.25,
    "ecart": -44.2,
    "points": 5.5,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     7
+    ],
+    [
+     11,
+     2
+    ],
+    [
+     11,
+     8
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -14282,7 +19661,26 @@ window.PP_DATA = {
    "pointsAdv": 587.5,
    "ecart": -1.2,
    "points": -5,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     8,
+     11
+    ],
+    [
+     11,
+     8
+    ],
+    [
+     8,
+     11
+    ],
+    [
+     8,
+     11
+    ]
+   ],
+   "setsScore": "1-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": true
@@ -14297,7 +19695,22 @@ window.PP_DATA = {
    "pointsAdv": 542.5,
    "ecart": -5.5,
    "points": 6,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     5
+    ],
+    [
+     11,
+     7
+    ],
+    [
+     11,
+     7
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -14312,7 +19725,26 @@ window.PP_DATA = {
    "pointsAdv": 513.5,
    "ecart": -75,
    "points": 5,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     13,
+     11
+    ],
+    [
+     11,
+     9
+    ],
+    [
+     11,
+     13
+    ],
+    [
+     11,
+     6
+    ]
+   ],
+   "setsScore": "3-1",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -14327,7 +19759,22 @@ window.PP_DATA = {
    "pointsAdv": 563.5,
    "ecart": 63.5,
    "points": -4,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     2,
+     11
+    ],
+    [
+     2,
+     11
+    ],
+    [
+     10,
+     12
+    ]
+   ],
+   "setsScore": "0-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -14342,7 +19789,30 @@ window.PP_DATA = {
    "pointsAdv": 587.5,
    "ecart": -1,
    "points": -5,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     6,
+     11
+    ],
+    [
+     12,
+     14
+    ],
+    [
+     11,
+     8
+    ],
+    [
+     11,
+     9
+    ],
+    [
+     8,
+     11
+    ]
+   ],
+   "setsScore": "2-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": true
@@ -14357,7 +19827,22 @@ window.PP_DATA = {
    "pointsAdv": 563.5,
    "ecart": 15.5,
    "points": 6,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     12,
+     10
+    ],
+    [
+     11,
+     3
+    ],
+    [
+     11,
+     9
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": true,
    "contrePerf": false
@@ -14372,7 +19857,26 @@ window.PP_DATA = {
    "pointsAdv": 513.5,
    "ecart": -75.2,
    "points": 5,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     2
+    ],
+    [
+     6,
+     11
+    ],
+    [
+     11,
+     6
+    ],
+    [
+     11,
+     6
+    ]
+   ],
+   "setsScore": "3-1",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -14387,7 +19891,22 @@ window.PP_DATA = {
    "pointsAdv": 542.5,
    "ecart": 42.5,
    "points": -4.5,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     1,
+     11
+    ],
+    [
+     7,
+     11
+    ],
+    [
+     3,
+     11
+    ]
+   ],
+   "setsScore": "0-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -14402,7 +19921,26 @@ window.PP_DATA = {
    "pointsAdv": 587.5,
    "ecart": 39.5,
    "points": -4.5,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     12,
+     10
+    ],
+    [
+     7,
+     11
+    ],
+    [
+     3,
+     11
+    ],
+    [
+     8,
+     11
+    ]
+   ],
+   "setsScore": "1-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -14417,7 +19955,30 @@ window.PP_DATA = {
    "pointsAdv": 563.5,
    "ecart": -25,
    "points": 5.5,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     3
+    ],
+    [
+     9,
+     11
+    ],
+    [
+     8,
+     11
+    ],
+    [
+     11,
+     6
+    ],
+    [
+     11,
+     9
+    ]
+   ],
+   "setsScore": "3-2",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -14432,7 +19993,30 @@ window.PP_DATA = {
    "pointsAdv": 542.5,
    "ecart": -46.2,
    "points": -6,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     7
+    ],
+    [
+     10,
+     12
+    ],
+    [
+     11,
+     4
+    ],
+    [
+     8,
+     11
+    ],
+    [
+     10,
+     12
+    ]
+   ],
+   "setsScore": "2-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": true
@@ -14447,7 +20031,22 @@ window.PP_DATA = {
    "pointsAdv": 513.5,
    "ecart": 13.5,
    "points": -5,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     8,
+     11
+    ],
+    [
+     6,
+     11
+    ],
+    [
+     11,
+     13
+    ]
+   ],
+   "setsScore": "0-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -14462,7 +20061,26 @@ window.PP_DATA = {
    "pointsAdv": 667.875,
    "ecart": -187.1,
    "points": 3,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     6,
+     11
+    ],
+    [
+     11,
+     7
+    ],
+    [
+     11,
+     6
+    ],
+    [
+     11,
+     8
+    ]
+   ],
+   "setsScore": "3-1",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -14477,7 +20095,22 @@ window.PP_DATA = {
    "pointsAdv": 583.5,
    "ecart": -294.5,
    "points": 2,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     9
+    ],
+    [
+     11,
+     6
+    ],
+    [
+     11,
+     9
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -14492,7 +20125,22 @@ window.PP_DATA = {
    "pointsAdv": 788,
    "ecart": 11.3,
    "points": 6,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     13,
+     11
+    ],
+    [
+     11,
+     3
+    ],
+    [
+     11,
+     5
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": true,
    "contrePerf": false
@@ -14507,7 +20155,26 @@ window.PP_DATA = {
    "pointsAdv": 874,
    "ecart": 48.3,
    "points": -4.5,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     13
+    ],
+    [
+     4,
+     11
+    ],
+    [
+     12,
+     10
+    ],
+    [
+     14,
+     16
+    ]
+   ],
+   "setsScore": "1-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -14522,7 +20189,22 @@ window.PP_DATA = {
    "pointsAdv": 788,
    "ecart": -67,
    "points": 5,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     8
+    ],
+    [
+     11,
+     4
+    ],
+    [
+     11,
+     8
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -14537,7 +20219,22 @@ window.PP_DATA = {
    "pointsAdv": 583.5,
    "ecart": -242.2,
    "points": 2,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     6
+    ],
+    [
+     11,
+     4
+    ],
+    [
+     11,
+     4
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -14552,7 +20249,26 @@ window.PP_DATA = {
    "pointsAdv": 667.875,
    "ecart": -108.9,
    "points": 4,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     13
+    ],
+    [
+     11,
+     9
+    ],
+    [
+     11,
+     9
+    ],
+    [
+     11,
+     3
+    ]
+   ],
+   "setsScore": "3-1",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -14567,7 +20283,26 @@ window.PP_DATA = {
    "pointsAdv": 874,
    "ecart": -4,
    "points": -5,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     5,
+     11
+    ],
+    [
+     11,
+     6
+    ],
+    [
+     8,
+     11
+    ],
+    [
+     5,
+     11
+    ]
+   ],
+   "setsScore": "1-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": true
@@ -14582,7 +20317,30 @@ window.PP_DATA = {
    "pointsAdv": 583.5,
    "ecart": -271.5,
    "points": 2,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     1
+    ],
+    [
+     11,
+     6
+    ],
+    [
+     6,
+     11
+    ],
+    [
+     7,
+     11
+    ],
+    [
+     11,
+     6
+    ]
+   ],
+   "setsScore": "3-2",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -14597,7 +20355,26 @@ window.PP_DATA = {
    "pointsAdv": 788,
    "ecart": -37.7,
    "points": 5.5,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     6
+    ],
+    [
+     11,
+     8
+    ],
+    [
+     6,
+     11
+    ],
+    [
+     11,
+     5
+    ]
+   ],
+   "setsScore": "3-1",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -14612,7 +20389,26 @@ window.PP_DATA = {
    "pointsAdv": 667.875,
    "ecart": -210.1,
    "points": 2,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     8,
+     11
+    ],
+    [
+     11,
+     7
+    ],
+    [
+     11,
+     6
+    ],
+    [
+     11,
+     7
+    ]
+   ],
+   "setsScore": "3-1",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -14627,7 +20423,26 @@ window.PP_DATA = {
    "pointsAdv": 874,
    "ecart": 97.3,
    "points": 8,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     6
+    ],
+    [
+     10,
+     12
+    ],
+    [
+     12,
+     10
+    ],
+    [
+     11,
+     8
+    ]
+   ],
+   "setsScore": "3-1",
    "resultat": "V",
    "perf": true,
    "contrePerf": false
@@ -14642,7 +20457,30 @@ window.PP_DATA = {
    "pointsAdv": 1118,
    "ecart": -84.5,
    "points": -7,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     14,
+     16
+    ],
+    [
+     11,
+     8
+    ],
+    [
+     7,
+     11
+    ],
+    [
+     13,
+     11
+    ],
+    [
+     10,
+     12
+    ]
+   ],
+   "setsScore": "2-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": true
@@ -14657,7 +20495,22 @@ window.PP_DATA = {
    "pointsAdv": 1009.879882813,
    "ecart": -324.6,
    "points": 1,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     5
+    ],
+    [
+     11,
+     5
+    ],
+    [
+     11,
+     4
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -14672,7 +20525,30 @@ window.PP_DATA = {
    "pointsAdv": 1236.129882813,
    "ecart": -242.4,
    "points": 2,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     5
+    ],
+    [
+     11,
+     8
+    ],
+    [
+     9,
+     11
+    ],
+    [
+     10,
+     12
+    ],
+    [
+     13,
+     11
+    ]
+   ],
+   "setsScore": "3-2",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -14687,7 +20563,30 @@ window.PP_DATA = {
    "pointsAdv": 1298.5,
    "ecart": -52.5,
    "points": 5,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     9
+    ],
+    [
+     9,
+     11
+    ],
+    [
+     9,
+     11
+    ],
+    [
+     12,
+     10
+    ],
+    [
+     11,
+     1
+    ]
+   ],
+   "setsScore": "3-2",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -14702,7 +20601,22 @@ window.PP_DATA = {
    "pointsAdv": 1118,
    "ecart": -360.5,
    "points": 1,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     3
+    ],
+    [
+     11,
+     7
+    ],
+    [
+     11,
+     7
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -14717,7 +20631,22 @@ window.PP_DATA = {
    "pointsAdv": 1298.5,
    "ecart": -36,
    "points": 5.5,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     12,
+     10
+    ],
+    [
+     14,
+     12
+    ],
+    [
+     11,
+     9
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -14732,7 +20661,30 @@ window.PP_DATA = {
    "pointsAdv": 1236.129882813,
    "ecart": 33.6,
    "points": 7,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     7,
+     11
+    ],
+    [
+     11,
+     8
+    ],
+    [
+     10,
+     12
+    ],
+    [
+     11,
+     8
+    ],
+    [
+     11,
+     8
+    ]
+   ],
+   "setsScore": "3-2",
    "resultat": "V",
    "perf": true,
    "contrePerf": false
@@ -14747,7 +20699,26 @@ window.PP_DATA = {
    "pointsAdv": 1009.879882813,
    "ecart": -341.1,
    "points": 1,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     9
+    ],
+    [
+     4,
+     11
+    ],
+    [
+     11,
+     8
+    ],
+    [
+     11,
+     3
+    ]
+   ],
+   "setsScore": "3-1",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -14762,7 +20733,26 @@ window.PP_DATA = {
    "pointsAdv": 1118,
    "ecart": -216.5,
    "points": 2,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     13
+    ],
+    [
+     11,
+     6
+    ],
+    [
+     11,
+     9
+    ],
+    [
+     12,
+     10
+    ]
+   ],
+   "setsScore": "3-1",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -14777,7 +20767,22 @@ window.PP_DATA = {
    "pointsAdv": 1298.5,
    "ecart": -180,
    "points": 3,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     5
+    ],
+    [
+     11,
+     7
+    ],
+    [
+     11,
+     5
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -14792,7 +20797,26 @@ window.PP_DATA = {
    "pointsAdv": 1009.879882813,
    "ecart": -192.6,
    "points": 3,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     5
+    ],
+    [
+     11,
+     5
+    ],
+    [
+     7,
+     11
+    ],
+    [
+     16,
+     14
+    ]
+   ],
+   "setsScore": "3-1",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -14807,7 +20831,26 @@ window.PP_DATA = {
    "pointsAdv": 1236.129882813,
    "ecart": -114.9,
    "points": 4,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     12,
+     10
+    ],
+    [
+     6,
+     11
+    ],
+    [
+     11,
+     3
+    ],
+    [
+     11,
+     7
+    ]
+   ],
+   "setsScore": "3-1",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -14823,6 +20866,8 @@ window.PP_DATA = {
    "ecart": 208.4,
    "points": -0.75,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -14838,6 +20883,8 @@ window.PP_DATA = {
    "ecart": 80.6,
    "points": 9.75,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": true,
    "contrePerf": false
@@ -14853,6 +20900,8 @@ window.PP_DATA = {
    "ecart": 43.3,
    "points": -3.75,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -14868,6 +20917,8 @@ window.PP_DATA = {
    "ecart": 98.1,
    "points": 12.75,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": true,
    "contrePerf": false
@@ -14883,6 +20934,8 @@ window.PP_DATA = {
    "ecart": 43.3,
    "points": -3.75,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -14898,6 +20951,8 @@ window.PP_DATA = {
    "ecart": 38,
    "points": 7.5,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": true,
    "contrePerf": false
@@ -14913,6 +20968,8 @@ window.PP_DATA = {
    "ecart": 164.8,
    "points": -2.25,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -14928,6 +20985,25 @@ window.PP_DATA = {
    "ecart": 212.5,
    "points": -1,
    "estime": false,
+   "sets": [
+    [
+     11,
+     7
+    ],
+    [
+     4,
+     11
+    ],
+    [
+     11,
+     13
+    ],
+    [
+     8,
+     11
+    ]
+   ],
+   "setsScore": "1-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -14943,6 +21019,29 @@ window.PP_DATA = {
    "ecart": -77.2,
    "points": -8,
    "estime": false,
+   "sets": [
+    [
+     6,
+     11
+    ],
+    [
+     5,
+     11
+    ],
+    [
+     11,
+     8
+    ],
+    [
+     11,
+     9
+    ],
+    [
+     7,
+     11
+    ]
+   ],
+   "setsScore": "2-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": true
@@ -14958,6 +21057,21 @@ window.PP_DATA = {
    "ecart": -90.5,
    "points": 5.5,
    "estime": false,
+   "sets": [
+    [
+     11,
+     7
+    ],
+    [
+     11,
+     7
+    ],
+    [
+     11,
+     5
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -14973,6 +21087,29 @@ window.PP_DATA = {
    "ecart": 86.6,
    "points": 10,
    "estime": false,
+   "sets": [
+    [
+     15,
+     13
+    ],
+    [
+     4,
+     11
+    ],
+    [
+     11,
+     8
+    ],
+    [
+     9,
+     11
+    ],
+    [
+     12,
+     10
+    ]
+   ],
+   "setsScore": "3-2",
    "resultat": "V",
    "perf": true,
    "contrePerf": false
@@ -14988,6 +21125,21 @@ window.PP_DATA = {
    "ecart": 172,
    "points": 17,
    "estime": false,
+   "sets": [
+    [
+     11,
+     8
+    ],
+    [
+     13,
+     11
+    ],
+    [
+     11,
+     5
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": true,
    "contrePerf": false
@@ -15003,6 +21155,29 @@ window.PP_DATA = {
    "ecart": 77.9,
    "points": -4,
    "estime": false,
+   "sets": [
+    [
+     8,
+     11
+    ],
+    [
+     12,
+     10
+    ],
+    [
+     9,
+     11
+    ],
+    [
+     11,
+     6
+    ],
+    [
+     9,
+     11
+    ]
+   ],
+   "setsScore": "2-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -15018,6 +21193,21 @@ window.PP_DATA = {
    "ecart": -50,
    "points": 6,
    "estime": false,
+   "sets": [
+    [
+     11,
+     3
+    ],
+    [
+     11,
+     4
+    ],
+    [
+     11,
+     9
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -15033,6 +21223,29 @@ window.PP_DATA = {
    "ecart": -68.5,
    "points": 5.5,
    "estime": false,
+   "sets": [
+    [
+     7,
+     11
+    ],
+    [
+     11,
+     8
+    ],
+    [
+     9,
+     11
+    ],
+    [
+     12,
+     10
+    ],
+    [
+     11,
+     5
+    ]
+   ],
+   "setsScore": "3-2",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -15048,6 +21261,25 @@ window.PP_DATA = {
    "ecart": 171.8,
    "points": -2,
    "estime": false,
+   "sets": [
+    [
+     11,
+     6
+    ],
+    [
+     7,
+     11
+    ],
+    [
+     5,
+     11
+    ],
+    [
+     3,
+     11
+    ]
+   ],
+   "setsScore": "1-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -15063,6 +21295,21 @@ window.PP_DATA = {
    "ecart": 78.1,
    "points": 13,
    "estime": false,
+   "sets": [
+    [
+     11,
+     5
+    ],
+    [
+     12,
+     10
+    ],
+    [
+     11,
+     8
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": true,
    "contrePerf": false
@@ -15078,6 +21325,21 @@ window.PP_DATA = {
    "ecart": -36.5,
    "points": -5,
    "estime": false,
+   "sets": [
+    [
+     10,
+     12
+    ],
+    [
+     9,
+     11
+    ],
+    [
+     7,
+     11
+    ]
+   ],
+   "setsScore": "0-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": true
@@ -15093,6 +21355,21 @@ window.PP_DATA = {
    "ecart": -82,
    "points": 5,
    "estime": false,
+   "sets": [
+    [
+     11,
+     5
+    ],
+    [
+     11,
+     6
+    ],
+    [
+     15,
+     13
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -15108,6 +21385,25 @@ window.PP_DATA = {
    "ecart": -9.5,
    "points": -6,
    "estime": false,
+   "sets": [
+    [
+     11,
+     8
+    ],
+    [
+     9,
+     11
+    ],
+    [
+     4,
+     11
+    ],
+    [
+     1,
+     11
+    ]
+   ],
+   "setsScore": "1-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": true
@@ -15123,6 +21419,29 @@ window.PP_DATA = {
    "ecart": 33,
    "points": 6,
    "estime": false,
+   "sets": [
+    [
+     11,
+     9
+    ],
+    [
+     6,
+     11
+    ],
+    [
+     11,
+     7
+    ],
+    [
+     5,
+     11
+    ],
+    [
+     11,
+     7
+    ]
+   ],
+   "setsScore": "3-2",
    "resultat": "V",
    "perf": true,
    "contrePerf": false
@@ -15138,6 +21457,25 @@ window.PP_DATA = {
    "ecart": -121,
    "points": -10,
    "estime": false,
+   "sets": [
+    [
+     7,
+     11
+    ],
+    [
+     14,
+     12
+    ],
+    [
+     5,
+     11
+    ],
+    [
+     7,
+     11
+    ]
+   ],
+   "setsScore": "1-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": true
@@ -15153,6 +21491,29 @@ window.PP_DATA = {
    "ecart": 26.5,
    "points": 6,
    "estime": false,
+   "sets": [
+    [
+     3,
+     11
+    ],
+    [
+     11,
+     9
+    ],
+    [
+     11,
+     8
+    ],
+    [
+     9,
+     11
+    ],
+    [
+     11,
+     7
+    ]
+   ],
+   "setsScore": "3-2",
    "resultat": "V",
    "perf": true,
    "contrePerf": false
@@ -15168,6 +21529,29 @@ window.PP_DATA = {
    "ecart": -190,
    "points": 2,
    "estime": false,
+   "sets": [
+    [
+     7,
+     11
+    ],
+    [
+     11,
+     3
+    ],
+    [
+     11,
+     6
+    ],
+    [
+     10,
+     12
+    ],
+    [
+     11,
+     7
+    ]
+   ],
+   "setsScore": "3-2",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -15183,6 +21567,25 @@ window.PP_DATA = {
    "ecart": -104,
    "points": -8,
    "estime": false,
+   "sets": [
+    [
+     9,
+     11
+    ],
+    [
+     11,
+     8
+    ],
+    [
+     12,
+     14
+    ],
+    [
+     9,
+     11
+    ]
+   ],
+   "setsScore": "1-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": true
@@ -15198,6 +21601,29 @@ window.PP_DATA = {
    "ecart": 59.5,
    "points": -5,
    "estime": false,
+   "sets": [
+    [
+     5,
+     11
+    ],
+    [
+     11,
+     13
+    ],
+    [
+     11,
+     9
+    ],
+    [
+     11,
+     8
+    ],
+    [
+     14,
+     16
+    ]
+   ],
+   "setsScore": "2-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -15213,6 +21639,29 @@ window.PP_DATA = {
    "ecart": 163.5,
    "points": -2,
    "estime": false,
+   "sets": [
+    [
+     11,
+     9
+    ],
+    [
+     11,
+     8
+    ],
+    [
+     5,
+     11
+    ],
+    [
+     10,
+     12
+    ],
+    [
+     8,
+     11
+    ]
+   ],
+   "setsScore": "2-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -15228,6 +21677,21 @@ window.PP_DATA = {
    "ecart": -99,
    "points": -8,
    "estime": false,
+   "sets": [
+    [
+     9,
+     11
+    ],
+    [
+     6,
+     11
+    ],
+    [
+     11,
+     13
+    ]
+   ],
+   "setsScore": "0-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": true
@@ -15243,6 +21707,29 @@ window.PP_DATA = {
    "ecart": -195,
    "points": 2,
    "estime": false,
+   "sets": [
+    [
+     7,
+     11
+    ],
+    [
+     6,
+     11
+    ],
+    [
+     11,
+     9
+    ],
+    [
+     11,
+     7
+    ],
+    [
+     11,
+     4
+    ]
+   ],
+   "setsScore": "3-2",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -15258,6 +21745,21 @@ window.PP_DATA = {
    "ecart": 122.5,
    "points": -3,
    "estime": false,
+   "sets": [
+    [
+     6,
+     11
+    ],
+    [
+     5,
+     11
+    ],
+    [
+     10,
+     12
+    ]
+   ],
+   "setsScore": "0-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -15273,6 +21775,29 @@ window.PP_DATA = {
    "ecart": 100.5,
    "points": -4,
    "estime": false,
+   "sets": [
+    [
+     10,
+     12
+    ],
+    [
+     11,
+     7
+    ],
+    [
+     11,
+     9
+    ],
+    [
+     8,
+     11
+    ],
+    [
+     3,
+     11
+    ]
+   ],
+   "setsScore": "2-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -15288,6 +21813,21 @@ window.PP_DATA = {
    "ecart": -169,
    "points": 4,
    "estime": false,
+   "sets": [
+    [
+     13,
+     11
+    ],
+    [
+     11,
+     7
+    ],
+    [
+     11,
+     1
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -15303,6 +21843,21 @@ window.PP_DATA = {
    "ecart": -133.2,
    "points": 5,
    "estime": false,
+   "sets": [
+    [
+     11,
+     7
+    ],
+    [
+     12,
+     10
+    ],
+    [
+     11,
+     7
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -15318,6 +21873,25 @@ window.PP_DATA = {
    "ecart": -82.5,
    "points": 5,
    "estime": false,
+   "sets": [
+    [
+     11,
+     7
+    ],
+    [
+     11,
+     7
+    ],
+    [
+     9,
+     11
+    ],
+    [
+     11,
+     4
+    ]
+   ],
+   "setsScore": "3-1",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -15333,6 +21907,21 @@ window.PP_DATA = {
    "ecart": -157,
    "points": 4,
    "estime": false,
+   "sets": [
+    [
+     11,
+     8
+    ],
+    [
+     11,
+     8
+    ],
+    [
+     11,
+     7
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -15348,6 +21937,21 @@ window.PP_DATA = {
    "ecart": -105.5,
    "points": 5,
    "estime": false,
+   "sets": [
+    [
+     11,
+     9
+    ],
+    [
+     11,
+     7
+    ],
+    [
+     11,
+     6
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -15363,6 +21967,21 @@ window.PP_DATA = {
    "ecart": -142.5,
    "points": 5,
    "estime": false,
+   "sets": [
+    [
+     11,
+     5
+    ],
+    [
+     13,
+     11
+    ],
+    [
+     11,
+     7
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -15378,6 +21997,21 @@ window.PP_DATA = {
    "ecart": -146,
    "points": 4,
    "estime": false,
+   "sets": [
+    [
+     11,
+     6
+    ],
+    [
+     11,
+     6
+    ],
+    [
+     11,
+     4
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -15393,6 +22027,25 @@ window.PP_DATA = {
    "ecart": -147.7,
    "points": -8,
    "estime": false,
+   "sets": [
+    [
+     4,
+     11
+    ],
+    [
+     15,
+     17
+    ],
+    [
+     11,
+     7
+    ],
+    [
+     4,
+     11
+    ]
+   ],
+   "setsScore": "1-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": true
@@ -15408,6 +22061,21 @@ window.PP_DATA = {
    "ecart": -234.5,
    "points": 3,
    "estime": false,
+   "sets": [
+    [
+     11,
+     4
+    ],
+    [
+     11,
+     5
+    ],
+    [
+     11,
+     2
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -15423,6 +22091,25 @@ window.PP_DATA = {
    "ecart": -13.5,
    "points": 7,
    "estime": false,
+   "sets": [
+    [
+     17,
+     15
+    ],
+    [
+     11,
+     6
+    ],
+    [
+     7,
+     11
+    ],
+    [
+     12,
+     10
+    ]
+   ],
+   "setsScore": "3-1",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -15438,6 +22125,25 @@ window.PP_DATA = {
    "ecart": -67.7,
    "points": 6,
    "estime": false,
+   "sets": [
+    [
+     8,
+     11
+    ],
+    [
+     11,
+     6
+    ],
+    [
+     12,
+     10
+    ],
+    [
+     11,
+     9
+    ]
+   ],
+   "setsScore": "3-1",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -15453,6 +22159,21 @@ window.PP_DATA = {
    "ecart": -226,
    "points": 2,
    "estime": false,
+   "sets": [
+    [
+     11,
+     3
+    ],
+    [
+     11,
+     6
+    ],
+    [
+     11,
+     6
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -15468,6 +22189,21 @@ window.PP_DATA = {
    "ecart": -248,
    "points": 2,
    "estime": false,
+   "sets": [
+    [
+     11,
+     6
+    ],
+    [
+     11,
+     3
+    ],
+    [
+     11,
+     9
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -15482,7 +22218,22 @@ window.PP_DATA = {
    "pointsAdv": 559.25,
    "ecart": -571.7,
    "points": 0,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     6
+    ],
+    [
+     11,
+     8
+    ],
+    [
+     11,
+     1
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -15498,6 +22249,21 @@ window.PP_DATA = {
    "ecart": -154,
    "points": 5,
    "estime": false,
+   "sets": [
+    [
+     11,
+     5
+    ],
+    [
+     11,
+     7
+    ],
+    [
+     11,
+     7
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -15513,6 +22279,21 @@ window.PP_DATA = {
    "ecart": 195.5,
    "points": -2,
    "estime": false,
+   "sets": [
+    [
+     5,
+     11
+    ],
+    [
+     4,
+     11
+    ],
+    [
+     9,
+     11
+    ]
+   ],
+   "setsScore": "0-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -15528,6 +22309,25 @@ window.PP_DATA = {
    "ecart": -9,
    "points": 6,
    "estime": false,
+   "sets": [
+    [
+     9,
+     11
+    ],
+    [
+     11,
+     6
+    ],
+    [
+     11,
+     5
+    ],
+    [
+     11,
+     8
+    ]
+   ],
+   "setsScore": "3-1",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -15543,6 +22343,21 @@ window.PP_DATA = {
    "ecart": -445.2,
    "points": 0.5,
    "estime": false,
+   "sets": [
+    [
+     11,
+     5
+    ],
+    [
+     11,
+     1
+    ],
+    [
+     11,
+     0
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -15558,6 +22373,21 @@ window.PP_DATA = {
    "ecart": -393,
    "points": 1,
    "estime": false,
+   "sets": [
+    [
+     11,
+     9
+    ],
+    [
+     11,
+     7
+    ],
+    [
+     11,
+     6
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -15573,6 +22403,21 @@ window.PP_DATA = {
    "ecart": 69,
    "points": -4,
    "estime": false,
+   "sets": [
+    [
+     9,
+     11
+    ],
+    [
+     9,
+     11
+    ],
+    [
+     11,
+     13
+    ]
+   ],
+   "setsScore": "0-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -15588,6 +22433,21 @@ window.PP_DATA = {
    "ecart": -444.7,
    "points": 0.5,
    "estime": false,
+   "sets": [
+    [
+     11,
+     5
+    ],
+    [
+     11,
+     8
+    ],
+    [
+     11,
+     3
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -15603,6 +22463,25 @@ window.PP_DATA = {
    "ecart": -9.5,
    "points": -5,
    "estime": false,
+   "sets": [
+    [
+     11,
+     9
+    ],
+    [
+     8,
+     11
+    ],
+    [
+     7,
+     11
+    ],
+    [
+     7,
+     11
+    ]
+   ],
+   "setsScore": "1-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": true
@@ -15618,6 +22497,21 @@ window.PP_DATA = {
    "ecart": -375,
    "points": 1,
    "estime": false,
+   "sets": [
+    [
+     11,
+     5
+    ],
+    [
+     11,
+     0
+    ],
+    [
+     11,
+     4
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -15633,6 +22527,25 @@ window.PP_DATA = {
    "ecart": 51,
    "points": -3,
    "estime": false,
+   "sets": [
+    [
+     11,
+     6
+    ],
+    [
+     9,
+     11
+    ],
+    [
+     5,
+     11
+    ],
+    [
+     9,
+     11
+    ]
+   ],
+   "setsScore": "1-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -15648,6 +22561,21 @@ window.PP_DATA = {
    "ecart": -81.2,
    "points": 6,
    "estime": false,
+   "sets": [
+    [
+     11,
+     2
+    ],
+    [
+     11,
+     4
+    ],
+    [
+     11,
+     5
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -15663,6 +22591,29 @@ window.PP_DATA = {
    "ecart": 60,
    "points": -4.5,
    "estime": false,
+   "sets": [
+    [
+     11,
+     9
+    ],
+    [
+     11,
+     3
+    ],
+    [
+     7,
+     11
+    ],
+    [
+     2,
+     11
+    ],
+    [
+     9,
+     11
+    ]
+   ],
+   "setsScore": "2-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -15678,6 +22629,29 @@ window.PP_DATA = {
    "ecart": -114,
    "points": 5,
    "estime": false,
+   "sets": [
+    [
+     2,
+     11
+    ],
+    [
+     12,
+     10
+    ],
+    [
+     4,
+     11
+    ],
+    [
+     11,
+     2
+    ],
+    [
+     11,
+     3
+    ]
+   ],
+   "setsScore": "3-2",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -15693,6 +22667,21 @@ window.PP_DATA = {
    "ecart": -69,
    "points": 7,
    "estime": false,
+   "sets": [
+    [
+     11,
+     6
+    ],
+    [
+     11,
+     9
+    ],
+    [
+     11,
+     5
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -15708,6 +22697,21 @@ window.PP_DATA = {
    "ecart": -123.2,
    "points": 5,
    "estime": false,
+   "sets": [
+    [
+     11,
+     6
+    ],
+    [
+     11,
+     9
+    ],
+    [
+     11,
+     8
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -15723,6 +22727,21 @@ window.PP_DATA = {
    "ecart": -50.5,
    "points": 7,
    "estime": false,
+   "sets": [
+    [
+     11,
+     6
+    ],
+    [
+     11,
+     6
+    ],
+    [
+     11,
+     5
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -15738,6 +22757,29 @@ window.PP_DATA = {
    "ecart": -72,
    "points": 5.5,
    "estime": false,
+   "sets": [
+    [
+     10,
+     12
+    ],
+    [
+     9,
+     11
+    ],
+    [
+     11,
+     6
+    ],
+    [
+     11,
+     7
+    ],
+    [
+     11,
+     8
+    ]
+   ],
+   "setsScore": "3-2",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -15753,6 +22795,21 @@ window.PP_DATA = {
    "ecart": 41.5,
    "points": -4.5,
    "estime": false,
+   "sets": [
+    [
+     8,
+     11
+    ],
+    [
+     5,
+     11
+    ],
+    [
+     7,
+     11
+    ]
+   ],
+   "setsScore": "0-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -15768,6 +22825,29 @@ window.PP_DATA = {
    "ecart": -63.7,
    "points": -5,
    "estime": false,
+   "sets": [
+    [
+     7,
+     11
+    ],
+    [
+     11,
+     4
+    ],
+    [
+     7,
+     11
+    ],
+    [
+     11,
+     8
+    ],
+    [
+     6,
+     11
+    ]
+   ],
+   "setsScore": "2-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": true
@@ -15783,6 +22863,21 @@ window.PP_DATA = {
    "ecart": -110,
    "points": 6,
    "estime": false,
+   "sets": [
+    [
+     11,
+     9
+    ],
+    [
+     11,
+     7
+    ],
+    [
+     13,
+     11
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -15798,6 +22893,21 @@ window.PP_DATA = {
    "ecart": 42.5,
    "points": -4.5,
    "estime": false,
+   "sets": [
+    [
+     6,
+     11
+    ],
+    [
+     5,
+     11
+    ],
+    [
+     5,
+     11
+    ]
+   ],
+   "setsScore": "0-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -15813,6 +22923,25 @@ window.PP_DATA = {
    "ecart": -73,
    "points": 5.5,
    "estime": false,
+   "sets": [
+    [
+     11,
+     7
+    ],
+    [
+     13,
+     11
+    ],
+    [
+     5,
+     11
+    ],
+    [
+     11,
+     5
+    ]
+   ],
+   "setsScore": "3-1",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -15828,6 +22957,29 @@ window.PP_DATA = {
    "ecart": -105.5,
    "points": 5,
    "estime": false,
+   "sets": [
+    [
+     8,
+     11
+    ],
+    [
+     11,
+     6
+    ],
+    [
+     12,
+     10
+    ],
+    [
+     4,
+     11
+    ],
+    [
+     11,
+     9
+    ]
+   ],
+   "setsScore": "3-2",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -15843,6 +22995,21 @@ window.PP_DATA = {
    "ecart": -41,
    "points": 5.5,
    "estime": false,
+   "sets": [
+    [
+     11,
+     0
+    ],
+    [
+     11,
+     0
+    ],
+    [
+     11,
+     0
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -15858,6 +23025,21 @@ window.PP_DATA = {
    "ecart": 180,
    "points": -2,
    "estime": false,
+   "sets": [
+    [
+     2,
+     11
+    ],
+    [
+     2,
+     11
+    ],
+    [
+     9,
+     11
+    ]
+   ],
+   "setsScore": "0-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -15873,6 +23055,25 @@ window.PP_DATA = {
    "ecart": -313,
    "points": 1,
    "estime": false,
+   "sets": [
+    [
+     11,
+     8
+    ],
+    [
+     8,
+     11
+    ],
+    [
+     11,
+     6
+    ],
+    [
+     14,
+     12
+    ]
+   ],
+   "setsScore": "3-1",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -15888,6 +23089,29 @@ window.PP_DATA = {
    "ecart": 32,
    "points": -5,
    "estime": false,
+   "sets": [
+    [
+     8,
+     11
+    ],
+    [
+     13,
+     11
+    ],
+    [
+     10,
+     12
+    ],
+    [
+     11,
+     9
+    ],
+    [
+     8,
+     11
+    ]
+   ],
+   "setsScore": "2-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -15903,6 +23127,21 @@ window.PP_DATA = {
    "ecart": -117,
    "points": 5,
    "estime": false,
+   "sets": [
+    [
+     11,
+     6
+    ],
+    [
+     11,
+     9
+    ],
+    [
+     11,
+     8
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -15918,6 +23157,21 @@ window.PP_DATA = {
    "ecart": 42.5,
    "points": -4.5,
    "estime": false,
+   "sets": [
+    [
+     8,
+     11
+    ],
+    [
+     5,
+     11
+    ],
+    [
+     3,
+     11
+    ]
+   ],
+   "setsScore": "0-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -15933,6 +23187,21 @@ window.PP_DATA = {
    "ecart": -237,
    "points": 2,
    "estime": false,
+   "sets": [
+    [
+     11,
+     8
+    ],
+    [
+     12,
+     10
+    ],
+    [
+     11,
+     7
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -15948,6 +23217,29 @@ window.PP_DATA = {
    "ecart": -38.5,
    "points": -6,
    "estime": false,
+   "sets": [
+    [
+     11,
+     6
+    ],
+    [
+     7,
+     11
+    ],
+    [
+     11,
+     5
+    ],
+    [
+     8,
+     11
+    ],
+    [
+     9,
+     11
+    ]
+   ],
+   "setsScore": "2-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": true
@@ -15963,6 +23255,29 @@ window.PP_DATA = {
    "ecart": -46.5,
    "points": 5.5,
    "estime": false,
+   "sets": [
+    [
+     6,
+     11
+    ],
+    [
+     12,
+     10
+    ],
+    [
+     11,
+     6
+    ],
+    [
+     8,
+     11
+    ],
+    [
+     11,
+     4
+    ]
+   ],
+   "setsScore": "3-2",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -15978,6 +23293,25 @@ window.PP_DATA = {
    "ecart": -108,
    "points": 5,
    "estime": false,
+   "sets": [
+    [
+     7,
+     11
+    ],
+    [
+     11,
+     7
+    ],
+    [
+     11,
+     9
+    ],
+    [
+     11,
+     7
+    ]
+   ],
+   "setsScore": "3-1",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -15993,6 +23327,21 @@ window.PP_DATA = {
    "ecart": -86.5,
    "points": -8,
    "estime": false,
+   "sets": [
+    [
+     7,
+     11
+    ],
+    [
+     3,
+     11
+    ],
+    [
+     9,
+     11
+    ]
+   ],
+   "setsScore": "0-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": true
@@ -16008,6 +23357,21 @@ window.PP_DATA = {
    "ecart": 72.5,
    "points": -4,
    "estime": false,
+   "sets": [
+    [
+     11,
+     13
+    ],
+    [
+     6,
+     11
+    ],
+    [
+     3,
+     11
+    ]
+   ],
+   "setsScore": "0-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -16023,6 +23387,29 @@ window.PP_DATA = {
    "ecart": 16,
    "points": 7,
    "estime": false,
+   "sets": [
+    [
+     3,
+     11
+    ],
+    [
+     11,
+     6
+    ],
+    [
+     11,
+     6
+    ],
+    [
+     9,
+     11
+    ],
+    [
+     11,
+     7
+    ]
+   ],
+   "setsScore": "3-2",
    "resultat": "V",
    "perf": true,
    "contrePerf": false
@@ -16038,6 +23425,29 @@ window.PP_DATA = {
    "ecart": -130.5,
    "points": 5,
    "estime": false,
+   "sets": [
+    [
+     6,
+     11
+    ],
+    [
+     8,
+     11
+    ],
+    [
+     11,
+     3
+    ],
+    [
+     11,
+     5
+    ],
+    [
+     11,
+     3
+    ]
+   ],
+   "setsScore": "3-2",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -16053,6 +23463,25 @@ window.PP_DATA = {
    "ecart": -65.2,
    "points": 5,
    "estime": false,
+   "sets": [
+    [
+     7,
+     11
+    ],
+    [
+     11,
+     5
+    ],
+    [
+     11,
+     6
+    ],
+    [
+     11,
+     7
+    ]
+   ],
+   "setsScore": "3-1",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -16068,6 +23497,21 @@ window.PP_DATA = {
    "ecart": -190.5,
    "points": 3,
    "estime": false,
+   "sets": [
+    [
+     11,
+     6
+    ],
+    [
+     11,
+     7
+    ],
+    [
+     11,
+     7
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -16083,6 +23527,25 @@ window.PP_DATA = {
    "ecart": -101.7,
    "points": 5,
    "estime": false,
+   "sets": [
+    [
+     11,
+     7
+    ],
+    [
+     6,
+     11
+    ],
+    [
+     11,
+     7
+    ],
+    [
+     11,
+     5
+    ]
+   ],
+   "setsScore": "3-1",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -16098,6 +23561,25 @@ window.PP_DATA = {
    "ecart": 132.5,
    "points": -3,
    "estime": false,
+   "sets": [
+    [
+     4,
+     11
+    ],
+    [
+     11,
+     8
+    ],
+    [
+     7,
+     11
+    ],
+    [
+     7,
+     11
+    ]
+   ],
+   "setsScore": "1-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -16113,6 +23595,21 @@ window.PP_DATA = {
    "ecart": 52.5,
    "points": -4,
    "estime": false,
+   "sets": [
+    [
+     6,
+     11
+    ],
+    [
+     2,
+     11
+    ],
+    [
+     7,
+     11
+    ]
+   ],
+   "setsScore": "0-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -16128,6 +23625,21 @@ window.PP_DATA = {
    "ecart": -149,
    "points": 4,
    "estime": false,
+   "sets": [
+    [
+     11,
+     2
+    ],
+    [
+     11,
+     3
+    ],
+    [
+     11,
+     3
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -16143,6 +23655,21 @@ window.PP_DATA = {
    "ecart": -143.2,
    "points": 4,
    "estime": false,
+   "sets": [
+    [
+     11,
+     1
+    ],
+    [
+     11,
+     8
+    ],
+    [
+     11,
+     3
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -16158,6 +23685,21 @@ window.PP_DATA = {
    "ecart": 237.5,
    "points": -1,
    "estime": false,
+   "sets": [
+    [
+     8,
+     11
+    ],
+    [
+     12,
+     14
+    ],
+    [
+     2,
+     11
+    ]
+   ],
+   "setsScore": "0-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -16173,6 +23715,25 @@ window.PP_DATA = {
    "ecart": -52.5,
    "points": 5.5,
    "estime": false,
+   "sets": [
+    [
+     2,
+     11
+    ],
+    [
+     11,
+     7
+    ],
+    [
+     11,
+     6
+    ],
+    [
+     11,
+     9
+    ]
+   ],
+   "setsScore": "3-1",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -16188,6 +23749,25 @@ window.PP_DATA = {
    "ecart": 205.3,
    "points": -1,
    "estime": false,
+   "sets": [
+    [
+     6,
+     11
+    ],
+    [
+     9,
+     11
+    ],
+    [
+     11,
+     9
+    ],
+    [
+     9,
+     11
+    ]
+   ],
+   "setsScore": "1-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -16203,6 +23783,25 @@ window.PP_DATA = {
    "ecart": 97.3,
    "points": -4,
    "estime": false,
+   "sets": [
+    [
+     3,
+     11
+    ],
+    [
+     6,
+     11
+    ],
+    [
+     11,
+     6
+    ],
+    [
+     10,
+     12
+    ]
+   ],
+   "setsScore": "1-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -16218,6 +23817,21 @@ window.PP_DATA = {
    "ecart": -67.7,
    "points": -7,
    "estime": false,
+   "sets": [
+    [
+     7,
+     11
+    ],
+    [
+     8,
+     11
+    ],
+    [
+     10,
+     12
+    ]
+   ],
+   "setsScore": "0-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": true
@@ -16233,6 +23847,21 @@ window.PP_DATA = {
    "ecart": 200.5,
    "points": 17,
    "estime": false,
+   "sets": [
+    [
+     13,
+     11
+    ],
+    [
+     11,
+     4
+    ],
+    [
+     11,
+     7
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": true,
    "contrePerf": false
@@ -16248,6 +23877,29 @@ window.PP_DATA = {
    "ecart": 126.8,
    "points": 10,
    "estime": false,
+   "sets": [
+    [
+     3,
+     11
+    ],
+    [
+     12,
+     10
+    ],
+    [
+     9,
+     11
+    ],
+    [
+     11,
+     5
+    ],
+    [
+     11,
+     7
+    ]
+   ],
+   "setsScore": "3-2",
    "resultat": "V",
    "perf": true,
    "contrePerf": false
@@ -16263,6 +23915,25 @@ window.PP_DATA = {
    "ecart": 43,
    "points": -4,
    "estime": false,
+   "sets": [
+    [
+     11,
+     9
+    ],
+    [
+     10,
+     12
+    ],
+    [
+     9,
+     11
+    ],
+    [
+     11,
+     13
+    ]
+   ],
+   "setsScore": "1-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -16278,6 +23949,25 @@ window.PP_DATA = {
    "ecart": 10.8,
    "points": 6,
    "estime": false,
+   "sets": [
+    [
+     6,
+     11
+    ],
+    [
+     11,
+     5
+    ],
+    [
+     12,
+     10
+    ],
+    [
+     11,
+     7
+    ]
+   ],
+   "setsScore": "3-1",
    "resultat": "V",
    "perf": true,
    "contrePerf": false
@@ -16293,6 +23983,21 @@ window.PP_DATA = {
    "ecart": 254.8,
    "points": -1,
    "estime": false,
+   "sets": [
+    [
+     8,
+     11
+    ],
+    [
+     11,
+     13
+    ],
+    [
+     5,
+     11
+    ]
+   ],
+   "setsScore": "0-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -16308,6 +24013,29 @@ window.PP_DATA = {
    "ecart": 109.3,
    "points": -3,
    "estime": false,
+   "sets": [
+    [
+     6,
+     11
+    ],
+    [
+     11,
+     6
+    ],
+    [
+     8,
+     11
+    ],
+    [
+     14,
+     12
+    ],
+    [
+     9,
+     11
+    ]
+   ],
+   "setsScore": "2-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -16323,6 +24051,25 @@ window.PP_DATA = {
    "ecart": 60.5,
    "points": 8,
    "estime": false,
+   "sets": [
+    [
+     11,
+     4
+    ],
+    [
+     6,
+     11
+    ],
+    [
+     11,
+     3
+    ],
+    [
+     11,
+     2
+    ]
+   ],
+   "setsScore": "3-1",
    "resultat": "V",
    "perf": true,
    "contrePerf": false
@@ -16338,6 +24085,21 @@ window.PP_DATA = {
    "ecart": 193.3,
    "points": -2,
    "estime": false,
+   "sets": [
+    [
+     7,
+     11
+    ],
+    [
+     3,
+     11
+    ],
+    [
+     6,
+     11
+    ]
+   ],
+   "setsScore": "0-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -16353,6 +24115,25 @@ window.PP_DATA = {
    "ecart": 72.3,
    "points": -4,
    "estime": false,
+   "sets": [
+    [
+     5,
+     11
+    ],
+    [
+     5,
+     11
+    ],
+    [
+     11,
+     9
+    ],
+    [
+     13,
+     15
+    ]
+   ],
+   "setsScore": "1-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -16368,6 +24149,21 @@ window.PP_DATA = {
    "ecart": -289.5,
    "points": 2,
    "estime": false,
+   "sets": [
+    [
+     11,
+     6
+    ],
+    [
+     11,
+     2
+    ],
+    [
+     11,
+     7
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -16383,6 +24179,21 @@ window.PP_DATA = {
    "ecart": 289,
    "points": -0.5,
    "estime": false,
+   "sets": [
+    [
+     7,
+     11
+    ],
+    [
+     3,
+     11
+    ],
+    [
+     9,
+     11
+    ]
+   ],
+   "setsScore": "0-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -16398,6 +24209,25 @@ window.PP_DATA = {
    "ecart": 197.5,
    "points": 17,
    "estime": false,
+   "sets": [
+    [
+     12,
+     10
+    ],
+    [
+     11,
+     8
+    ],
+    [
+     11,
+     13
+    ],
+    [
+     12,
+     10
+    ]
+   ],
+   "setsScore": "3-1",
    "resultat": "V",
    "perf": true,
    "contrePerf": false
@@ -16412,7 +24242,22 @@ window.PP_DATA = {
    "pointsAdv": 686,
    "ecart": -648.5,
    "points": 0,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     8
+    ],
+    [
+     11,
+     4
+    ],
+    [
+     11,
+     8
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -16428,6 +24273,21 @@ window.PP_DATA = {
    "ecart": -417,
    "points": 0.5,
    "estime": false,
+   "sets": [
+    [
+     11,
+     5
+    ],
+    [
+     12,
+     10
+    ],
+    [
+     11,
+     6
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -16443,6 +24303,21 @@ window.PP_DATA = {
    "ecart": -442.5,
    "points": 1,
    "estime": false,
+   "sets": [
+    [
+     11,
+     8
+    ],
+    [
+     11,
+     4
+    ],
+    [
+     11,
+     5
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -16458,6 +24333,29 @@ window.PP_DATA = {
    "ecart": 325,
    "points": -0.5,
    "estime": false,
+   "sets": [
+    [
+     11,
+     6
+    ],
+    [
+     11,
+     5
+    ],
+    [
+     5,
+     11
+    ],
+    [
+     3,
+     11
+    ],
+    [
+     3,
+     11
+    ]
+   ],
+   "setsScore": "2-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -16473,6 +24371,21 @@ window.PP_DATA = {
    "ecart": 83,
    "points": 10,
    "estime": false,
+   "sets": [
+    [
+     11,
+     7
+    ],
+    [
+     11,
+     5
+    ],
+    [
+     11,
+     1
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": true,
    "contrePerf": false
@@ -16488,6 +24401,21 @@ window.PP_DATA = {
    "ecart": -67,
    "points": -5,
    "estime": false,
+   "sets": [
+    [
+     8,
+     11
+    ],
+    [
+     9,
+     11
+    ],
+    [
+     8,
+     11
+    ]
+   ],
+   "setsScore": "0-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": true
@@ -16502,7 +24430,22 @@ window.PP_DATA = {
    "pointsAdv": 686,
    "ecart": -792.5,
    "points": 0,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     4
+    ],
+    [
+     11,
+     2
+    ],
+    [
+     11,
+     4
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -16518,6 +24461,21 @@ window.PP_DATA = {
    "ecart": 66.5,
    "points": -4,
    "estime": false,
+   "sets": [
+    [
+     7,
+     11
+    ],
+    [
+     9,
+     11
+    ],
+    [
+     5,
+     11
+    ]
+   ],
+   "setsScore": "0-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -16533,6 +24491,21 @@ window.PP_DATA = {
    "ecart": 341.5,
    "points": -0.5,
    "estime": false,
+   "sets": [
+    [
+     10,
+     12
+    ],
+    [
+     8,
+     11
+    ],
+    [
+     7,
+     11
+    ]
+   ],
+   "setsScore": "0-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -16548,6 +24521,8 @@ window.PP_DATA = {
    "ecart": 12,
    "points": 9,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": true,
    "contrePerf": false
@@ -16563,6 +24538,8 @@ window.PP_DATA = {
    "ecart": -73,
    "points": -12,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "D",
    "perf": false,
    "contrePerf": true
@@ -16576,8 +24553,10 @@ window.PP_DATA = {
    "clubAdv": "Corme Royal TTC",
    "pointsAdv": 495,
    "ecart": -106,
-   "points": 8.25,
+   "points": 8.2,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -16593,6 +24572,8 @@ window.PP_DATA = {
    "ecart": -156.7,
    "points": 7.5,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -16608,6 +24589,8 @@ window.PP_DATA = {
    "ecart": -8.7,
    "points": -7.5,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "D",
    "perf": false,
    "contrePerf": true
@@ -16623,6 +24606,8 @@ window.PP_DATA = {
    "ecart": 34,
    "points": 15,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": true,
    "contrePerf": false
@@ -16636,8 +24621,10 @@ window.PP_DATA = {
    "clubAdv": "Atlantique Tennis de Table 17",
    "pointsAdv": 585,
    "ecart": -25.2,
-   "points": 8.3,
-   "estime": true,
+   "points": 0,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -16653,6 +24640,8 @@ window.PP_DATA = {
    "ecart": -21.7,
    "points": 12,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -16668,6 +24657,8 @@ window.PP_DATA = {
    "ecart": 10.3,
    "points": 12,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": true,
    "contrePerf": false
@@ -16683,6 +24674,8 @@ window.PP_DATA = {
    "ecart": -113.2,
    "points": -10.5,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "D",
    "perf": false,
    "contrePerf": true
@@ -16698,6 +24691,8 @@ window.PP_DATA = {
    "ecart": 102.5,
    "points": -7.5,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -16713,6 +24708,8 @@ window.PP_DATA = {
    "ecart": -10.7,
    "points": -10.5,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "D",
    "perf": false,
    "contrePerf": true
@@ -16728,6 +24725,8 @@ window.PP_DATA = {
    "ecart": -122.7,
    "points": 6,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -16743,6 +24742,8 @@ window.PP_DATA = {
    "ecart": 85.9,
    "points": -7.5,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -16756,8 +24757,10 @@ window.PP_DATA = {
    "clubAdv": "Cozes club pongiste",
    "pointsAdv": 657.5,
    "ecart": 68.8,
-   "points": -6.75,
+   "points": -6.8,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -16773,6 +24776,8 @@ window.PP_DATA = {
    "ecart": 32,
    "points": -6,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -16788,6 +24793,8 @@ window.PP_DATA = {
    "ecart": -44.7,
    "points": 10.5,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -16803,6 +24810,8 @@ window.PP_DATA = {
    "ecart": 22.5,
    "points": 15,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": true,
    "contrePerf": false
@@ -16818,6 +24827,8 @@ window.PP_DATA = {
    "ecart": -54.2,
    "points": 12,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -16833,6 +24844,8 @@ window.PP_DATA = {
    "ecart": -143,
    "points": 9,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -16848,6 +24861,8 @@ window.PP_DATA = {
    "ecart": 56.5,
    "points": 12,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": true,
    "contrePerf": false
@@ -16863,6 +24878,8 @@ window.PP_DATA = {
    "ecart": 38,
    "points": 19.5,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": true,
    "contrePerf": false
@@ -16876,8 +24893,10 @@ window.PP_DATA = {
    "clubAdv": "Jonzac CP",
    "pointsAdv": 691.25,
    "ecart": 90.3,
-   "points": -6.75,
+   "points": -6.8,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -16891,8 +24910,10 @@ window.PP_DATA = {
    "clubAdv": "Jonzac CP",
    "pointsAdv": 691.25,
    "ecart": 81,
-   "points": -6.75,
+   "points": -6.8,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -16908,6 +24929,8 @@ window.PP_DATA = {
    "ecart": 10.3,
    "points": 12,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": true,
    "contrePerf": false
@@ -16923,6 +24946,8 @@ window.PP_DATA = {
    "ecart": 28,
    "points": -7.5,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -16938,6 +24963,8 @@ window.PP_DATA = {
    "ecart": -93.7,
    "points": 7.5,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -16953,6 +24980,8 @@ window.PP_DATA = {
    "ecart": -122.7,
    "points": 6,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -16966,8 +24995,10 @@ window.PP_DATA = {
    "clubAdv": "Mirambeau MTT",
    "pointsAdv": 578,
    "ecart": -10.7,
-   "points": 7.5,
+   "points": -10.5,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -16983,6 +25014,8 @@ window.PP_DATA = {
    "ecart": -93.7,
    "points": -10.5,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "D",
    "perf": false,
    "contrePerf": true
@@ -16998,6 +25031,8 @@ window.PP_DATA = {
    "ecart": -127.2,
    "points": 7.5,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -17013,6 +25048,8 @@ window.PP_DATA = {
    "ecart": -147.7,
    "points": 7.5,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -17028,6 +25065,8 @@ window.PP_DATA = {
    "ecart": 81.8,
    "points": -7.5,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -17041,8 +25080,10 @@ window.PP_DATA = {
    "clubAdv": "Corme Royal TTC",
    "pointsAdv": 745,
    "ecart": 118.8,
-   "points": -6.75,
+   "points": -6.8,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -17058,6 +25099,8 @@ window.PP_DATA = {
    "ecart": 104.3,
    "points": -4.5,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -17073,6 +25116,8 @@ window.PP_DATA = {
    "ecart": -29.2,
    "points": -9,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "D",
    "perf": false,
    "contrePerf": true
@@ -17088,6 +25133,8 @@ window.PP_DATA = {
    "ecart": -13.2,
    "points": 9,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -17103,6 +25150,8 @@ window.PP_DATA = {
    "ecart": -18.5,
    "points": -7.5,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "D",
    "perf": false,
    "contrePerf": true
@@ -17118,6 +25167,8 @@ window.PP_DATA = {
    "ecart": 71.5,
    "points": -7.5,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -17131,8 +25182,10 @@ window.PP_DATA = {
    "clubAdv": "Gemozac Tennis de Table",
    "pointsAdv": 705,
    "ecart": -71.7,
-   "points": 8.25,
+   "points": 8.2,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -17148,6 +25201,8 @@ window.PP_DATA = {
    "ecart": -147,
    "points": 6,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -17163,6 +25218,8 @@ window.PP_DATA = {
    "ecart": 47.8,
    "points": -7.5,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -17178,6 +25235,8 @@ window.PP_DATA = {
    "ecart": -68.7,
    "points": -10.5,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "D",
    "perf": false,
    "contrePerf": true
@@ -17193,6 +25252,8 @@ window.PP_DATA = {
    "ecart": -132.5,
    "points": 7.5,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -17208,6 +25269,8 @@ window.PP_DATA = {
    "ecart": -44.5,
    "points": 9,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -17223,6 +25286,8 @@ window.PP_DATA = {
    "ecart": 34,
    "points": -7.5,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -17238,6 +25303,8 @@ window.PP_DATA = {
    "ecart": -46.2,
    "points": 9,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -17253,6 +25320,8 @@ window.PP_DATA = {
    "ecart": 0.5,
    "points": 9,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": true,
    "contrePerf": false
@@ -17268,6 +25337,8 @@ window.PP_DATA = {
    "ecart": -99.7,
    "points": 7.5,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -17283,6 +25354,8 @@ window.PP_DATA = {
    "ecart": 17.3,
    "points": -9,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -17296,8 +25369,10 @@ window.PP_DATA = {
    "clubAdv": "Surgeres ACP",
    "pointsAdv": 935.25,
    "ecart": 24.5,
-   "points": 8.25,
+   "points": 8.2,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": true,
    "contrePerf": false
@@ -17313,6 +25388,8 @@ window.PP_DATA = {
    "ecart": 132.8,
    "points": -6,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -17328,6 +25405,8 @@ window.PP_DATA = {
    "ecart": 161.3,
    "points": -6,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -17343,6 +25422,8 @@ window.PP_DATA = {
    "ecart": 61,
    "points": 15,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": true,
    "contrePerf": false
@@ -17358,6 +25439,8 @@ window.PP_DATA = {
    "ecart": 102.3,
    "points": -6,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -17371,8 +25454,10 @@ window.PP_DATA = {
    "clubAdv": "Rochefort CRTT",
    "pointsAdv": 762.5,
    "ecart": -63.2,
-   "points": 8.25,
+   "points": 8.2,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -17388,6 +25473,8 @@ window.PP_DATA = {
    "ecart": 113.1,
    "points": -3,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -17403,6 +25490,8 @@ window.PP_DATA = {
    "ecart": -57,
    "points": 9,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -17418,6 +25507,8 @@ window.PP_DATA = {
    "ecart": -147.7,
    "points": 7.5,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -17433,6 +25524,8 @@ window.PP_DATA = {
    "ecart": 193.5,
    "points": -1.5,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -17448,6 +25541,8 @@ window.PP_DATA = {
    "ecart": -71,
    "points": 10.5,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -17461,8 +25556,10 @@ window.PP_DATA = {
    "clubAdv": "St Georges des Coteaux AS",
    "pointsAdv": 1301,
    "ecart": 152,
-   "points": 25.5,
+   "points": -1.5,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -17478,6 +25575,8 @@ window.PP_DATA = {
    "ecart": -188.7,
    "points": 6,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -17493,6 +25592,8 @@ window.PP_DATA = {
    "ecart": 184,
    "points": -3,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -17508,6 +25609,8 @@ window.PP_DATA = {
    "ecart": 98.3,
    "points": 19.5,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": true,
    "contrePerf": false
@@ -17523,6 +25626,8 @@ window.PP_DATA = {
    "ecart": -21.7,
    "points": 7.5,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -17538,6 +25643,8 @@ window.PP_DATA = {
    "ecart": 42.5,
    "points": 19.5,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": true,
    "contrePerf": false
@@ -17553,6 +25660,8 @@ window.PP_DATA = {
    "ecart": -133,
    "points": 4.5,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -17568,6 +25677,8 @@ window.PP_DATA = {
    "ecart": 79.5,
    "points": 25.5,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": true,
    "contrePerf": false
@@ -17583,6 +25694,8 @@ window.PP_DATA = {
    "ecart": 173,
    "points": -1.5,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -17596,8 +25709,10 @@ window.PP_DATA = {
    "clubAdv": "Montlieu LA GARDE T T",
    "pointsAdv": 1196.379882813,
    "ecart": 103.1,
-   "points": -6.75,
+   "points": -6.8,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -17613,6 +25728,8 @@ window.PP_DATA = {
    "ecart": 172.5,
    "points": 25.5,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": true,
    "contrePerf": false
@@ -17628,6 +25745,8 @@ window.PP_DATA = {
    "ecart": 113.5,
    "points": -3,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -17643,6 +25762,8 @@ window.PP_DATA = {
    "ecart": 193.5,
    "points": -1.5,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -17658,6 +25779,8 @@ window.PP_DATA = {
    "ecart": 152,
    "points": -1.5,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": true,
    "contrePerf": false
@@ -17673,6 +25796,8 @@ window.PP_DATA = {
    "ecart": 184,
    "points": -3,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -17688,6 +25813,8 @@ window.PP_DATA = {
    "ecart": -10,
    "points": -7.5,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "D",
    "perf": false,
    "contrePerf": true
@@ -17703,6 +25830,8 @@ window.PP_DATA = {
    "ecart": -69,
    "points": 9,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -17718,6 +25847,8 @@ window.PP_DATA = {
    "ecart": -91.5,
    "points": 9,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -17733,6 +25864,8 @@ window.PP_DATA = {
    "ecart": 16.5,
    "points": -7.5,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -17748,6 +25881,8 @@ window.PP_DATA = {
    "ecart": 45,
    "points": -7.5,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -17763,6 +25898,8 @@ window.PP_DATA = {
    "ecart": 49.5,
    "points": -7.5,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -17778,6 +25915,8 @@ window.PP_DATA = {
    "ecart": -68,
    "points": 9,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -17793,6 +25932,8 @@ window.PP_DATA = {
    "ecart": -27,
    "points": 9,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -17808,6 +25949,8 @@ window.PP_DATA = {
    "ecart": -15,
    "points": 9,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -17823,6 +25966,8 @@ window.PP_DATA = {
    "ecart": -7.5,
    "points": -7.5,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "D",
    "perf": false,
    "contrePerf": true
@@ -17838,6 +25983,8 @@ window.PP_DATA = {
    "ecart": 8.5,
    "points": -7.5,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -17853,6 +26000,8 @@ window.PP_DATA = {
    "ecart": -8.2,
    "points": 9,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -17868,6 +26017,8 @@ window.PP_DATA = {
    "ecart": 16.5,
    "points": -7.5,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -17883,6 +26034,8 @@ window.PP_DATA = {
    "ecart": -305.2,
    "points": 3,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -17898,6 +26051,8 @@ window.PP_DATA = {
    "ecart": -119.7,
    "points": -15,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "D",
    "perf": false,
    "contrePerf": true
@@ -17913,6 +26068,8 @@ window.PP_DATA = {
    "ecart": -60,
    "points": 8.25,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -17928,6 +26085,8 @@ window.PP_DATA = {
    "ecart": -314.7,
    "points": 1.5,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -17943,6 +26102,8 @@ window.PP_DATA = {
    "ecart": -14.2,
    "points": 9,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -17958,6 +26119,8 @@ window.PP_DATA = {
    "ecart": 153.8,
    "points": -4.5,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -17973,6 +26136,8 @@ window.PP_DATA = {
    "ecart": -119.7,
    "points": 4.5,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -17988,6 +26153,8 @@ window.PP_DATA = {
    "ecart": 31,
    "points": -7.5,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -18003,6 +26170,8 @@ window.PP_DATA = {
    "ecart": 40.5,
    "points": -7.5,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -18016,8 +26185,10 @@ window.PP_DATA = {
    "clubAdv": "Bourgneuf/St-Rogatien TT",
    "pointsAdv": 488,
    "ecart": 14.5,
-   "points": 9,
+   "points": -7.5,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": true,
    "contrePerf": false
@@ -18033,6 +26204,8 @@ window.PP_DATA = {
    "ecart": 56.5,
    "points": -7.5,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -18048,6 +26221,8 @@ window.PP_DATA = {
    "ecart": 31,
    "points": -7.5,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -18063,6 +26238,8 @@ window.PP_DATA = {
    "ecart": 14.5,
    "points": -7.5,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -18078,6 +26255,8 @@ window.PP_DATA = {
    "ecart": 9,
    "points": -7.5,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": true,
    "contrePerf": false
@@ -18093,6 +26272,8 @@ window.PP_DATA = {
    "ecart": -82.5,
    "points": 9,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -18108,6 +26289,8 @@ window.PP_DATA = {
    "ecart": -49.5,
    "points": 9,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -18123,6 +26306,8 @@ window.PP_DATA = {
    "ecart": -49.5,
    "points": 9,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -18138,6 +26323,8 @@ window.PP_DATA = {
    "ecart": -16.5,
    "points": 9,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -18153,6 +26340,8 @@ window.PP_DATA = {
    "ecart": -57,
    "points": 9,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -18168,6 +26357,8 @@ window.PP_DATA = {
    "ecart": -24,
    "points": 9,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -18183,6 +26374,8 @@ window.PP_DATA = {
    "ecart": -73.5,
    "points": 9,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -18198,6 +26391,8 @@ window.PP_DATA = {
    "ecart": -82.5,
    "points": 9,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -18213,6 +26408,8 @@ window.PP_DATA = {
    "ecart": -66,
    "points": 9,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -18228,6 +26425,8 @@ window.PP_DATA = {
    "ecart": -24,
    "points": 9,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -18243,6 +26442,8 @@ window.PP_DATA = {
    "ecart": 9,
    "points": -7.5,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -18258,6 +26459,8 @@ window.PP_DATA = {
    "ecart": -24,
    "points": 9,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -18271,8 +26474,10 @@ window.PP_DATA = {
    "clubAdv": "Club Pongiste Rochelais",
    "pointsAdv": 539,
    "ecart": 9,
-   "points": 9,
+   "points": -7.5,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -18288,6 +26493,8 @@ window.PP_DATA = {
    "ecart": 38,
    "points": -7.5,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -18303,6 +26510,8 @@ window.PP_DATA = {
    "ecart": 22,
    "points": -7.5,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -18318,6 +26527,8 @@ window.PP_DATA = {
    "ecart": 38,
    "points": -7.5,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -18333,6 +26544,8 @@ window.PP_DATA = {
    "ecart": 193.8,
    "points": -4.5,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -18348,6 +26561,8 @@ window.PP_DATA = {
    "ecart": 45.5,
    "points": -7.5,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -18363,6 +26578,8 @@ window.PP_DATA = {
    "ecart": -11,
    "points": 9,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -18378,6 +26595,8 @@ window.PP_DATA = {
    "ecart": 22,
    "points": -7.5,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -18393,6 +26612,8 @@ window.PP_DATA = {
    "ecart": 0,
    "points": 9,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -18408,6 +26629,8 @@ window.PP_DATA = {
    "ecart": -84.7,
    "points": 9,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -18423,6 +26646,8 @@ window.PP_DATA = {
    "ecart": -100.5,
    "points": 9,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -18438,6 +26663,8 @@ window.PP_DATA = {
    "ecart": -58.5,
    "points": 9,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -18453,6 +26680,8 @@ window.PP_DATA = {
    "ecart": 79.3,
    "points": -4.5,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -18468,6 +26697,8 @@ window.PP_DATA = {
    "ecart": -37,
    "points": -7.5,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "D",
    "perf": false,
    "contrePerf": true
@@ -18483,6 +26714,8 @@ window.PP_DATA = {
    "ecart": -89,
    "points": 9,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -18498,6 +26731,25 @@ window.PP_DATA = {
    "ecart": -96.5,
    "points": 5,
    "estime": false,
+   "sets": [
+    [
+     11,
+     9
+    ],
+    [
+     7,
+     11
+    ],
+    [
+     11,
+     6
+    ],
+    [
+     13,
+     11
+    ]
+   ],
+   "setsScore": "3-1",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -18513,6 +26765,21 @@ window.PP_DATA = {
    "ecart": 94,
    "points": -4,
    "estime": false,
+   "sets": [
+    [
+     6,
+     11
+    ],
+    [
+     8,
+     11
+    ],
+    [
+     0,
+     11
+    ]
+   ],
+   "setsScore": "0-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -18528,6 +26795,21 @@ window.PP_DATA = {
    "ecart": -85.5,
    "points": 5,
    "estime": false,
+   "sets": [
+    [
+     11,
+     5
+    ],
+    [
+     11,
+     7
+    ],
+    [
+     11,
+     8
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -18543,6 +26825,21 @@ window.PP_DATA = {
    "ecart": 41,
    "points": -5,
    "estime": false,
+   "sets": [
+    [
+     15,
+     17
+    ],
+    [
+     5,
+     11
+    ],
+    [
+     9,
+     11
+    ]
+   ],
+   "setsScore": "0-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -18558,6 +26855,21 @@ window.PP_DATA = {
    "ecart": -76.5,
    "points": 5,
    "estime": false,
+   "sets": [
+    [
+     11,
+     8
+    ],
+    [
+     11,
+     7
+    ],
+    [
+     11,
+     9
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -18573,6 +26885,29 @@ window.PP_DATA = {
    "ecart": 131.5,
    "points": -3,
    "estime": false,
+   "sets": [
+    [
+     11,
+     9
+    ],
+    [
+     12,
+     10
+    ],
+    [
+     6,
+     11
+    ],
+    [
+     9,
+     11
+    ],
+    [
+     3,
+     11
+    ]
+   ],
+   "setsScore": "2-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -18588,6 +26923,21 @@ window.PP_DATA = {
    "ecart": -105.5,
    "points": 5,
    "estime": false,
+   "sets": [
+    [
+     11,
+     8
+    ],
+    [
+     11,
+     5
+    ],
+    [
+     11,
+     3
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -18603,6 +26953,29 @@ window.PP_DATA = {
    "ecart": 3.5,
    "points": 6,
    "estime": false,
+   "sets": [
+    [
+     11,
+     5
+    ],
+    [
+     11,
+     6
+    ],
+    [
+     10,
+     12
+    ],
+    [
+     11,
+     13
+    ],
+    [
+     11,
+     9
+    ]
+   ],
+   "setsScore": "3-2",
    "resultat": "V",
    "perf": true,
    "contrePerf": false
@@ -18618,6 +26991,25 @@ window.PP_DATA = {
    "ecart": -136.5,
    "points": 4,
    "estime": false,
+   "sets": [
+    [
+     11,
+     3
+    ],
+    [
+     11,
+     8
+    ],
+    [
+     7,
+     11
+    ],
+    [
+     11,
+     7
+    ]
+   ],
+   "setsScore": "3-1",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -18633,6 +27025,21 @@ window.PP_DATA = {
    "ecart": 191.5,
    "points": -2,
    "estime": false,
+   "sets": [
+    [
+     4,
+     11
+    ],
+    [
+     6,
+     11
+    ],
+    [
+     6,
+     11
+    ]
+   ],
+   "setsScore": "0-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -18648,6 +27055,21 @@ window.PP_DATA = {
    "ecart": 134,
    "points": -3,
    "estime": false,
+   "sets": [
+    [
+     4,
+     11
+    ],
+    [
+     5,
+     11
+    ],
+    [
+     1,
+     11
+    ]
+   ],
+   "setsScore": "0-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -18663,6 +27085,25 @@ window.PP_DATA = {
    "ecart": -236,
    "points": 2,
    "estime": false,
+   "sets": [
+    [
+     10,
+     12
+    ],
+    [
+     11,
+     8
+    ],
+    [
+     11,
+     7
+    ],
+    [
+     11,
+     6
+    ]
+   ],
+   "setsScore": "3-1",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -18678,6 +27119,29 @@ window.PP_DATA = {
    "ecart": 51,
    "points": -4,
    "estime": false,
+   "sets": [
+    [
+     9,
+     11
+    ],
+    [
+     3,
+     11
+    ],
+    [
+     11,
+     8
+    ],
+    [
+     11,
+     9
+    ],
+    [
+     9,
+     11
+    ]
+   ],
+   "setsScore": "2-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -18693,6 +27157,25 @@ window.PP_DATA = {
    "ecart": 24.5,
    "points": -5,
    "estime": false,
+   "sets": [
+    [
+     10,
+     12
+    ],
+    [
+     6,
+     11
+    ],
+    [
+     11,
+     1
+    ],
+    [
+     7,
+     11
+    ]
+   ],
+   "setsScore": "1-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -18708,6 +27191,25 @@ window.PP_DATA = {
    "ecart": -93,
    "points": 7,
    "estime": false,
+   "sets": [
+    [
+     7,
+     11
+    ],
+    [
+     12,
+     10
+    ],
+    [
+     11,
+     4
+    ],
+    [
+     11,
+     6
+    ]
+   ],
+   "setsScore": "3-1",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -18723,6 +27225,21 @@ window.PP_DATA = {
    "ecart": 207.3,
    "points": 17,
    "estime": false,
+   "sets": [
+    [
+     11,
+     3
+    ],
+    [
+     11,
+     9
+    ],
+    [
+     11,
+     9
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": true,
    "contrePerf": false
@@ -18738,6 +27255,25 @@ window.PP_DATA = {
    "ecart": 55,
    "points": -3,
    "estime": false,
+   "sets": [
+    [
+     5,
+     11
+    ],
+    [
+     4,
+     11
+    ],
+    [
+     11,
+     5
+    ],
+    [
+     7,
+     11
+    ]
+   ],
+   "setsScore": "1-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -18753,6 +27289,21 @@ window.PP_DATA = {
    "ecart": 326,
    "points": -0.5,
    "estime": false,
+   "sets": [
+    [
+     9,
+     11
+    ],
+    [
+     4,
+     11
+    ],
+    [
+     6,
+     11
+    ]
+   ],
+   "setsScore": "0-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -18768,6 +27319,29 @@ window.PP_DATA = {
    "ecart": -97,
    "points": 6,
    "estime": false,
+   "sets": [
+    [
+     11,
+     8
+    ],
+    [
+     9,
+     11
+    ],
+    [
+     4,
+     11
+    ],
+    [
+     11,
+     8
+    ],
+    [
+     11,
+     9
+    ]
+   ],
+   "setsScore": "3-2",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -18783,6 +27357,25 @@ window.PP_DATA = {
    "ecart": -94.2,
    "points": 5,
    "estime": false,
+   "sets": [
+    [
+     11,
+     3
+    ],
+    [
+     4,
+     11
+    ],
+    [
+     11,
+     5
+    ],
+    [
+     11,
+     7
+    ]
+   ],
+   "setsScore": "3-1",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -18798,6 +27391,21 @@ window.PP_DATA = {
    "ecart": 160.5,
    "points": -3,
    "estime": false,
+   "sets": [
+    [
+     8,
+     11
+    ],
+    [
+     1,
+     11
+    ],
+    [
+     3,
+     11
+    ]
+   ],
+   "setsScore": "0-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -18813,6 +27421,21 @@ window.PP_DATA = {
    "ecart": 220.5,
    "points": -0.5,
    "estime": false,
+   "sets": [
+    [
+     6,
+     11
+    ],
+    [
+     7,
+     11
+    ],
+    [
+     9,
+     11
+    ]
+   ],
+   "setsScore": "0-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -18828,6 +27451,21 @@ window.PP_DATA = {
    "ecart": -85,
    "points": 5,
    "estime": false,
+   "sets": [
+    [
+     12,
+     10
+    ],
+    [
+     11,
+     3
+    ],
+    [
+     12,
+     10
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -18843,6 +27481,21 @@ window.PP_DATA = {
    "ecart": -106.2,
    "points": 6,
    "estime": false,
+   "sets": [
+    [
+     11,
+     7
+    ],
+    [
+     11,
+     7
+    ],
+    [
+     11,
+     3
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -18858,6 +27511,21 @@ window.PP_DATA = {
    "ecart": -43,
    "points": 5.5,
    "estime": false,
+   "sets": [
+    [
+     11,
+     9
+    ],
+    [
+     11,
+     4
+    ],
+    [
+     11,
+     8
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -18873,6 +27541,25 @@ window.PP_DATA = {
    "ecart": 67,
    "points": 8,
    "estime": false,
+   "sets": [
+    [
+     11,
+     7
+    ],
+    [
+     6,
+     11
+    ],
+    [
+     11,
+     4
+    ],
+    [
+     11,
+     9
+    ]
+   ],
+   "setsScore": "3-1",
    "resultat": "V",
    "perf": true,
    "contrePerf": false
@@ -18888,6 +27575,21 @@ window.PP_DATA = {
    "ecart": -124,
    "points": 4,
    "estime": false,
+   "sets": [
+    [
+     11,
+     8
+    ],
+    [
+     11,
+     8
+    ],
+    [
+     11,
+     6
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -18903,6 +27605,21 @@ window.PP_DATA = {
    "ecart": 71.8,
    "points": 10,
    "estime": false,
+   "sets": [
+    [
+     11,
+     6
+    ],
+    [
+     11,
+     4
+    ],
+    [
+     11,
+     9
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": true,
    "contrePerf": false
@@ -18918,6 +27635,21 @@ window.PP_DATA = {
    "ecart": 94.5,
    "points": -4,
    "estime": false,
+   "sets": [
+    [
+     7,
+     11
+    ],
+    [
+     9,
+     11
+    ],
+    [
+     8,
+     11
+    ]
+   ],
+   "setsScore": "0-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -18933,6 +27665,21 @@ window.PP_DATA = {
    "ecart": 60.5,
    "points": -4.5,
    "estime": false,
+   "sets": [
+    [
+     3,
+     11
+    ],
+    [
+     4,
+     11
+    ],
+    [
+     7,
+     11
+    ]
+   ],
+   "setsScore": "0-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -18948,6 +27695,25 @@ window.PP_DATA = {
    "ecart": -261.5,
    "points": 2,
    "estime": false,
+   "sets": [
+    [
+     11,
+     6
+    ],
+    [
+     7,
+     11
+    ],
+    [
+     11,
+     5
+    ],
+    [
+     11,
+     1
+    ]
+   ],
+   "setsScore": "3-1",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -18963,6 +27729,29 @@ window.PP_DATA = {
    "ecart": 78.3,
    "points": 10,
    "estime": false,
+   "sets": [
+    [
+     11,
+     9
+    ],
+    [
+     11,
+     5
+    ],
+    [
+     0,
+     11
+    ],
+    [
+     6,
+     11
+    ],
+    [
+     11,
+     9
+    ]
+   ],
+   "setsScore": "3-2",
    "resultat": "V",
    "perf": true,
    "contrePerf": false
@@ -18978,6 +27767,29 @@ window.PP_DATA = {
    "ecart": 24,
    "points": -5,
    "estime": false,
+   "sets": [
+    [
+     11,
+     8
+    ],
+    [
+     11,
+     9
+    ],
+    [
+     7,
+     11
+    ],
+    [
+     7,
+     11
+    ],
+    [
+     12,
+     14
+    ]
+   ],
+   "setsScore": "2-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -18993,6 +27805,25 @@ window.PP_DATA = {
    "ecart": 131,
    "points": -3,
    "estime": false,
+   "sets": [
+    [
+     6,
+     11
+    ],
+    [
+     11,
+     9
+    ],
+    [
+     7,
+     11
+    ],
+    [
+     4,
+     11
+    ]
+   ],
+   "setsScore": "1-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -19008,6 +27839,21 @@ window.PP_DATA = {
    "ecart": 0,
    "points": 7,
    "estime": false,
+   "sets": [
+    [
+     12,
+     10
+    ],
+    [
+     11,
+     5
+    ],
+    [
+     11,
+     9
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -19023,6 +27869,21 @@ window.PP_DATA = {
    "ecart": -183.2,
    "points": 4,
    "estime": false,
+   "sets": [
+    [
+     11,
+     8
+    ],
+    [
+     11,
+     4
+    ],
+    [
+     12,
+     10
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -19038,6 +27899,29 @@ window.PP_DATA = {
    "ecart": -67,
    "points": -7,
    "estime": false,
+   "sets": [
+    [
+     11,
+     6
+    ],
+    [
+     9,
+     11
+    ],
+    [
+     6,
+     11
+    ],
+    [
+     11,
+     8
+    ],
+    [
+     9,
+     11
+    ]
+   ],
+   "setsScore": "2-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": true
@@ -19053,6 +27937,21 @@ window.PP_DATA = {
    "ecart": -190,
    "points": 3,
    "estime": false,
+   "sets": [
+    [
+     11,
+     5
+    ],
+    [
+     11,
+     8
+    ],
+    [
+     11,
+     5
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -19068,6 +27967,21 @@ window.PP_DATA = {
    "ecart": 162.8,
    "points": -3,
    "estime": false,
+   "sets": [
+    [
+     6,
+     11
+    ],
+    [
+     11,
+     13
+    ],
+    [
+     6,
+     11
+    ]
+   ],
+   "setsScore": "0-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -19083,6 +27997,25 @@ window.PP_DATA = {
    "ecart": 98.3,
    "points": -2,
    "estime": false,
+   "sets": [
+    [
+     6,
+     11
+    ],
+    [
+     11,
+     9
+    ],
+    [
+     10,
+     12
+    ],
+    [
+     4,
+     11
+    ]
+   ],
+   "setsScore": "1-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -19098,6 +28031,21 @@ window.PP_DATA = {
    "ecart": -12.7,
    "points": -7,
    "estime": false,
+   "sets": [
+    [
+     6,
+     11
+    ],
+    [
+     7,
+     11
+    ],
+    [
+     9,
+     11
+    ]
+   ],
+   "setsScore": "0-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": true
@@ -19113,6 +28061,29 @@ window.PP_DATA = {
    "ecart": 85.5,
    "points": 13,
    "estime": false,
+   "sets": [
+    [
+     4,
+     11
+    ],
+    [
+     11,
+     9
+    ],
+    [
+     7,
+     11
+    ],
+    [
+     11,
+     9
+    ],
+    [
+     11,
+     7
+    ]
+   ],
+   "setsScore": "3-2",
    "resultat": "V",
    "perf": true,
    "contrePerf": false
@@ -19128,6 +28099,25 @@ window.PP_DATA = {
    "ecart": 108.5,
    "points": 10,
    "estime": false,
+   "sets": [
+    [
+     9,
+     11
+    ],
+    [
+     11,
+     8
+    ],
+    [
+     11,
+     5
+    ],
+    [
+     11,
+     3
+    ]
+   ],
+   "setsScore": "3-1",
    "resultat": "V",
    "perf": true,
    "contrePerf": false
@@ -19143,6 +28133,25 @@ window.PP_DATA = {
    "ecart": -177.2,
    "points": 3,
    "estime": false,
+   "sets": [
+    [
+     11,
+     6
+    ],
+    [
+     13,
+     11
+    ],
+    [
+     11,
+     13
+    ],
+    [
+     11,
+     3
+    ]
+   ],
+   "setsScore": "3-1",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -19158,6 +28167,25 @@ window.PP_DATA = {
    "ecart": -208,
    "points": 2,
    "estime": false,
+   "sets": [
+    [
+     12,
+     10
+    ],
+    [
+     11,
+     9
+    ],
+    [
+     9,
+     11
+    ],
+    [
+     11,
+     6
+    ]
+   ],
+   "setsScore": "3-1",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -19173,6 +28201,25 @@ window.PP_DATA = {
    "ecart": 280.8,
    "points": -0.5,
    "estime": false,
+   "sets": [
+    [
+     11,
+     3
+    ],
+    [
+     6,
+     11
+    ],
+    [
+     6,
+     11
+    ],
+    [
+     4,
+     11
+    ]
+   ],
+   "setsScore": "1-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -19188,6 +28235,25 @@ window.PP_DATA = {
    "ecart": -49,
    "points": -6,
    "estime": false,
+   "sets": [
+    [
+     11,
+     9
+    ],
+    [
+     9,
+     11
+    ],
+    [
+     8,
+     11
+    ],
+    [
+     9,
+     11
+    ]
+   ],
+   "setsScore": "1-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": true
@@ -19203,6 +28269,29 @@ window.PP_DATA = {
    "ecart": -19.7,
    "points": -6,
    "estime": false,
+   "sets": [
+    [
+     11,
+     7
+    ],
+    [
+     6,
+     11
+    ],
+    [
+     5,
+     11
+    ],
+    [
+     11,
+     6
+    ],
+    [
+     2,
+     11
+    ]
+   ],
+   "setsScore": "2-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": true
@@ -19218,6 +28307,8 @@ window.PP_DATA = {
    "ecart": 84.5,
    "points": 13,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": true,
    "contrePerf": false
@@ -19233,6 +28324,8 @@ window.PP_DATA = {
    "ecart": -305.5,
    "points": 2,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -19248,6 +28341,8 @@ window.PP_DATA = {
    "ecart": -25.6,
    "points": 5.5,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -19263,6 +28358,8 @@ window.PP_DATA = {
    "ecart": -126,
    "points": 4,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -19278,6 +28375,8 @@ window.PP_DATA = {
    "ecart": 196.9,
    "points": 17,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": true,
    "contrePerf": false
@@ -19293,6 +28392,8 @@ window.PP_DATA = {
    "ecart": -449.5,
    "points": 0.5,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -19308,6 +28409,8 @@ window.PP_DATA = {
    "ecart": -138,
    "points": -8,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "D",
    "perf": false,
    "contrePerf": true
@@ -19323,6 +28426,8 @@ window.PP_DATA = {
    "ecart": 18,
    "points": 7,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": true,
    "contrePerf": false
@@ -19338,6 +28443,8 @@ window.PP_DATA = {
    "ecart": -99.5,
    "points": -5,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "D",
    "perf": false,
    "contrePerf": true
@@ -19353,6 +28460,8 @@ window.PP_DATA = {
    "ecart": -153.1,
    "points": -8,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "D",
    "perf": false,
    "contrePerf": true
@@ -19368,6 +28477,8 @@ window.PP_DATA = {
    "ecart": -121.5,
    "points": 5,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -19383,6 +28494,8 @@ window.PP_DATA = {
    "ecart": 1.5,
    "points": 6,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": true,
    "contrePerf": false
@@ -19398,6 +28511,21 @@ window.PP_DATA = {
    "ecart": -335.5,
    "points": 1,
    "estime": false,
+   "sets": [
+    [
+     14,
+     12
+    ],
+    [
+     11,
+     4
+    ],
+    [
+     11,
+     5
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -19413,6 +28541,21 @@ window.PP_DATA = {
    "ecart": -185.5,
    "points": 3,
    "estime": false,
+   "sets": [
+    [
+     11,
+     8
+    ],
+    [
+     11,
+     9
+    ],
+    [
+     11,
+     5
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -19428,6 +28571,29 @@ window.PP_DATA = {
    "ecart": -63.2,
    "points": 5.5,
    "estime": false,
+   "sets": [
+    [
+     7,
+     11
+    ],
+    [
+     6,
+     11
+    ],
+    [
+     11,
+     4
+    ],
+    [
+     14,
+     12
+    ],
+    [
+     11,
+     3
+    ]
+   ],
+   "setsScore": "3-2",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -19443,6 +28609,25 @@ window.PP_DATA = {
    "ecart": 64.3,
    "points": 7,
    "estime": false,
+   "sets": [
+    [
+     11,
+     4
+    ],
+    [
+     8,
+     11
+    ],
+    [
+     11,
+     7
+    ],
+    [
+     11,
+     8
+    ]
+   ],
+   "setsScore": "3-1",
    "resultat": "V",
    "perf": true,
    "contrePerf": false
@@ -19458,6 +28643,29 @@ window.PP_DATA = {
    "ecart": -92.5,
    "points": -7,
    "estime": false,
+   "sets": [
+    [
+     11,
+     9
+    ],
+    [
+     12,
+     14
+    ],
+    [
+     14,
+     12
+    ],
+    [
+     4,
+     11
+    ],
+    [
+     11,
+     13
+    ]
+   ],
+   "setsScore": "2-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": true
@@ -19473,6 +28681,21 @@ window.PP_DATA = {
    "ecart": -277.5,
    "points": 2,
    "estime": false,
+   "sets": [
+    [
+     11,
+     6
+    ],
+    [
+     11,
+     1
+    ],
+    [
+     11,
+     6
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -19488,6 +28711,25 @@ window.PP_DATA = {
    "ecart": -306.2,
    "points": -16,
    "estime": false,
+   "sets": [
+    [
+     11,
+     9
+    ],
+    [
+     11,
+     13
+    ],
+    [
+     6,
+     11
+    ],
+    [
+     10,
+     12
+    ]
+   ],
+   "setsScore": "1-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": true
@@ -19503,6 +28745,25 @@ window.PP_DATA = {
    "ecart": 156.3,
    "points": 10,
    "estime": false,
+   "sets": [
+    [
+     8,
+     11
+    ],
+    [
+     11,
+     6
+    ],
+    [
+     12,
+     10
+    ],
+    [
+     11,
+     4
+    ]
+   ],
+   "setsScore": "3-1",
    "resultat": "V",
    "perf": true,
    "contrePerf": false
@@ -19518,6 +28779,21 @@ window.PP_DATA = {
    "ecart": -254.5,
    "points": 2,
    "estime": false,
+   "sets": [
+    [
+     11,
+     4
+    ],
+    [
+     11,
+     8
+    ],
+    [
+     11,
+     6
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -19533,6 +28809,29 @@ window.PP_DATA = {
    "ecart": -115.5,
    "points": 5,
    "estime": false,
+   "sets": [
+    [
+     9,
+     11
+    ],
+    [
+     11,
+     4
+    ],
+    [
+     11,
+     2
+    ],
+    [
+     8,
+     11
+    ],
+    [
+     12,
+     10
+    ]
+   ],
+   "setsScore": "3-2",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -19548,6 +28847,25 @@ window.PP_DATA = {
    "ecart": -266.5,
    "points": 2,
    "estime": false,
+   "sets": [
+    [
+     11,
+     8
+    ],
+    [
+     9,
+     11
+    ],
+    [
+     13,
+     11
+    ],
+    [
+     11,
+     8
+    ]
+   ],
+   "setsScore": "3-1",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -19563,6 +28881,21 @@ window.PP_DATA = {
    "ecart": 116.5,
    "points": -4,
    "estime": false,
+   "sets": [
+    [
+     6,
+     11
+    ],
+    [
+     7,
+     11
+    ],
+    [
+     9,
+     11
+    ]
+   ],
+   "setsScore": "0-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -19578,6 +28911,21 @@ window.PP_DATA = {
    "ecart": 194.5,
    "points": -2,
    "estime": false,
+   "sets": [
+    [
+     8,
+     11
+    ],
+    [
+     4,
+     11
+    ],
+    [
+     10,
+     12
+    ]
+   ],
+   "setsScore": "0-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -19593,6 +28941,29 @@ window.PP_DATA = {
    "ecart": -226,
    "points": 2,
    "estime": false,
+   "sets": [
+    [
+     9,
+     11
+    ],
+    [
+     11,
+     7
+    ],
+    [
+     7,
+     11
+    ],
+    [
+     11,
+     8
+    ],
+    [
+     12,
+     10
+    ]
+   ],
+   "setsScore": "3-2",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -19608,6 +28979,21 @@ window.PP_DATA = {
    "ecart": -152,
    "points": 3,
    "estime": false,
+   "sets": [
+    [
+     13,
+     11
+    ],
+    [
+     11,
+     8
+    ],
+    [
+     12,
+     10
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -19623,6 +29009,21 @@ window.PP_DATA = {
    "ecart": 30.8,
    "points": -4.5,
    "estime": false,
+   "sets": [
+    [
+     7,
+     11
+    ],
+    [
+     5,
+     11
+    ],
+    [
+     3,
+     11
+    ]
+   ],
+   "setsScore": "0-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -19638,6 +29039,25 @@ window.PP_DATA = {
    "ecart": 28.5,
    "points": -5,
    "estime": false,
+   "sets": [
+    [
+     3,
+     11
+    ],
+    [
+     7,
+     11
+    ],
+    [
+     11,
+     8
+    ],
+    [
+     12,
+     14
+    ]
+   ],
+   "setsScore": "1-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -19653,6 +29073,25 @@ window.PP_DATA = {
    "ecart": -95.5,
    "points": 5,
    "estime": false,
+   "sets": [
+    [
+     11,
+     6
+    ],
+    [
+     11,
+     7
+    ],
+    [
+     11,
+     13
+    ],
+    [
+     11,
+     5
+    ]
+   ],
+   "setsScore": "3-1",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -19668,6 +29107,25 @@ window.PP_DATA = {
    "ecart": 14,
    "points": 6,
    "estime": false,
+   "sets": [
+    [
+     11,
+     4
+    ],
+    [
+     11,
+     13
+    ],
+    [
+     11,
+     2
+    ],
+    [
+     11,
+     9
+    ]
+   ],
+   "setsScore": "3-1",
    "resultat": "V",
    "perf": true,
    "contrePerf": false
@@ -19683,6 +29141,25 @@ window.PP_DATA = {
    "ecart": -99.7,
    "points": -8,
    "estime": false,
+   "sets": [
+    [
+     8,
+     11
+    ],
+    [
+     7,
+     11
+    ],
+    [
+     11,
+     9
+    ],
+    [
+     8,
+     11
+    ]
+   ],
+   "setsScore": "1-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": true
@@ -19698,6 +29175,25 @@ window.PP_DATA = {
    "ecart": -136.5,
    "points": 4,
    "estime": false,
+   "sets": [
+    [
+     7,
+     11
+    ],
+    [
+     11,
+     5
+    ],
+    [
+     11,
+     8
+    ],
+    [
+     11,
+     3
+    ]
+   ],
+   "setsScore": "3-1",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -19713,6 +29209,29 @@ window.PP_DATA = {
    "ecart": 69.5,
    "points": 8,
    "estime": false,
+   "sets": [
+    [
+     5,
+     11
+    ],
+    [
+     11,
+     2
+    ],
+    [
+     6,
+     11
+    ],
+    [
+     11,
+     4
+    ],
+    [
+     11,
+     5
+    ]
+   ],
+   "setsScore": "3-2",
    "resultat": "V",
    "perf": true,
    "contrePerf": false
@@ -19728,6 +29247,25 @@ window.PP_DATA = {
    "ecart": 105,
    "points": -4,
    "estime": false,
+   "sets": [
+    [
+     7,
+     11
+    ],
+    [
+     11,
+     9
+    ],
+    [
+     13,
+     15
+    ],
+    [
+     3,
+     11
+    ]
+   ],
+   "setsScore": "1-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -19743,6 +29281,21 @@ window.PP_DATA = {
    "ecart": -190.7,
    "points": 3,
    "estime": false,
+   "sets": [
+    [
+     11,
+     2
+    ],
+    [
+     11,
+     6
+    ],
+    [
+     11,
+     3
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -19758,6 +29311,29 @@ window.PP_DATA = {
    "ecart": -91.5,
    "points": -6,
    "estime": false,
+   "sets": [
+    [
+     5,
+     11
+    ],
+    [
+     9,
+     11
+    ],
+    [
+     12,
+     10
+    ],
+    [
+     11,
+     9
+    ],
+    [
+     13,
+     15
+    ]
+   ],
+   "setsScore": "2-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": true
@@ -19773,6 +29349,21 @@ window.PP_DATA = {
    "ecart": -115.2,
    "points": 4,
    "estime": false,
+   "sets": [
+    [
+     11,
+     7
+    ],
+    [
+     11,
+     2
+    ],
+    [
+     11,
+     4
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -19788,6 +29379,21 @@ window.PP_DATA = {
    "ecart": -120,
    "points": 5,
    "estime": false,
+   "sets": [
+    [
+     11,
+     1
+    ],
+    [
+     14,
+     12
+    ],
+    [
+     11,
+     7
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -19803,6 +29409,29 @@ window.PP_DATA = {
    "ecart": 63.5,
    "points": -4,
    "estime": false,
+   "sets": [
+    [
+     11,
+     8
+    ],
+    [
+     8,
+     11
+    ],
+    [
+     11,
+     7
+    ],
+    [
+     9,
+     11
+    ],
+    [
+     9,
+     11
+    ]
+   ],
+   "setsScore": "2-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -19818,6 +29447,25 @@ window.PP_DATA = {
    "ecart": -83,
    "points": 5.5,
    "estime": false,
+   "sets": [
+    [
+     11,
+     8
+    ],
+    [
+     7,
+     11
+    ],
+    [
+     12,
+     10
+    ],
+    [
+     11,
+     3
+    ]
+   ],
+   "setsScore": "3-1",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -19833,6 +29481,21 @@ window.PP_DATA = {
    "ecart": 22.8,
    "points": -5,
    "estime": false,
+   "sets": [
+    [
+     8,
+     11
+    ],
+    [
+     8,
+     11
+    ],
+    [
+     8,
+     11
+    ]
+   ],
+   "setsScore": "0-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -19848,6 +29511,21 @@ window.PP_DATA = {
    "ecart": -128.5,
    "points": 5.5,
    "estime": false,
+   "sets": [
+    [
+     11,
+     6
+    ],
+    [
+     11,
+     5
+    ],
+    [
+     11,
+     9
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -19863,6 +29541,25 @@ window.PP_DATA = {
    "ecart": -74.5,
    "points": 6,
    "estime": false,
+   "sets": [
+    [
+     11,
+     4
+    ],
+    [
+     11,
+     6
+    ],
+    [
+     8,
+     11
+    ],
+    [
+     11,
+     7
+    ]
+   ],
+   "setsScore": "3-1",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -19878,6 +29575,21 @@ window.PP_DATA = {
    "ecart": -91.7,
    "points": 4,
    "estime": false,
+   "sets": [
+    [
+     11,
+     5
+    ],
+    [
+     11,
+     6
+    ],
+    [
+     11,
+     8
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -19893,6 +29605,25 @@ window.PP_DATA = {
    "ecart": 31.5,
    "points": 8,
    "estime": false,
+   "sets": [
+    [
+     11,
+     9
+    ],
+    [
+     9,
+     11
+    ],
+    [
+     12,
+     10
+    ],
+    [
+     13,
+     11
+    ]
+   ],
+   "setsScore": "3-1",
    "resultat": "V",
    "perf": true,
    "contrePerf": false
@@ -19908,6 +29639,21 @@ window.PP_DATA = {
    "ecart": -115,
    "points": 5.5,
    "estime": false,
+   "sets": [
+    [
+     11,
+     9
+    ],
+    [
+     11,
+     6
+    ],
+    [
+     12,
+     10
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -19923,6 +29669,21 @@ window.PP_DATA = {
    "ecart": -88,
    "points": 6,
    "estime": false,
+   "sets": [
+    [
+     11,
+     5
+    ],
+    [
+     11,
+     5
+    ],
+    [
+     11,
+     5
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -19938,6 +29699,21 @@ window.PP_DATA = {
    "ecart": -378,
    "points": 1,
    "estime": false,
+   "sets": [
+    [
+     11,
+     4
+    ],
+    [
+     11,
+     7
+    ],
+    [
+     11,
+     2
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -19953,6 +29729,21 @@ window.PP_DATA = {
    "ecart": -439.5,
    "points": 0.5,
    "estime": false,
+   "sets": [
+    [
+     11,
+     4
+    ],
+    [
+     11,
+     5
+    ],
+    [
+     11,
+     3
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -19968,6 +29759,29 @@ window.PP_DATA = {
    "ecart": -22.7,
    "points": -5,
    "estime": false,
+   "sets": [
+    [
+     11,
+     7
+    ],
+    [
+     11,
+     7
+    ],
+    [
+     5,
+     11
+    ],
+    [
+     7,
+     11
+    ],
+    [
+     11,
+     13
+    ]
+   ],
+   "setsScore": "2-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": true
@@ -19983,6 +29797,21 @@ window.PP_DATA = {
    "ecart": -406.5,
    "points": 1,
    "estime": false,
+   "sets": [
+    [
+     11,
+     4
+    ],
+    [
+     11,
+     6
+    ],
+    [
+     11,
+     8
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -19998,6 +29827,25 @@ window.PP_DATA = {
    "ecart": -198.5,
    "points": 3,
    "estime": false,
+   "sets": [
+    [
+     14,
+     12
+    ],
+    [
+     12,
+     14
+    ],
+    [
+     11,
+     8
+    ],
+    [
+     11,
+     4
+    ]
+   ],
+   "setsScore": "3-1",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -20012,7 +29860,22 @@ window.PP_DATA = {
    "pointsAdv": 691.5,
    "ecart": -641.5,
    "points": 0,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     5
+    ],
+    [
+     11,
+     3
+    ],
+    [
+     11,
+     4
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -20028,6 +29891,25 @@ window.PP_DATA = {
    "ecart": -202.2,
    "points": 3,
    "estime": false,
+   "sets": [
+    [
+     11,
+     4
+    ],
+    [
+     11,
+     8
+    ],
+    [
+     8,
+     11
+    ],
+    [
+     11,
+     9
+    ]
+   ],
+   "setsScore": "3-1",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -20043,6 +29925,21 @@ window.PP_DATA = {
    "ecart": -204.5,
    "points": 3,
    "estime": false,
+   "sets": [
+    [
+     11,
+     5
+    ],
+    [
+     13,
+     11
+    ],
+    [
+     11,
+     7
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -20058,6 +29955,25 @@ window.PP_DATA = {
    "ecart": -383,
    "points": 1,
    "estime": false,
+   "sets": [
+    [
+     12,
+     10
+    ],
+    [
+     8,
+     11
+    ],
+    [
+     11,
+     6
+    ],
+    [
+     11,
+     9
+    ]
+   ],
+   "setsScore": "3-1",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -20073,6 +29989,21 @@ window.PP_DATA = {
    "ecart": -457,
    "points": 0.5,
    "estime": false,
+   "sets": [
+    [
+     11,
+     8
+    ],
+    [
+     11,
+     6
+    ],
+    [
+     11,
+     8
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -20088,6 +30019,21 @@ window.PP_DATA = {
    "ecart": -434.5,
    "points": 0.5,
    "estime": false,
+   "sets": [
+    [
+     11,
+     3
+    ],
+    [
+     11,
+     4
+    ],
+    [
+     11,
+     7
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -20103,6 +30049,25 @@ window.PP_DATA = {
    "ecart": 27.8,
    "points": 8,
    "estime": false,
+   "sets": [
+    [
+     11,
+     7
+    ],
+    [
+     7,
+     11
+    ],
+    [
+     11,
+     7
+    ],
+    [
+     13,
+     11
+    ]
+   ],
+   "setsScore": "3-1",
    "resultat": "V",
    "perf": true,
    "contrePerf": false
@@ -20118,6 +30083,8 @@ window.PP_DATA = {
    "ecart": 146.3,
    "points": -2.25,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -20133,6 +30100,8 @@ window.PP_DATA = {
    "ecart": 68.5,
    "points": 6,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": true,
    "contrePerf": false
@@ -20148,6 +30117,8 @@ window.PP_DATA = {
    "ecart": 153.8,
    "points": -1.5,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -20163,6 +30134,8 @@ window.PP_DATA = {
    "ecart": 208.5,
    "points": -2.25,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -20177,7 +30150,9 @@ window.PP_DATA = {
    "pointsAdv": 1355.629882813,
    "ecart": 456.9,
    "points": 0,
-   "estime": true,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -20193,6 +30168,8 @@ window.PP_DATA = {
    "ecart": 271.6,
    "points": -1.5,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -20208,6 +30185,8 @@ window.PP_DATA = {
    "ecart": 140.3,
    "points": -1.5,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -20223,6 +30202,21 @@ window.PP_DATA = {
    "ecart": 79.5,
    "points": -4,
    "estime": false,
+   "sets": [
+    [
+     6,
+     11
+    ],
+    [
+     11,
+     13
+    ],
+    [
+     6,
+     11
+    ]
+   ],
+   "setsScore": "0-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -20238,6 +30232,25 @@ window.PP_DATA = {
    "ecart": 61,
    "points": -4,
    "estime": false,
+   "sets": [
+    [
+     6,
+     11
+    ],
+    [
+     7,
+     11
+    ],
+    [
+     11,
+     9
+    ],
+    [
+     7,
+     11
+    ]
+   ],
+   "setsScore": "1-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -20253,6 +30266,21 @@ window.PP_DATA = {
    "ecart": 122,
    "points": -4,
    "estime": false,
+   "sets": [
+    [
+     4,
+     11
+    ],
+    [
+     1,
+     11
+    ],
+    [
+     8,
+     11
+    ]
+   ],
+   "setsScore": "0-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -20268,6 +30296,21 @@ window.PP_DATA = {
    "ecart": 172.5,
    "points": -2,
    "estime": false,
+   "sets": [
+    [
+     3,
+     11
+    ],
+    [
+     3,
+     11
+    ],
+    [
+     9,
+     11
+    ]
+   ],
+   "setsScore": "0-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -20283,6 +30326,29 @@ window.PP_DATA = {
    "ecart": 31,
    "points": 6,
    "estime": false,
+   "sets": [
+    [
+     11,
+     5
+    ],
+    [
+     6,
+     11
+    ],
+    [
+     11,
+     9
+    ],
+    [
+     7,
+     11
+    ],
+    [
+     11,
+     8
+    ]
+   ],
+   "setsScore": "3-2",
    "resultat": "V",
    "perf": true,
    "contrePerf": false
@@ -20298,6 +30364,29 @@ window.PP_DATA = {
    "ecart": -16.5,
    "points": 6,
    "estime": false,
+   "sets": [
+    [
+     8,
+     11
+    ],
+    [
+     11,
+     8
+    ],
+    [
+     11,
+     3
+    ],
+    [
+     8,
+     11
+    ],
+    [
+     11,
+     4
+    ]
+   ],
+   "setsScore": "3-2",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -20313,6 +30402,25 @@ window.PP_DATA = {
    "ecart": 170.5,
    "points": 10,
    "estime": false,
+   "sets": [
+    [
+     10,
+     12
+    ],
+    [
+     12,
+     10
+    ],
+    [
+     11,
+     6
+    ],
+    [
+     11,
+     9
+    ]
+   ],
+   "setsScore": "3-1",
    "resultat": "V",
    "perf": true,
    "contrePerf": false
@@ -20328,6 +30436,29 @@ window.PP_DATA = {
    "ecart": 250,
    "points": -1,
    "estime": false,
+   "sets": [
+    [
+     11,
+     5
+    ],
+    [
+     5,
+     11
+    ],
+    [
+     11,
+     6
+    ],
+    [
+     9,
+     11
+    ],
+    [
+     10,
+     12
+    ]
+   ],
+   "setsScore": "2-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -20343,6 +30474,21 @@ window.PP_DATA = {
    "ecart": -154,
    "points": 4,
    "estime": false,
+   "sets": [
+    [
+     11,
+     8
+    ],
+    [
+     11,
+     6
+    ],
+    [
+     11,
+     8
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -20358,6 +30504,21 @@ window.PP_DATA = {
    "ecart": 168.5,
    "points": -3,
    "estime": false,
+   "sets": [
+    [
+     8,
+     11
+    ],
+    [
+     8,
+     11
+    ],
+    [
+     4,
+     11
+    ]
+   ],
+   "setsScore": "0-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -20373,6 +30534,21 @@ window.PP_DATA = {
    "ecart": 294.5,
    "points": -1,
    "estime": false,
+   "sets": [
+    [
+     9,
+     11
+    ],
+    [
+     5,
+     11
+    ],
+    [
+     6,
+     11
+    ]
+   ],
+   "setsScore": "0-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -20388,6 +30564,29 @@ window.PP_DATA = {
    "ecart": 126,
    "points": -3,
    "estime": false,
+   "sets": [
+    [
+     13,
+     11
+    ],
+    [
+     11,
+     7
+    ],
+    [
+     5,
+     11
+    ],
+    [
+     9,
+     11
+    ],
+    [
+     7,
+     11
+    ]
+   ],
+   "setsScore": "2-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -20403,6 +30602,21 @@ window.PP_DATA = {
    "ecart": -83.5,
    "points": 5.5,
    "estime": false,
+   "sets": [
+    [
+     11,
+     3
+    ],
+    [
+     11,
+     4
+    ],
+    [
+     13,
+     11
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -20418,6 +30632,21 @@ window.PP_DATA = {
    "ecart": -95.5,
    "points": 4,
    "estime": false,
+   "sets": [
+    [
+     12,
+     10
+    ],
+    [
+     11,
+     9
+    ],
+    [
+     15,
+     13
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -20432,7 +30661,22 @@ window.PP_DATA = {
    "pointsAdv": 795.5,
    "ecart": -537.5,
    "points": 0,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     4
+    ],
+    [
+     11,
+     3
+    ],
+    [
+     11,
+     7
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -20448,6 +30692,21 @@ window.PP_DATA = {
    "ecart": -288,
    "points": 1,
    "estime": false,
+   "sets": [
+    [
+     11,
+     5
+    ],
+    [
+     11,
+     9
+    ],
+    [
+     11,
+     8
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -20463,6 +30722,21 @@ window.PP_DATA = {
    "ecart": -412.5,
    "points": 0.5,
    "estime": false,
+   "sets": [
+    [
+     11,
+     5
+    ],
+    [
+     11,
+     3
+    ],
+    [
+     11,
+     6
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -20478,6 +30752,29 @@ window.PP_DATA = {
    "ecart": -231.5,
    "points": -12.5,
    "estime": false,
+   "sets": [
+    [
+     5,
+     11
+    ],
+    [
+     5,
+     11
+    ],
+    [
+     11,
+     9
+    ],
+    [
+     11,
+     6
+    ],
+    [
+     3,
+     11
+    ]
+   ],
+   "setsScore": "2-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": true
@@ -20493,6 +30790,29 @@ window.PP_DATA = {
    "ecart": -208.5,
    "points": 3,
    "estime": false,
+   "sets": [
+    [
+     5,
+     11
+    ],
+    [
+     8,
+     11
+    ],
+    [
+     11,
+     9
+    ],
+    [
+     11,
+     5
+    ],
+    [
+     11,
+     1
+    ]
+   ],
+   "setsScore": "3-2",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -20508,6 +30828,21 @@ window.PP_DATA = {
    "ecart": -152,
    "points": 4,
    "estime": false,
+   "sets": [
+    [
+     11,
+     3
+    ],
+    [
+     11,
+     9
+    ],
+    [
+     11,
+     6
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -20523,6 +30858,25 @@ window.PP_DATA = {
    "ecart": -154,
    "points": -10,
    "estime": false,
+   "sets": [
+    [
+     13,
+     11
+    ],
+    [
+     8,
+     11
+    ],
+    [
+     6,
+     11
+    ],
+    [
+     11,
+     13
+    ]
+   ],
+   "setsScore": "1-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": true
@@ -20536,8 +30890,23 @@ window.PP_DATA = {
    "clubAdv": "Club Pongiste Nieulais",
    "pointsAdv": 843,
    "ecart": -490,
-   "points": 0.5,
-   "estime": true,
+   "points": 0,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     7
+    ],
+    [
+     11,
+     2
+    ],
+    [
+     11,
+     5
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -20553,6 +30922,25 @@ window.PP_DATA = {
    "ecart": -25,
    "points": 6,
    "estime": false,
+   "sets": [
+    [
+     11,
+     9
+    ],
+    [
+     8,
+     11
+    ],
+    [
+     11,
+     6
+    ],
+    [
+     11,
+     6
+    ]
+   ],
+   "setsScore": "3-1",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -20568,6 +30956,21 @@ window.PP_DATA = {
    "ecart": -335.5,
    "points": 1,
    "estime": false,
+   "sets": [
+    [
+     11,
+     5
+    ],
+    [
+     11,
+     6
+    ],
+    [
+     11,
+     7
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -20583,6 +30986,21 @@ window.PP_DATA = {
    "ecart": -119.2,
    "points": 5,
    "estime": false,
+   "sets": [
+    [
+     11,
+     6
+    ],
+    [
+     11,
+     6
+    ],
+    [
+     11,
+     8
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -20598,6 +31016,21 @@ window.PP_DATA = {
    "ecart": -103.5,
    "points": -8,
    "estime": false,
+   "sets": [
+    [
+     10,
+     12
+    ],
+    [
+     9,
+     11
+    ],
+    [
+     5,
+     11
+    ]
+   ],
+   "setsScore": "0-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": true
@@ -20613,6 +31046,21 @@ window.PP_DATA = {
    "ecart": 365.5,
    "points": -0.5,
    "estime": false,
+   "sets": [
+    [
+     9,
+     11
+    ],
+    [
+     5,
+     11
+    ],
+    [
+     9,
+     11
+    ]
+   ],
+   "setsScore": "0-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -20628,6 +31076,21 @@ window.PP_DATA = {
    "ecart": -195,
    "points": 3,
    "estime": false,
+   "sets": [
+    [
+     11,
+     5
+    ],
+    [
+     11,
+     3
+    ],
+    [
+     11,
+     7
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -20643,6 +31106,25 @@ window.PP_DATA = {
    "ecart": -16,
    "points": -5,
    "estime": false,
+   "sets": [
+    [
+     11,
+     9
+    ],
+    [
+     8,
+     11
+    ],
+    [
+     2,
+     11
+    ],
+    [
+     8,
+     11
+    ]
+   ],
+   "setsScore": "1-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": true
@@ -20658,6 +31140,25 @@ window.PP_DATA = {
    "ecart": -172,
    "points": 3,
    "estime": false,
+   "sets": [
+    [
+     11,
+     4
+    ],
+    [
+     8,
+     11
+    ],
+    [
+     11,
+     8
+    ],
+    [
+     11,
+     8
+    ]
+   ],
+   "setsScore": "3-1",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -20673,6 +31174,25 @@ window.PP_DATA = {
    "ecart": 262.3,
    "points": -1,
    "estime": false,
+   "sets": [
+    [
+     11,
+     9
+    ],
+    [
+     8,
+     11
+    ],
+    [
+     8,
+     11
+    ],
+    [
+     10,
+     12
+    ]
+   ],
+   "setsScore": "1-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -20688,6 +31208,21 @@ window.PP_DATA = {
    "ecart": -126.5,
    "points": 4,
    "estime": false,
+   "sets": [
+    [
+     11,
+     5
+    ],
+    [
+     11,
+     5
+    ],
+    [
+     11,
+     3
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -20703,6 +31238,21 @@ window.PP_DATA = {
    "ecart": -197.5,
    "points": 3,
    "estime": false,
+   "sets": [
+    [
+     11,
+     6
+    ],
+    [
+     11,
+     7
+    ],
+    [
+     11,
+     8
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -20718,6 +31268,21 @@ window.PP_DATA = {
    "ecart": 9.5,
    "points": 6,
    "estime": false,
+   "sets": [
+    [
+     11,
+     8
+    ],
+    [
+     14,
+     12
+    ],
+    [
+     11,
+     7
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": true,
    "contrePerf": false
@@ -20733,6 +31298,29 @@ window.PP_DATA = {
    "ecart": -25.2,
    "points": -5,
    "estime": false,
+   "sets": [
+    [
+     9,
+     11
+    ],
+    [
+     13,
+     11
+    ],
+    [
+     7,
+     11
+    ],
+    [
+     11,
+     7
+    ],
+    [
+     8,
+     11
+    ]
+   ],
+   "setsScore": "2-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": true
@@ -20748,6 +31336,25 @@ window.PP_DATA = {
    "ecart": 161,
    "points": -2,
    "estime": false,
+   "sets": [
+    [
+     5,
+     11
+    ],
+    [
+     9,
+     11
+    ],
+    [
+     11,
+     9
+    ],
+    [
+     4,
+     11
+    ]
+   ],
+   "setsScore": "1-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -20763,6 +31370,29 @@ window.PP_DATA = {
    "ecart": -57.5,
    "points": 5,
    "estime": false,
+   "sets": [
+    [
+     8,
+     11
+    ],
+    [
+     6,
+     11
+    ],
+    [
+     11,
+     8
+    ],
+    [
+     11,
+     6
+    ],
+    [
+     12,
+     10
+    ]
+   ],
+   "setsScore": "3-2",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -20778,6 +31408,21 @@ window.PP_DATA = {
    "ecart": -230,
    "points": 2,
    "estime": false,
+   "sets": [
+    [
+     12,
+     10
+    ],
+    [
+     11,
+     6
+    ],
+    [
+     11,
+     6
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -20793,6 +31438,29 @@ window.PP_DATA = {
    "ecart": 113,
    "points": 10,
    "estime": false,
+   "sets": [
+    [
+     11,
+     6
+    ],
+    [
+     13,
+     11
+    ],
+    [
+     5,
+     11
+    ],
+    [
+     9,
+     11
+    ],
+    [
+     11,
+     8
+    ]
+   ],
+   "setsScore": "3-2",
    "resultat": "V",
    "perf": true,
    "contrePerf": false
@@ -20808,6 +31476,21 @@ window.PP_DATA = {
    "ecart": -246,
    "points": 2,
    "estime": false,
+   "sets": [
+    [
+     13,
+     11
+    ],
+    [
+     11,
+     2
+    ],
+    [
+     11,
+     7
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -20823,6 +31506,29 @@ window.PP_DATA = {
    "ecart": -16.5,
    "points": 7,
    "estime": false,
+   "sets": [
+    [
+     8,
+     11
+    ],
+    [
+     9,
+     11
+    ],
+    [
+     12,
+     10
+    ],
+    [
+     13,
+     11
+    ],
+    [
+     13,
+     11
+    ]
+   ],
+   "setsScore": "3-2",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -20838,6 +31544,21 @@ window.PP_DATA = {
    "ecart": -155,
    "points": 3,
    "estime": false,
+   "sets": [
+    [
+     11,
+     2
+    ],
+    [
+     11,
+     9
+    ],
+    [
+     12,
+     10
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -20853,6 +31574,25 @@ window.PP_DATA = {
    "ecart": 72,
    "points": -4.5,
    "estime": false,
+   "sets": [
+    [
+     8,
+     11
+    ],
+    [
+     8,
+     11
+    ],
+    [
+     13,
+     11
+    ],
+    [
+     5,
+     11
+    ]
+   ],
+   "setsScore": "1-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -20868,6 +31608,21 @@ window.PP_DATA = {
    "ecart": -321,
    "points": 1,
    "estime": false,
+   "sets": [
+    [
+     11,
+     2
+    ],
+    [
+     11,
+     0
+    ],
+    [
+     11,
+     9
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -20883,6 +31638,25 @@ window.PP_DATA = {
    "ecart": -147,
    "points": -10,
    "estime": false,
+   "sets": [
+    [
+     11,
+     9
+    ],
+    [
+     9,
+     11
+    ],
+    [
+     9,
+     11
+    ],
+    [
+     7,
+     11
+    ]
+   ],
+   "setsScore": "1-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": true
@@ -20898,6 +31672,21 @@ window.PP_DATA = {
    "ecart": -24.5,
    "points": 7,
    "estime": false,
+   "sets": [
+    [
+     11,
+     7
+    ],
+    [
+     11,
+     9
+    ],
+    [
+     11,
+     7
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -20913,6 +31702,21 @@ window.PP_DATA = {
    "ecart": -140.5,
    "points": 3,
    "estime": false,
+   "sets": [
+    [
+     11,
+     9
+    ],
+    [
+     11,
+     8
+    ],
+    [
+     11,
+     8
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -20928,6 +31732,21 @@ window.PP_DATA = {
    "ecart": -108.5,
    "points": -8,
    "estime": false,
+   "sets": [
+    [
+     7,
+     11
+    ],
+    [
+     8,
+     11
+    ],
+    [
+     11,
+     13
+    ]
+   ],
+   "setsScore": "0-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": true
@@ -20943,6 +31762,25 @@ window.PP_DATA = {
    "ecart": -326.7,
    "points": 1,
    "estime": false,
+   "sets": [
+    [
+     8,
+     11
+    ],
+    [
+     11,
+     5
+    ],
+    [
+     11,
+     8
+    ],
+    [
+     11,
+     7
+    ]
+   ],
+   "setsScore": "3-1",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -20958,6 +31796,21 @@ window.PP_DATA = {
    "ecart": -542,
    "points": 0.5,
    "estime": false,
+   "sets": [
+    [
+     11,
+     3
+    ],
+    [
+     11,
+     8
+    ],
+    [
+     11,
+     4
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -20973,6 +31826,25 @@ window.PP_DATA = {
    "ecart": -194.2,
    "points": 3,
    "estime": false,
+   "sets": [
+    [
+     13,
+     11
+    ],
+    [
+     12,
+     10
+    ],
+    [
+     8,
+     11
+    ],
+    [
+     11,
+     4
+    ]
+   ],
+   "setsScore": "3-1",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -20988,6 +31860,25 @@ window.PP_DATA = {
    "ecart": -289.7,
    "points": 2,
    "estime": false,
+   "sets": [
+    [
+     12,
+     10
+    ],
+    [
+     11,
+     9
+    ],
+    [
+     7,
+     11
+    ],
+    [
+     11,
+     6
+    ]
+   ],
+   "setsScore": "3-1",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -21003,6 +31894,25 @@ window.PP_DATA = {
    "ecart": 0.3,
    "points": 7,
    "estime": false,
+   "sets": [
+    [
+     11,
+     5
+    ],
+    [
+     8,
+     11
+    ],
+    [
+     11,
+     7
+    ],
+    [
+     11,
+     6
+    ]
+   ],
+   "setsScore": "3-1",
    "resultat": "V",
    "perf": true,
    "contrePerf": false
@@ -21018,6 +31928,21 @@ window.PP_DATA = {
    "ecart": -521.5,
    "points": 0.5,
    "estime": false,
+   "sets": [
+    [
+     11,
+     6
+    ],
+    [
+     11,
+     6
+    ],
+    [
+     11,
+     3
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -21032,7 +31957,26 @@ window.PP_DATA = {
    "pointsAdv": 572,
    "ecart": -521.2,
    "points": 0,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     4
+    ],
+    [
+     7,
+     11
+    ],
+    [
+     11,
+     6
+    ],
+    [
+     11,
+     4
+    ]
+   ],
+   "setsScore": "3-1",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -21048,6 +31992,21 @@ window.PP_DATA = {
    "ecart": -310.2,
    "points": 2,
    "estime": false,
+   "sets": [
+    [
+     11,
+     3
+    ],
+    [
+     11,
+     8
+    ],
+    [
+     11,
+     5
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -21063,6 +32022,21 @@ window.PP_DATA = {
    "ecart": -291.7,
    "points": 2,
    "estime": false,
+   "sets": [
+    [
+     11,
+     6
+    ],
+    [
+     11,
+     6
+    ],
+    [
+     11,
+     3
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -21078,6 +32052,25 @@ window.PP_DATA = {
    "ecart": -229.5,
    "points": 4,
    "estime": false,
+   "sets": [
+    [
+     8,
+     11
+    ],
+    [
+     11,
+     4
+    ],
+    [
+     11,
+     5
+    ],
+    [
+     11,
+     6
+    ]
+   ],
+   "setsScore": "3-1",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -21092,7 +32085,22 @@ window.PP_DATA = {
    "pointsAdv": 572,
    "ecart": -577,
    "points": 0,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     11,
+     2
+    ],
+    [
+     11,
+     4
+    ],
+    [
+     11,
+     6
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -21108,6 +32116,21 @@ window.PP_DATA = {
    "ecart": -254.5,
    "points": 2,
    "estime": false,
+   "sets": [
+    [
+     11,
+     4
+    ],
+    [
+     11,
+     8
+    ],
+    [
+     11,
+     3
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -21122,7 +32145,22 @@ window.PP_DATA = {
    "pointsAdv": 1021.5,
    "ecart": 408,
    "points": 0,
-   "estime": true,
+   "estime": false,
+   "sets": [
+    [
+     5,
+     11
+    ],
+    [
+     7,
+     11
+    ],
+    [
+     8,
+     11
+    ]
+   ],
+   "setsScore": "0-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -21138,6 +32176,25 @@ window.PP_DATA = {
    "ecart": 199.8,
    "points": -2,
    "estime": false,
+   "sets": [
+    [
+     9,
+     11
+    ],
+    [
+     8,
+     11
+    ],
+    [
+     15,
+     13
+    ],
+    [
+     10,
+     12
+    ]
+   ],
+   "setsScore": "1-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -21153,6 +32210,21 @@ window.PP_DATA = {
    "ecart": -89.5,
    "points": 5.5,
    "estime": false,
+   "sets": [
+    [
+     11,
+     8
+    ],
+    [
+     11,
+     9
+    ],
+    [
+     11,
+     5
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -21168,6 +32240,29 @@ window.PP_DATA = {
    "ecart": 197.5,
    "points": -2,
    "estime": false,
+   "sets": [
+    [
+     12,
+     10
+    ],
+    [
+     10,
+     12
+    ],
+    [
+     11,
+     7
+    ],
+    [
+     5,
+     11
+    ],
+    [
+     7,
+     11
+    ]
+   ],
+   "setsScore": "2-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -21183,6 +32278,21 @@ window.PP_DATA = {
    "ecart": -69.5,
    "points": 6,
    "estime": false,
+   "sets": [
+    [
+     11,
+     8
+    ],
+    [
+     11,
+     5
+    ],
+    [
+     13,
+     11
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -21198,6 +32308,25 @@ window.PP_DATA = {
    "ecart": 317.5,
    "points": -0.5,
    "estime": false,
+   "sets": [
+    [
+     11,
+     7
+    ],
+    [
+     8,
+     11
+    ],
+    [
+     4,
+     11
+    ],
+    [
+     8,
+     11
+    ]
+   ],
+   "setsScore": "1-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -21213,6 +32342,21 @@ window.PP_DATA = {
    "ecart": 388,
    "points": -0.5,
    "estime": false,
+   "sets": [
+    [
+     8,
+     11
+    ],
+    [
+     4,
+     11
+    ],
+    [
+     5,
+     11
+    ]
+   ],
+   "setsScore": "0-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -21228,6 +32372,21 @@ window.PP_DATA = {
    "ecart": 79.8,
    "points": 7,
    "estime": false,
+   "sets": [
+    [
+     11,
+     7
+    ],
+    [
+     11,
+     9
+    ],
+    [
+     11,
+     4
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": true,
    "contrePerf": false
@@ -21243,6 +32402,29 @@ window.PP_DATA = {
    "ecart": 212.5,
    "points": -1,
    "estime": false,
+   "sets": [
+    [
+     11,
+     9
+    ],
+    [
+     7,
+     11
+    ],
+    [
+     4,
+     11
+    ],
+    [
+     11,
+     4
+    ],
+    [
+     7,
+     11
+    ]
+   ],
+   "setsScore": "2-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -21258,6 +32440,21 @@ window.PP_DATA = {
    "ecart": 35.5,
    "points": 8,
    "estime": false,
+   "sets": [
+    [
+     11,
+     8
+    ],
+    [
+     11,
+     8
+    ],
+    [
+     11,
+     3
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": true,
    "contrePerf": false
@@ -21273,6 +32470,25 @@ window.PP_DATA = {
    "ecart": 395.3,
    "points": -0.5,
    "estime": false,
+   "sets": [
+    [
+     7,
+     11
+    ],
+    [
+     6,
+     11
+    ],
+    [
+     11,
+     6
+    ],
+    [
+     4,
+     11
+    ]
+   ],
+   "setsScore": "1-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -21288,6 +32504,21 @@ window.PP_DATA = {
    "ecart": 72.5,
    "points": -4.5,
    "estime": false,
+   "sets": [
+    [
+     8,
+     11
+    ],
+    [
+     8,
+     11
+    ],
+    [
+     7,
+     11
+    ]
+   ],
+   "setsScore": "0-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -21303,6 +32534,21 @@ window.PP_DATA = {
    "ecart": -108.5,
    "points": 5,
    "estime": false,
+   "sets": [
+    [
+     11,
+     9
+    ],
+    [
+     11,
+     6
+    ],
+    [
+     11,
+     6
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -21318,6 +32564,29 @@ window.PP_DATA = {
    "ecart": -32.1,
    "points": -10,
    "estime": false,
+   "sets": [
+    [
+     11,
+     9
+    ],
+    [
+     7,
+     11
+    ],
+    [
+     11,
+     7
+    ],
+    [
+     11,
+     13
+    ],
+    [
+     2,
+     11
+    ]
+   ],
+   "setsScore": "2-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": true
@@ -21333,6 +32602,21 @@ window.PP_DATA = {
    "ecart": -71.5,
    "points": -7,
    "estime": false,
+   "sets": [
+    [
+     7,
+     11
+    ],
+    [
+     6,
+     11
+    ],
+    [
+     9,
+     11
+    ]
+   ],
+   "setsScore": "0-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": true
@@ -21348,6 +32632,25 @@ window.PP_DATA = {
    "ecart": 164.9,
    "points": -3,
    "estime": false,
+   "sets": [
+    [
+     11,
+     6
+    ],
+    [
+     7,
+     11
+    ],
+    [
+     5,
+     11
+    ],
+    [
+     6,
+     11
+    ]
+   ],
+   "setsScore": "1-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -21363,6 +32666,25 @@ window.PP_DATA = {
    "ecart": -55,
    "points": 6,
    "estime": false,
+   "sets": [
+    [
+     5,
+     11
+    ],
+    [
+     11,
+     5
+    ],
+    [
+     11,
+     3
+    ],
+    [
+     11,
+     8
+    ]
+   ],
+   "setsScore": "3-1",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -21378,6 +32700,29 @@ window.PP_DATA = {
    "ecart": -308.1,
    "points": 0.5,
    "estime": false,
+   "sets": [
+    [
+     11,
+     8
+    ],
+    [
+     11,
+     9
+    ],
+    [
+     4,
+     11
+    ],
+    [
+     7,
+     11
+    ],
+    [
+     14,
+     12
+    ]
+   ],
+   "setsScore": "3-2",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -21393,6 +32738,21 @@ window.PP_DATA = {
    "ecart": -125,
    "points": 4,
    "estime": false,
+   "sets": [
+    [
+     11,
+     4
+    ],
+    [
+     11,
+     4
+    ],
+    [
+     11,
+     7
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -21408,6 +32768,21 @@ window.PP_DATA = {
    "ecart": 440.9,
    "points": -0.5,
    "estime": false,
+   "sets": [
+    [
+     2,
+     11
+    ],
+    [
+     6,
+     11
+    ],
+    [
+     12,
+     14
+    ]
+   ],
+   "setsScore": "0-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -21423,6 +32798,21 @@ window.PP_DATA = {
    "ecart": -164.1,
    "points": 2,
    "estime": false,
+   "sets": [
+    [
+     11,
+     7
+    ],
+    [
+     12,
+     10
+    ],
+    [
+     11,
+     8
+    ]
+   ],
+   "setsScore": "3-0",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -21438,6 +32828,29 @@ window.PP_DATA = {
    "ecart": -199,
    "points": 3,
    "estime": false,
+   "sets": [
+    [
+     11,
+     13
+    ],
+    [
+     11,
+     8
+    ],
+    [
+     13,
+     11
+    ],
+    [
+     6,
+     11
+    ],
+    [
+     11,
+     4
+    ]
+   ],
+   "setsScore": "3-2",
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -21453,6 +32866,29 @@ window.PP_DATA = {
    "ecart": 23.5,
    "points": -5,
    "estime": false,
+   "sets": [
+    [
+     10,
+     12
+    ],
+    [
+     13,
+     11
+    ],
+    [
+     6,
+     11
+    ],
+    [
+     11,
+     9
+    ],
+    [
+     7,
+     11
+    ]
+   ],
+   "setsScore": "2-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -21468,6 +32904,29 @@ window.PP_DATA = {
    "ecart": 292.4,
    "points": -1,
    "estime": false,
+   "sets": [
+    [
+     6,
+     11
+    ],
+    [
+     6,
+     11
+    ],
+    [
+     11,
+     7
+    ],
+    [
+     11,
+     9
+    ],
+    [
+     6,
+     11
+    ]
+   ],
+   "setsScore": "2-3",
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -21482,7 +32941,9 @@ window.PP_DATA = {
    "pointsAdv": 1633.75,
    "ecart": 629.8,
    "points": 0,
-   "estime": true,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -21497,7 +32958,9 @@ window.PP_DATA = {
    "pointsAdv": 1447.879882813,
    "ecart": 443.9,
    "points": 0,
-   "estime": true,
+   "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "D",
    "perf": false,
    "contrePerf": false
@@ -21513,6 +32976,8 @@ window.PP_DATA = {
    "ecart": -175.2,
    "points": 1.5,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -21528,6 +32993,8 @@ window.PP_DATA = {
    "ecart": -271.9,
    "points": 1.5,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -21541,8 +33008,10 @@ window.PP_DATA = {
    "clubAdv": "COQS PEUJARDAIS",
    "pointsAdv": 826.375,
    "ecart": -177.6,
-   "points": 2.25,
+   "points": 2.2,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": false,
    "contrePerf": false
@@ -21558,6 +33027,8 @@ window.PP_DATA = {
    "ecart": 10.4,
    "points": 3,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": true,
    "contrePerf": false
@@ -21571,8 +33042,10 @@ window.PP_DATA = {
    "clubAdv": "Club Pongiste Nieulais",
    "pointsAdv": 1043.5,
    "ecart": 39.5,
-   "points": 5.25,
+   "points": 5.2,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": true,
    "contrePerf": false
@@ -21586,8 +33059,10 @@ window.PP_DATA = {
    "clubAdv": "Marans-Courcon ALTT",
    "pointsAdv": 1046.25,
    "ecart": 42.3,
-   "points": 5.25,
+   "points": 5.2,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": true,
    "contrePerf": false
@@ -21601,8 +33076,10 @@ window.PP_DATA = {
    "clubAdv": "SAINTE-MAURE TENNIS DE TABLE",
    "pointsAdv": 1020,
    "ecart": 16,
-   "points": 5.25,
+   "points": 5.2,
    "estime": false,
+   "sets": null,
+   "setsScore": null,
    "resultat": "V",
    "perf": true,
    "contrePerf": false

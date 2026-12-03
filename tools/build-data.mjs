@@ -83,6 +83,22 @@ const EVENEMENTS = [
   { date: "2027-03-06", dateFin: "2027-03-07", nom: "Critérium Fédéral — Tour 4", type: "Critérium", lieu: "Périgny", salle: "Gymnase du Stade — les autres divisions à Cozes, Saintes et Gémozac" }
 ];
 
+// « 03 -07 09 06 » -> [[11,3],[7,11],[11,9],[11,6]], du point de vue de notre joueur.
+// Le nombre FFTT est le score du perdant du set, signé selon le joueur A de la rencontre.
+function detailEnSets(detail, pov) {
+  const sets = [];
+  for (const t of String(detail).trim().split(/\s+/)) {
+    const negatif = t.startsWith("-");
+    const n = parseInt(t.replace("-", ""), 10);
+    if (!Number.isFinite(n)) continue;
+    const gagnant = n >= 10 ? n + 2 : 11;
+    const jaGagne = !negatif;
+    const nousGagne = pov === "jb" ? !jaGagne : jaGagne;
+    sets.push(nousGagne ? [gagnant, n] : [n, gagnant]);
+  }
+  return sets.length ? sets : null;
+}
+
 /* --------------------------------------------------------------- lecture */
 const aujourdhui = new Date();
 const maj = `${aujourdhui.getFullYear()}-${String(aujourdhui.getMonth() + 1).padStart(2, "0")}-${String(aujourdhui.getDate()).padStart(2, "0")}`;
@@ -210,6 +226,7 @@ const matchs = brut.map((b) => {
   // quand PingPocket n'a pas encore publié le gain du match, on l'estime avec le barème FFTT
   const estime = p.points == null && ecart != null;
   const pointsMatch = p.points != null ? p.points : estime ? pointsEstimes(ecart, victoire, p.coef ?? 1) : null;
+  const sets = p.detail ? detailEnSets(p.detail, p.pov) : null;
 
   return {
     id: String(p.id),
@@ -222,6 +239,8 @@ const matchs = brut.map((b) => {
     ecart,
     points: pointsMatch,
     estime,
+    sets,
+    setsScore: sets ? `${sets.filter((s) => s[0] > s[1]).length}-${sets.filter((s) => s[1] > s[0]).length}` : null,
     resultat: victoire ? "V" : "D",
     perf: ecart != null && victoire && ecart > 0,
     contrePerf: ecart != null && !victoire && ecart < 0

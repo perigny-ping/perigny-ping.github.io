@@ -72,7 +72,19 @@ export function ouvrir(chemin = CHEMIN) {
       licence TEXT PRIMARY KEY,
       raison  TEXT
     );
+
+    CREATE TABLE IF NOT EXISTS rencontres (
+      renc_id TEXT PRIMARY KEY,
+      date    TEXT,
+      maj     TEXT
+    );
   `);
+
+  // Colonnes ajoutées après coup (bases déjà existantes).
+  const colonnes = new Set(db.prepare("PRAGMA table_info(parties)").all().map((c) => c.name));
+  if (!colonnes.has("detail")) db.exec("ALTER TABLE parties ADD COLUMN detail TEXT");
+  if (!colonnes.has("pov")) db.exec("ALTER TABLE parties ADD COLUMN pov TEXT");
+
   return db;
 }
 
@@ -119,6 +131,19 @@ export function upsertAdversaire(db, a) {
      ON CONFLICT(licence) DO UPDATE SET
        nom=excluded.nom, club=excluded.club, points=excluded.points, maj=excluded.maj`
   ).run(a.licence, a.nom, a.club, a.points, maintenant());
+}
+
+// Sets d'une partie : « detail » est la chaîne FFTT, « pov » dit si notre joueur
+// était le joueur A (ja) ou B (jb) de la rencontre.
+export function majSets(db, id, detail, pov) {
+  db.prepare("UPDATE parties SET detail = ?, pov = ? WHERE id = ?").run(detail, pov, id);
+}
+
+export const rencontresFaites = (db) =>
+  new Set(db.prepare("SELECT renc_id FROM rencontres").all().map((r) => r.renc_id));
+
+export function marquerRencontre(db, rencId, date) {
+  db.prepare("INSERT OR REPLACE INTO rencontres (renc_id, date, maj) VALUES (?, ?, ?)").run(rencId, date, maintenant());
 }
 
 export function majMeta(db, cle, valeur) {
