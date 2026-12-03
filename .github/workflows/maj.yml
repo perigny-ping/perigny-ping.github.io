@@ -28,12 +28,13 @@ jobs:
 
       # La base est conservée d'un passage à l'autre : le rafraîchissement reste
       # incrémental (1 appel quand rien n'a changé) et rien n'est perdu en cas d'échec.
+      # v2 : première amorce depuis data/perigny.db présent dans le dépôt.
       - uses: actions/cache@v4
         with:
           path: data
-          key: perigny-db-${{ github.run_id }}
+          key: perigny-db-v2-${{ github.run_id }}
           restore-keys: |
-            perigny-db-
+            perigny-db-v2-
 
       - name: Rafraîchir la base FFTT
         env:
