@@ -249,9 +249,10 @@
     var ms = (matchsParJoueur[id] || []).slice().sort(function (a, b) {
       return a.date === b.date ? 0 : a.date < b.date ? 1 : -1;
     });
-    var v = 0, d = 0, pts = 0, perfs = 0, cp = 0, best = null;
+    var v = 0, d = 0, pts = 0, perfs = 0, cp = 0, best = null, gagnes = 0, cedes = 0;
     ms.forEach(function (m) {
       pts += m.points;
+      if (m.points > 0) gagnes += m.points; else cedes += m.points;
       if (m.resultat === "V") v++; else d++;
       if (m.perf) {
         perfs++;
@@ -286,6 +287,8 @@
       v: v,
       d: d,
       pts: Math.round(pts * 10) / 10,
+      gagnes: Math.round(gagnes * 10) / 10,
+      cedes: Math.round(cedes * 10) / 10,
       perfs: perfs,
       cp: cp,
       best: best,
@@ -704,6 +707,7 @@
 
     html += '<div class="tiles rise-2">';
     html += tile("Points actuels", fp(j.points), "pts", j.pointsMensuels != null ? "points mensuels" : "points officiels");
+    html += tile("Points gagnés", fp(sj.gagnes), "pts", fp(Math.abs(sj.cedes)) + " cédés");
     html += tile("Début de saison", fp(j.pointsOfficiels), "pts", "phase 1");
     html += tile("Progression", signedPts(j.variation), "pts", j.progMensuelle != null ? signedPts(j.progMensuelle) + " ce mois-ci" : "stable");
     html += tile("Matchs joués", sj.n, "", sj.v + " V · " + sj.d + " D");
