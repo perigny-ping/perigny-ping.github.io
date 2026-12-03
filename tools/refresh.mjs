@@ -6,20 +6,20 @@
 // - Un seul appel API suffit quand rien n'a changé.
 //
 // Usage :
-//   node tools/refresh.mjs            rafraîchissement incrémental (par défaut)
-//   node tools/refresh.mjs --complet  tout revérifier
-//   node tools/refresh.mjs --sans-navigateur  ne pas compléter les points de match
+//   node tools/refresh.mjs                    rafraîchissement incrémental (par défaut)
+//   node tools/refresh.mjs --complet          tout revérifier
+//   node tools/refresh.mjs --avec-navigateur  compléter aussi via PingPocket (Chrome)
 
-import { appel, historiqueClassement, listeJoueursClub, parseListe } from "./fftt.mjs";
+import { appel, historiqueClassement, parseListe, partiesMysql } from "./fftt.mjs";
 import {
-  compter, ignorer, lireIgnorees, lireJoueurs, majMeta, ouvrir, upsertAdversaire, upsertHistorique, upsertJoueur, upsertPartie
+  compter, ignorer, lireIgnorees, lireJoueurs, lireMeta, majMeta, ouvrir, upsertAdversaire, upsertHistorique, upsertJoueur, upsertPartie
 } from "./db.mjs";
 
 const CLUB = "10170042";
 const PAUSE_MS = 130;
 const args = process.argv.slice(2);
 const COMPLET = args.includes("--complet");
-const SANS_NAVIGATEUR = args.includes("--sans-navigateur");
+const AVEC_NAVIGATEUR = args.includes("--avec-navigateur");
 
 const pause = (ms = PAUSE_MS) => new Promise((r) => setTimeout(r, ms));
 const nombre = (v) => {
@@ -57,12 +57,17 @@ let appelsApi = 0;
 let nouveauxMatchs = 0;
 let joueursRafraichis = 0;
 
-/* 1. Liste du club (1 appel) ------------------------------------------- */
-let roster;
+/* 1 et 2. Toutes les fiches du club en un appel, puis détection des changements */
+const connus = new Map(lireJoueurs(db).map((j) => [j.licence, j]));
+const ignorees = lireIgnorees(db);
+const aRafraichir = [];
+const actives = [];
+
+let fiches;
 try {
-  roster = await listeJoueursClub(CLUB);
+  fiches = parseListe((await appel("xml_licence_b", { club: CLUB })).texte, "licence");
   appelsApi++;
-  console.log(`→ ${roster.length} licences au club`);
+  console.log(`→ ${fiches.length} licences au club`);
 } catch (e) {
   console.error("ÉCHEC de l'appel à l'API FFTT :", e.message);
   console.error("La base n'a pas été modifiée.");
@@ -70,44 +75,55 @@ try {
   process.exit();
 }
 
-/* 2. Qui doit être rafraîchi ? ------------------------------------------ */
-const connus = new Map(lireJoueurs(db).map((j) => [j.licence, j]));
-const ignorees = lireIgnorees(db);
-const aRafraichir = [];
-for (const r of roster) {
-  if (ignorees.has(String(r.licence))) continue;
-  const c = connus.get(r.licence);
-  const pointApi = nombre(r.points);
-  if (COMPLET || !c || (pointApi != null && c.point !== pointApi)) aRafraichir.push(r.licence);
-}
-console.log(`→ ${aRafraichir.length} fiche(s) à rafraîchir${COMPLET ? " (complet)" : ""}`);
+for (const f of fiches) {
+  const licence = f.licence;
+  if (!licence || ignorees.has(String(licence))) continue;
 
-/* 3. Fiches, historique et matchs --------------------------------------- */
+  if (!["T", "P", "A"].includes(f.type)) {
+    ignorer(db, licence, "licence non renouvelée");
+    continue;
+  }
+
+  const point = nombre(f.point);
+  const pointm = nombre(f.pointm);
+  const avant = connus.get(licence);
+  // les points officiels changent entre deux phases, les mensuels chaque mois
+  const change = !avant || avant.point !== point || avant.pointm !== pointm;
+
+  upsertJoueur(db, {
+    licence,
+    nom: f.nom,
+    prenom: f.prenom,
+    sexe: f.sexe === "F" ? "F" : "H",
+    cat: f.cat,
+    type: f.type,
+    point,
+    pointm,
+    precedent: nombre(f.apointm)
+  });
+  joueursRafraichis++;
+  actives.push(licence);
+
+  if (change || COMPLET) aRafraichir.push(licence);
+}
+
+// Les parties jouées ne modifient pas les points mensuels avant la situation du
+// mois suivant : on repasse donc sur tout le monde une fois par jour pour ne
+// pas attendre. Une passe quotidienne coûte ~2 appels par licencié.
+const aujourdhui = new Date().toISOString().slice(0, 10);
+if (lireMeta(db, "dernierePasseComplete") !== aujourdhui) {
+  for (const licence of actives) if (!aRafraichir.includes(licence)) aRafraichir.push(licence);
+  majMeta(db, "dernierePasseComplete", aujourdhui);
+  console.log("→ passage quotidien : tous les matchs sont revérifiés");
+}
+
+console.log(`→ ${aRafraichir.length} fiche(s) à réinterroger (historique et matchs)${COMPLET ? " — mode complet" : ""}`);
+
+/* 3. Historique et matchs des joueurs concernés ------------------------- */
 const licencesAvecNouveauxMatchs = [];
 
 for (const licence of aRafraichir) {
   try {
-    const f = parseListe((await appel("xml_licence_b", { licence })).texte, "licence")[0];
-    appelsApi++;
-    if (!f || !f.licence) throw new Error("fiche vide");
-    if (!["T", "P", "A"].includes(f.type)) {
-      ignorer(db, licence, "licence non renouvelée");
-      continue;
-    }
-
-    upsertJoueur(db, {
-      licence: f.licence,
-      nom: f.nom,
-      prenom: f.prenom,
-      sexe: f.sexe === "F" ? "F" : "H",
-      cat: f.cat,
-      type: f.type,
-      point: nombre(f.point),
-      pointm: nombre(f.pointm),
-      precedent: nombre(f.apointm)
-    });
-    joueursRafraichis++;
-
     await pause();
     const histo = await historiqueClassement(licence);
     appelsApi++;
@@ -150,17 +166,51 @@ for (const licence of aRafraichir) {
   }
 }
 
-/* 4. Points gagnés par match (PingPocket) pour les matchs incomplets ---- */
+/* 4. Points gagnés par match ---------------------------------------------
+   Source principale : l'API FFTT (xml_partie_mysql -> pointres), exacte.
+   Complément facultatif : PingPocket (--avec-navigateur) pour les parties que
+   la fédération n'a pas encore intégrées au calcul (pointres = 0). */
 const aCompleter = db
   .prepare("SELECT DISTINCT licence FROM parties WHERE points IS NULL")
   .all()
   .map((r) => r.licence);
 
-if (!SANS_NAVIGATEUR && aCompleter.length) {
-  console.log(`→ points de match à compléter pour ${aCompleter.length} joueur(s)…`);
+if (aCompleter.length) console.log(`→ points de match à compléter pour ${aCompleter.length} joueur(s)…`);
+
+for (const licence of aCompleter) {
+  try {
+    await pause();
+    const parties = await partiesMysql(licence);
+    appelsApi++;
+    const enBase = db.prepare("SELECT id, date, adv_licence FROM parties WHERE licence = ? AND points IS NULL").all(licence);
+    const index = new Map();
+    for (const p of enBase) {
+      const cle = `${p.date}|${p.adv_licence}`;
+      if (!index.has(cle)) index.set(cle, []);
+      index.get(cle).push(p.id);
+    }
+    const maj = db.prepare("UPDATE parties SET points = ? WHERE id = ?");
+    for (const m of parties) {
+      if (!m.date || !Number.isFinite(m.pointres) || m.pointres === 0) continue;
+      const id = (index.get(`${m.date}|${m.advlic}`) || []).shift();
+      if (id) {
+        maj.run(m.pointres, id);
+        nouveauxMatchs++;
+      }
+    }
+  } catch (e) {
+    erreurs.push(`points ${licence}: ${e.message}`);
+  }
+}
+
+/* Complément PingPocket, uniquement sur demande (--avec-navigateur) */
+const restants = db.prepare("SELECT DISTINCT licence FROM parties WHERE points IS NULL").all().map((r) => r.licence);
+
+if (AVEC_NAVIGATEUR && restants.length) {
+  console.log(`→ ${restants.length} joueur(s) à compléter via PingPocket…`);
   try {
     const { matchsDePlusieurs } = await import("./pingpocket.mjs");
-    const parJoueur = await matchsDePlusieurs(aCompleter);
+    const parJoueur = await matchsDePlusieurs(restants);
     const maj = db.prepare("UPDATE parties SET points = ? WHERE id = ?");
 
     for (const [licence, matchs] of Object.entries(parJoueur)) {
@@ -175,7 +225,7 @@ if (!SANS_NAVIGATEUR && aCompleter.length) {
       }
     }
   } catch (e) {
-    erreurs.push(`points de match: ${e.message}`);
+    erreurs.push(`points de match (PingPocket): ${e.message}`);
   }
 }
 

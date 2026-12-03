@@ -116,6 +116,28 @@ export async function historiqueClassement(licence) {
   return parseListe(r.texte, "histo");
 }
 
+// Points obtenus par partie, depuis la base « classement » de la FFTT.
+// Cette interface n'existe que sur www.fftt.com (absente d'apiv2).
+// Renvoie [{ date, advlic, pointres, vd }] ; pointres vaut 0 pour les parties
+// pas encore intégrées au calcul du classement.
+export async function partiesMysql(licence) {
+  const url = urlApi("xml_partie_mysql", { licence }).replace("https://apiv2.fftt.com", "https://www.fftt.com");
+  const r = await fetch(url);
+  if (!r.ok) throw new Error(`xml_partie_mysql: HTTP ${r.status}`);
+  const xml = Buffer.from(await r.arrayBuffer()).toString("utf8");
+  const blocs = xml.match(/<partie>[\s\S]*?<\/partie>/g) || [];
+  return blocs.map((b) => {
+    const champ = (t) => (b.match(new RegExp(`<${t}>([\\s\\S]*?)</${t}>`)) || [])[1] || "";
+    const m = champ("date").match(/^(\d{2})\/(\d{2})\/(\d{4})$/);
+    return {
+      date: m ? `${m[3]}-${m[2]}-${m[1]}` : null,
+      advlic: champ("advlic"),
+      pointres: parseFloat(champ("pointres")),
+      vd: champ("vd")
+    };
+  });
+}
+
 if (process.argv[1] && process.argv[1].endsWith("fftt.mjs") && process.argv[2]) {
   const [endpoint, q] = process.argv.slice(2);
   const params = {};

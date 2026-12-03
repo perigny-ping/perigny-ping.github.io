@@ -44,7 +44,7 @@ if /i "%~1"=="--verifier" (
 
 rem --- 2. Rafraichissement de la base ------------------------------------
 echo  [1/3] Rafraichissement de la base
-call node tools\refresh.mjs
+call node tools\refresh.mjs --avec-navigateur
 if errorlevel 1 goto erreur
 
 echo.
