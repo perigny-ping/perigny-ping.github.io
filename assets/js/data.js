@@ -2557,6 +2557,100 @@ window.PP_DATA = {
    ]
   },
   {
+   "id": "romain-boisse",
+   "nom": "Boisse",
+   "prenom": "Romain",
+   "categorie": "Senior",
+   "famille": "Seniors",
+   "licence": "4925895",
+   "sexe": "H",
+   "type": "Loisir",
+   "classe": 9,
+   "points": 924,
+   "pointsOfficiels": 924,
+   "pointsMensuels": null,
+   "variation": 0,
+   "progMensuelle": null,
+   "historique": [
+    {
+     "date": "2005-10-01",
+     "points": 650
+    },
+    {
+     "date": "2006-03-01",
+     "points": 663
+    },
+    {
+     "date": "2006-10-01",
+     "points": 651
+    },
+    {
+     "date": "2007-03-01",
+     "points": 650
+    },
+    {
+     "date": "2007-10-01",
+     "points": 694
+    },
+    {
+     "date": "2008-03-01",
+     "points": 796
+    },
+    {
+     "date": "2008-10-01",
+     "points": 796
+    },
+    {
+     "date": "2009-03-01",
+     "points": 867
+    },
+    {
+     "date": "2009-10-01",
+     "points": 971
+    },
+    {
+     "date": "2010-03-01",
+     "points": 1025
+    },
+    {
+     "date": "2010-10-01",
+     "points": 1118
+    },
+    {
+     "date": "2011-03-01",
+     "points": 1166
+    },
+    {
+     "date": "2011-10-01",
+     "points": 1189
+    },
+    {
+     "date": "2012-03-01",
+     "points": 1173
+    },
+    {
+     "date": "2024-03-01",
+     "points": 967
+    },
+    {
+     "date": "2024-10-01",
+     "points": 984
+    },
+    {
+     "date": "2025-03-01",
+     "points": 979
+    },
+    {
+     "date": "2025-10-01",
+     "points": 974
+    },
+    {
+     "date": "2026-12-05",
+     "points": 924
+    }
+   ]
+  },
+  {
    "id": "stephane-bigot",
    "nom": "Bigot",
    "prenom": "Stephane",
