@@ -111,13 +111,15 @@ for (const f of fiches) {
 }
 
 // Les parties jouées ne modifient pas les points mensuels avant la situation du
-// mois suivant : on repasse donc sur tout le monde une fois par jour pour ne
-// pas attendre. Une passe quotidienne coûte ~2 appels par licencié.
-const aujourdhui = new Date().toISOString().slice(0, 10);
-if (lireMeta(db, "dernierePasseComplete") !== aujourdhui) {
+// mois suivant : on repasse donc régulièrement sur tout le monde pour ne pas
+// attendre. Un balayage toutes les 4 heures suffit (les compétitions ont lieu
+// le week-end) et coûte un appel par licencié.
+const dernierePasse = lireMeta(db, "dernierePasseComplete");
+const heuresDepuis = dernierePasse ? (Date.now() - Date.parse(dernierePasse)) / 3600000 : 1e6;
+if (heuresDepuis >= 4) {
   for (const licence of actives) if (!aRafraichir.includes(licence)) aRafraichir.push(licence);
-  majMeta(db, "dernierePasseComplete", aujourdhui);
-  console.log("→ passage quotidien : tous les matchs sont revérifiés");
+  majMeta(db, "dernierePasseComplete", new Date().toISOString());
+  console.log(`→ balayage complet (dernier il y a ${Math.round(heuresDepuis)} h)`);
 }
 
 console.log(`→ ${aRafraichir.length} fiche(s) à réinterroger (historique et matchs)${COMPLET ? " — mode complet" : ""}`);
