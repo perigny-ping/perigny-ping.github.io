@@ -250,7 +250,10 @@ let setsAjoutes = 0, rencontresLues = 0;
 try {
   const equipes = await equipesClub(CLUB);
   appelsApi++;
+  const vues = new Set();
   for (const e of equipes) {
+    if (vues.has(e.libequipe)) continue;
+    vues.add(e.libequipe);
     await pause();
     let rencontres;
     try {

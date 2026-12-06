@@ -151,8 +151,11 @@ export function paramsLien(lien) {
   );
 }
 
-export async function equipesClub(club) {
-  return parseListe((await appel("xml_equipe", { numclu: club })).texte, "equipe");
+// type : "A" pour les équipes du championnat de France, vide pour les autres.
+export async function equipesClub(club, type) {
+  const params = { numclu: club };
+  if (type) params.type = type;
+  return parseListe((await appel("xml_equipe", params)).texte, "equipe");
 }
 
 // Rencontres d'une poule : [{ libelle, equa, equb, scorea, scoreb, lien }]
