@@ -2,7 +2,8 @@
 //
 // Usage : node tools/build-data.mjs
 
-import { copyFileSync, existsSync, writeFileSync } from "node:fs";
+import { copyFileSync, existsSync, readFileSync, writeFileSync } from "node:fs";
+import { createHash } from "node:crypto";
 import { lireAdversaires, lireHistorique, lireJoueurs, lireParties, ouvrir } from "./db.mjs";
 import { pointsEstimes } from "./bareme.mjs";
 
@@ -281,8 +282,25 @@ const donnees = {
   matchs
 };
 
-if (existsSync("assets/js/data.js")) copyFileSync("assets/js/data.js", "assets/js/data.js.bak");
-writeFileSync("assets/js/data.js", "window.PP_DATA = " + JSON.stringify(donnees, null, 1) + ";\n", "utf8");
+// On n'écrit data.js que s'il change, puis on met à jour le paramètre de version
+// des fichiers chargés par index.html : le navigateur des visiteurs ne peut plus
+// servir une ancienne copie.
+const ancien = existsSync("assets/js/data.js") ? readFileSync("assets/js/data.js", "utf8") : "";
+const nouveau = "window.PP_DATA = " + JSON.stringify(donnees, null, 1) + ";\n";
+
+if (ancien === nouveau) {
+  console.log("Données inchangées.");
+} else {
+  if (ancien) copyFileSync("assets/js/data.js", "assets/js/data.js.bak");
+  writeFileSync("assets/js/data.js", nouveau, "utf8");
+}
+
+const hash = createHash("sha1").update(nouveau);
+for (const f of ["assets/js/app.js", "assets/js/charts.js", "assets/css/styles.css"]) hash.update(readFileSync(f));
+const version = hash.digest("hex").slice(0, 8);
+const avantHtml = readFileSync("index.html", "utf8");
+const apresHtml = avantHtml.replace(/\?v=[a-z0-9]+/g, `?v=${version}`);
+if (apresHtml !== avantHtml) writeFileSync("index.html", apresHtml, "utf8");
 
 const perf = matchs.filter((m) => m.perf).length;
 const cp = matchs.filter((m) => m.contrePerf).length;

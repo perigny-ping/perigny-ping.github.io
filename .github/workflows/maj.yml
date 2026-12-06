@@ -49,10 +49,10 @@ jobs:
         run: |
           git config user.name "Perigny Ping"
           git config user.email "classements@perigny-ping.fr"
-          if git diff --quiet -- assets/js/data.js; then
+          if git diff --quiet -- assets/js/data.js index.html; then
             echo "Aucune évolution, rien à publier."
           else
-            git add assets/js/data.js
+            git add assets/js/data.js index.html
             git commit -m "Mise à jour des données du $(date +'%d/%m/%Y %H:%M')"
             git push
             echo "Site mis à jour."
