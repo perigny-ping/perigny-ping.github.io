@@ -2,7 +2,7 @@ window.PP_DATA = {
  "meta": {
   "source": "FFTT — API Smartping",
   "sourceUrl": "https://www.fftt.com",
-  "maj": "2026-12-03",
+  "maj": "2026-12-06",
   "phase": "Phase 1",
   "demo": false,
   "note": "Classements officiels, points mensuels et résultats de la saison en cours."
@@ -161,7 +161,7 @@ window.PP_DATA = {
      "points": 1464
     },
     {
-     "date": "2026-12-03",
+     "date": "2026-12-06",
      "points": 1478.5
     }
    ]
@@ -295,7 +295,7 @@ window.PP_DATA = {
      "points": 1354
     },
     {
-     "date": "2026-12-03",
+     "date": "2026-12-06",
      "points": 1351
     }
    ]
@@ -505,7 +505,7 @@ window.PP_DATA = {
      "points": 1298
     },
     {
-     "date": "2026-12-03",
+     "date": "2026-12-06",
      "points": 1334.5
     }
    ]
@@ -663,7 +663,7 @@ window.PP_DATA = {
      "points": 1331
     },
     {
-     "date": "2026-12-03",
+     "date": "2026-12-06",
      "points": 1333
     }
    ]
@@ -789,7 +789,7 @@ window.PP_DATA = {
      "points": 1218
     },
     {
-     "date": "2026-12-03",
+     "date": "2026-12-06",
      "points": 1202.5
     }
    ]
@@ -923,7 +923,7 @@ window.PP_DATA = {
      "points": 1226
     },
     {
-     "date": "2026-12-03",
+     "date": "2026-12-06",
      "points": 1149
     }
    ]
@@ -1105,7 +1105,7 @@ window.PP_DATA = {
      "points": 1124
     },
     {
-     "date": "2026-12-03",
+     "date": "2026-12-06",
      "points": 1131
     }
    ]
@@ -1151,7 +1151,7 @@ window.PP_DATA = {
      "points": 1040
     },
     {
-     "date": "2026-12-03",
+     "date": "2026-12-06",
      "points": 1128.5
     }
    ]
@@ -1539,7 +1539,7 @@ window.PP_DATA = {
      "points": 1088
     },
     {
-     "date": "2026-12-03",
+     "date": "2026-12-06",
      "points": 1106
     }
    ]
@@ -1661,7 +1661,7 @@ window.PP_DATA = {
      "points": 1087
     },
     {
-     "date": "2026-12-03",
+     "date": "2026-12-06",
      "points": 1093.25
     }
    ]
@@ -1879,7 +1879,7 @@ window.PP_DATA = {
      "points": 1088
     },
     {
-     "date": "2026-12-03",
+     "date": "2026-12-06",
      "points": 1074.5
     }
    ]
@@ -2049,7 +2049,7 @@ window.PP_DATA = {
      "points": 1011
     },
     {
-     "date": "2026-12-03",
+     "date": "2026-12-06",
      "points": 1004.5
     }
    ]
@@ -2183,7 +2183,7 @@ window.PP_DATA = {
      "points": 1007
     },
     {
-     "date": "2026-12-03",
+     "date": "2026-12-06",
      "points": 1004
     }
    ]
@@ -2397,7 +2397,7 @@ window.PP_DATA = {
      "points": 989
     },
     {
-     "date": "2026-12-03",
+     "date": "2026-12-06",
      "points": 984
     }
    ]
@@ -2551,8 +2551,102 @@ window.PP_DATA = {
      "points": 947
     },
     {
-     "date": "2026-12-03",
+     "date": "2026-12-06",
      "points": 965
+    }
+   ]
+  },
+  {
+   "id": "romain-boisse",
+   "nom": "Boisse",
+   "prenom": "Romain",
+   "categorie": "Senior",
+   "famille": "Seniors",
+   "licence": "4925895",
+   "sexe": "H",
+   "type": "Loisir",
+   "classe": 9,
+   "points": 924,
+   "pointsOfficiels": 924,
+   "pointsMensuels": null,
+   "variation": 0,
+   "progMensuelle": null,
+   "historique": [
+    {
+     "date": "2005-10-01",
+     "points": 650
+    },
+    {
+     "date": "2006-03-01",
+     "points": 663
+    },
+    {
+     "date": "2006-10-01",
+     "points": 651
+    },
+    {
+     "date": "2007-03-01",
+     "points": 650
+    },
+    {
+     "date": "2007-10-01",
+     "points": 694
+    },
+    {
+     "date": "2008-03-01",
+     "points": 796
+    },
+    {
+     "date": "2008-10-01",
+     "points": 796
+    },
+    {
+     "date": "2009-03-01",
+     "points": 867
+    },
+    {
+     "date": "2009-10-01",
+     "points": 971
+    },
+    {
+     "date": "2010-03-01",
+     "points": 1025
+    },
+    {
+     "date": "2010-10-01",
+     "points": 1118
+    },
+    {
+     "date": "2011-03-01",
+     "points": 1166
+    },
+    {
+     "date": "2011-10-01",
+     "points": 1189
+    },
+    {
+     "date": "2012-03-01",
+     "points": 1173
+    },
+    {
+     "date": "2024-03-01",
+     "points": 967
+    },
+    {
+     "date": "2024-10-01",
+     "points": 984
+    },
+    {
+     "date": "2025-03-01",
+     "points": 979
+    },
+    {
+     "date": "2025-10-01",
+     "points": 974
+    },
+    {
+     "date": "2026-12-06",
+     "points": 924
     }
    ]
   },
@@ -2685,7 +2779,7 @@ window.PP_DATA = {
      "points": 947
     },
     {
-     "date": "2026-12-03",
+     "date": "2026-12-06",
      "points": 910.75
     }
    ]
@@ -2727,7 +2821,7 @@ window.PP_DATA = {
      "points": 873
     },
     {
-     "date": "2026-12-03",
+     "date": "2026-12-06",
      "points": 898.75
     }
    ]
@@ -2885,7 +2979,7 @@ window.PP_DATA = {
      "points": 847
     },
     {
-     "date": "2026-12-03",
+     "date": "2026-12-06",
      "points": 878
     }
    ]
@@ -3085,7 +3179,7 @@ window.PP_DATA = {
      "points": 850
     },
     {
-     "date": "2026-12-03",
+     "date": "2026-12-06",
      "points": 855
     }
    ]
@@ -3307,7 +3401,7 @@ window.PP_DATA = {
      "points": 829
     },
     {
-     "date": "2026-12-03",
+     "date": "2026-12-06",
      "points": 855
     }
    ]
@@ -3405,7 +3499,7 @@ window.PP_DATA = {
      "points": 834
     },
     {
-     "date": "2026-12-03",
+     "date": "2026-12-06",
      "points": 835
     }
    ]
@@ -3539,7 +3633,7 @@ window.PP_DATA = {
      "points": 823
     },
     {
-     "date": "2026-12-03",
+     "date": "2026-12-06",
      "points": 825.75
     }
    ]
@@ -3725,7 +3819,7 @@ window.PP_DATA = {
      "points": 785
     },
     {
-     "date": "2026-12-03",
+     "date": "2026-12-06",
      "points": 788
     }
    ]
@@ -3823,7 +3917,7 @@ window.PP_DATA = {
      "points": 805
     },
     {
-     "date": "2026-12-03",
+     "date": "2026-12-06",
      "points": 786
     }
    ]
@@ -3885,7 +3979,7 @@ window.PP_DATA = {
      "points": 732
     },
     {
-     "date": "2026-12-03",
+     "date": "2026-12-06",
      "points": 776.75
     }
    ]
@@ -4071,7 +4165,7 @@ window.PP_DATA = {
      "points": 758
     },
     {
-     "date": "2026-12-03",
+     "date": "2026-12-06",
      "points": 764
     }
    ]
@@ -4293,7 +4387,7 @@ window.PP_DATA = {
      "points": 769
     },
     {
-     "date": "2026-12-03",
+     "date": "2026-12-06",
      "points": 744
     }
    ]
@@ -4375,7 +4469,7 @@ window.PP_DATA = {
      "points": 721
     },
     {
-     "date": "2026-12-03",
+     "date": "2026-12-06",
      "points": 717.5
     }
    ]
@@ -4583,7 +4677,7 @@ window.PP_DATA = {
      "points": 664
     },
     {
-     "date": "2026-12-03",
+     "date": "2026-12-06",
      "points": 673.5
     }
    ]
@@ -4725,7 +4819,7 @@ window.PP_DATA = {
      "points": 668
     },
     {
-     "date": "2026-12-03",
+     "date": "2026-12-06",
      "points": 654.5
     }
    ]
@@ -4915,7 +5009,7 @@ window.PP_DATA = {
      "points": 646
     },
     {
-     "date": "2026-12-03",
+     "date": "2026-12-06",
      "points": 640
     }
    ]
@@ -4961,7 +5055,7 @@ window.PP_DATA = {
      "points": 626
     },
     {
-     "date": "2026-12-03",
+     "date": "2026-12-06",
      "points": 633.5
     }
    ]
@@ -5061,7 +5155,7 @@ window.PP_DATA = {
      "points": 634
     },
     {
-     "date": "2026-12-03",
+     "date": "2026-12-06",
      "points": 626.25
     }
    ]
@@ -5107,7 +5201,7 @@ window.PP_DATA = {
      "points": 593
     },
     {
-     "date": "2026-12-03",
+     "date": "2026-12-06",
      "points": 613.5
     }
    ]
@@ -5149,7 +5243,7 @@ window.PP_DATA = {
      "points": 581
     },
     {
-     "date": "2026-12-03",
+     "date": "2026-12-06",
      "points": 613.5
     }
    ]
@@ -5175,7 +5269,7 @@ window.PP_DATA = {
      "points": 1050
     },
     {
-     "date": "2026-12-03",
+     "date": "2026-12-06",
      "points": 610.25
     }
    ]
@@ -5233,7 +5327,7 @@ window.PP_DATA = {
      "points": 557
     },
     {
-     "date": "2026-12-03",
+     "date": "2026-12-06",
      "points": 601
     }
    ]
@@ -5347,7 +5441,7 @@ window.PP_DATA = {
      "points": 898
     },
     {
-     "date": "2026-12-03",
+     "date": "2026-12-06",
      "points": 598
     }
    ]
@@ -5405,7 +5499,7 @@ window.PP_DATA = {
      "points": 587
     },
     {
-     "date": "2026-12-03",
+     "date": "2026-12-06",
      "points": 597
     }
    ]
@@ -5467,7 +5561,7 @@ window.PP_DATA = {
      "points": 605
     },
     {
-     "date": "2026-12-03",
+     "date": "2026-12-06",
      "points": 588.75
     }
    ]
@@ -5505,7 +5599,7 @@ window.PP_DATA = {
      "points": 524
     },
     {
-     "date": "2026-12-03",
+     "date": "2026-12-06",
      "points": 588.5
     }
    ]
@@ -5547,7 +5641,7 @@ window.PP_DATA = {
      "points": 541
     },
     {
-     "date": "2026-12-03",
+     "date": "2026-12-06",
      "points": 580
     }
    ]
@@ -5664,7 +5758,7 @@ window.PP_DATA = {
      "points": 510
     },
     {
-     "date": "2026-12-03",
+     "date": "2026-12-06",
      "points": 548
     }
    ]
@@ -5794,7 +5888,7 @@ window.PP_DATA = {
      "points": 500
     },
     {
-     "date": "2026-12-03",
+     "date": "2026-12-06",
      "points": 530
     }
    ]
@@ -5932,7 +6026,7 @@ window.PP_DATA = {
      "points": 501
     },
     {
-     "date": "2026-12-03",
+     "date": "2026-12-06",
      "points": 508.5
     }
    ]
@@ -7567,7 +7661,7 @@ window.PP_DATA = {
      "points": 650
     },
     {
-     "date": "2026-12-03",
+     "date": "2026-12-06",
      "points": 500
     }
    ]
@@ -7629,7 +7723,7 @@ window.PP_DATA = {
      "points": 500
     },
     {
-     "date": "2026-12-03",
+     "date": "2026-12-06",
      "points": 491.5
     }
    ]
@@ -7659,7 +7753,7 @@ window.PP_DATA = {
      "points": 500
     },
     {
-     "date": "2026-12-03",
+     "date": "2026-12-06",
      "points": 486.5
     }
    ]
@@ -7693,7 +7787,7 @@ window.PP_DATA = {
      "points": 500
     },
     {
-     "date": "2026-12-03",
+     "date": "2026-12-06",
      "points": 476
     }
    ]
@@ -7727,7 +7821,7 @@ window.PP_DATA = {
      "points": 502
     },
     {
-     "date": "2026-12-03",
+     "date": "2026-12-06",
      "points": 473.5
     }
    ]
@@ -7753,13 +7847,23 @@ window.PP_DATA = {
      "points": 500
     },
     {
-     "date": "2026-12-03",
+     "date": "2026-12-06",
      "points": 471.5
     }
    ]
   }
  ],
  "tournois": [
+  {
+   "id": "championnat-par-equipes-journee-6-2026-12-05",
+   "nom": "Championnat par Équipes — Journée 6",
+   "type": "Championnat",
+   "date": "2026-12-05",
+   "dateFin": "2026-12-05",
+   "lieu": "",
+   "salle": "",
+   "club": "Périgny Ping"
+  },
   {
    "id": "championnat-par-equipes-jeunes-journee-1-2026-11-28",
    "nom": "Championnat par Équipes Jeunes — Journée 1",
@@ -7942,6 +8046,210 @@ window.PP_DATA = {
   }
  ],
  "matchs": [
+  {
+   "id": "14841928",
+   "joueurId": "alexandre-dang",
+   "tournoiId": "championnat-par-equipes-journee-6-2026-12-05",
+   "date": "2026-12-05",
+   "adversaire": "Duqueyroix Emma",
+   "clubAdv": "FUTURO VAL VERT TT",
+   "pointsAdv": 1181.75,
+   "ecart": -20.7,
+   "points": -5,
+   "estime": true,
+   "sets": null,
+   "setsScore": null,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": true
+  },
+  {
+   "id": "14841927",
+   "joueurId": "maxime-abergel",
+   "tournoiId": "championnat-par-equipes-journee-6-2026-12-05",
+   "date": "2026-12-05",
+   "adversaire": "Lavaud-Brochain Louca",
+   "clubAdv": "FUTURO VAL VERT TT",
+   "pointsAdv": 1053.125,
+   "ecart": -75.4,
+   "points": -7,
+   "estime": true,
+   "sets": null,
+   "setsScore": null,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": true
+  },
+  {
+   "id": "14841926",
+   "joueurId": "thierry-abgrall",
+   "tournoiId": "championnat-par-equipes-journee-6-2026-12-05",
+   "date": "2026-12-05",
+   "adversaire": "Pasquet Fabrice",
+   "clubAdv": "FUTURO VAL VERT TT",
+   "pointsAdv": 1185,
+   "ecart": -293.5,
+   "points": -12.5,
+   "estime": true,
+   "sets": null,
+   "setsScore": null,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": true
+  },
+  {
+   "id": "14841925",
+   "joueurId": "anthony-morvan",
+   "tournoiId": "championnat-par-equipes-journee-6-2026-12-05",
+   "date": "2026-12-05",
+   "adversaire": "Capelier Léni",
+   "clubAdv": "FUTURO VAL VERT TT",
+   "pointsAdv": 1176,
+   "ecart": -175,
+   "points": 3,
+   "estime": true,
+   "sets": null,
+   "setsScore": null,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14841922",
+   "joueurId": "thierry-abgrall",
+   "tournoiId": "championnat-par-equipes-journee-6-2026-12-05",
+   "date": "2026-12-05",
+   "adversaire": "Duqueyroix Emma",
+   "clubAdv": "FUTURO VAL VERT TT",
+   "pointsAdv": 1181.75,
+   "ecart": -296.7,
+   "points": 2,
+   "estime": true,
+   "sets": null,
+   "setsScore": null,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14841921",
+   "joueurId": "maxime-abergel",
+   "tournoiId": "championnat-par-equipes-journee-6-2026-12-05",
+   "date": "2026-12-05",
+   "adversaire": "Capelier Léni",
+   "clubAdv": "FUTURO VAL VERT TT",
+   "pointsAdv": 1176,
+   "ecart": 47.5,
+   "points": -4.5,
+   "estime": true,
+   "sets": null,
+   "setsScore": null,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14841920",
+   "joueurId": "alexandre-dang",
+   "tournoiId": "championnat-par-equipes-journee-6-2026-12-05",
+   "date": "2026-12-05",
+   "adversaire": "Pasquet Fabrice",
+   "clubAdv": "FUTURO VAL VERT TT",
+   "pointsAdv": 1185,
+   "ecart": -17.5,
+   "points": -5,
+   "estime": true,
+   "sets": null,
+   "setsScore": null,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": true
+  },
+  {
+   "id": "14841919",
+   "joueurId": "anthony-morvan",
+   "tournoiId": "championnat-par-equipes-journee-6-2026-12-05",
+   "date": "2026-12-05",
+   "adversaire": "Lavaud-Brochain Louca",
+   "clubAdv": "FUTURO VAL VERT TT",
+   "pointsAdv": 1053.125,
+   "ecart": -297.9,
+   "points": 2,
+   "estime": true,
+   "sets": null,
+   "setsScore": null,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14841918",
+   "joueurId": "maxime-abergel",
+   "tournoiId": "championnat-par-equipes-journee-6-2026-12-05",
+   "date": "2026-12-05",
+   "adversaire": "Duqueyroix Emma",
+   "clubAdv": "FUTURO VAL VERT TT",
+   "pointsAdv": 1181.75,
+   "ecart": 53.3,
+   "points": 8,
+   "estime": true,
+   "sets": null,
+   "setsScore": null,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "14841917",
+   "joueurId": "thierry-abgrall",
+   "tournoiId": "championnat-par-equipes-journee-6-2026-12-05",
+   "date": "2026-12-05",
+   "adversaire": "Capelier Léni",
+   "clubAdv": "FUTURO VAL VERT TT",
+   "pointsAdv": 1176,
+   "ecart": -302.5,
+   "points": 1,
+   "estime": true,
+   "sets": null,
+   "setsScore": null,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14841916",
+   "joueurId": "alexandre-dang",
+   "tournoiId": "championnat-par-equipes-journee-6-2026-12-05",
+   "date": "2026-12-05",
+   "adversaire": "Lavaud-Brochain Louca",
+   "clubAdv": "FUTURO VAL VERT TT",
+   "pointsAdv": 1053.125,
+   "ecart": -149.4,
+   "points": -10,
+   "estime": true,
+   "sets": null,
+   "setsScore": null,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": true
+  },
+  {
+   "id": "14841915",
+   "joueurId": "anthony-morvan",
+   "tournoiId": "championnat-par-equipes-journee-6-2026-12-05",
+   "date": "2026-12-05",
+   "adversaire": "Pasquet Fabrice",
+   "clubAdv": "FUTURO VAL VERT TT",
+   "pointsAdv": 1185,
+   "ecart": -166,
+   "points": 3,
+   "estime": true,
+   "sets": null,
+   "setsScore": null,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
   {
    "id": "14726272",
    "joueurId": "alexis-dore",
