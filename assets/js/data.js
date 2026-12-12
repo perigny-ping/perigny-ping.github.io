@@ -2,7 +2,7 @@ window.PP_DATA = {
  "meta": {
   "source": "FFTT — API Smartping",
   "sourceUrl": "https://www.fftt.com",
-  "maj": "2026-12-11",
+  "maj": "2026-12-12",
   "phase": "Phase 1",
   "demo": false,
   "note": "Classements officiels, points mensuels et résultats de la saison en cours."
@@ -161,7 +161,7 @@ window.PP_DATA = {
      "points": 1464
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "points": 1478.5
     }
    ]
@@ -295,7 +295,7 @@ window.PP_DATA = {
      "points": 1354
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "points": 1351
     }
    ]
@@ -505,7 +505,7 @@ window.PP_DATA = {
      "points": 1298
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "points": 1334.5
     }
    ]
@@ -663,7 +663,7 @@ window.PP_DATA = {
      "points": 1331
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "points": 1333
     }
    ]
@@ -789,7 +789,7 @@ window.PP_DATA = {
      "points": 1218
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "points": 1202.5
     }
    ]
@@ -923,7 +923,7 @@ window.PP_DATA = {
      "points": 1226
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "points": 1149
     }
    ]
@@ -1105,7 +1105,7 @@ window.PP_DATA = {
      "points": 1124
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "points": 1131
     }
    ]
@@ -1151,7 +1151,7 @@ window.PP_DATA = {
      "points": 1040
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "points": 1128.5
     }
    ]
@@ -1539,7 +1539,7 @@ window.PP_DATA = {
      "points": 1088
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "points": 1106
     }
    ]
@@ -1661,7 +1661,7 @@ window.PP_DATA = {
      "points": 1087
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "points": 1093.25
     }
    ]
@@ -1879,7 +1879,7 @@ window.PP_DATA = {
      "points": 1088
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "points": 1074.5
     }
    ]
@@ -2049,7 +2049,7 @@ window.PP_DATA = {
      "points": 1011
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "points": 1004.5
     }
    ]
@@ -2183,7 +2183,7 @@ window.PP_DATA = {
      "points": 1007
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "points": 1004
     }
    ]
@@ -2397,7 +2397,7 @@ window.PP_DATA = {
      "points": 989
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "points": 984
     }
    ]
@@ -2551,7 +2551,7 @@ window.PP_DATA = {
      "points": 947
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "points": 965
     }
    ]
@@ -2645,7 +2645,7 @@ window.PP_DATA = {
      "points": 974
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "points": 924
     }
    ]
@@ -2779,7 +2779,7 @@ window.PP_DATA = {
      "points": 947
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "points": 910.75
     }
    ]
@@ -2821,7 +2821,7 @@ window.PP_DATA = {
      "points": 873
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "points": 898.75
     }
    ]
@@ -2979,7 +2979,7 @@ window.PP_DATA = {
      "points": 847
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "points": 878
     }
    ]
@@ -3179,7 +3179,7 @@ window.PP_DATA = {
      "points": 850
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "points": 855
     }
    ]
@@ -3401,7 +3401,7 @@ window.PP_DATA = {
      "points": 829
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "points": 855
     }
    ]
@@ -3499,7 +3499,7 @@ window.PP_DATA = {
      "points": 834
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "points": 835
     }
    ]
@@ -3633,7 +3633,7 @@ window.PP_DATA = {
      "points": 823
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "points": 825.75
     }
    ]
@@ -3819,7 +3819,7 @@ window.PP_DATA = {
      "points": 785
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "points": 788
     }
    ]
@@ -3917,7 +3917,7 @@ window.PP_DATA = {
      "points": 805
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "points": 786
     }
    ]
@@ -3979,7 +3979,7 @@ window.PP_DATA = {
      "points": 732
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "points": 776.75
     }
    ]
@@ -4165,7 +4165,7 @@ window.PP_DATA = {
      "points": 758
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "points": 764
     }
    ]
@@ -4387,7 +4387,7 @@ window.PP_DATA = {
      "points": 769
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "points": 744
     }
    ]
@@ -4469,7 +4469,7 @@ window.PP_DATA = {
      "points": 721
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "points": 717.5
     }
    ]
@@ -4677,7 +4677,7 @@ window.PP_DATA = {
      "points": 664
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "points": 673.5
     }
    ]
@@ -4819,7 +4819,7 @@ window.PP_DATA = {
      "points": 668
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "points": 654.5
     }
    ]
@@ -5009,7 +5009,7 @@ window.PP_DATA = {
      "points": 646
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "points": 640
     }
    ]
@@ -5055,7 +5055,7 @@ window.PP_DATA = {
      "points": 626
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "points": 633.5
     }
    ]
@@ -5155,7 +5155,7 @@ window.PP_DATA = {
      "points": 634
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "points": 626.25
     }
    ]
@@ -5201,7 +5201,7 @@ window.PP_DATA = {
      "points": 593
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "points": 613.5
     }
    ]
@@ -5243,7 +5243,7 @@ window.PP_DATA = {
      "points": 581
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "points": 613.5
     }
    ]
@@ -5269,7 +5269,7 @@ window.PP_DATA = {
      "points": 1050
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "points": 610.25
     }
    ]
@@ -5327,7 +5327,7 @@ window.PP_DATA = {
      "points": 557
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "points": 601
     }
    ]
@@ -5441,7 +5441,7 @@ window.PP_DATA = {
      "points": 898
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "points": 598
     }
    ]
@@ -5499,7 +5499,7 @@ window.PP_DATA = {
      "points": 587
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "points": 597
     }
    ]
@@ -5561,7 +5561,7 @@ window.PP_DATA = {
      "points": 605
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "points": 588.75
     }
    ]
@@ -5599,7 +5599,7 @@ window.PP_DATA = {
      "points": 524
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "points": 588.5
     }
    ]
@@ -5641,7 +5641,7 @@ window.PP_DATA = {
      "points": 541
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "points": 580
     }
    ]
@@ -5758,7 +5758,7 @@ window.PP_DATA = {
      "points": 510
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "points": 548
     }
    ]
@@ -5888,7 +5888,7 @@ window.PP_DATA = {
      "points": 500
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "points": 530
     }
    ]
@@ -6026,7 +6026,7 @@ window.PP_DATA = {
      "points": 501
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "points": 508.5
     }
    ]
@@ -7661,7 +7661,7 @@ window.PP_DATA = {
      "points": 650
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "points": 500
     }
    ]
@@ -7723,7 +7723,7 @@ window.PP_DATA = {
      "points": 500
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "points": 491.5
     }
    ]
@@ -7753,7 +7753,7 @@ window.PP_DATA = {
      "points": 500
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "points": 486.5
     }
    ]
@@ -7787,7 +7787,7 @@ window.PP_DATA = {
      "points": 500
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "points": 476
     }
    ]
@@ -7821,7 +7821,7 @@ window.PP_DATA = {
      "points": 502
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "points": 473.5
     }
    ]
@@ -7847,7 +7847,7 @@ window.PP_DATA = {
      "points": 500
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-12",
      "points": 471.5
     }
    ]
