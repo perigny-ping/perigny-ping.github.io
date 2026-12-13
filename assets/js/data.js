@@ -2,7 +2,7 @@ window.PP_DATA = {
  "meta": {
   "source": "FFTT — API Smartping",
   "sourceUrl": "https://www.fftt.com",
-  "maj": "2026-12-12",
+  "maj": "2026-12-13",
   "phase": "Phase 1",
   "demo": false,
   "note": "Classements officiels, points mensuels et résultats de la saison en cours."
@@ -161,7 +161,7 @@ window.PP_DATA = {
      "points": 1464
     },
     {
-     "date": "2026-12-12",
+     "date": "2026-12-13",
      "points": 1478.5
     }
    ]
@@ -295,7 +295,7 @@ window.PP_DATA = {
      "points": 1354
     },
     {
-     "date": "2026-12-12",
+     "date": "2026-12-13",
      "points": 1351
     }
    ]
@@ -505,7 +505,7 @@ window.PP_DATA = {
      "points": 1298
     },
     {
-     "date": "2026-12-12",
+     "date": "2026-12-13",
      "points": 1334.5
     }
    ]
@@ -663,7 +663,7 @@ window.PP_DATA = {
      "points": 1331
     },
     {
-     "date": "2026-12-12",
+     "date": "2026-12-13",
      "points": 1333
     }
    ]
@@ -789,7 +789,7 @@ window.PP_DATA = {
      "points": 1218
     },
     {
-     "date": "2026-12-12",
+     "date": "2026-12-13",
      "points": 1202.5
     }
    ]
@@ -923,7 +923,7 @@ window.PP_DATA = {
      "points": 1226
     },
     {
-     "date": "2026-12-12",
+     "date": "2026-12-13",
      "points": 1149
     }
    ]
@@ -1105,7 +1105,7 @@ window.PP_DATA = {
      "points": 1124
     },
     {
-     "date": "2026-12-12",
+     "date": "2026-12-13",
      "points": 1131
     }
    ]
@@ -1151,7 +1151,7 @@ window.PP_DATA = {
      "points": 1040
     },
     {
-     "date": "2026-12-12",
+     "date": "2026-12-13",
      "points": 1128.5
     }
    ]
@@ -1539,7 +1539,7 @@ window.PP_DATA = {
      "points": 1088
     },
     {
-     "date": "2026-12-12",
+     "date": "2026-12-13",
      "points": 1106
     }
    ]
@@ -1661,7 +1661,7 @@ window.PP_DATA = {
      "points": 1087
     },
     {
-     "date": "2026-12-12",
+     "date": "2026-12-13",
      "points": 1093.25
     }
    ]
@@ -1879,7 +1879,7 @@ window.PP_DATA = {
      "points": 1088
     },
     {
-     "date": "2026-12-12",
+     "date": "2026-12-13",
      "points": 1074.5
     }
    ]
@@ -2049,7 +2049,7 @@ window.PP_DATA = {
      "points": 1011
     },
     {
-     "date": "2026-12-12",
+     "date": "2026-12-13",
      "points": 1004.5
     }
    ]
@@ -2183,7 +2183,7 @@ window.PP_DATA = {
      "points": 1007
     },
     {
-     "date": "2026-12-12",
+     "date": "2026-12-13",
      "points": 1004
     }
    ]
@@ -2397,7 +2397,7 @@ window.PP_DATA = {
      "points": 989
     },
     {
-     "date": "2026-12-12",
+     "date": "2026-12-13",
      "points": 984
     }
    ]
@@ -2551,7 +2551,7 @@ window.PP_DATA = {
      "points": 947
     },
     {
-     "date": "2026-12-12",
+     "date": "2026-12-13",
      "points": 965
     }
    ]
@@ -2645,7 +2645,7 @@ window.PP_DATA = {
      "points": 974
     },
     {
-     "date": "2026-12-12",
+     "date": "2026-12-13",
      "points": 924
     }
    ]
@@ -2779,7 +2779,7 @@ window.PP_DATA = {
      "points": 947
     },
     {
-     "date": "2026-12-12",
+     "date": "2026-12-13",
      "points": 910.75
     }
    ]
@@ -2821,7 +2821,7 @@ window.PP_DATA = {
      "points": 873
     },
     {
-     "date": "2026-12-12",
+     "date": "2026-12-13",
      "points": 898.75
     }
    ]
@@ -2979,7 +2979,7 @@ window.PP_DATA = {
      "points": 847
     },
     {
-     "date": "2026-12-12",
+     "date": "2026-12-13",
      "points": 878
     }
    ]
@@ -3179,7 +3179,7 @@ window.PP_DATA = {
      "points": 850
     },
     {
-     "date": "2026-12-12",
+     "date": "2026-12-13",
      "points": 855
     }
    ]
@@ -3401,7 +3401,7 @@ window.PP_DATA = {
      "points": 829
     },
     {
-     "date": "2026-12-12",
+     "date": "2026-12-13",
      "points": 855
     }
    ]
@@ -3499,7 +3499,7 @@ window.PP_DATA = {
      "points": 834
     },
     {
-     "date": "2026-12-12",
+     "date": "2026-12-13",
      "points": 835
     }
    ]
@@ -3633,7 +3633,7 @@ window.PP_DATA = {
      "points": 823
     },
     {
-     "date": "2026-12-12",
+     "date": "2026-12-13",
      "points": 825.75
     }
    ]
@@ -3819,7 +3819,7 @@ window.PP_DATA = {
      "points": 785
     },
     {
-     "date": "2026-12-12",
+     "date": "2026-12-13",
      "points": 788
     }
    ]
@@ -3917,7 +3917,7 @@ window.PP_DATA = {
      "points": 805
     },
     {
-     "date": "2026-12-12",
+     "date": "2026-12-13",
      "points": 786
     }
    ]
@@ -3979,7 +3979,7 @@ window.PP_DATA = {
      "points": 732
     },
     {
-     "date": "2026-12-12",
+     "date": "2026-12-13",
      "points": 776.75
     }
    ]
@@ -4165,7 +4165,7 @@ window.PP_DATA = {
      "points": 758
     },
     {
-     "date": "2026-12-12",
+     "date": "2026-12-13",
      "points": 764
     }
    ]
@@ -4387,7 +4387,7 @@ window.PP_DATA = {
      "points": 769
     },
     {
-     "date": "2026-12-12",
+     "date": "2026-12-13",
      "points": 744
     }
    ]
@@ -4469,7 +4469,7 @@ window.PP_DATA = {
      "points": 721
     },
     {
-     "date": "2026-12-12",
+     "date": "2026-12-13",
      "points": 717.5
     }
    ]
@@ -4677,7 +4677,7 @@ window.PP_DATA = {
      "points": 664
     },
     {
-     "date": "2026-12-12",
+     "date": "2026-12-13",
      "points": 673.5
     }
    ]
@@ -4819,7 +4819,7 @@ window.PP_DATA = {
      "points": 668
     },
     {
-     "date": "2026-12-12",
+     "date": "2026-12-13",
      "points": 654.5
     }
    ]
@@ -5009,7 +5009,7 @@ window.PP_DATA = {
      "points": 646
     },
     {
-     "date": "2026-12-12",
+     "date": "2026-12-13",
      "points": 640
     }
    ]
@@ -5055,7 +5055,7 @@ window.PP_DATA = {
      "points": 626
     },
     {
-     "date": "2026-12-12",
+     "date": "2026-12-13",
      "points": 633.5
     }
    ]
@@ -5155,7 +5155,7 @@ window.PP_DATA = {
      "points": 634
     },
     {
-     "date": "2026-12-12",
+     "date": "2026-12-13",
      "points": 626.25
     }
    ]
@@ -5201,7 +5201,7 @@ window.PP_DATA = {
      "points": 593
     },
     {
-     "date": "2026-12-12",
+     "date": "2026-12-13",
      "points": 613.5
     }
    ]
@@ -5243,7 +5243,7 @@ window.PP_DATA = {
      "points": 581
     },
     {
-     "date": "2026-12-12",
+     "date": "2026-12-13",
      "points": 613.5
     }
    ]
@@ -5269,7 +5269,7 @@ window.PP_DATA = {
      "points": 1050
     },
     {
-     "date": "2026-12-12",
+     "date": "2026-12-13",
      "points": 610.25
     }
    ]
@@ -5327,7 +5327,7 @@ window.PP_DATA = {
      "points": 557
     },
     {
-     "date": "2026-12-12",
+     "date": "2026-12-13",
      "points": 601
     }
    ]
@@ -5441,7 +5441,7 @@ window.PP_DATA = {
      "points": 898
     },
     {
-     "date": "2026-12-12",
+     "date": "2026-12-13",
      "points": 598
     }
    ]
@@ -5499,7 +5499,7 @@ window.PP_DATA = {
      "points": 587
     },
     {
-     "date": "2026-12-12",
+     "date": "2026-12-13",
      "points": 597
     }
    ]
@@ -5561,7 +5561,7 @@ window.PP_DATA = {
      "points": 605
     },
     {
-     "date": "2026-12-12",
+     "date": "2026-12-13",
      "points": 588.75
     }
    ]
@@ -5599,7 +5599,7 @@ window.PP_DATA = {
      "points": 524
     },
     {
-     "date": "2026-12-12",
+     "date": "2026-12-13",
      "points": 588.5
     }
    ]
@@ -5641,7 +5641,7 @@ window.PP_DATA = {
      "points": 541
     },
     {
-     "date": "2026-12-12",
+     "date": "2026-12-13",
      "points": 580
     }
    ]
@@ -5758,7 +5758,7 @@ window.PP_DATA = {
      "points": 510
     },
     {
-     "date": "2026-12-12",
+     "date": "2026-12-13",
      "points": 548
     }
    ]
@@ -5888,7 +5888,7 @@ window.PP_DATA = {
      "points": 500
     },
     {
-     "date": "2026-12-12",
+     "date": "2026-12-13",
      "points": 530
     }
    ]
@@ -6026,7 +6026,7 @@ window.PP_DATA = {
      "points": 501
     },
     {
-     "date": "2026-12-12",
+     "date": "2026-12-13",
      "points": 508.5
     }
    ]
@@ -7661,7 +7661,7 @@ window.PP_DATA = {
      "points": 650
     },
     {
-     "date": "2026-12-12",
+     "date": "2026-12-13",
      "points": 500
     }
    ]
@@ -7723,7 +7723,7 @@ window.PP_DATA = {
      "points": 500
     },
     {
-     "date": "2026-12-12",
+     "date": "2026-12-13",
      "points": 491.5
     }
    ]
@@ -7753,7 +7753,7 @@ window.PP_DATA = {
      "points": 500
     },
     {
-     "date": "2026-12-12",
+     "date": "2026-12-13",
      "points": 486.5
     }
    ]
@@ -7787,7 +7787,7 @@ window.PP_DATA = {
      "points": 500
     },
     {
-     "date": "2026-12-12",
+     "date": "2026-12-13",
      "points": 476
     }
    ]
@@ -7821,7 +7821,7 @@ window.PP_DATA = {
      "points": 502
     },
     {
-     "date": "2026-12-12",
+     "date": "2026-12-13",
      "points": 473.5
     }
    ]
@@ -7847,13 +7847,23 @@ window.PP_DATA = {
      "points": 500
     },
     {
-     "date": "2026-12-12",
+     "date": "2026-12-13",
      "points": 471.5
     }
    ]
   }
  ],
  "tournois": [
+  {
+   "id": "championnat-par-equipes-journee-7-2026-12-12",
+   "nom": "Championnat par Équipes — Journée 7",
+   "type": "Championnat",
+   "date": "2026-12-12",
+   "dateFin": "2026-12-13",
+   "lieu": "",
+   "salle": "",
+   "club": "Périgny Ping"
+  },
   {
    "id": "championnat-par-equipes-journee-6-2026-12-05",
    "nom": "Championnat par Équipes — Journée 6",
@@ -8046,6 +8056,618 @@ window.PP_DATA = {
   }
  ],
  "matchs": [
+  {
+   "id": "14971949",
+   "joueurId": "kevin-oliveira",
+   "tournoiId": "championnat-par-equipes-journee-7-2026-12-12",
+   "date": "2026-12-13",
+   "adversaire": "Pepe Marcel",
+   "clubAdv": "Bourgneuf/St-Rogatien TT",
+   "pointsAdv": 500,
+   "ecart": -358,
+   "points": 1,
+   "estime": true,
+   "sets": null,
+   "setsScore": null,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14971948",
+   "joueurId": "olivier-roussely",
+   "tournoiId": "championnat-par-equipes-journee-7-2026-12-12",
+   "date": "2026-12-13",
+   "adversaire": "Chevalier Christophe",
+   "clubAdv": "Bourgneuf/St-Rogatien TT",
+   "pointsAdv": 541,
+   "ecart": -85.2,
+   "points": 5,
+   "estime": true,
+   "sets": null,
+   "setsScore": null,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14971947",
+   "joueurId": "yannick-gouabault",
+   "tournoiId": "championnat-par-equipes-journee-7-2026-12-12",
+   "date": "2026-12-13",
+   "adversaire": "De Meyer Hugo",
+   "clubAdv": "Bourgneuf/St-Rogatien TT",
+   "pointsAdv": 754,
+   "ecart": 140.5,
+   "points": 10,
+   "estime": true,
+   "sets": null,
+   "setsScore": null,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "14971946",
+   "joueurId": "pascal-lepeme",
+   "tournoiId": "championnat-par-equipes-journee-7-2026-12-12",
+   "date": "2026-12-13",
+   "adversaire": "Chiron Laurent",
+   "clubAdv": "Bourgneuf/St-Rogatien TT",
+   "pointsAdv": 660.5,
+   "ecart": 152,
+   "points": -2,
+   "estime": true,
+   "sets": null,
+   "setsScore": null,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14971943",
+   "joueurId": "yannick-gouabault",
+   "tournoiId": "championnat-par-equipes-journee-7-2026-12-12",
+   "date": "2026-12-13",
+   "adversaire": "Pepe Marcel",
+   "clubAdv": "Bourgneuf/St-Rogatien TT",
+   "pointsAdv": 500,
+   "ecart": -113.5,
+   "points": 4,
+   "estime": true,
+   "sets": null,
+   "setsScore": null,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14971942",
+   "joueurId": "olivier-roussely",
+   "tournoiId": "championnat-par-equipes-journee-7-2026-12-12",
+   "date": "2026-12-13",
+   "adversaire": "Chiron Laurent",
+   "clubAdv": "Bourgneuf/St-Rogatien TT",
+   "pointsAdv": 660.5,
+   "ecart": 34.3,
+   "points": -4.5,
+   "estime": true,
+   "sets": null,
+   "setsScore": null,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14971941",
+   "joueurId": "kevin-oliveira",
+   "tournoiId": "championnat-par-equipes-journee-7-2026-12-12",
+   "date": "2026-12-13",
+   "adversaire": "De Meyer Hugo",
+   "clubAdv": "Bourgneuf/St-Rogatien TT",
+   "pointsAdv": 754,
+   "ecart": -104,
+   "points": 4,
+   "estime": true,
+   "sets": null,
+   "setsScore": null,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14971940",
+   "joueurId": "pascal-lepeme",
+   "tournoiId": "championnat-par-equipes-journee-7-2026-12-12",
+   "date": "2026-12-13",
+   "adversaire": "Chevalier Christophe",
+   "clubAdv": "Bourgneuf/St-Rogatien TT",
+   "pointsAdv": 541,
+   "ecart": 32.5,
+   "points": -4.5,
+   "estime": true,
+   "sets": null,
+   "setsScore": null,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14971939",
+   "joueurId": "olivier-roussely",
+   "tournoiId": "championnat-par-equipes-journee-7-2026-12-12",
+   "date": "2026-12-13",
+   "adversaire": "Pepe Marcel",
+   "clubAdv": "Bourgneuf/St-Rogatien TT",
+   "pointsAdv": 500,
+   "ecart": -126.2,
+   "points": 4,
+   "estime": true,
+   "sets": null,
+   "setsScore": null,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14971938",
+   "joueurId": "yannick-gouabault",
+   "tournoiId": "championnat-par-equipes-journee-7-2026-12-12",
+   "date": "2026-12-13",
+   "adversaire": "Chiron Laurent",
+   "clubAdv": "Bourgneuf/St-Rogatien TT",
+   "pointsAdv": 660.5,
+   "ecart": 47,
+   "points": 7,
+   "estime": true,
+   "sets": null,
+   "setsScore": null,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "14971937",
+   "joueurId": "kevin-oliveira",
+   "tournoiId": "championnat-par-equipes-journee-7-2026-12-12",
+   "date": "2026-12-13",
+   "adversaire": "Chevalier Christophe",
+   "clubAdv": "Bourgneuf/St-Rogatien TT",
+   "pointsAdv": 541,
+   "ecart": -317,
+   "points": 1,
+   "estime": true,
+   "sets": null,
+   "setsScore": null,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14971936",
+   "joueurId": "pascal-lepeme",
+   "tournoiId": "championnat-par-equipes-journee-7-2026-12-12",
+   "date": "2026-12-13",
+   "adversaire": "De Meyer Hugo",
+   "clubAdv": "Bourgneuf/St-Rogatien TT",
+   "pointsAdv": 754,
+   "ecart": 245.5,
+   "points": -1,
+   "estime": true,
+   "sets": null,
+   "setsScore": null,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14970920",
+   "joueurId": "serge-bethus",
+   "tournoiId": "championnat-par-equipes-journee-7-2026-12-12",
+   "date": "2026-12-13",
+   "adversaire": "Girard Cyril",
+   "clubAdv": "Bourgneuf/St-Rogatien TT",
+   "pointsAdv": 534,
+   "ecart": 42.5,
+   "points": -4.5,
+   "estime": true,
+   "sets": null,
+   "setsScore": null,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14970919",
+   "joueurId": "guillaume-charpentier",
+   "tournoiId": "championnat-par-equipes-journee-7-2026-12-12",
+   "date": "2026-12-13",
+   "adversaire": "Rembert Louis",
+   "clubAdv": "Bourgneuf/St-Rogatien TT",
+   "pointsAdv": 521,
+   "ecart": -89.2,
+   "points": 5,
+   "estime": true,
+   "sets": null,
+   "setsScore": null,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14970918",
+   "joueurId": "marin-fely",
+   "tournoiId": "championnat-par-equipes-journee-7-2026-12-12",
+   "date": "2026-12-13",
+   "adversaire": "Rembert Julien",
+   "clubAdv": "Bourgneuf/St-Rogatien TT",
+   "pointsAdv": 514,
+   "ecart": -49,
+   "points": -6,
+   "estime": true,
+   "sets": null,
+   "setsScore": null,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": true
+  },
+  {
+   "id": "14970917",
+   "joueurId": "xavier-d-hoker",
+   "tournoiId": "championnat-par-equipes-journee-7-2026-12-12",
+   "date": "2026-12-13",
+   "adversaire": "Fouliot Bruno",
+   "clubAdv": "Bourgneuf/St-Rogatien TT",
+   "pointsAdv": 478.5,
+   "ecart": -100.5,
+   "points": 4,
+   "estime": true,
+   "sets": null,
+   "setsScore": null,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14970914",
+   "joueurId": "marin-fely",
+   "tournoiId": "championnat-par-equipes-journee-7-2026-12-12",
+   "date": "2026-12-13",
+   "adversaire": "Girard Cyril",
+   "clubAdv": "Bourgneuf/St-Rogatien TT",
+   "pointsAdv": 534,
+   "ecart": -29,
+   "points": 5.5,
+   "estime": true,
+   "sets": null,
+   "setsScore": null,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14970913",
+   "joueurId": "guillaume-charpentier",
+   "tournoiId": "championnat-par-equipes-journee-7-2026-12-12",
+   "date": "2026-12-13",
+   "adversaire": "Fouliot Bruno",
+   "clubAdv": "Bourgneuf/St-Rogatien TT",
+   "pointsAdv": 478.5,
+   "ecart": -131.7,
+   "points": 4,
+   "estime": true,
+   "sets": null,
+   "setsScore": null,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14970912",
+   "joueurId": "serge-bethus",
+   "tournoiId": "championnat-par-equipes-journee-7-2026-12-12",
+   "date": "2026-12-13",
+   "adversaire": "Rembert Julien",
+   "clubAdv": "Bourgneuf/St-Rogatien TT",
+   "pointsAdv": 514,
+   "ecart": 22.5,
+   "points": -5,
+   "estime": true,
+   "sets": null,
+   "setsScore": null,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14970911",
+   "joueurId": "xavier-d-hoker",
+   "tournoiId": "championnat-par-equipes-journee-7-2026-12-12",
+   "date": "2026-12-13",
+   "adversaire": "Rembert Louis",
+   "clubAdv": "Bourgneuf/St-Rogatien TT",
+   "pointsAdv": 521,
+   "ecart": -58,
+   "points": 5,
+   "estime": true,
+   "sets": null,
+   "setsScore": null,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14970910",
+   "joueurId": "guillaume-charpentier",
+   "tournoiId": "championnat-par-equipes-journee-7-2026-12-12",
+   "date": "2026-12-13",
+   "adversaire": "Girard Cyril",
+   "clubAdv": "Bourgneuf/St-Rogatien TT",
+   "pointsAdv": 534,
+   "ecart": -76.2,
+   "points": 5,
+   "estime": true,
+   "sets": null,
+   "setsScore": null,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14970909",
+   "joueurId": "marin-fely",
+   "tournoiId": "championnat-par-equipes-journee-7-2026-12-12",
+   "date": "2026-12-13",
+   "adversaire": "Fouliot Bruno",
+   "clubAdv": "Bourgneuf/St-Rogatien TT",
+   "pointsAdv": 478.5,
+   "ecart": -84.5,
+   "points": 5,
+   "estime": true,
+   "sets": null,
+   "setsScore": null,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14970908",
+   "joueurId": "serge-bethus",
+   "tournoiId": "championnat-par-equipes-journee-7-2026-12-12",
+   "date": "2026-12-13",
+   "adversaire": "Rembert Louis",
+   "clubAdv": "Bourgneuf/St-Rogatien TT",
+   "pointsAdv": 521,
+   "ecart": 29.5,
+   "points": -4.5,
+   "estime": true,
+   "sets": null,
+   "setsScore": null,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14970907",
+   "joueurId": "xavier-d-hoker",
+   "tournoiId": "championnat-par-equipes-journee-7-2026-12-12",
+   "date": "2026-12-13",
+   "adversaire": "Rembert Julien",
+   "clubAdv": "Bourgneuf/St-Rogatien TT",
+   "pointsAdv": 514,
+   "ecart": -65,
+   "points": 5,
+   "estime": true,
+   "sets": null,
+   "setsScore": null,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14978009",
+   "joueurId": "maxime-abergel",
+   "tournoiId": "championnat-par-equipes-journee-7-2026-12-12",
+   "date": "2026-12-12",
+   "adversaire": "Treffort Léo",
+   "clubAdv": "SA Moncoutant TT",
+   "pointsAdv": 1256.879882813,
+   "ecart": 128.4,
+   "points": 10,
+   "estime": true,
+   "sets": null,
+   "setsScore": null,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "14978008",
+   "joueurId": "alexandre-dang",
+   "tournoiId": "championnat-par-equipes-journee-7-2026-12-12",
+   "date": "2026-12-12",
+   "adversaire": "Mege-Sauer Mael",
+   "clubAdv": "SA Moncoutant TT",
+   "pointsAdv": 1370.5,
+   "ecart": 168,
+   "points": -2,
+   "estime": true,
+   "sets": null,
+   "setsScore": null,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14978007",
+   "joueurId": "thierry-abgrall",
+   "tournoiId": "championnat-par-equipes-journee-7-2026-12-12",
+   "date": "2026-12-12",
+   "adversaire": "Cartier Alexandre",
+   "clubAdv": "SA Moncoutant TT",
+   "pointsAdv": 1422.5,
+   "ecart": -56,
+   "points": 5,
+   "estime": true,
+   "sets": null,
+   "setsScore": null,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14978006",
+   "joueurId": "jean-yves-louarn",
+   "tournoiId": "championnat-par-equipes-journee-7-2026-12-12",
+   "date": "2026-12-12",
+   "adversaire": "Thomas Jonas",
+   "clubAdv": "SA Moncoutant TT",
+   "pointsAdv": 1186,
+   "ecart": -148.5,
+   "points": 4,
+   "estime": true,
+   "sets": null,
+   "setsScore": null,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14978003",
+   "joueurId": "maxime-abergel",
+   "tournoiId": "championnat-par-equipes-journee-7-2026-12-12",
+   "date": "2026-12-12",
+   "adversaire": "Cartier Alexandre",
+   "clubAdv": "SA Moncoutant TT",
+   "pointsAdv": 1422.5,
+   "ecart": 294,
+   "points": 17,
+   "estime": true,
+   "sets": null,
+   "setsScore": null,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "14978002",
+   "joueurId": "jean-yves-louarn",
+   "tournoiId": "championnat-par-equipes-journee-7-2026-12-12",
+   "date": "2026-12-12",
+   "adversaire": "Mege-Sauer Mael",
+   "clubAdv": "SA Moncoutant TT",
+   "pointsAdv": 1370.5,
+   "ecart": 36,
+   "points": 7,
+   "estime": true,
+   "sets": null,
+   "setsScore": null,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "14978001",
+   "joueurId": "thierry-abgrall",
+   "tournoiId": "championnat-par-equipes-journee-7-2026-12-12",
+   "date": "2026-12-12",
+   "adversaire": "Treffort Léo",
+   "clubAdv": "SA Moncoutant TT",
+   "pointsAdv": 1256.879882813,
+   "ecart": -221.6,
+   "points": 2,
+   "estime": true,
+   "sets": null,
+   "setsScore": null,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14978000",
+   "joueurId": "alexandre-dang",
+   "tournoiId": "championnat-par-equipes-journee-7-2026-12-12",
+   "date": "2026-12-12",
+   "adversaire": "Thomas Jonas",
+   "clubAdv": "SA Moncoutant TT",
+   "pointsAdv": 1186,
+   "ecart": -16.5,
+   "points": -5,
+   "estime": true,
+   "sets": null,
+   "setsScore": null,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": true
+  },
+  {
+   "id": "14977999",
+   "joueurId": "maxime-abergel",
+   "tournoiId": "championnat-par-equipes-journee-7-2026-12-12",
+   "date": "2026-12-12",
+   "adversaire": "Mege-Sauer Mael",
+   "clubAdv": "SA Moncoutant TT",
+   "pointsAdv": 1370.5,
+   "ecart": 242,
+   "points": -1,
+   "estime": true,
+   "sets": null,
+   "setsScore": null,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14977998",
+   "joueurId": "jean-yves-louarn",
+   "tournoiId": "championnat-par-equipes-journee-7-2026-12-12",
+   "date": "2026-12-12",
+   "adversaire": "Cartier Alexandre",
+   "clubAdv": "SA Moncoutant TT",
+   "pointsAdv": 1422.5,
+   "ecart": 88,
+   "points": 8,
+   "estime": true,
+   "sets": null,
+   "setsScore": null,
+   "resultat": "V",
+   "perf": true,
+   "contrePerf": false
+  },
+  {
+   "id": "14977997",
+   "joueurId": "alexandre-dang",
+   "tournoiId": "championnat-par-equipes-journee-7-2026-12-12",
+   "date": "2026-12-12",
+   "adversaire": "Treffort Léo",
+   "clubAdv": "SA Moncoutant TT",
+   "pointsAdv": 1256.879882813,
+   "ecart": 54.4,
+   "points": -4,
+   "estime": true,
+   "sets": null,
+   "setsScore": null,
+   "resultat": "D",
+   "perf": false,
+   "contrePerf": false
+  },
+  {
+   "id": "14977996",
+   "joueurId": "thierry-abgrall",
+   "tournoiId": "championnat-par-equipes-journee-7-2026-12-12",
+   "date": "2026-12-12",
+   "adversaire": "Thomas Jonas",
+   "clubAdv": "SA Moncoutant TT",
+   "pointsAdv": 1186,
+   "ecart": -292.5,
+   "points": 2,
+   "estime": true,
+   "sets": null,
+   "setsScore": null,
+   "resultat": "V",
+   "perf": false,
+   "contrePerf": false
+  },
   {
    "id": "14865447",
    "joueurId": "laurent-paladin",
