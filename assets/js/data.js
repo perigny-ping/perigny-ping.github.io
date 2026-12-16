@@ -2,7 +2,7 @@ window.PP_DATA = {
  "meta": {
   "source": "FFTT — API Smartping",
   "sourceUrl": "https://www.fftt.com",
-  "maj": "2026-12-15",
+  "maj": "2026-12-16",
   "phase": "Phase 1",
   "demo": false,
   "note": "Classements officiels, points mensuels et résultats de la saison en cours."
@@ -34,11 +34,11 @@ window.PP_DATA = {
    "sexe": "H",
    "type": "Compétition",
    "classe": 14,
-   "points": 1478.5,
+   "points": 1484.5,
    "pointsOfficiels": 1464,
-   "pointsMensuels": 1478.5,
-   "variation": 14.5,
-   "progMensuelle": 14,
+   "pointsMensuels": 1484.5,
+   "variation": 20.5,
+   "progMensuelle": 6,
    "historique": [
     {
      "date": "2009-03-01",
@@ -161,142 +161,8 @@ window.PP_DATA = {
      "points": 1464
     },
     {
-     "date": "2026-12-15",
-     "points": 1478.5
-    }
-   ]
-  },
-  {
-   "id": "anthony-morvan",
-   "nom": "Morvan",
-   "prenom": "Anthony",
-   "categorie": "Vétéran 45",
-   "famille": "Vétérans",
-   "licence": "7815339",
-   "sexe": "H",
-   "type": "Compétition",
-   "classe": 13,
-   "points": 1351,
-   "pointsOfficiels": 1354,
-   "pointsMensuels": 1351,
-   "variation": -3,
-   "progMensuelle": 1,
-   "historique": [
-    {
-     "date": "2002-03-01",
-     "points": 1640
-    },
-    {
-     "date": "2002-10-01",
-     "points": 1642
-    },
-    {
-     "date": "2003-03-01",
-     "points": 1624
-    },
-    {
-     "date": "2003-10-01",
-     "points": 1586
-    },
-    {
-     "date": "2004-10-01",
-     "points": 1614
-    },
-    {
-     "date": "2005-03-01",
-     "points": 1609
-    },
-    {
-     "date": "2005-10-01",
-     "points": 1645
-    },
-    {
-     "date": "2016-10-01",
-     "points": 1195
-    },
-    {
-     "date": "2017-03-01",
-     "points": 1187
-    },
-    {
-     "date": "2017-10-01",
-     "points": 1219
-    },
-    {
-     "date": "2018-03-01",
-     "points": 1282
-    },
-    {
-     "date": "2018-10-01",
-     "points": 1276
-    },
-    {
-     "date": "2019-03-01",
-     "points": 1300
-    },
-    {
-     "date": "2019-10-01",
-     "points": 1339
-    },
-    {
-     "date": "2020-03-01",
-     "points": 1347
-    },
-    {
-     "date": "2020-10-01",
-     "points": 1319
-    },
-    {
-     "date": "2021-03-01",
-     "points": 1319
-    },
-    {
-     "date": "2021-10-01",
-     "points": 1331
-    },
-    {
-     "date": "2022-03-01",
-     "points": 1337
-    },
-    {
-     "date": "2022-10-01",
-     "points": 1339
-    },
-    {
-     "date": "2023-03-01",
-     "points": 1354
-    },
-    {
-     "date": "2023-10-01",
-     "points": 1405
-    },
-    {
-     "date": "2024-03-01",
-     "points": 1400
-    },
-    {
-     "date": "2024-10-01",
-     "points": 1428
-    },
-    {
-     "date": "2025-03-01",
-     "points": 1414
-    },
-    {
-     "date": "2025-10-01",
-     "points": 1397
-    },
-    {
-     "date": "2026-03-01",
-     "points": 1378
-    },
-    {
-     "date": "2026-10-01",
-     "points": 1354
-    },
-    {
-     "date": "2026-12-15",
-     "points": 1351
+     "date": "2026-12-16",
+     "points": 1484.5
     }
    ]
   },
@@ -310,11 +176,11 @@ window.PP_DATA = {
    "sexe": "H",
    "type": "Compétition",
    "classe": 12,
-   "points": 1334.5,
+   "points": 1345.75,
    "pointsOfficiels": 1298,
-   "pointsMensuels": 1334.5,
-   "variation": 36.5,
-   "progMensuelle": 23.5,
+   "pointsMensuels": 1345.75,
+   "variation": 47.8,
+   "progMensuelle": 11.3,
    "historique": [
     {
      "date": "2003-10-01",
@@ -505,8 +371,142 @@ window.PP_DATA = {
      "points": 1298
     },
     {
-     "date": "2026-12-15",
-     "points": 1334.5
+     "date": "2026-12-16",
+     "points": 1345.75
+    }
+   ]
+  },
+  {
+   "id": "anthony-morvan",
+   "nom": "Morvan",
+   "prenom": "Anthony",
+   "categorie": "Vétéran 45",
+   "famille": "Vétérans",
+   "licence": "7815339",
+   "sexe": "H",
+   "type": "Compétition",
+   "classe": 13,
+   "points": 1343.5,
+   "pointsOfficiels": 1354,
+   "pointsMensuels": 1343.5,
+   "variation": -10.5,
+   "progMensuelle": -7.5,
+   "historique": [
+    {
+     "date": "2002-03-01",
+     "points": 1640
+    },
+    {
+     "date": "2002-10-01",
+     "points": 1642
+    },
+    {
+     "date": "2003-03-01",
+     "points": 1624
+    },
+    {
+     "date": "2003-10-01",
+     "points": 1586
+    },
+    {
+     "date": "2004-10-01",
+     "points": 1614
+    },
+    {
+     "date": "2005-03-01",
+     "points": 1609
+    },
+    {
+     "date": "2005-10-01",
+     "points": 1645
+    },
+    {
+     "date": "2016-10-01",
+     "points": 1195
+    },
+    {
+     "date": "2017-03-01",
+     "points": 1187
+    },
+    {
+     "date": "2017-10-01",
+     "points": 1219
+    },
+    {
+     "date": "2018-03-01",
+     "points": 1282
+    },
+    {
+     "date": "2018-10-01",
+     "points": 1276
+    },
+    {
+     "date": "2019-03-01",
+     "points": 1300
+    },
+    {
+     "date": "2019-10-01",
+     "points": 1339
+    },
+    {
+     "date": "2020-03-01",
+     "points": 1347
+    },
+    {
+     "date": "2020-10-01",
+     "points": 1319
+    },
+    {
+     "date": "2021-03-01",
+     "points": 1319
+    },
+    {
+     "date": "2021-10-01",
+     "points": 1331
+    },
+    {
+     "date": "2022-03-01",
+     "points": 1337
+    },
+    {
+     "date": "2022-10-01",
+     "points": 1339
+    },
+    {
+     "date": "2023-03-01",
+     "points": 1354
+    },
+    {
+     "date": "2023-10-01",
+     "points": 1405
+    },
+    {
+     "date": "2024-03-01",
+     "points": 1400
+    },
+    {
+     "date": "2024-10-01",
+     "points": 1428
+    },
+    {
+     "date": "2025-03-01",
+     "points": 1414
+    },
+    {
+     "date": "2025-10-01",
+     "points": 1397
+    },
+    {
+     "date": "2026-03-01",
+     "points": 1378
+    },
+    {
+     "date": "2026-10-01",
+     "points": 1354
+    },
+    {
+     "date": "2026-12-16",
+     "points": 1343.5
     }
    ]
   },
@@ -520,11 +520,11 @@ window.PP_DATA = {
    "sexe": "H",
    "type": "Compétition",
    "classe": 13,
-   "points": 1333,
+   "points": 1326,
    "pointsOfficiels": 1331,
-   "pointsMensuels": 1333,
-   "variation": 2,
-   "progMensuelle": 1.5,
+   "pointsMensuels": 1326,
+   "variation": -5,
+   "progMensuelle": -7,
    "historique": [
     {
      "date": "2002-03-01",
@@ -663,8 +663,8 @@ window.PP_DATA = {
      "points": 1331
     },
     {
-     "date": "2026-12-15",
-     "points": 1333
+     "date": "2026-12-16",
+     "points": 1326
     }
    ]
   },
@@ -678,11 +678,11 @@ window.PP_DATA = {
    "sexe": "H",
    "type": "Compétition",
    "classe": 12,
-   "points": 1202.5,
+   "points": 1204.5,
    "pointsOfficiels": 1218,
-   "pointsMensuels": 1202.5,
-   "variation": -15.5,
-   "progMensuelle": 0,
+   "pointsMensuels": 1204.5,
+   "variation": -13.5,
+   "progMensuelle": 2,
    "historique": [
     {
      "date": "2002-03-01",
@@ -789,8 +789,8 @@ window.PP_DATA = {
      "points": 1218
     },
     {
-     "date": "2026-12-15",
-     "points": 1202.5
+     "date": "2026-12-16",
+     "points": 1204.5
     }
    ]
   },
@@ -804,11 +804,11 @@ window.PP_DATA = {
    "sexe": "H",
    "type": "Compétition",
    "classe": 10,
-   "points": 1149,
+   "points": 1187.75,
    "pointsOfficiels": 1076,
-   "pointsMensuels": 1149,
-   "variation": 73,
-   "progMensuelle": 70.5,
+   "pointsMensuels": 1187.75,
+   "variation": 111.8,
+   "progMensuelle": 38.8,
    "historique": [
     {
      "date": "2008-10-01",
@@ -923,8 +923,8 @@ window.PP_DATA = {
      "points": 1226
     },
     {
-     "date": "2026-12-15",
-     "points": 1149
+     "date": "2026-12-16",
+     "points": 1187.75
     }
    ]
   },
@@ -938,11 +938,11 @@ window.PP_DATA = {
    "sexe": "H",
    "type": "Compétition",
    "classe": 11,
-   "points": 1131,
+   "points": 1145,
    "pointsOfficiels": 1124,
-   "pointsMensuels": 1131,
-   "variation": 7,
-   "progMensuelle": 1,
+   "pointsMensuels": 1145,
+   "variation": 21,
+   "progMensuelle": 14,
    "historique": [
     {
      "date": "2002-03-01",
@@ -1105,8 +1105,8 @@ window.PP_DATA = {
      "points": 1124
     },
     {
-     "date": "2026-12-15",
-     "points": 1131
+     "date": "2026-12-16",
+     "points": 1145
     }
    ]
   },
@@ -1120,11 +1120,11 @@ window.PP_DATA = {
    "sexe": "H",
    "type": "Compétition",
    "classe": 10,
-   "points": 1128.5,
+   "points": 1144,
    "pointsOfficiels": 1040,
-   "pointsMensuels": 1128.5,
-   "variation": 88.5,
-   "progMensuelle": 82,
+   "pointsMensuels": 1144,
+   "variation": 104,
+   "progMensuelle": 15.5,
    "historique": [
     {
      "date": "2024-03-01",
@@ -1151,8 +1151,8 @@ window.PP_DATA = {
      "points": 1040
     },
     {
-     "date": "2026-12-15",
-     "points": 1128.5
+     "date": "2026-12-16",
+     "points": 1144
     }
    ]
   },
@@ -1384,11 +1384,11 @@ window.PP_DATA = {
    "sexe": "H",
    "type": "Compétition",
    "classe": 10,
-   "points": 1106,
+   "points": 1114,
    "pointsOfficiels": 1088,
-   "pointsMensuels": 1106,
-   "variation": 18,
-   "progMensuelle": 18,
+   "pointsMensuels": 1114,
+   "variation": 26,
+   "progMensuelle": 8,
    "historique": [
     {
      "date": "2007-10-01",
@@ -1539,8 +1539,8 @@ window.PP_DATA = {
      "points": 1088
     },
     {
-     "date": "2026-12-15",
-     "points": 1106
+     "date": "2026-12-16",
+     "points": 1114
     }
    ]
   },
@@ -1554,11 +1554,11 @@ window.PP_DATA = {
    "sexe": "H",
    "type": "Compétition",
    "classe": 10,
-   "points": 1093.25,
+   "points": 1059.75,
    "pointsOfficiels": 1087,
-   "pointsMensuels": 1093.25,
-   "variation": 6.3,
-   "progMensuelle": 1.3,
+   "pointsMensuels": 1059.75,
+   "variation": -27.2,
+   "progMensuelle": -33.5,
    "historique": [
     {
      "date": "2005-10-01",
@@ -1661,8 +1661,8 @@ window.PP_DATA = {
      "points": 1087
     },
     {
-     "date": "2026-12-15",
-     "points": 1093.25
+     "date": "2026-12-16",
+     "points": 1059.75
     }
    ]
   },
@@ -1676,11 +1676,11 @@ window.PP_DATA = {
    "sexe": "H",
    "type": "Compétition",
    "classe": 10,
-   "points": 1074.5,
+   "points": 1041.5,
    "pointsOfficiels": 1088,
-   "pointsMensuels": 1074.5,
-   "variation": -13.5,
-   "progMensuelle": 5,
+   "pointsMensuels": 1041.5,
+   "variation": -46.5,
+   "progMensuelle": -33,
    "historique": [
     {
      "date": "2002-10-01",
@@ -1879,8 +1879,8 @@ window.PP_DATA = {
      "points": 1088
     },
     {
-     "date": "2026-12-15",
-     "points": 1074.5
+     "date": "2026-12-16",
+     "points": 1041.5
     }
    ]
   },
@@ -1894,11 +1894,11 @@ window.PP_DATA = {
    "sexe": "H",
    "type": "Compétition",
    "classe": 10,
-   "points": 1004.5,
+   "points": 1020,
    "pointsOfficiels": 1011,
-   "pointsMensuels": 1004.5,
-   "variation": -6.5,
-   "progMensuelle": -6.5,
+   "pointsMensuels": 1020,
+   "variation": 9,
+   "progMensuelle": 15.5,
    "historique": [
     {
      "date": "2005-10-01",
@@ -2049,8 +2049,8 @@ window.PP_DATA = {
      "points": 1011
     },
     {
-     "date": "2026-12-15",
-     "points": 1004.5
+     "date": "2026-12-16",
+     "points": 1020
     }
    ]
   },
@@ -2064,11 +2064,11 @@ window.PP_DATA = {
    "sexe": "H",
    "type": "Compétition",
    "classe": 9,
-   "points": 1004,
+   "points": 1018.75,
    "pointsOfficiels": 957,
-   "pointsMensuels": 1004,
-   "variation": 47,
-   "progMensuelle": 8.5,
+   "pointsMensuels": 1018.75,
+   "variation": 61.8,
+   "progMensuelle": 14.8,
    "historique": [
     {
      "date": "2009-10-01",
@@ -2183,8 +2183,162 @@ window.PP_DATA = {
      "points": 1007
     },
     {
-     "date": "2026-12-15",
-     "points": 1004
+     "date": "2026-12-16",
+     "points": 1018.75
+    }
+   ]
+  },
+  {
+   "id": "benoit-ruiz",
+   "nom": "Ruiz",
+   "prenom": "Benoit",
+   "categorie": "Vétéran 40",
+   "famille": "Vétérans",
+   "licence": "3312919",
+   "sexe": "H",
+   "type": "Compétition",
+   "classe": 9,
+   "points": 990.5,
+   "pointsOfficiels": 947,
+   "pointsMensuels": 990.5,
+   "variation": 43.5,
+   "progMensuelle": 25.5,
+   "historique": [
+    {
+     "date": "2002-03-01",
+     "points": 1113
+    },
+    {
+     "date": "2002-10-01",
+     "points": 1092
+    },
+    {
+     "date": "2003-03-01",
+     "points": 1099
+    },
+    {
+     "date": "2003-10-01",
+     "points": 1066
+    },
+    {
+     "date": "2004-03-01",
+     "points": 1072
+    },
+    {
+     "date": "2005-10-01",
+     "points": 984
+    },
+    {
+     "date": "2006-03-01",
+     "points": 1008
+    },
+    {
+     "date": "2006-10-01",
+     "points": 1042
+    },
+    {
+     "date": "2007-03-01",
+     "points": 1019
+    },
+    {
+     "date": "2007-10-01",
+     "points": 988
+    },
+    {
+     "date": "2008-03-01",
+     "points": 988
+    },
+    {
+     "date": "2008-10-01",
+     "points": 1022
+    },
+    {
+     "date": "2009-03-01",
+     "points": 1020
+    },
+    {
+     "date": "2009-10-01",
+     "points": 1062
+    },
+    {
+     "date": "2010-03-01",
+     "points": 1034
+    },
+    {
+     "date": "2011-10-01",
+     "points": 939
+    },
+    {
+     "date": "2012-03-01",
+     "points": 917
+    },
+    {
+     "date": "2019-03-01",
+     "points": 690
+    },
+    {
+     "date": "2019-10-01",
+     "points": 699
+    },
+    {
+     "date": "2020-03-01",
+     "points": 755
+    },
+    {
+     "date": "2020-10-01",
+     "points": 771
+    },
+    {
+     "date": "2021-03-01",
+     "points": 771
+    },
+    {
+     "date": "2021-10-01",
+     "points": 786
+    },
+    {
+     "date": "2022-03-01",
+     "points": 777
+    },
+    {
+     "date": "2022-10-01",
+     "points": 802
+    },
+    {
+     "date": "2023-03-01",
+     "points": 853
+    },
+    {
+     "date": "2023-10-01",
+     "points": 920
+    },
+    {
+     "date": "2024-03-01",
+     "points": 936
+    },
+    {
+     "date": "2024-10-01",
+     "points": 942
+    },
+    {
+     "date": "2025-03-01",
+     "points": 914
+    },
+    {
+     "date": "2025-10-01",
+     "points": 890
+    },
+    {
+     "date": "2026-03-01",
+     "points": 909
+    },
+    {
+     "date": "2026-10-01",
+     "points": 947
+    },
+    {
+     "date": "2026-12-16",
+     "points": 990.5
     }
    ]
   },
@@ -2202,7 +2356,7 @@ window.PP_DATA = {
    "pointsOfficiels": 989,
    "pointsMensuels": 984,
    "variation": -5,
-   "progMensuelle": -5,
+   "progMensuelle": 0,
    "historique": [
     {
      "date": "2002-03-01",
@@ -2397,162 +2551,50 @@ window.PP_DATA = {
      "points": 989
     },
     {
-     "date": "2026-12-15",
+     "date": "2026-12-16",
      "points": 984
     }
    ]
   },
   {
-   "id": "benoit-ruiz",
-   "nom": "Ruiz",
-   "prenom": "Benoit",
-   "categorie": "Vétéran 40",
-   "famille": "Vétérans",
-   "licence": "3312919",
+   "id": "louis-butreau",
+   "nom": "Butreau",
+   "prenom": "Louis",
+   "categorie": "Cadet 2",
+   "famille": "Jeunes",
+   "licence": "1720128",
    "sexe": "H",
    "type": "Compétition",
-   "classe": 9,
-   "points": 965,
-   "pointsOfficiels": 947,
-   "pointsMensuels": 965,
-   "variation": 18,
-   "progMensuelle": 18,
+   "classe": 8,
+   "points": 951.25,
+   "pointsOfficiels": 873,
+   "pointsMensuels": 951.25,
+   "variation": 78.3,
+   "progMensuelle": 52.5,
    "historique": [
     {
-     "date": "2002-03-01",
-     "points": 1113
-    },
-    {
-     "date": "2002-10-01",
-     "points": 1092
-    },
-    {
-     "date": "2003-03-01",
-     "points": 1099
-    },
-    {
-     "date": "2003-10-01",
-     "points": 1066
-    },
-    {
-     "date": "2004-03-01",
-     "points": 1072
-    },
-    {
-     "date": "2005-10-01",
-     "points": 984
-    },
-    {
-     "date": "2006-03-01",
-     "points": 1008
-    },
-    {
-     "date": "2006-10-01",
-     "points": 1042
-    },
-    {
-     "date": "2007-03-01",
-     "points": 1019
-    },
-    {
-     "date": "2007-10-01",
-     "points": 988
-    },
-    {
-     "date": "2008-03-01",
-     "points": 988
-    },
-    {
-     "date": "2008-10-01",
-     "points": 1022
-    },
-    {
-     "date": "2009-03-01",
-     "points": 1020
-    },
-    {
-     "date": "2009-10-01",
-     "points": 1062
-    },
-    {
-     "date": "2010-03-01",
-     "points": 1034
-    },
-    {
-     "date": "2011-10-01",
-     "points": 939
-    },
-    {
-     "date": "2012-03-01",
-     "points": 917
-    },
-    {
-     "date": "2019-03-01",
-     "points": 690
-    },
-    {
-     "date": "2019-10-01",
-     "points": 699
-    },
-    {
-     "date": "2020-03-01",
-     "points": 755
-    },
-    {
-     "date": "2020-10-01",
-     "points": 771
-    },
-    {
-     "date": "2021-03-01",
-     "points": 771
-    },
-    {
-     "date": "2021-10-01",
-     "points": 786
-    },
-    {
-     "date": "2022-03-01",
-     "points": 777
-    },
-    {
-     "date": "2022-10-01",
-     "points": 802
-    },
-    {
-     "date": "2023-03-01",
-     "points": 853
-    },
-    {
-     "date": "2023-10-01",
-     "points": 920
-    },
-    {
-     "date": "2024-03-01",
-     "points": 936
-    },
-    {
      "date": "2024-10-01",
-     "points": 942
+     "points": 500
     },
     {
      "date": "2025-03-01",
-     "points": 914
+     "points": 519
     },
     {
      "date": "2025-10-01",
-     "points": 890
+     "points": 605
     },
     {
      "date": "2026-03-01",
-     "points": 909
+     "points": 706
     },
     {
      "date": "2026-10-01",
-     "points": 947
+     "points": 873
     },
     {
-     "date": "2026-12-15",
-     "points": 965
+     "date": "2026-12-16",
+     "points": 951.25
     }
    ]
   },
@@ -2568,9 +2610,9 @@ window.PP_DATA = {
    "classe": 9,
    "points": 924,
    "pointsOfficiels": 924,
-   "pointsMensuels": null,
+   "pointsMensuels": 924,
    "variation": 0,
-   "progMensuelle": null,
+   "progMensuelle": 0,
    "historique": [
     {
      "date": "2005-10-01",
@@ -2645,7 +2687,7 @@ window.PP_DATA = {
      "points": 974
     },
     {
-     "date": "2026-12-15",
+     "date": "2026-12-16",
      "points": 924
     }
    ]
@@ -2660,11 +2702,11 @@ window.PP_DATA = {
    "sexe": "H",
    "type": "Compétition",
    "classe": 9,
-   "points": 910.75,
+   "points": 903.25,
    "pointsOfficiels": 947,
-   "pointsMensuels": 910.75,
-   "variation": -36.2,
-   "progMensuelle": -36.2,
+   "pointsMensuels": 903.25,
+   "variation": -43.7,
+   "progMensuelle": -7.5,
    "historique": [
     {
      "date": "2001-10-01",
@@ -2779,208 +2821,8 @@ window.PP_DATA = {
      "points": 947
     },
     {
-     "date": "2026-12-15",
-     "points": 910.75
-    }
-   ]
-  },
-  {
-   "id": "louis-butreau",
-   "nom": "Butreau",
-   "prenom": "Louis",
-   "categorie": "Cadet 2",
-   "famille": "Jeunes",
-   "licence": "1720128",
-   "sexe": "H",
-   "type": "Compétition",
-   "classe": 8,
-   "points": 898.75,
-   "pointsOfficiels": 873,
-   "pointsMensuels": 898.75,
-   "variation": 25.8,
-   "progMensuelle": 18.8,
-   "historique": [
-    {
-     "date": "2024-10-01",
-     "points": 500
-    },
-    {
-     "date": "2025-03-01",
-     "points": 519
-    },
-    {
-     "date": "2025-10-01",
-     "points": 605
-    },
-    {
-     "date": "2026-03-01",
-     "points": 706
-    },
-    {
-     "date": "2026-10-01",
-     "points": 873
-    },
-    {
-     "date": "2026-12-15",
-     "points": 898.75
-    }
-   ]
-  },
-  {
-   "id": "james-morisse",
-   "nom": "Morisse",
-   "prenom": "James",
-   "categorie": "Vétéran 55",
-   "famille": "Vétérans",
-   "licence": "8521724",
-   "sexe": "H",
-   "type": "Compétition",
-   "classe": 8,
-   "points": 878,
-   "pointsOfficiels": 847,
-   "pointsMensuels": 878,
-   "variation": 31,
-   "progMensuelle": 26,
-   "historique": [
-    {
-     "date": "2008-10-01",
-     "points": 650
-    },
-    {
-     "date": "2009-03-01",
-     "points": 780
-    },
-    {
-     "date": "2009-10-01",
-     "points": 855
-    },
-    {
-     "date": "2010-03-01",
-     "points": 900
-    },
-    {
-     "date": "2010-10-01",
-     "points": 931
-    },
-    {
-     "date": "2011-03-01",
-     "points": 968
-    },
-    {
-     "date": "2011-10-01",
-     "points": 1004
-    },
-    {
-     "date": "2012-03-01",
-     "points": 959
-    },
-    {
-     "date": "2012-10-01",
-     "points": 1003
-    },
-    {
-     "date": "2013-03-01",
-     "points": 969
-    },
-    {
-     "date": "2013-10-01",
-     "points": 970
-    },
-    {
-     "date": "2014-03-01",
-     "points": 987
-    },
-    {
-     "date": "2014-10-01",
-     "points": 974
-    },
-    {
-     "date": "2015-03-01",
-     "points": 960
-    },
-    {
-     "date": "2015-10-01",
-     "points": 978
-    },
-    {
-     "date": "2016-03-01",
-     "points": 972
-    },
-    {
-     "date": "2016-10-01",
-     "points": 1020
-    },
-    {
-     "date": "2017-03-01",
-     "points": 990
-    },
-    {
-     "date": "2017-10-01",
-     "points": 1035
-    },
-    {
-     "date": "2018-03-01",
-     "points": 1022
-    },
-    {
-     "date": "2018-10-01",
-     "points": 1017
-    },
-    {
-     "date": "2019-03-01",
-     "points": 1045
-    },
-    {
-     "date": "2019-10-01",
-     "points": 1071
-    },
-    {
-     "date": "2020-03-01",
-     "points": 1045
-    },
-    {
-     "date": "2022-03-01",
-     "points": 1007
-    },
-    {
-     "date": "2022-10-01",
-     "points": 1001
-    },
-    {
-     "date": "2023-03-01",
-     "points": 972
-    },
-    {
-     "date": "2023-10-01",
-     "points": 954
-    },
-    {
-     "date": "2024-03-01",
-     "points": 914
-    },
-    {
-     "date": "2024-10-01",
-     "points": 909
-    },
-    {
-     "date": "2025-03-01",
-     "points": 879
-    },
-    {
-     "date": "2025-10-01",
-     "points": 870
-    },
-    {
-     "date": "2026-03-01",
-     "points": 862
-    },
-    {
-     "date": "2026-10-01",
-     "points": 847
-    },
-    {
-     "date": "2026-12-15",
-     "points": 878
+     "date": "2026-12-16",
+     "points": 903.25
     }
    ]
   },
@@ -2994,11 +2836,11 @@ window.PP_DATA = {
    "sexe": "H",
    "type": "Compétition",
    "classe": 8,
-   "points": 858,
+   "points": 887.75,
    "pointsOfficiels": 858,
-   "pointsMensuels": 858,
-   "variation": 0,
-   "progMensuelle": 0,
+   "pointsMensuels": 887.75,
+   "variation": 29.8,
+   "progMensuelle": 29.8,
    "historique": [
     {
      "date": "2018-10-01",
@@ -3043,6 +2885,10 @@ window.PP_DATA = {
     {
      "date": "2026-10-01",
      "points": 858
+    },
+    {
+     "date": "2026-12-16",
+     "points": 887.75
     }
    ]
   },
@@ -3056,11 +2902,11 @@ window.PP_DATA = {
    "sexe": "H",
    "type": "Compétition",
    "classe": 8,
-   "points": 855,
+   "points": 865,
    "pointsOfficiels": 850,
-   "pointsMensuels": 855,
-   "variation": 5,
-   "progMensuelle": 7,
+   "pointsMensuels": 865,
+   "variation": 15,
+   "progMensuelle": 10,
    "historique": [
     {
      "date": "2002-10-01",
@@ -3179,8 +3025,8 @@ window.PP_DATA = {
      "points": 850
     },
     {
-     "date": "2026-12-15",
-     "points": 855
+     "date": "2026-12-16",
+     "points": 865
     }
    ]
   },
@@ -3194,11 +3040,11 @@ window.PP_DATA = {
    "sexe": "H",
    "type": "Compétition",
    "classe": 8,
-   "points": 855,
+   "points": 865,
    "pointsOfficiels": 829,
-   "pointsMensuels": 855,
-   "variation": 26,
-   "progMensuelle": 20,
+   "pointsMensuels": 865,
+   "variation": 36,
+   "progMensuelle": 10,
    "historique": [
     {
      "date": "2002-03-01",
@@ -3401,8 +3247,166 @@ window.PP_DATA = {
      "points": 829
     },
     {
-     "date": "2026-12-15",
+     "date": "2026-12-16",
+     "points": 865
+    }
+   ]
+  },
+  {
+   "id": "james-morisse",
+   "nom": "Morisse",
+   "prenom": "James",
+   "categorie": "Vétéran 55",
+   "famille": "Vétérans",
+   "licence": "8521724",
+   "sexe": "H",
+   "type": "Compétition",
+   "classe": 8,
+   "points": 861,
+   "pointsOfficiels": 847,
+   "pointsMensuels": 861,
+   "variation": 14,
+   "progMensuelle": -17,
+   "historique": [
+    {
+     "date": "2008-10-01",
+     "points": 650
+    },
+    {
+     "date": "2009-03-01",
+     "points": 780
+    },
+    {
+     "date": "2009-10-01",
      "points": 855
+    },
+    {
+     "date": "2010-03-01",
+     "points": 900
+    },
+    {
+     "date": "2010-10-01",
+     "points": 931
+    },
+    {
+     "date": "2011-03-01",
+     "points": 968
+    },
+    {
+     "date": "2011-10-01",
+     "points": 1004
+    },
+    {
+     "date": "2012-03-01",
+     "points": 959
+    },
+    {
+     "date": "2012-10-01",
+     "points": 1003
+    },
+    {
+     "date": "2013-03-01",
+     "points": 969
+    },
+    {
+     "date": "2013-10-01",
+     "points": 970
+    },
+    {
+     "date": "2014-03-01",
+     "points": 987
+    },
+    {
+     "date": "2014-10-01",
+     "points": 974
+    },
+    {
+     "date": "2015-03-01",
+     "points": 960
+    },
+    {
+     "date": "2015-10-01",
+     "points": 978
+    },
+    {
+     "date": "2016-03-01",
+     "points": 972
+    },
+    {
+     "date": "2016-10-01",
+     "points": 1020
+    },
+    {
+     "date": "2017-03-01",
+     "points": 990
+    },
+    {
+     "date": "2017-10-01",
+     "points": 1035
+    },
+    {
+     "date": "2018-03-01",
+     "points": 1022
+    },
+    {
+     "date": "2018-10-01",
+     "points": 1017
+    },
+    {
+     "date": "2019-03-01",
+     "points": 1045
+    },
+    {
+     "date": "2019-10-01",
+     "points": 1071
+    },
+    {
+     "date": "2020-03-01",
+     "points": 1045
+    },
+    {
+     "date": "2022-03-01",
+     "points": 1007
+    },
+    {
+     "date": "2022-10-01",
+     "points": 1001
+    },
+    {
+     "date": "2023-03-01",
+     "points": 972
+    },
+    {
+     "date": "2023-10-01",
+     "points": 954
+    },
+    {
+     "date": "2024-03-01",
+     "points": 914
+    },
+    {
+     "date": "2024-10-01",
+     "points": 909
+    },
+    {
+     "date": "2025-03-01",
+     "points": 879
+    },
+    {
+     "date": "2025-10-01",
+     "points": 870
+    },
+    {
+     "date": "2026-03-01",
+     "points": 862
+    },
+    {
+     "date": "2026-10-01",
+     "points": 847
+    },
+    {
+     "date": "2026-12-16",
+     "points": 861
     }
    ]
   },
@@ -3416,11 +3420,11 @@ window.PP_DATA = {
    "sexe": "H",
    "type": "Compétition",
    "classe": 8,
-   "points": 835,
+   "points": 850.5,
    "pointsOfficiels": 834,
-   "pointsMensuels": 835,
-   "variation": 1,
-   "progMensuelle": 6,
+   "pointsMensuels": 850.5,
+   "variation": 16.5,
+   "progMensuelle": 15.5,
    "historique": [
     {
      "date": "2013-10-01",
@@ -3499,8 +3503,8 @@ window.PP_DATA = {
      "points": 834
     },
     {
-     "date": "2026-12-15",
-     "points": 835
+     "date": "2026-12-16",
+     "points": 850.5
     }
    ]
   },
@@ -3514,11 +3518,11 @@ window.PP_DATA = {
    "sexe": "H",
    "type": "Compétition",
    "classe": 8,
-   "points": 825.75,
+   "points": 842.75,
    "pointsOfficiels": 823,
-   "pointsMensuels": 825.75,
-   "variation": 2.8,
-   "progMensuelle": 2.8,
+   "pointsMensuels": 842.75,
+   "variation": 19.8,
+   "progMensuelle": 17,
    "historique": [
     {
      "date": "2012-10-01",
@@ -3633,8 +3637,70 @@ window.PP_DATA = {
      "points": 823
     },
     {
-     "date": "2026-12-15",
-     "points": 825.75
+     "date": "2026-12-16",
+     "points": 842.75
+    }
+   ]
+  },
+  {
+   "id": "simon-roy",
+   "nom": "Roy",
+   "prenom": "Simon",
+   "categorie": "Senior",
+   "famille": "Seniors",
+   "licence": "1718454",
+   "sexe": "H",
+   "type": "Compétition",
+   "classe": 7,
+   "points": 828,
+   "pointsOfficiels": 732,
+   "pointsMensuels": 828,
+   "variation": 96,
+   "progMensuelle": 51.3,
+   "historique": [
+    {
+     "date": "2022-03-01",
+     "points": 500
+    },
+    {
+     "date": "2022-10-01",
+     "points": 500
+    },
+    {
+     "date": "2023-03-01",
+     "points": 500
+    },
+    {
+     "date": "2023-10-01",
+     "points": 508
+    },
+    {
+     "date": "2024-03-01",
+     "points": 519
+    },
+    {
+     "date": "2024-10-01",
+     "points": 522
+    },
+    {
+     "date": "2025-03-01",
+     "points": 525
+    },
+    {
+     "date": "2025-10-01",
+     "points": 564
+    },
+    {
+     "date": "2026-03-01",
+     "points": 653
+    },
+    {
+     "date": "2026-10-01",
+     "points": 732
+    },
+    {
+     "date": "2026-12-16",
+     "points": 828
     }
    ]
   },
@@ -3648,11 +3714,11 @@ window.PP_DATA = {
    "sexe": "H",
    "type": "Compétition",
    "classe": 7,
-   "points": 788,
+   "points": 793.5,
    "pointsOfficiels": 785,
-   "pointsMensuels": 788,
-   "variation": 3,
-   "progMensuelle": 3,
+   "pointsMensuels": 793.5,
+   "variation": 8.5,
+   "progMensuelle": 5.5,
    "historique": [
     {
      "date": "2006-10-01",
@@ -3819,8 +3885,8 @@ window.PP_DATA = {
      "points": 785
     },
     {
-     "date": "2026-12-15",
-     "points": 788
+     "date": "2026-12-16",
+     "points": 793.5
     }
    ]
   },
@@ -3834,11 +3900,11 @@ window.PP_DATA = {
    "sexe": "H",
    "type": "Compétition",
    "classe": 7,
-   "points": 786,
+   "points": 789,
    "pointsOfficiels": 755,
-   "pointsMensuels": 786,
-   "variation": 31,
-   "progMensuelle": 31,
+   "pointsMensuels": 789,
+   "variation": 34,
+   "progMensuelle": 3,
    "historique": [
     {
      "date": "2011-10-01",
@@ -3917,70 +3983,8 @@ window.PP_DATA = {
      "points": 805
     },
     {
-     "date": "2026-12-15",
-     "points": 786
-    }
-   ]
-  },
-  {
-   "id": "simon-roy",
-   "nom": "Roy",
-   "prenom": "Simon",
-   "categorie": "Senior",
-   "famille": "Seniors",
-   "licence": "1718454",
-   "sexe": "H",
-   "type": "Compétition",
-   "classe": 7,
-   "points": 776.75,
-   "pointsOfficiels": 732,
-   "pointsMensuels": 776.75,
-   "variation": 44.8,
-   "progMensuelle": 45.8,
-   "historique": [
-    {
-     "date": "2022-03-01",
-     "points": 500
-    },
-    {
-     "date": "2022-10-01",
-     "points": 500
-    },
-    {
-     "date": "2023-03-01",
-     "points": 500
-    },
-    {
-     "date": "2023-10-01",
-     "points": 508
-    },
-    {
-     "date": "2024-03-01",
-     "points": 519
-    },
-    {
-     "date": "2024-10-01",
-     "points": 522
-    },
-    {
-     "date": "2025-03-01",
-     "points": 525
-    },
-    {
-     "date": "2025-10-01",
-     "points": 564
-    },
-    {
-     "date": "2026-03-01",
-     "points": 653
-    },
-    {
-     "date": "2026-10-01",
-     "points": 732
-    },
-    {
-     "date": "2026-12-15",
-     "points": 776.75
+     "date": "2026-12-16",
+     "points": 789
     }
    ]
   },
@@ -3994,11 +3998,11 @@ window.PP_DATA = {
    "sexe": "H",
    "type": "Compétition",
    "classe": 7,
-   "points": 764,
+   "points": 776,
    "pointsOfficiels": 758,
-   "pointsMensuels": 764,
-   "variation": 6,
-   "progMensuelle": 3,
+   "pointsMensuels": 776,
+   "variation": 18,
+   "progMensuelle": 12,
    "historique": [
     {
      "date": "2006-10-01",
@@ -4165,8 +4169,8 @@ window.PP_DATA = {
      "points": 758
     },
     {
-     "date": "2026-12-15",
-     "points": 764
+     "date": "2026-12-16",
+     "points": 776
     }
    ]
   },
@@ -4180,11 +4184,11 @@ window.PP_DATA = {
    "sexe": "H",
    "type": "Compétition",
    "classe": 7,
-   "points": 744,
+   "points": 746.5,
    "pointsOfficiels": 769,
-   "pointsMensuels": 744,
-   "variation": -25,
-   "progMensuelle": -20,
+   "pointsMensuels": 746.5,
+   "variation": -22.5,
+   "progMensuelle": 2.5,
    "historique": [
     {
      "date": "2002-03-01",
@@ -4387,90 +4391,78 @@ window.PP_DATA = {
      "points": 769
     },
     {
-     "date": "2026-12-15",
-     "points": 744
+     "date": "2026-12-16",
+     "points": 746.5
     }
    ]
   },
   {
-   "id": "julie-matheau",
-   "nom": "Matheau",
-   "prenom": "Julie",
-   "categorie": "Senior",
-   "famille": "Seniors",
-   "licence": "1718055",
-   "sexe": "F",
+   "id": "aurelien-dazy",
+   "nom": "Dazy",
+   "prenom": "Aurelien",
+   "categorie": "Vétéran 40",
+   "famille": "Vétérans",
+   "licence": "175445",
+   "sexe": "H",
    "type": "Compétition",
-   "classe": 7,
-   "points": 717.5,
-   "pointsOfficiels": 721,
-   "pointsMensuels": 717.5,
-   "variation": -3.5,
-   "progMensuelle": -4.5,
+   "classe": 6,
+   "points": 723.25,
+   "pointsOfficiels": 664,
+   "pointsMensuels": 723.25,
+   "variation": 59.3,
+   "progMensuelle": 49.8,
    "historique": [
     {
-     "date": "2019-10-01",
+     "date": "2002-10-01",
+     "points": 1050
+    },
+    {
+     "date": "2003-03-01",
+     "points": 1030
+    },
+    {
+     "date": "2003-10-01",
+     "points": 1014
+    },
+    {
+     "date": "2013-10-01",
      "points": 500
     },
     {
-     "date": "2020-03-01",
-     "points": 500
+     "date": "2014-03-01",
+     "points": 561
     },
     {
-     "date": "2020-10-01",
-     "points": 500
+     "date": "2014-10-01",
+     "points": 705
     },
     {
-     "date": "2021-03-01",
-     "points": 500
-    },
-    {
-     "date": "2021-10-01",
-     "points": 519
-    },
-    {
-     "date": "2022-03-01",
-     "points": 547
-    },
-    {
-     "date": "2022-10-01",
-     "points": 603
-    },
-    {
-     "date": "2023-03-01",
-     "points": 615
-    },
-    {
-     "date": "2023-10-01",
-     "points": 593
-    },
-    {
-     "date": "2024-03-01",
-     "points": 578
+     "date": "2015-03-01",
+     "points": 716
     },
     {
      "date": "2024-10-01",
-     "points": 624
+     "points": 516
     },
     {
      "date": "2025-03-01",
-     "points": 617
+     "points": 548
     },
     {
      "date": "2025-10-01",
-     "points": 628
+     "points": 542
     },
     {
      "date": "2026-03-01",
-     "points": 713
+     "points": 633
     },
     {
      "date": "2026-10-01",
-     "points": 721
+     "points": 664
     },
     {
-     "date": "2026-12-15",
-     "points": 717.5
+     "date": "2026-12-16",
+     "points": 723.25
     }
    ]
   },
@@ -4484,11 +4476,11 @@ window.PP_DATA = {
    "sexe": "H",
    "type": "Compétition",
    "classe": 7,
-   "points": 715,
+   "points": 722,
    "pointsOfficiels": 715,
-   "pointsMensuels": 715,
-   "variation": 0,
-   "progMensuelle": 0,
+   "pointsMensuels": 722,
+   "variation": 7,
+   "progMensuelle": 7,
    "historique": [
     {
      "date": "2010-10-01",
@@ -4609,218 +4601,208 @@ window.PP_DATA = {
     {
      "date": "2026-10-01",
      "points": 715
+    },
+    {
+     "date": "2026-12-16",
+     "points": 722
     }
    ]
   },
   {
-   "id": "aurelien-dazy",
-   "nom": "Dazy",
-   "prenom": "Aurelien",
-   "categorie": "Vétéran 40",
-   "famille": "Vétérans",
-   "licence": "175445",
-   "sexe": "H",
+   "id": "julie-matheau",
+   "nom": "Matheau",
+   "prenom": "Julie",
+   "categorie": "Senior",
+   "famille": "Seniors",
+   "licence": "1718055",
+   "sexe": "F",
    "type": "Compétition",
-   "classe": 6,
-   "points": 673.5,
-   "pointsOfficiels": 664,
-   "pointsMensuels": 673.5,
-   "variation": 9.5,
-   "progMensuelle": 9,
+   "classe": 7,
+   "points": 715,
+   "pointsOfficiels": 721,
+   "pointsMensuels": 715,
+   "variation": -6,
+   "progMensuelle": -2.5,
    "historique": [
-    {
-     "date": "2002-10-01",
-     "points": 1050
-    },
-    {
-     "date": "2003-03-01",
-     "points": 1030
-    },
-    {
-     "date": "2003-10-01",
-     "points": 1014
-    },
-    {
-     "date": "2013-10-01",
-     "points": 500
-    },
-    {
-     "date": "2014-03-01",
-     "points": 561
-    },
-    {
-     "date": "2014-10-01",
-     "points": 705
-    },
-    {
-     "date": "2015-03-01",
-     "points": 716
-    },
-    {
-     "date": "2024-10-01",
-     "points": 516
-    },
-    {
-     "date": "2025-03-01",
-     "points": 548
-    },
-    {
-     "date": "2025-10-01",
-     "points": 542
-    },
-    {
-     "date": "2026-03-01",
-     "points": 633
-    },
-    {
-     "date": "2026-10-01",
-     "points": 664
-    },
-    {
-     "date": "2026-12-15",
-     "points": 673.5
-    }
-   ]
-  },
-  {
-   "id": "philippe-helaine",
-   "nom": "Helaine",
-   "prenom": "Philippe",
-   "categorie": "Vétéran 70",
-   "famille": "Vétérans",
-   "licence": "5610909",
-   "sexe": "H",
-   "type": "Compétition",
-   "classe": 6,
-   "points": 654.5,
-   "pointsOfficiels": 668,
-   "pointsMensuels": 654.5,
-   "variation": -13.5,
-   "progMensuelle": -17,
-   "historique": [
-    {
-     "date": "2001-10-01",
-     "points": 850
-    },
-    {
-     "date": "2011-10-01",
-     "points": 500
-    },
-    {
-     "date": "2012-03-01",
-     "points": 500
-    },
-    {
-     "date": "2013-10-01",
-     "points": 500
-    },
-    {
-     "date": "2014-03-01",
-     "points": 545
-    },
-    {
-     "date": "2014-10-01",
-     "points": 632
-    },
-    {
-     "date": "2015-03-01",
-     "points": 646
-    },
-    {
-     "date": "2015-10-01",
-     "points": 716
-    },
-    {
-     "date": "2016-03-01",
-     "points": 737
-    },
-    {
-     "date": "2016-10-01",
-     "points": 767
-    },
-    {
-     "date": "2017-03-01",
-     "points": 748
-    },
-    {
-     "date": "2017-10-01",
-     "points": 746
-    },
-    {
-     "date": "2018-03-01",
-     "points": 734
-    },
-    {
-     "date": "2018-10-01",
-     "points": 719
-    },
-    {
-     "date": "2019-03-01",
-     "points": 696
-    },
     {
      "date": "2019-10-01",
-     "points": 688
+     "points": 500
     },
     {
      "date": "2020-03-01",
-     "points": 659
+     "points": 500
     },
     {
      "date": "2020-10-01",
-     "points": 665
+     "points": 500
     },
     {
      "date": "2021-03-01",
-     "points": 665
+     "points": 500
     },
     {
      "date": "2021-10-01",
-     "points": 668
+     "points": 519
     },
     {
      "date": "2022-03-01",
-     "points": 676
+     "points": 547
     },
     {
      "date": "2022-10-01",
-     "points": 729
+     "points": 603
     },
     {
      "date": "2023-03-01",
-     "points": 730
+     "points": 615
     },
     {
      "date": "2023-10-01",
-     "points": 745
+     "points": 593
     },
     {
      "date": "2024-03-01",
-     "points": 723
+     "points": 578
     },
     {
      "date": "2024-10-01",
-     "points": 700
+     "points": 624
     },
     {
      "date": "2025-03-01",
-     "points": 707
+     "points": 617
     },
     {
      "date": "2025-10-01",
-     "points": 706
+     "points": 628
     },
     {
      "date": "2026-03-01",
-     "points": 703
+     "points": 713
     },
     {
      "date": "2026-10-01",
-     "points": 668
+     "points": 721
     },
     {
-     "date": "2026-12-15",
-     "points": 654.5
+     "date": "2026-12-16",
+     "points": 715
+    }
+   ]
+  },
+  {
+   "id": "alexis-herve",
+   "nom": "Herve",
+   "prenom": "Alexis",
+   "categorie": "Senior",
+   "famille": "Seniors",
+   "licence": "0212810",
+   "sexe": "H",
+   "type": "Compétition",
+   "classe": 5,
+   "points": 649.5,
+   "pointsOfficiels": 500,
+   "pointsMensuels": 649.5,
+   "variation": 149.5,
+   "progMensuelle": 52.5,
+   "historique": [
+    {
+     "date": "2020-10-01",
+     "points": 500
+    },
+    {
+     "date": "2021-03-01",
+     "points": 500
+    },
+    {
+     "date": "2021-10-01",
+     "points": 500
+    },
+    {
+     "date": "2022-03-01",
+     "points": 500
+    },
+    {
+     "date": "2022-10-01",
+     "points": 516
+    },
+    {
+     "date": "2023-03-01",
+     "points": 500
+    },
+    {
+     "date": "2023-10-01",
+     "points": 573
+    },
+    {
+     "date": "2024-03-01",
+     "points": 600
+    },
+    {
+     "date": "2024-10-01",
+     "points": 587
+    },
+    {
+     "date": "2026-12-16",
+     "points": 649.5
+    }
+   ]
+  },
+  {
+   "id": "olivier-roussely",
+   "nom": "Roussely",
+   "prenom": "Olivier",
+   "categorie": "Vétéran 50",
+   "famille": "Vétérans",
+   "licence": "1718704",
+   "sexe": "H",
+   "type": "Compétition",
+   "classe": 6,
+   "points": 649,
+   "pointsOfficiels": 634,
+   "pointsMensuels": 649,
+   "variation": 15,
+   "progMensuelle": 22.8,
+   "historique": [
+    {
+     "date": "2022-10-01",
+     "points": 500
+    },
+    {
+     "date": "2023-03-01",
+     "points": 500
+    },
+    {
+     "date": "2023-10-01",
+     "points": 500
+    },
+    {
+     "date": "2024-03-01",
+     "points": 534
+    },
+    {
+     "date": "2024-10-01",
+     "points": 592
+    },
+    {
+     "date": "2025-03-01",
+     "points": 558
+    },
+    {
+     "date": "2025-10-01",
+     "points": 596
+    },
+    {
+     "date": "2026-03-01",
+     "points": 606
+    },
+    {
+     "date": "2026-10-01",
+     "points": 634
+    },
+    {
+     "date": "2026-12-16",
+     "points": 649
     }
    ]
   },
@@ -4834,11 +4816,11 @@ window.PP_DATA = {
    "sexe": "H",
    "type": "Compétition",
    "classe": 6,
-   "points": 640,
+   "points": 647,
    "pointsOfficiels": 646,
-   "pointsMensuels": 640,
-   "variation": -6,
-   "progMensuelle": 0,
+   "pointsMensuels": 647,
+   "variation": 1,
+   "progMensuelle": 7,
    "historique": [
     {
      "date": "2006-03-01",
@@ -5009,54 +4991,134 @@ window.PP_DATA = {
      "points": 646
     },
     {
-     "date": "2026-12-15",
-     "points": 640
+     "date": "2026-12-16",
+     "points": 647
     }
    ]
   },
   {
-   "id": "jerome-poulard",
-   "nom": "Poulard",
-   "prenom": "Jerome",
-   "categorie": "Vétéran 45",
-   "famille": "Vétérans",
-   "licence": "1719760",
+   "id": "johann-pineau",
+   "nom": "Pineau",
+   "prenom": "Johann",
+   "categorie": "Senior",
+   "famille": "Seniors",
+   "licence": "169659",
    "sexe": "H",
    "type": "Compétition",
-   "classe": 6,
-   "points": 633.5,
-   "pointsOfficiels": 626,
-   "pointsMensuels": 633.5,
-   "variation": 7.5,
-   "progMensuelle": 7,
+   "classe": 5,
+   "points": 634.25,
+   "pointsOfficiels": 557,
+   "pointsMensuels": 634.25,
+   "variation": 77.3,
+   "progMensuelle": 33.3,
    "historique": [
     {
+     "date": "2007-03-01",
+     "points": 650
+    },
+    {
+     "date": "2023-03-01",
+     "points": 500
+    },
+    {
+     "date": "2023-10-01",
+     "points": 500
+    },
+    {
      "date": "2024-03-01",
-     "points": 750
+     "points": 500
     },
     {
      "date": "2024-10-01",
-     "points": 726
+     "points": 500
     },
     {
      "date": "2025-03-01",
-     "points": 702
+     "points": 500
     },
     {
      "date": "2025-10-01",
-     "points": 696
+     "points": 500
     },
     {
      "date": "2026-03-01",
-     "points": 700
+     "points": 500
     },
     {
      "date": "2026-10-01",
-     "points": 626
+     "points": 557
     },
     {
-     "date": "2026-12-15",
-     "points": 633.5
+     "date": "2026-12-16",
+     "points": 634.25
+    }
+   ]
+  },
+  {
+   "id": "guillaume-charpentier",
+   "nom": "Charpentier",
+   "prenom": "Guillaume",
+   "categorie": "Vétéran 40",
+   "famille": "Vétérans",
+   "licence": "178041",
+   "sexe": "H",
+   "type": "Compétition",
+   "classe": 5,
+   "points": 632.75,
+   "pointsOfficiels": 550,
+   "pointsMensuels": 632.75,
+   "variation": 82.8,
+   "progMensuelle": 22.5,
+   "historique": [
+    {
+     "date": "2001-10-01",
+     "points": 1050
+    },
+    {
+     "date": "2026-12-16",
+     "points": 632.75
+    }
+   ]
+  },
+  {
+   "id": "hugo-dore",
+   "nom": "Doré",
+   "prenom": "Hugo",
+   "categorie": "Junior 2",
+   "famille": "Jeunes",
+   "licence": "1720129",
+   "sexe": "H",
+   "type": "Compétition",
+   "classe": 5,
+   "points": 630,
+   "pointsOfficiels": 581,
+   "pointsMensuels": 630,
+   "variation": 49,
+   "progMensuelle": 16.5,
+   "historique": [
+    {
+     "date": "2024-10-01",
+     "points": 500
+    },
+    {
+     "date": "2025-03-01",
+     "points": 500
+    },
+    {
+     "date": "2025-10-01",
+     "points": 509
+    },
+    {
+     "date": "2026-03-01",
+     "points": 512
+    },
+    {
+     "date": "2026-10-01",
+     "points": 581
+    },
+    {
+     "date": "2026-12-16",
+     "points": 630
     }
    ]
   },
@@ -5103,60 +5165,228 @@ window.PP_DATA = {
    ]
   },
   {
-   "id": "olivier-roussely",
-   "nom": "Roussely",
-   "prenom": "Olivier",
-   "categorie": "Vétéran 50",
+   "id": "jerome-poulard",
+   "nom": "Poulard",
+   "prenom": "Jerome",
+   "categorie": "Vétéran 45",
    "famille": "Vétérans",
-   "licence": "1718704",
+   "licence": "1719760",
    "sexe": "H",
    "type": "Compétition",
    "classe": 6,
-   "points": 626.25,
-   "pointsOfficiels": 634,
-   "pointsMensuels": 626.25,
-   "variation": -7.7,
-   "progMensuelle": -12.2,
+   "points": 624.5,
+   "pointsOfficiels": 626,
+   "pointsMensuels": 624.5,
+   "variation": -1.5,
+   "progMensuelle": -9,
    "historique": [
     {
-     "date": "2022-10-01",
-     "points": 500
-    },
-    {
-     "date": "2023-03-01",
-     "points": 500
-    },
-    {
-     "date": "2023-10-01",
-     "points": 500
-    },
-    {
      "date": "2024-03-01",
-     "points": 534
+     "points": 750
     },
     {
      "date": "2024-10-01",
-     "points": 592
+     "points": 726
     },
     {
      "date": "2025-03-01",
-     "points": 558
+     "points": 702
     },
     {
      "date": "2025-10-01",
-     "points": 596
+     "points": 696
     },
     {
      "date": "2026-03-01",
-     "points": 606
+     "points": 700
     },
     {
      "date": "2026-10-01",
-     "points": 634
+     "points": 626
     },
     {
-     "date": "2026-12-15",
-     "points": 626.25
+     "date": "2026-12-16",
+     "points": 624.5
+    }
+   ]
+  },
+  {
+   "id": "amaury-carteau",
+   "nom": "Carteau",
+   "prenom": "Amaury",
+   "categorie": "Minime 2",
+   "famille": "Jeunes",
+   "licence": "1720084",
+   "sexe": "H",
+   "type": "Compétition",
+   "classe": 5,
+   "points": 619,
+   "pointsOfficiels": 524,
+   "pointsMensuels": 619,
+   "variation": 95,
+   "progMensuelle": 30.5,
+   "historique": [
+    {
+     "date": "2025-03-01",
+     "points": 504
+    },
+    {
+     "date": "2025-10-01",
+     "points": 504
+    },
+    {
+     "date": "2026-03-01",
+     "points": 511
+    },
+    {
+     "date": "2026-10-01",
+     "points": 524
+    },
+    {
+     "date": "2026-12-16",
+     "points": 619
+    }
+   ]
+  },
+  {
+   "id": "philippe-helaine",
+   "nom": "Helaine",
+   "prenom": "Philippe",
+   "categorie": "Vétéran 70",
+   "famille": "Vétérans",
+   "licence": "5610909",
+   "sexe": "H",
+   "type": "Compétition",
+   "classe": 6,
+   "points": 619,
+   "pointsOfficiels": 668,
+   "pointsMensuels": 619,
+   "variation": -49,
+   "progMensuelle": -35.5,
+   "historique": [
+    {
+     "date": "2001-10-01",
+     "points": 850
+    },
+    {
+     "date": "2011-10-01",
+     "points": 500
+    },
+    {
+     "date": "2012-03-01",
+     "points": 500
+    },
+    {
+     "date": "2013-10-01",
+     "points": 500
+    },
+    {
+     "date": "2014-03-01",
+     "points": 545
+    },
+    {
+     "date": "2014-10-01",
+     "points": 632
+    },
+    {
+     "date": "2015-03-01",
+     "points": 646
+    },
+    {
+     "date": "2015-10-01",
+     "points": 716
+    },
+    {
+     "date": "2016-03-01",
+     "points": 737
+    },
+    {
+     "date": "2016-10-01",
+     "points": 767
+    },
+    {
+     "date": "2017-03-01",
+     "points": 748
+    },
+    {
+     "date": "2017-10-01",
+     "points": 746
+    },
+    {
+     "date": "2018-03-01",
+     "points": 734
+    },
+    {
+     "date": "2018-10-01",
+     "points": 719
+    },
+    {
+     "date": "2019-03-01",
+     "points": 696
+    },
+    {
+     "date": "2019-10-01",
+     "points": 688
+    },
+    {
+     "date": "2020-03-01",
+     "points": 659
+    },
+    {
+     "date": "2020-10-01",
+     "points": 665
+    },
+    {
+     "date": "2021-03-01",
+     "points": 665
+    },
+    {
+     "date": "2021-10-01",
+     "points": 668
+    },
+    {
+     "date": "2022-03-01",
+     "points": 676
+    },
+    {
+     "date": "2022-10-01",
+     "points": 729
+    },
+    {
+     "date": "2023-03-01",
+     "points": 730
+    },
+    {
+     "date": "2023-10-01",
+     "points": 745
+    },
+    {
+     "date": "2024-03-01",
+     "points": 723
+    },
+    {
+     "date": "2024-10-01",
+     "points": 700
+    },
+    {
+     "date": "2025-03-01",
+     "points": 707
+    },
+    {
+     "date": "2025-10-01",
+     "points": 706
+    },
+    {
+     "date": "2026-03-01",
+     "points": 703
+    },
+    {
+     "date": "2026-10-01",
+     "points": 668
+    },
+    {
+     "date": "2026-12-16",
+     "points": 619
     }
    ]
   },
@@ -5170,11 +5400,11 @@ window.PP_DATA = {
    "sexe": "H",
    "type": "Compétition",
    "classe": 5,
-   "points": 613.5,
+   "points": 617.5,
    "pointsOfficiels": 593,
-   "pointsMensuels": 613.5,
-   "variation": 20.5,
-   "progMensuelle": 15.5,
+   "pointsMensuels": 617.5,
+   "variation": 24.5,
+   "progMensuelle": 4,
    "historique": [
     {
      "date": "2024-03-01",
@@ -5201,134 +5431,8 @@ window.PP_DATA = {
      "points": 593
     },
     {
-     "date": "2026-12-15",
-     "points": 613.5
-    }
-   ]
-  },
-  {
-   "id": "hugo-dore",
-   "nom": "Doré",
-   "prenom": "Hugo",
-   "categorie": "Junior 2",
-   "famille": "Jeunes",
-   "licence": "1720129",
-   "sexe": "H",
-   "type": "Compétition",
-   "classe": 5,
-   "points": 613.5,
-   "pointsOfficiels": 581,
-   "pointsMensuels": 613.5,
-   "variation": 32.5,
-   "progMensuelle": 8.5,
-   "historique": [
-    {
-     "date": "2024-10-01",
-     "points": 500
-    },
-    {
-     "date": "2025-03-01",
-     "points": 500
-    },
-    {
-     "date": "2025-10-01",
-     "points": 509
-    },
-    {
-     "date": "2026-03-01",
-     "points": 512
-    },
-    {
-     "date": "2026-10-01",
-     "points": 581
-    },
-    {
-     "date": "2026-12-15",
-     "points": 613.5
-    }
-   ]
-  },
-  {
-   "id": "guillaume-charpentier",
-   "nom": "Charpentier",
-   "prenom": "Guillaume",
-   "categorie": "Vétéran 40",
-   "famille": "Vétérans",
-   "licence": "178041",
-   "sexe": "H",
-   "type": "Compétition",
-   "classe": 5,
-   "points": 610.25,
-   "pointsOfficiels": 550,
-   "pointsMensuels": 610.25,
-   "variation": 60.3,
-   "progMensuelle": 60.3,
-   "historique": [
-    {
-     "date": "2001-10-01",
-     "points": 1050
-    },
-    {
-     "date": "2026-12-15",
-     "points": 610.25
-    }
-   ]
-  },
-  {
-   "id": "johann-pineau",
-   "nom": "Pineau",
-   "prenom": "Johann",
-   "categorie": "Senior",
-   "famille": "Seniors",
-   "licence": "169659",
-   "sexe": "H",
-   "type": "Compétition",
-   "classe": 5,
-   "points": 601,
-   "pointsOfficiels": 557,
-   "pointsMensuels": 601,
-   "variation": 44,
-   "progMensuelle": 44,
-   "historique": [
-    {
-     "date": "2007-03-01",
-     "points": 650
-    },
-    {
-     "date": "2023-03-01",
-     "points": 500
-    },
-    {
-     "date": "2023-10-01",
-     "points": 500
-    },
-    {
-     "date": "2024-03-01",
-     "points": 500
-    },
-    {
-     "date": "2024-10-01",
-     "points": 500
-    },
-    {
-     "date": "2025-03-01",
-     "points": 500
-    },
-    {
-     "date": "2025-10-01",
-     "points": 500
-    },
-    {
-     "date": "2026-03-01",
-     "points": 500
-    },
-    {
-     "date": "2026-10-01",
-     "points": 557
-    },
-    {
-     "date": "2026-12-15",
-     "points": 601
+     "date": "2026-12-16",
+     "points": 617.5
     }
    ]
   },
@@ -5342,11 +5446,11 @@ window.PP_DATA = {
    "sexe": "H",
    "type": "Compétition",
    "classe": 5,
-   "points": 598,
+   "points": 613,
    "pointsOfficiels": 598,
-   "pointsMensuels": 598,
-   "variation": 0,
-   "progMensuelle": 0,
+   "pointsMensuels": 613,
+   "variation": 15,
+   "progMensuelle": 15,
    "historique": [
     {
      "date": "2002-03-01",
@@ -5441,166 +5545,8 @@ window.PP_DATA = {
      "points": 898
     },
     {
-     "date": "2026-12-15",
-     "points": 598
-    }
-   ]
-  },
-  {
-   "id": "alexis-herve",
-   "nom": "Herve",
-   "prenom": "Alexis",
-   "categorie": "Senior",
-   "famille": "Seniors",
-   "licence": "0212810",
-   "sexe": "H",
-   "type": "Compétition",
-   "classe": 5,
-   "points": 597,
-   "pointsOfficiels": 500,
-   "pointsMensuels": 597,
-   "variation": 97,
-   "progMensuelle": 97,
-   "historique": [
-    {
-     "date": "2020-10-01",
-     "points": 500
-    },
-    {
-     "date": "2021-03-01",
-     "points": 500
-    },
-    {
-     "date": "2021-10-01",
-     "points": 500
-    },
-    {
-     "date": "2022-03-01",
-     "points": 500
-    },
-    {
-     "date": "2022-10-01",
-     "points": 516
-    },
-    {
-     "date": "2023-03-01",
-     "points": 500
-    },
-    {
-     "date": "2023-10-01",
-     "points": 573
-    },
-    {
-     "date": "2024-03-01",
-     "points": 600
-    },
-    {
-     "date": "2024-10-01",
-     "points": 587
-    },
-    {
-     "date": "2026-12-15",
-     "points": 597
-    }
-   ]
-  },
-  {
-   "id": "olivier-roy",
-   "nom": "Roy",
-   "prenom": "Olivier",
-   "categorie": "Vétéran 50",
-   "famille": "Vétérans",
-   "licence": "1718545",
-   "sexe": "H",
-   "type": "Compétition",
-   "classe": 6,
-   "points": 588.75,
-   "pointsOfficiels": 605,
-   "pointsMensuels": 588.75,
-   "variation": -16.2,
-   "progMensuelle": -16.2,
-   "historique": [
-    {
-     "date": "2022-03-01",
-     "points": 500
-    },
-    {
-     "date": "2022-10-01",
-     "points": 500
-    },
-    {
-     "date": "2023-03-01",
-     "points": 533
-    },
-    {
-     "date": "2023-10-01",
-     "points": 570
-    },
-    {
-     "date": "2024-03-01",
-     "points": 519
-    },
-    {
-     "date": "2024-10-01",
-     "points": 548
-    },
-    {
-     "date": "2025-03-01",
-     "points": 520
-    },
-    {
-     "date": "2025-10-01",
-     "points": 552
-    },
-    {
-     "date": "2026-03-01",
-     "points": 572
-    },
-    {
-     "date": "2026-10-01",
-     "points": 605
-    },
-    {
-     "date": "2026-12-15",
-     "points": 588.75
-    }
-   ]
-  },
-  {
-   "id": "amaury-carteau",
-   "nom": "Carteau",
-   "prenom": "Amaury",
-   "categorie": "Minime 2",
-   "famille": "Jeunes",
-   "licence": "1720084",
-   "sexe": "H",
-   "type": "Compétition",
-   "classe": 5,
-   "points": 588.5,
-   "pointsOfficiels": 524,
-   "pointsMensuels": 588.5,
-   "variation": 64.5,
-   "progMensuelle": 64.5,
-   "historique": [
-    {
-     "date": "2025-03-01",
-     "points": 504
-    },
-    {
-     "date": "2025-10-01",
-     "points": 504
-    },
-    {
-     "date": "2026-03-01",
-     "points": 511
-    },
-    {
-     "date": "2026-10-01",
-     "points": 524
-    },
-    {
-     "date": "2026-12-15",
-     "points": 588.5
+     "date": "2026-12-16",
+     "points": 613
     }
    ]
   },
@@ -5614,11 +5560,11 @@ window.PP_DATA = {
    "sexe": "H",
    "type": "Compétition",
    "classe": 5,
-   "points": 580,
+   "points": 590,
    "pointsOfficiels": 541,
-   "pointsMensuels": 580,
-   "variation": 39,
-   "progMensuelle": 39,
+   "pointsMensuels": 590,
+   "variation": 49,
+   "progMensuelle": 10,
    "historique": [
     {
      "date": "2024-10-01",
@@ -5641,8 +5587,50 @@ window.PP_DATA = {
      "points": 541
     },
     {
-     "date": "2026-12-15",
-     "points": 580
+     "date": "2026-12-16",
+     "points": 590
+    }
+   ]
+  },
+  {
+   "id": "thomas-gaston",
+   "nom": "Gaston",
+   "prenom": "Thomas",
+   "categorie": "Cadet 1",
+   "famille": "Jeunes",
+   "licence": "1720293",
+   "sexe": "H",
+   "type": "Compétition",
+   "classe": 5,
+   "points": 589,
+   "pointsOfficiels": 510,
+   "pointsMensuels": 589,
+   "variation": 79,
+   "progMensuelle": 41,
+   "historique": [
+    {
+     "date": "2024-10-01",
+     "points": 500
+    },
+    {
+     "date": "2025-03-01",
+     "points": 502
+    },
+    {
+     "date": "2025-10-01",
+     "points": 509
+    },
+    {
+     "date": "2026-03-01",
+     "points": 500
+    },
+    {
+     "date": "2026-10-01",
+     "points": 510
+    },
+    {
+     "date": "2026-12-16",
+     "points": 589
     }
    ]
   },
@@ -5705,6 +5693,68 @@ window.PP_DATA = {
    ]
   },
   {
+   "id": "olivier-roy",
+   "nom": "Roy",
+   "prenom": "Olivier",
+   "categorie": "Vétéran 50",
+   "famille": "Vétérans",
+   "licence": "1718545",
+   "sexe": "H",
+   "type": "Compétition",
+   "classe": 6,
+   "points": 578.25,
+   "pointsOfficiels": 605,
+   "pointsMensuels": 578.25,
+   "variation": -26.7,
+   "progMensuelle": -10.5,
+   "historique": [
+    {
+     "date": "2022-03-01",
+     "points": 500
+    },
+    {
+     "date": "2022-10-01",
+     "points": 500
+    },
+    {
+     "date": "2023-03-01",
+     "points": 533
+    },
+    {
+     "date": "2023-10-01",
+     "points": 570
+    },
+    {
+     "date": "2024-03-01",
+     "points": 519
+    },
+    {
+     "date": "2024-10-01",
+     "points": 548
+    },
+    {
+     "date": "2025-03-01",
+     "points": 520
+    },
+    {
+     "date": "2025-10-01",
+     "points": 552
+    },
+    {
+     "date": "2026-03-01",
+     "points": 572
+    },
+    {
+     "date": "2026-10-01",
+     "points": 605
+    },
+    {
+     "date": "2026-12-16",
+     "points": 578.25
+    }
+   ]
+  },
+  {
    "id": "marin-fely",
    "nom": "Fely",
    "prenom": "Marin",
@@ -5714,54 +5764,12 @@ window.PP_DATA = {
    "sexe": "H",
    "type": "Compétition",
    "classe": 5,
-   "points": 563,
+   "points": 572.25,
    "pointsOfficiels": 500,
-   "pointsMensuels": 563,
-   "variation": 63,
-   "progMensuelle": 63,
+   "pointsMensuels": 572.25,
+   "variation": 72.3,
+   "progMensuelle": 9.3,
    "historique": []
-  },
-  {
-   "id": "thomas-gaston",
-   "nom": "Gaston",
-   "prenom": "Thomas",
-   "categorie": "Cadet 1",
-   "famille": "Jeunes",
-   "licence": "1720293",
-   "sexe": "H",
-   "type": "Compétition",
-   "classe": 5,
-   "points": 548,
-   "pointsOfficiels": 510,
-   "pointsMensuels": 548,
-   "variation": 38,
-   "progMensuelle": 38,
-   "historique": [
-    {
-     "date": "2024-10-01",
-     "points": 500
-    },
-    {
-     "date": "2025-03-01",
-     "points": 502
-    },
-    {
-     "date": "2025-10-01",
-     "points": 509
-    },
-    {
-     "date": "2026-03-01",
-     "points": 500
-    },
-    {
-     "date": "2026-10-01",
-     "points": 510
-    },
-    {
-     "date": "2026-12-15",
-     "points": 548
-    }
-   ]
   },
   {
    "id": "cedric-gautier",
@@ -5868,6 +5876,170 @@ window.PP_DATA = {
    ]
   },
   {
+   "id": "serge-bethus",
+   "nom": "Bethus",
+   "prenom": "Serge",
+   "categorie": "Vétéran 60",
+   "famille": "Vétérans",
+   "licence": "1718546",
+   "sexe": "H",
+   "type": "Compétition",
+   "classe": 5,
+   "points": 519.5,
+   "pointsOfficiels": 500,
+   "pointsMensuels": 519.5,
+   "variation": 19.5,
+   "progMensuelle": 28,
+   "historique": [
+    {
+     "date": "2022-03-01",
+     "points": 500
+    },
+    {
+     "date": "2022-10-01",
+     "points": 500
+    },
+    {
+     "date": "2023-03-01",
+     "points": 500
+    },
+    {
+     "date": "2023-10-01",
+     "points": 500
+    },
+    {
+     "date": "2024-03-01",
+     "points": 500
+    },
+    {
+     "date": "2024-10-01",
+     "points": 500
+    },
+    {
+     "date": "2025-03-01",
+     "points": 500
+    },
+    {
+     "date": "2025-10-01",
+     "points": 500
+    },
+    {
+     "date": "2026-03-01",
+     "points": 500
+    },
+    {
+     "date": "2026-10-01",
+     "points": 500
+    },
+    {
+     "date": "2026-12-16",
+     "points": 519.5
+    }
+   ]
+  },
+  {
+   "id": "adrien-larue",
+   "nom": "Larue",
+   "prenom": "Adrien",
+   "categorie": "Minime 2",
+   "famille": "Jeunes",
+   "licence": "1721565",
+   "sexe": "H",
+   "type": "Compétition",
+   "classe": 5,
+   "points": 518,
+   "pointsOfficiels": 500,
+   "pointsMensuels": 518,
+   "variation": 18,
+   "progMensuelle": 18,
+   "historique": []
+  },
+  {
+   "id": "mathis-proux",
+   "nom": "Proux",
+   "prenom": "Mathis",
+   "categorie": "Minime 2",
+   "famille": "Jeunes",
+   "licence": "1721600",
+   "sexe": "H",
+   "type": "Compétition",
+   "classe": 5,
+   "points": 518,
+   "pointsOfficiels": 500,
+   "pointsMensuels": 518,
+   "variation": 18,
+   "progMensuelle": 18,
+   "historique": []
+  },
+  {
+   "id": "aurele-d-hoker",
+   "nom": "D'Hoker",
+   "prenom": "Aurèle",
+   "categorie": "Minime 2",
+   "famille": "Jeunes",
+   "licence": "1720911",
+   "sexe": "H",
+   "type": "Compétition",
+   "classe": 5,
+   "points": 512.5,
+   "pointsOfficiels": 500,
+   "pointsMensuels": 512.5,
+   "variation": 12.5,
+   "progMensuelle": 12.5,
+   "historique": [
+    {
+     "date": "2025-10-01",
+     "points": 500
+    },
+    {
+     "date": "2026-03-01",
+     "points": 501
+    },
+    {
+     "date": "2026-10-01",
+     "points": 500
+    },
+    {
+     "date": "2026-12-16",
+     "points": 512.5
+    }
+   ]
+  },
+  {
+   "id": "ethan-renaud",
+   "nom": "Renaud",
+   "prenom": "Ethan",
+   "categorie": "Benjamin 2",
+   "famille": "Jeunes",
+   "licence": "1721093",
+   "sexe": "H",
+   "type": "Compétition",
+   "classe": 5,
+   "points": 506,
+   "pointsOfficiels": 500,
+   "pointsMensuels": 506,
+   "variation": 6,
+   "progMensuelle": 6,
+   "historique": [
+    {
+     "date": "2025-10-01",
+     "points": 500
+    },
+    {
+     "date": "2026-03-01",
+     "points": 501
+    },
+    {
+     "date": "2026-10-01",
+     "points": 500
+    },
+    {
+     "date": "2026-12-16",
+     "points": 506
+    }
+   ]
+  },
+  {
    "id": "leo-charpentier",
    "nom": "Charpentier",
    "prenom": "Leo",
@@ -5877,19 +6049,19 @@ window.PP_DATA = {
    "sexe": "H",
    "type": "Compétition",
    "classe": 5,
-   "points": 530,
+   "points": 503.5,
    "pointsOfficiels": 500,
-   "pointsMensuels": 530,
-   "variation": 30,
-   "progMensuelle": 30,
+   "pointsMensuels": 503.5,
+   "variation": 3.5,
+   "progMensuelle": -26.5,
    "historique": [
     {
      "date": "2026-10-01",
      "points": 500
     },
     {
-     "date": "2026-12-15",
-     "points": 530
+     "date": "2026-12-16",
+     "points": 503.5
     }
    ]
   },
@@ -5903,11 +6075,11 @@ window.PP_DATA = {
    "sexe": "H",
    "type": "Compétition",
    "classe": 5,
-   "points": 508.5,
+   "points": 502.5,
    "pointsOfficiels": 501,
-   "pointsMensuels": 508.5,
-   "variation": 7.5,
-   "progMensuelle": 2,
+   "pointsMensuels": 502.5,
+   "variation": 1.5,
+   "progMensuelle": -6,
    "historique": [
     {
      "date": "2010-10-01",
@@ -6026,138 +6198,30 @@ window.PP_DATA = {
      "points": 501
     },
     {
-     "date": "2026-12-15",
-     "points": 508.5
+     "date": "2026-12-16",
+     "points": 502.5
     }
    ]
   },
   {
-   "id": "serge-roche",
-   "nom": "Roche",
-   "prenom": "Serge",
-   "categorie": "Vétéran 75",
-   "famille": "Vétérans",
-   "licence": "1714116",
+   "id": "timael-lacoste",
+   "nom": "Lacoste",
+   "prenom": "Timaël",
+   "categorie": "Benjamin 1",
+   "famille": "Jeunes",
+   "licence": "1720878",
    "sexe": "H",
    "type": "Compétition",
    "classe": 5,
-   "points": 500,
+   "points": 500.5,
    "pointsOfficiels": 500,
-   "pointsMensuels": 500,
-   "variation": 0,
-   "progMensuelle": 0,
+   "pointsMensuels": 500.5,
+   "variation": 0.5,
+   "progMensuelle": 24.5,
    "historique": [
     {
-     "date": "2009-10-01",
-     "points": 500
-    },
-    {
-     "date": "2010-03-01",
-     "points": 500
-    },
-    {
-     "date": "2010-10-01",
-     "points": 500
-    },
-    {
-     "date": "2011-03-01",
-     "points": 500
-    },
-    {
-     "date": "2011-10-01",
-     "points": 500
-    },
-    {
-     "date": "2012-03-01",
-     "points": 500
-    },
-    {
-     "date": "2012-10-01",
-     "points": 500
-    },
-    {
-     "date": "2013-03-01",
-     "points": 500
-    },
-    {
-     "date": "2013-10-01",
-     "points": 500
-    },
-    {
-     "date": "2014-03-01",
-     "points": 500
-    },
-    {
-     "date": "2014-10-01",
-     "points": 500
-    },
-    {
-     "date": "2015-03-01",
-     "points": 500
-    },
-    {
-     "date": "2016-03-01",
-     "points": 500
-    },
-    {
-     "date": "2016-10-01",
-     "points": 500
-    },
-    {
-     "date": "2017-03-01",
-     "points": 500
-    },
-    {
-     "date": "2017-10-01",
-     "points": 500
-    },
-    {
-     "date": "2018-03-01",
-     "points": 500
-    },
-    {
-     "date": "2018-10-01",
-     "points": 500
-    },
-    {
-     "date": "2019-03-01",
-     "points": 500
-    },
-    {
-     "date": "2019-10-01",
-     "points": 500
-    },
-    {
-     "date": "2020-03-01",
-     "points": 500
-    },
-    {
-     "date": "2022-10-01",
-     "points": 500
-    },
-    {
-     "date": "2023-03-01",
-     "points": 500
-    },
-    {
-     "date": "2023-10-01",
-     "points": 500
-    },
-    {
-     "date": "2024-03-01",
-     "points": 500
-    },
-    {
-     "date": "2024-10-01",
-     "points": 500
-    },
-    {
-     "date": "2025-03-01",
-     "points": 501
-    },
-    {
      "date": "2025-10-01",
-     "points": 527
+     "points": 500
     },
     {
      "date": "2026-03-01",
@@ -6166,6 +6230,10 @@ window.PP_DATA = {
     {
      "date": "2026-10-01",
      "points": 500
+    },
+    {
+     "date": "2026-12-16",
+     "points": 500.5
     }
    ]
   },
@@ -6295,48 +6363,6 @@ window.PP_DATA = {
      "date": "2020-03-01",
      "points": 500
     },
-    {
-     "date": "2024-03-01",
-     "points": 500
-    },
-    {
-     "date": "2024-10-01",
-     "points": 500
-    },
-    {
-     "date": "2025-03-01",
-     "points": 500
-    },
-    {
-     "date": "2025-10-01",
-     "points": 500
-    },
-    {
-     "date": "2026-03-01",
-     "points": 500
-    },
-    {
-     "date": "2026-10-01",
-     "points": 500
-    }
-   ]
-  },
-  {
-   "id": "timeo-fourrier",
-   "nom": "Fourrier",
-   "prenom": "Timeo",
-   "categorie": "Minime 2",
-   "famille": "Jeunes",
-   "licence": "1719516",
-   "sexe": "H",
-   "type": "Compétition",
-   "classe": 5,
-   "points": 500,
-   "pointsOfficiels": 500,
-   "pointsMensuels": 500,
-   "variation": 0,
-   "progMensuelle": 0,
-   "historique": [
     {
      "date": "2024-03-01",
      "points": 500
@@ -6834,32 +6860,6 @@ window.PP_DATA = {
    ]
   },
   {
-   "id": "ludovic-carteau",
-   "nom": "Carteau",
-   "prenom": "Ludovic",
-   "categorie": "Vétéran 45",
-   "famille": "Vétérans",
-   "licence": "1720899",
-   "sexe": "H",
-   "type": "Compétition",
-   "classe": 5,
-   "points": 500,
-   "pointsOfficiels": 500,
-   "pointsMensuels": 500,
-   "variation": 0,
-   "progMensuelle": 0,
-   "historique": [
-    {
-     "date": "2026-03-01",
-     "points": 500
-    },
-    {
-     "date": "2026-10-01",
-     "points": 500
-    }
-   ]
-  },
-  {
    "id": "bruno-conseil",
    "nom": "Conseil",
    "prenom": "Bruno",
@@ -6893,92 +6893,6 @@ window.PP_DATA = {
    "famille": "Jeunes",
    "licence": "1720907",
    "sexe": "F",
-   "type": "Compétition",
-   "classe": 5,
-   "points": 500,
-   "pointsOfficiels": 500,
-   "pointsMensuels": 500,
-   "variation": 0,
-   "progMensuelle": 0,
-   "historique": [
-    {
-     "date": "2026-03-01",
-     "points": 500
-    },
-    {
-     "date": "2026-10-01",
-     "points": 500
-    }
-   ]
-  },
-  {
-   "id": "aurele-d-hoker",
-   "nom": "D'Hoker",
-   "prenom": "Aurèle",
-   "categorie": "Minime 2",
-   "famille": "Jeunes",
-   "licence": "1720911",
-   "sexe": "H",
-   "type": "Compétition",
-   "classe": 5,
-   "points": 500,
-   "pointsOfficiels": 500,
-   "pointsMensuels": 500,
-   "variation": 0,
-   "progMensuelle": 0,
-   "historique": [
-    {
-     "date": "2025-10-01",
-     "points": 500
-    },
-    {
-     "date": "2026-03-01",
-     "points": 501
-    },
-    {
-     "date": "2026-10-01",
-     "points": 500
-    }
-   ]
-  },
-  {
-   "id": "gabriel-nguy",
-   "nom": "Nguy",
-   "prenom": "Gabriel",
-   "categorie": "Minime 2",
-   "famille": "Jeunes",
-   "licence": "1720915",
-   "sexe": "H",
-   "type": "Compétition",
-   "classe": 5,
-   "points": 500,
-   "pointsOfficiels": 500,
-   "pointsMensuels": 500,
-   "variation": 0,
-   "progMensuelle": 0,
-   "historique": [
-    {
-     "date": "2025-10-01",
-     "points": 500
-    },
-    {
-     "date": "2026-03-01",
-     "points": 500
-    },
-    {
-     "date": "2026-10-01",
-     "points": 500
-    }
-   ]
-  },
-  {
-   "id": "antonin-proust",
-   "nom": "Proust",
-   "prenom": "Antonin",
-   "categorie": "Poussin",
-   "famille": "Jeunes",
-   "licence": "1720957",
-   "sexe": "H",
    "type": "Compétition",
    "classe": 5,
    "points": 500,
@@ -7076,36 +6990,6 @@ window.PP_DATA = {
    ]
   },
   {
-   "id": "ethan-renaud",
-   "nom": "Renaud",
-   "prenom": "Ethan",
-   "categorie": "Benjamin 2",
-   "famille": "Jeunes",
-   "licence": "1721093",
-   "sexe": "H",
-   "type": "Compétition",
-   "classe": 5,
-   "points": 500,
-   "pointsOfficiels": 500,
-   "pointsMensuels": 500,
-   "variation": 0,
-   "progMensuelle": 0,
-   "historique": [
-    {
-     "date": "2025-10-01",
-     "points": 500
-    },
-    {
-     "date": "2026-03-01",
-     "points": 501
-    },
-    {
-     "date": "2026-10-01",
-     "points": 500
-    }
-   ]
-  },
-  {
    "id": "owen-morvan",
    "nom": "Morvan",
    "prenom": "Owen",
@@ -7114,23 +6998,6 @@ window.PP_DATA = {
    "licence": "1721563",
    "sexe": "H",
    "type": "Loisir",
-   "classe": 5,
-   "points": 500,
-   "pointsOfficiels": 500,
-   "pointsMensuels": 500,
-   "variation": 0,
-   "progMensuelle": 0,
-   "historique": []
-  },
-  {
-   "id": "adrien-larue",
-   "nom": "Larue",
-   "prenom": "Adrien",
-   "categorie": "Minime 2",
-   "famille": "Jeunes",
-   "licence": "1721565",
-   "sexe": "H",
-   "type": "Compétition",
    "classe": 5,
    "points": 500,
    "pointsOfficiels": 500,
@@ -7216,23 +7083,6 @@ window.PP_DATA = {
    "licence": "1721588",
    "sexe": "H",
    "type": "Loisir",
-   "classe": 5,
-   "points": 500,
-   "pointsOfficiels": 500,
-   "pointsMensuels": 500,
-   "variation": 0,
-   "progMensuelle": 0,
-   "historique": []
-  },
-  {
-   "id": "mathis-proux",
-   "nom": "Proux",
-   "prenom": "Mathis",
-   "categorie": "Minime 2",
-   "famille": "Jeunes",
-   "licence": "1721600",
-   "sexe": "H",
-   "type": "Compétition",
    "classe": 5,
    "points": 500,
    "pointsOfficiels": 500,
@@ -7378,28 +7228,6 @@ window.PP_DATA = {
    "historique": []
   },
   {
-   "id": "eden-makpawo",
-   "nom": "Makpawo",
-   "prenom": "Eden",
-   "categorie": "Cadet 2",
-   "famille": "Jeunes",
-   "licence": "1721861",
-   "sexe": "H",
-   "type": "Compétition",
-   "classe": 5,
-   "points": 500,
-   "pointsOfficiels": 500,
-   "pointsMensuels": 500,
-   "variation": 0,
-   "progMensuelle": 0,
-   "historique": [
-    {
-     "date": "2026-10-01",
-     "points": 500
-    }
-   ]
-  },
-  {
    "id": "uysse-fraud",
    "nom": "Fraud",
    "prenom": "Uysse",
@@ -7449,28 +7277,6 @@ window.PP_DATA = {
    "variation": 0,
    "progMensuelle": 0,
    "historique": []
-  },
-  {
-   "id": "lucas-valin",
-   "nom": "Valin",
-   "prenom": "Lucas",
-   "categorie": "Minime 1",
-   "famille": "Jeunes",
-   "licence": "1721940",
-   "sexe": "H",
-   "type": "Compétition",
-   "classe": 5,
-   "points": 500,
-   "pointsOfficiels": 500,
-   "pointsMensuels": 500,
-   "variation": 0,
-   "progMensuelle": 0,
-   "historique": [
-    {
-     "date": "2026-10-01",
-     "points": 500
-    }
-   ]
   },
   {
    "id": "laura-guillet",
@@ -7661,18 +7467,82 @@ window.PP_DATA = {
      "points": 650
     },
     {
-     "date": "2026-12-15",
+     "date": "2026-12-16",
      "points": 500
     }
    ]
   },
   {
-   "id": "serge-bethus",
-   "nom": "Bethus",
+   "id": "antonin-proust",
+   "nom": "Proust",
+   "prenom": "Antonin",
+   "categorie": "Poussin",
+   "famille": "Jeunes",
+   "licence": "1720957",
+   "sexe": "H",
+   "type": "Compétition",
+   "classe": 5,
+   "points": 497,
+   "pointsOfficiels": 500,
+   "pointsMensuels": 497,
+   "variation": -3,
+   "progMensuelle": -3,
+   "historique": [
+    {
+     "date": "2026-03-01",
+     "points": 500
+    },
+    {
+     "date": "2026-10-01",
+     "points": 500
+    },
+    {
+     "date": "2026-12-16",
+     "points": 497
+    }
+   ]
+  },
+  {
+   "id": "gabriel-nguy",
+   "nom": "Nguy",
+   "prenom": "Gabriel",
+   "categorie": "Minime 2",
+   "famille": "Jeunes",
+   "licence": "1720915",
+   "sexe": "H",
+   "type": "Compétition",
+   "classe": 5,
+   "points": 496,
+   "pointsOfficiels": 500,
+   "pointsMensuels": 496,
+   "variation": -4,
+   "progMensuelle": -4,
+   "historique": [
+    {
+     "date": "2025-10-01",
+     "points": 500
+    },
+    {
+     "date": "2026-03-01",
+     "points": 500
+    },
+    {
+     "date": "2026-10-01",
+     "points": 500
+    },
+    {
+     "date": "2026-12-16",
+     "points": 496
+    }
+   ]
+  },
+  {
+   "id": "serge-roche",
+   "nom": "Roche",
    "prenom": "Serge",
-   "categorie": "Vétéran 60",
+   "categorie": "Vétéran 75",
    "famille": "Vétérans",
-   "licence": "1718546",
+   "licence": "1714116",
    "sexe": "H",
    "type": "Compétition",
    "classe": 5,
@@ -7683,7 +7553,87 @@ window.PP_DATA = {
    "progMensuelle": -8.5,
    "historique": [
     {
-     "date": "2022-03-01",
+     "date": "2009-10-01",
+     "points": 500
+    },
+    {
+     "date": "2010-03-01",
+     "points": 500
+    },
+    {
+     "date": "2010-10-01",
+     "points": 500
+    },
+    {
+     "date": "2011-03-01",
+     "points": 500
+    },
+    {
+     "date": "2011-10-01",
+     "points": 500
+    },
+    {
+     "date": "2012-03-01",
+     "points": 500
+    },
+    {
+     "date": "2012-10-01",
+     "points": 500
+    },
+    {
+     "date": "2013-03-01",
+     "points": 500
+    },
+    {
+     "date": "2013-10-01",
+     "points": 500
+    },
+    {
+     "date": "2014-03-01",
+     "points": 500
+    },
+    {
+     "date": "2014-10-01",
+     "points": 500
+    },
+    {
+     "date": "2015-03-01",
+     "points": 500
+    },
+    {
+     "date": "2016-03-01",
+     "points": 500
+    },
+    {
+     "date": "2016-10-01",
+     "points": 500
+    },
+    {
+     "date": "2017-03-01",
+     "points": 500
+    },
+    {
+     "date": "2017-10-01",
+     "points": 500
+    },
+    {
+     "date": "2018-03-01",
+     "points": 500
+    },
+    {
+     "date": "2018-10-01",
+     "points": 500
+    },
+    {
+     "date": "2019-03-01",
+     "points": 500
+    },
+    {
+     "date": "2019-10-01",
+     "points": 500
+    },
+    {
+     "date": "2020-03-01",
      "points": 500
     },
     {
@@ -7698,6 +7648,138 @@ window.PP_DATA = {
      "date": "2023-10-01",
      "points": 500
     },
+    {
+     "date": "2024-03-01",
+     "points": 500
+    },
+    {
+     "date": "2024-10-01",
+     "points": 500
+    },
+    {
+     "date": "2025-03-01",
+     "points": 501
+    },
+    {
+     "date": "2025-10-01",
+     "points": 527
+    },
+    {
+     "date": "2026-03-01",
+     "points": 500
+    },
+    {
+     "date": "2026-10-01",
+     "points": 500
+    },
+    {
+     "date": "2026-12-16",
+     "points": 491.5
+    }
+   ]
+  },
+  {
+   "id": "eden-makpawo",
+   "nom": "Makpawo",
+   "prenom": "Eden",
+   "categorie": "Cadet 2",
+   "famille": "Jeunes",
+   "licence": "1721861",
+   "sexe": "H",
+   "type": "Compétition",
+   "classe": 5,
+   "points": 490,
+   "pointsOfficiels": 500,
+   "pointsMensuels": 490,
+   "variation": -10,
+   "progMensuelle": -10,
+   "historique": [
+    {
+     "date": "2026-10-01",
+     "points": 500
+    },
+    {
+     "date": "2026-12-16",
+     "points": 490
+    }
+   ]
+  },
+  {
+   "id": "ludovic-carteau",
+   "nom": "Carteau",
+   "prenom": "Ludovic",
+   "categorie": "Vétéran 45",
+   "famille": "Vétérans",
+   "licence": "1720899",
+   "sexe": "H",
+   "type": "Compétition",
+   "classe": 5,
+   "points": 486.5,
+   "pointsOfficiels": 500,
+   "pointsMensuels": 486.5,
+   "variation": -13.5,
+   "progMensuelle": -13.5,
+   "historique": [
+    {
+     "date": "2026-03-01",
+     "points": 500
+    },
+    {
+     "date": "2026-10-01",
+     "points": 500
+    },
+    {
+     "date": "2026-12-16",
+     "points": 486.5
+    }
+   ]
+  },
+  {
+   "id": "celian-pasquet",
+   "nom": "Pasquet",
+   "prenom": "Célian",
+   "categorie": "Senior",
+   "famille": "Seniors",
+   "licence": "1720893",
+   "sexe": "H",
+   "type": "Compétition",
+   "classe": 5,
+   "points": 486,
+   "pointsOfficiels": 500,
+   "pointsMensuels": 486,
+   "variation": -14,
+   "progMensuelle": -0.5,
+   "historique": [
+    {
+     "date": "2026-03-01",
+     "points": 500
+    },
+    {
+     "date": "2026-10-01",
+     "points": 500
+    },
+    {
+     "date": "2026-12-16",
+     "points": 486
+    }
+   ]
+  },
+  {
+   "id": "timeo-fourrier",
+   "nom": "Fourrier",
+   "prenom": "Timeo",
+   "categorie": "Minime 2",
+   "famille": "Jeunes",
+   "licence": "1719516",
+   "sexe": "H",
+   "type": "Compétition",
+   "classe": 5,
+   "points": 485,
+   "pointsOfficiels": 500,
+   "pointsMensuels": 485,
+   "variation": -15,
+   "progMensuelle": -15,
+   "historique": [
     {
      "date": "2024-03-01",
      "points": 500
@@ -7723,72 +7805,34 @@ window.PP_DATA = {
      "points": 500
     },
     {
-     "date": "2026-12-15",
-     "points": 491.5
+     "date": "2026-12-16",
+     "points": 485
     }
    ]
   },
   {
-   "id": "celian-pasquet",
-   "nom": "Pasquet",
-   "prenom": "Célian",
-   "categorie": "Senior",
-   "famille": "Seniors",
-   "licence": "1720893",
-   "sexe": "H",
-   "type": "Compétition",
-   "classe": 5,
-   "points": 486.5,
-   "pointsOfficiels": 500,
-   "pointsMensuels": 486.5,
-   "variation": -13.5,
-   "progMensuelle": -13.5,
-   "historique": [
-    {
-     "date": "2026-03-01",
-     "points": 500
-    },
-    {
-     "date": "2026-10-01",
-     "points": 500
-    },
-    {
-     "date": "2026-12-15",
-     "points": 486.5
-    }
-   ]
-  },
-  {
-   "id": "timael-lacoste",
-   "nom": "Lacoste",
-   "prenom": "Timaël",
-   "categorie": "Benjamin 1",
+   "id": "lucas-valin",
+   "nom": "Valin",
+   "prenom": "Lucas",
+   "categorie": "Minime 1",
    "famille": "Jeunes",
-   "licence": "1720878",
+   "licence": "1721940",
    "sexe": "H",
    "type": "Compétition",
    "classe": 5,
-   "points": 476,
+   "points": 485,
    "pointsOfficiels": 500,
-   "pointsMensuels": 476,
-   "variation": -24,
-   "progMensuelle": -24,
+   "pointsMensuels": 485,
+   "variation": -15,
+   "progMensuelle": -15,
    "historique": [
-    {
-     "date": "2025-10-01",
-     "points": 500
-    },
-    {
-     "date": "2026-03-01",
-     "points": 500
-    },
     {
      "date": "2026-10-01",
      "points": 500
     },
     {
-     "date": "2026-12-15",
-     "points": 476
+     "date": "2026-12-16",
+     "points": 485
     }
    ]
   },
@@ -7802,11 +7846,11 @@ window.PP_DATA = {
    "sexe": "H",
    "type": "Compétition",
    "classe": 5,
-   "points": 473.5,
+   "points": 475.75,
    "pointsOfficiels": 502,
-   "pointsMensuels": 473.5,
-   "variation": -28.5,
-   "progMensuelle": -28.5,
+   "pointsMensuels": 475.75,
+   "variation": -26.2,
+   "progMensuelle": 2.3,
    "historique": [
     {
      "date": "2025-10-01",
@@ -7821,8 +7865,8 @@ window.PP_DATA = {
      "points": 502
     },
     {
-     "date": "2026-12-15",
-     "points": 473.5
+     "date": "2026-12-16",
+     "points": 475.75
     }
    ]
   },
@@ -7836,19 +7880,19 @@ window.PP_DATA = {
    "sexe": "H",
    "type": "Compétition",
    "classe": 5,
-   "points": 471.5,
+   "points": 467.75,
    "pointsOfficiels": 500,
-   "pointsMensuels": 471.5,
-   "variation": -28.5,
-   "progMensuelle": -28.5,
+   "pointsMensuels": 467.75,
+   "variation": -32.2,
+   "progMensuelle": -3.7,
    "historique": [
     {
      "date": "2026-10-01",
      "points": 500
     },
     {
-     "date": "2026-12-15",
-     "points": 471.5
+     "date": "2026-12-16",
+     "points": 467.75
     }
    ]
   }
@@ -8064,8 +8108,8 @@ window.PP_DATA = {
    "adversaire": "Piet Clement",
    "clubAdv": "St Germain Lusignan FR",
    "pointsAdv": 1166,
-   "ecart": 91.5,
-   "points": -4,
+   "ecart": 124.5,
+   "points": -3,
    "estime": true,
    "sets": null,
    "setsScore": null,
@@ -8081,8 +8125,8 @@ window.PP_DATA = {
    "adversaire": "Beaugy Thomas",
    "clubAdv": "St Germain Lusignan FR",
    "pointsAdv": 980.75,
-   "ecart": -23.2,
-   "points": 6,
+   "ecart": -38,
+   "points": 5.5,
    "estime": true,
    "sets": null,
    "setsScore": null,
@@ -8098,7 +8142,7 @@ window.PP_DATA = {
    "adversaire": "Clerjaud Christophe",
    "clubAdv": "St Germain Lusignan FR",
    "pointsAdv": 1154,
-   "ecart": 23,
+   "ecart": 9,
    "points": -5,
    "estime": true,
    "sets": null,
@@ -8115,7 +8159,7 @@ window.PP_DATA = {
    "adversaire": "Clerjaud Guillaume",
    "clubAdv": "St Germain Lusignan FR",
    "pointsAdv": 1489.5,
-   "ecart": 156.5,
+   "ecart": 163.5,
    "points": -2,
    "estime": true,
    "sets": null,
@@ -8132,8 +8176,8 @@ window.PP_DATA = {
    "adversaire": "Clerjaud Christophe",
    "clubAdv": "St Germain Lusignan FR",
    "pointsAdv": 1154,
-   "ecart": 79.5,
-   "points": -4,
+   "ecart": 112.5,
+   "points": -3,
    "estime": true,
    "sets": null,
    "setsScore": null,
@@ -8149,7 +8193,7 @@ window.PP_DATA = {
    "adversaire": "Beaugy Thomas",
    "clubAdv": "St Germain Lusignan FR",
    "pointsAdv": 980.75,
-   "ecart": -352.2,
+   "ecart": -345.2,
    "points": 1,
    "estime": true,
    "sets": null,
@@ -8166,8 +8210,8 @@ window.PP_DATA = {
    "adversaire": "Piet Clement",
    "clubAdv": "St Germain Lusignan FR",
    "pointsAdv": 1166,
-   "ecart": 35,
-   "points": 7,
+   "ecart": 21,
+   "points": 6,
    "estime": true,
    "sets": null,
    "setsScore": null,
@@ -8183,7 +8227,7 @@ window.PP_DATA = {
    "adversaire": "Clerjaud Guillaume",
    "clubAdv": "St Germain Lusignan FR",
    "pointsAdv": 1489.5,
-   "ecart": 485.5,
+   "ecart": 470.8,
    "points": 0,
    "estime": true,
    "sets": null,
@@ -8200,7 +8244,7 @@ window.PP_DATA = {
    "adversaire": "Beaugy Thomas",
    "clubAdv": "St Germain Lusignan FR",
    "pointsAdv": 980.75,
-   "ecart": -93.7,
+   "ecart": -60.7,
    "points": -7,
    "estime": true,
    "sets": null,
@@ -8217,7 +8261,7 @@ window.PP_DATA = {
    "adversaire": "Clerjaud Christophe",
    "clubAdv": "St Germain Lusignan FR",
    "pointsAdv": 1154,
-   "ecart": -179,
+   "ecart": -172,
    "points": -10,
    "estime": true,
    "sets": null,
@@ -8234,8 +8278,8 @@ window.PP_DATA = {
    "adversaire": "Piet Clement",
    "clubAdv": "St Germain Lusignan FR",
    "pointsAdv": 1166,
-   "ecart": 162,
-   "points": -2,
+   "ecart": 147.3,
+   "points": -3,
    "estime": true,
    "sets": null,
    "setsScore": null,
@@ -8251,7 +8295,7 @@ window.PP_DATA = {
    "adversaire": "Clerjaud Guillaume",
    "clubAdv": "St Germain Lusignan FR",
    "pointsAdv": 1489.5,
-   "ecart": 358.5,
+   "ecart": 344.5,
    "points": -0.5,
    "estime": true,
    "sets": null,
@@ -8268,7 +8312,7 @@ window.PP_DATA = {
    "adversaire": "Chantoury Sylvain",
    "clubAdv": "St Georges des Coteaux AS",
    "pointsAdv": 1049,
-   "ecart": -57,
+   "ecart": -65,
    "points": 5,
    "estime": true,
    "sets": null,
@@ -8285,8 +8329,8 @@ window.PP_DATA = {
    "adversaire": "Anacreon Denis",
    "clubAdv": "St Georges des Coteaux AS",
    "pointsAdv": 919.5,
-   "ecart": -45.5,
-   "points": 5.5,
+   "ecart": -71,
+   "points": 5,
    "estime": true,
    "sets": null,
    "setsScore": null,
@@ -8302,8 +8346,8 @@ window.PP_DATA = {
    "adversaire": "Roumillac Dominique",
    "clubAdv": "St Georges des Coteaux AS",
    "pointsAdv": 964.5,
-   "ecart": -128.7,
-   "points": 4,
+   "ecart": -95.2,
+   "points": 5,
    "estime": true,
    "sets": null,
    "setsScore": null,
@@ -8319,8 +8363,8 @@ window.PP_DATA = {
    "adversaire": "Chabot Nicolas",
    "clubAdv": "St Georges des Coteaux AS",
    "pointsAdv": 1090.5,
-   "ecart": 191.8,
-   "points": -2,
+   "ecart": 139.3,
+   "points": -3,
    "estime": true,
    "sets": null,
    "setsScore": null,
@@ -8336,8 +8380,8 @@ window.PP_DATA = {
    "adversaire": "Chantoury Sylvain",
    "clubAdv": "St Georges des Coteaux AS",
    "pointsAdv": 1049,
-   "ecart": -44.2,
-   "points": -6,
+   "ecart": -10.7,
+   "points": -5,
    "estime": true,
    "sets": null,
    "setsScore": null,
@@ -8353,7 +8397,7 @@ window.PP_DATA = {
    "adversaire": "Chabot Nicolas",
    "clubAdv": "St Georges des Coteaux AS",
    "pointsAdv": 1090.5,
-   "ecart": 125.5,
+   "ecart": 100,
    "points": -3,
    "estime": true,
    "sets": null,
@@ -8370,8 +8414,8 @@ window.PP_DATA = {
    "adversaire": "Roumillac Dominique",
    "clubAdv": "St Georges des Coteaux AS",
    "pointsAdv": 964.5,
-   "ecart": -141.5,
-   "points": -8,
+   "ecart": -149.5,
+   "points": -10,
    "estime": true,
    "sets": null,
    "setsScore": null,
@@ -8387,13 +8431,13 @@ window.PP_DATA = {
    "adversaire": "Anacreon Denis",
    "clubAdv": "St Georges des Coteaux AS",
    "pointsAdv": 919.5,
-   "ecart": 20.8,
-   "points": 6,
+   "ecart": -31.7,
+   "points": 5.5,
    "estime": true,
    "sets": null,
    "setsScore": null,
    "resultat": "V",
-   "perf": true,
+   "perf": false,
    "contrePerf": false
   },
   {
@@ -8404,7 +8448,7 @@ window.PP_DATA = {
    "adversaire": "Chantoury Sylvain",
    "clubAdv": "St Georges des Coteaux AS",
    "pointsAdv": 1049,
-   "ecart": 84,
+   "ecart": 58.5,
    "points": -4,
    "estime": true,
    "sets": null,
@@ -8421,14 +8465,14 @@ window.PP_DATA = {
    "adversaire": "Chabot Nicolas",
    "clubAdv": "St Georges des Coteaux AS",
    "pointsAdv": 1090.5,
-   "ecart": -2.7,
-   "points": -5,
+   "ecart": 30.8,
+   "points": -4.5,
    "estime": true,
    "sets": null,
    "setsScore": null,
    "resultat": "D",
    "perf": false,
-   "contrePerf": true
+   "contrePerf": false
   },
   {
    "id": "15019774",
@@ -8438,7 +8482,7 @@ window.PP_DATA = {
    "adversaire": "Anacreon Denis",
    "clubAdv": "St Georges des Coteaux AS",
    "pointsAdv": 919.5,
-   "ecart": -186.5,
+   "ecart": -194.5,
    "points": 3,
    "estime": true,
    "sets": null,
@@ -8455,8 +8499,8 @@ window.PP_DATA = {
    "adversaire": "Roumillac Dominique",
    "clubAdv": "St Georges des Coteaux AS",
    "pointsAdv": 964.5,
-   "ecart": 65.8,
-   "points": 8,
+   "ecart": 13.3,
+   "points": 6,
    "estime": true,
    "sets": null,
    "setsScore": null,
@@ -8472,7 +8516,7 @@ window.PP_DATA = {
    "adversaire": "Caillaud Emilie",
    "clubAdv": "Corme Royal TTC",
    "pointsAdv": 573.5,
-   "ecart": -15.2,
+   "ecart": -4.7,
    "points": -5,
    "estime": true,
    "sets": null,
@@ -8489,7 +8533,7 @@ window.PP_DATA = {
    "adversaire": "Hardy Lucy",
    "clubAdv": "Corme Royal TTC",
    "pointsAdv": 488,
-   "ecart": -100.5,
+   "ecart": -131,
    "points": -8,
    "estime": true,
    "sets": null,
@@ -8506,7 +8550,7 @@ window.PP_DATA = {
    "adversaire": "Carabasa Théo",
    "clubAdv": "Corme Royal TTC",
    "pointsAdv": 621,
-   "ecart": 121,
+   "ecart": 103,
    "points": -3,
    "estime": true,
    "sets": null,
@@ -8523,8 +8567,8 @@ window.PP_DATA = {
    "adversaire": "Delavy Patrick",
    "clubAdv": "Corme Royal TTC",
    "pointsAdv": 500,
-   "ecart": -48,
-   "points": -6,
+   "ecart": -89,
+   "points": -7,
    "estime": true,
    "sets": null,
    "setsScore": null,
@@ -8540,7 +8584,7 @@ window.PP_DATA = {
    "adversaire": "Carabasa Théo",
    "clubAdv": "Corme Royal TTC",
    "pointsAdv": 621,
-   "ecart": 32.3,
+   "ecart": 42.8,
    "points": -4.5,
    "estime": true,
    "sets": null,
@@ -8557,8 +8601,8 @@ window.PP_DATA = {
    "adversaire": "Hardy Lucy",
    "clubAdv": "Corme Royal TTC",
    "pointsAdv": 488,
-   "ecart": -60,
-   "points": 5,
+   "ecart": -101,
+   "points": 4,
    "estime": true,
    "sets": null,
    "setsScore": null,
@@ -8574,7 +8618,7 @@ window.PP_DATA = {
    "adversaire": "Caillaud Emilie",
    "clubAdv": "Corme Royal TTC",
    "pointsAdv": 573.5,
-   "ecart": 73.5,
+   "ecart": 55.5,
    "points": -4,
    "estime": true,
    "sets": null,
@@ -8591,8 +8635,8 @@ window.PP_DATA = {
    "adversaire": "Delavy Patrick",
    "clubAdv": "Corme Royal TTC",
    "pointsAdv": 500,
-   "ecart": -88.5,
-   "points": -7,
+   "ecart": -119,
+   "points": -8,
    "estime": true,
    "sets": null,
    "setsScore": null,
@@ -8608,8 +8652,8 @@ window.PP_DATA = {
    "adversaire": "Hardy Lucy",
    "clubAdv": "Corme Royal TTC",
    "pointsAdv": 488,
-   "ecart": -100.7,
-   "points": 4,
+   "ecart": -90.2,
+   "points": 5,
    "estime": true,
    "sets": null,
    "setsScore": null,
@@ -8625,8 +8669,8 @@ window.PP_DATA = {
    "adversaire": "Carabasa Théo",
    "clubAdv": "Corme Royal TTC",
    "pointsAdv": 621,
-   "ecart": 73,
-   "points": -4,
+   "ecart": 32,
+   "points": -4.5,
    "estime": true,
    "sets": null,
    "setsScore": null,
@@ -8642,8 +8686,8 @@ window.PP_DATA = {
    "adversaire": "Caillaud Emilie",
    "clubAdv": "Corme Royal TTC",
    "pointsAdv": 573.5,
-   "ecart": -15,
-   "points": -5,
+   "ecart": -45.5,
+   "points": -6,
    "estime": true,
    "sets": null,
    "setsScore": null,
@@ -8659,14 +8703,14 @@ window.PP_DATA = {
    "adversaire": "Delavy Patrick",
    "clubAdv": "Corme Royal TTC",
    "pointsAdv": 500,
-   "ecart": 0,
+   "ecart": -18,
    "points": -5,
    "estime": true,
    "sets": null,
    "setsScore": null,
    "resultat": "D",
    "perf": false,
-   "contrePerf": false
+   "contrePerf": true
   },
   {
    "id": "15018180",
@@ -8693,7 +8737,7 @@ window.PP_DATA = {
    "adversaire": "Silva Jérôme",
    "clubAdv": "Corme Royal TTC",
    "pointsAdv": 674,
-   "ecart": -161,
+   "ecart": -176.5,
    "points": -10,
    "estime": true,
    "sets": null,
@@ -8710,8 +8754,8 @@ window.PP_DATA = {
    "adversaire": "Girard Yoann",
    "clubAdv": "Corme Royal TTC",
    "pointsAdv": 497,
-   "ecart": -157.5,
-   "points": 3,
+   "ecart": -122,
+   "points": 4,
    "estime": true,
    "sets": null,
    "setsScore": null,
@@ -8727,14 +8771,14 @@ window.PP_DATA = {
    "adversaire": "Dubard Gabriel",
    "clubAdv": "Corme Royal TTC",
    "pointsAdv": 745,
-   "ecart": 1,
+   "ecart": -1.5,
    "points": -5,
    "estime": true,
    "sets": null,
    "setsScore": null,
    "resultat": "D",
    "perf": false,
-   "contrePerf": false
+   "contrePerf": true
   },
   {
    "id": "15018174",
@@ -8761,7 +8805,7 @@ window.PP_DATA = {
    "adversaire": "Silva Jérôme",
    "clubAdv": "Corme Royal TTC",
    "pointsAdv": 674,
-   "ecart": -70,
+   "ecart": -72.5,
    "points": -7,
    "estime": true,
    "sets": null,
@@ -8778,14 +8822,14 @@ window.PP_DATA = {
    "adversaire": "Dubard Dimitri",
    "clubAdv": "Corme Royal TTC",
    "pointsAdv": 629,
-   "ecart": -25.5,
-   "points": -6,
+   "ecart": 10,
+   "points": -5,
    "estime": true,
    "sets": null,
    "setsScore": null,
    "resultat": "D",
    "perf": false,
-   "contrePerf": true
+   "contrePerf": false
   },
   {
    "id": "15018171",
@@ -8795,8 +8839,8 @@ window.PP_DATA = {
    "adversaire": "Dubard Gabriel",
    "clubAdv": "Corme Royal TTC",
    "pointsAdv": 745,
-   "ecart": -90,
-   "points": -7,
+   "ecart": -105.5,
+   "points": -8,
    "estime": true,
    "sets": null,
    "setsScore": null,
@@ -8829,7 +8873,7 @@ window.PP_DATA = {
    "adversaire": "Girard Yoann",
    "clubAdv": "Corme Royal TTC",
    "pointsAdv": 497,
-   "ecart": -247,
+   "ecart": -249.5,
    "points": -12.5,
    "estime": true,
    "sets": null,
@@ -8846,7 +8890,7 @@ window.PP_DATA = {
    "adversaire": "Dubard Dimitri",
    "clubAdv": "Corme Royal TTC",
    "pointsAdv": 629,
-   "ecart": -206,
+   "ecart": -221.5,
    "points": -12.5,
    "estime": true,
    "sets": null,
@@ -8863,8 +8907,8 @@ window.PP_DATA = {
    "adversaire": "Dubard Gabriel",
    "clubAdv": "Corme Royal TTC",
    "pointsAdv": 745,
-   "ecart": 90.5,
-   "points": -4,
+   "ecart": 126,
+   "points": -3,
    "estime": true,
    "sets": null,
    "setsScore": null,
@@ -8880,8 +8924,8 @@ window.PP_DATA = {
    "adversaire": "Beda Roman",
    "clubAdv": "Club Pongiste Rochelais",
    "pointsAdv": 784.75,
-   "ecart": 111.3,
-   "points": 10,
+   "ecart": 61.5,
+   "points": 8,
    "estime": true,
    "sets": null,
    "setsScore": null,
@@ -8897,7 +8941,7 @@ window.PP_DATA = {
    "adversaire": "Fin-Hannou Zacharie",
    "clubAdv": "Club Pongiste Rochelais",
    "pointsAdv": 685.25,
-   "ecart": -100.7,
+   "ecart": -103.7,
    "points": -8,
    "estime": true,
    "sets": null,
@@ -8914,7 +8958,7 @@ window.PP_DATA = {
    "adversaire": "Helman Maurice",
    "clubAdv": "Club Pongiste Rochelais",
    "pointsAdv": 591,
-   "ecart": -287,
+   "ecart": -270,
    "points": 2,
    "estime": true,
    "sets": null,
@@ -8931,8 +8975,8 @@ window.PP_DATA = {
    "adversaire": "Sarrazin Serge",
    "clubAdv": "Club Pongiste Rochelais",
    "pointsAdv": 667,
-   "ecart": -109.7,
-   "points": 4,
+   "ecart": -161,
+   "points": 3,
    "estime": true,
    "sets": null,
    "setsScore": null,
@@ -8948,8 +8992,8 @@ window.PP_DATA = {
    "adversaire": "Helman Maurice",
    "clubAdv": "Club Pongiste Rochelais",
    "pointsAdv": 591,
-   "ecart": -82.5,
-   "points": 5,
+   "ecart": -132.2,
+   "points": 4,
    "estime": true,
    "sets": null,
    "setsScore": null,
@@ -8965,8 +9009,8 @@ window.PP_DATA = {
    "adversaire": "Fin-Hannou Zacharie",
    "clubAdv": "Club Pongiste Rochelais",
    "pointsAdv": 685.25,
-   "ecart": -91.5,
-   "points": 5,
+   "ecart": -142.7,
+   "points": 4,
    "estime": true,
    "sets": null,
    "setsScore": null,
@@ -8982,7 +9026,7 @@ window.PP_DATA = {
    "adversaire": "Beda Roman",
    "clubAdv": "Club Pongiste Rochelais",
    "pointsAdv": 784.75,
-   "ecart": -93.2,
+   "ecart": -76.2,
    "points": 5,
    "estime": true,
    "sets": null,
@@ -8999,7 +9043,7 @@ window.PP_DATA = {
    "adversaire": "Sarrazin Serge",
    "clubAdv": "Club Pongiste Rochelais",
    "pointsAdv": 667,
-   "ecart": -119,
+   "ecart": -122,
    "points": 4,
    "estime": true,
    "sets": null,
@@ -9016,14 +9060,14 @@ window.PP_DATA = {
    "adversaire": "Fin-Hannou Zacharie",
    "clubAdv": "Club Pongiste Rochelais",
    "pointsAdv": 685.25,
-   "ecart": 11.8,
-   "points": -5,
+   "ecart": -38,
+   "points": -6,
    "estime": true,
    "sets": null,
    "setsScore": null,
    "resultat": "D",
    "perf": false,
-   "contrePerf": false
+   "contrePerf": true
   },
   {
    "id": "15005899",
@@ -9033,8 +9077,8 @@ window.PP_DATA = {
    "adversaire": "Helman Maurice",
    "clubAdv": "Club Pongiste Rochelais",
    "pointsAdv": 591,
-   "ecart": -185.7,
-   "points": 3,
+   "ecart": -237,
+   "points": 2,
    "estime": true,
    "sets": null,
    "setsScore": null,
@@ -9050,7 +9094,7 @@ window.PP_DATA = {
    "adversaire": "Beda Roman",
    "clubAdv": "Club Pongiste Rochelais",
    "pointsAdv": 784.75,
-   "ecart": -1.2,
+   "ecart": -4.2,
    "points": 6,
    "estime": true,
    "sets": null,
@@ -9067,8 +9111,8 @@ window.PP_DATA = {
    "adversaire": "Sarrazin Serge",
    "clubAdv": "Club Pongiste Rochelais",
    "pointsAdv": 667,
-   "ecart": -211,
-   "points": 2,
+   "ecart": -194,
+   "points": 3,
    "estime": true,
    "sets": null,
    "setsScore": null,
@@ -9084,7 +9128,7 @@ window.PP_DATA = {
    "adversaire": "Puchalski Patrick",
    "clubAdv": "T.T. Echillais",
    "pointsAdv": 904,
-   "ecart": 49,
+   "ecart": 39,
    "points": -4.5,
    "estime": true,
    "sets": null,
@@ -9101,7 +9145,7 @@ window.PP_DATA = {
    "adversaire": "Garnier Laurent",
    "clubAdv": "T.T. Echillais",
    "pointsAdv": 846,
-   "ecart": 58,
+   "ecart": 52.5,
    "points": -4,
    "estime": true,
    "sets": null,
@@ -9118,7 +9162,7 @@ window.PP_DATA = {
    "adversaire": "Gautier Christopher",
    "clubAdv": "T.T. Echillais",
    "pointsAdv": 833.5,
-   "ecart": 193.5,
+   "ecart": 186.5,
    "points": -2,
    "estime": true,
    "sets": null,
@@ -9135,7 +9179,7 @@ window.PP_DATA = {
    "adversaire": "Morin Richard",
    "clubAdv": "T.T. Echillais",
    "pointsAdv": 917,
-   "ecart": 199.5,
+   "ecart": 202,
    "points": -1,
    "estime": true,
    "sets": null,
@@ -9152,8 +9196,8 @@ window.PP_DATA = {
    "adversaire": "Gautier Christopher",
    "clubAdv": "T.T. Echillais",
    "pointsAdv": 833.5,
-   "ecart": -21.5,
-   "points": -5,
+   "ecart": -31.5,
+   "points": -6,
    "estime": true,
    "sets": null,
    "setsScore": null,
@@ -9169,7 +9213,7 @@ window.PP_DATA = {
    "adversaire": "Garnier Laurent",
    "clubAdv": "T.T. Echillais",
    "pointsAdv": 846,
-   "ecart": 128.5,
+   "ecart": 131,
    "points": -3,
    "estime": true,
    "sets": null,
@@ -9186,7 +9230,7 @@ window.PP_DATA = {
    "adversaire": "Puchalski Patrick",
    "clubAdv": "T.T. Echillais",
    "pointsAdv": 904,
-   "ecart": 264,
+   "ecart": 257,
    "points": -1,
    "estime": true,
    "sets": null,
@@ -9203,7 +9247,7 @@ window.PP_DATA = {
    "adversaire": "Morin Richard",
    "clubAdv": "T.T. Echillais",
    "pointsAdv": 917,
-   "ecart": 129,
+   "ecart": 123.5,
    "points": -3,
    "estime": true,
    "sets": null,
@@ -9220,7 +9264,7 @@ window.PP_DATA = {
    "adversaire": "Garnier Laurent",
    "clubAdv": "T.T. Echillais",
    "pointsAdv": 846,
-   "ecart": -9,
+   "ecart": -19,
    "points": -5,
    "estime": true,
    "sets": null,
@@ -9237,7 +9281,7 @@ window.PP_DATA = {
    "adversaire": "Gautier Christopher",
    "clubAdv": "T.T. Echillais",
    "pointsAdv": 833.5,
-   "ecart": 116,
+   "ecart": 118.5,
    "points": -3,
    "estime": true,
    "sets": null,
@@ -9254,7 +9298,7 @@ window.PP_DATA = {
    "adversaire": "Puchalski Patrick",
    "clubAdv": "T.T. Echillais",
    "pointsAdv": 904,
-   "ecart": 116,
+   "ecart": 110.5,
    "points": -3,
    "estime": true,
    "sets": null,
@@ -9271,7 +9315,7 @@ window.PP_DATA = {
    "adversaire": "Morin Richard",
    "clubAdv": "T.T. Echillais",
    "pointsAdv": 917,
-   "ecart": 277,
+   "ecart": 270,
    "points": -1,
    "estime": true,
    "sets": null,
@@ -9288,7 +9332,7 @@ window.PP_DATA = {
    "adversaire": "Pepe Marcel",
    "clubAdv": "Bourgneuf/St-Rogatien TT",
    "pointsAdv": 500,
-   "ecart": -358,
+   "ecart": -387.7,
    "points": 1,
    "estime": true,
    "sets": null,
@@ -9304,9 +9348,9 @@ window.PP_DATA = {
    "date": "2026-12-13",
    "adversaire": "Chevalier Christophe",
    "clubAdv": "Bourgneuf/St-Rogatien TT",
-   "pointsAdv": 541,
-   "ecart": -85.2,
-   "points": 5,
+   "pointsAdv": 545,
+   "ecart": -104,
+   "points": 4,
    "estime": true,
    "sets": null,
    "setsScore": null,
@@ -9321,8 +9365,8 @@ window.PP_DATA = {
    "date": "2026-12-13",
    "adversaire": "De Meyer Hugo",
    "clubAdv": "Bourgneuf/St-Rogatien TT",
-   "pointsAdv": 754,
-   "ecart": 140.5,
+   "pointsAdv": 761,
+   "ecart": 143.5,
    "points": 10,
    "estime": true,
    "sets": null,
@@ -9339,7 +9383,7 @@ window.PP_DATA = {
    "adversaire": "Chiron Laurent",
    "clubAdv": "Bourgneuf/St-Rogatien TT",
    "pointsAdv": 660.5,
-   "ecart": 152,
+   "ecart": 158,
    "points": -2,
    "estime": true,
    "sets": null,
@@ -9356,7 +9400,7 @@ window.PP_DATA = {
    "adversaire": "Pepe Marcel",
    "clubAdv": "Bourgneuf/St-Rogatien TT",
    "pointsAdv": 500,
-   "ecart": -113.5,
+   "ecart": -117.5,
    "points": 4,
    "estime": true,
    "sets": null,
@@ -9373,8 +9417,8 @@ window.PP_DATA = {
    "adversaire": "Chiron Laurent",
    "clubAdv": "Bourgneuf/St-Rogatien TT",
    "pointsAdv": 660.5,
-   "ecart": 34.3,
-   "points": -4.5,
+   "ecart": 11.5,
+   "points": -5,
    "estime": true,
    "sets": null,
    "setsScore": null,
@@ -9389,8 +9433,8 @@ window.PP_DATA = {
    "date": "2026-12-13",
    "adversaire": "De Meyer Hugo",
    "clubAdv": "Bourgneuf/St-Rogatien TT",
-   "pointsAdv": 754,
-   "ecart": -104,
+   "pointsAdv": 761,
+   "ecart": -126.7,
    "points": 4,
    "estime": true,
    "sets": null,
@@ -9406,8 +9450,8 @@ window.PP_DATA = {
    "date": "2026-12-13",
    "adversaire": "Chevalier Christophe",
    "clubAdv": "Bourgneuf/St-Rogatien TT",
-   "pointsAdv": 541,
-   "ecart": 32.5,
+   "pointsAdv": 545,
+   "ecart": 42.5,
    "points": -4.5,
    "estime": true,
    "sets": null,
@@ -9424,7 +9468,7 @@ window.PP_DATA = {
    "adversaire": "Pepe Marcel",
    "clubAdv": "Bourgneuf/St-Rogatien TT",
    "pointsAdv": 500,
-   "ecart": -126.2,
+   "ecart": -149,
    "points": 4,
    "estime": true,
    "sets": null,
@@ -9441,7 +9485,7 @@ window.PP_DATA = {
    "adversaire": "Chiron Laurent",
    "clubAdv": "Bourgneuf/St-Rogatien TT",
    "pointsAdv": 660.5,
-   "ecart": 47,
+   "ecart": 43,
    "points": 7,
    "estime": true,
    "sets": null,
@@ -9457,8 +9501,8 @@ window.PP_DATA = {
    "date": "2026-12-13",
    "adversaire": "Chevalier Christophe",
    "clubAdv": "Bourgneuf/St-Rogatien TT",
-   "pointsAdv": 541,
-   "ecart": -317,
+   "pointsAdv": 545,
+   "ecart": -342.7,
    "points": 1,
    "estime": true,
    "sets": null,
@@ -9474,8 +9518,8 @@ window.PP_DATA = {
    "date": "2026-12-13",
    "adversaire": "De Meyer Hugo",
    "clubAdv": "Bourgneuf/St-Rogatien TT",
-   "pointsAdv": 754,
-   "ecart": 245.5,
+   "pointsAdv": 761,
+   "ecart": 258.5,
    "points": -1,
    "estime": true,
    "sets": null,
@@ -9491,9 +9535,9 @@ window.PP_DATA = {
    "date": "2026-12-13",
    "adversaire": "Girard Cyril",
    "clubAdv": "Bourgneuf/St-Rogatien TT",
-   "pointsAdv": 534,
-   "ecart": 42.5,
-   "points": -4.5,
+   "pointsAdv": 540.5,
+   "ecart": 21,
+   "points": -5,
    "estime": true,
    "sets": null,
    "setsScore": null,
@@ -9508,9 +9552,9 @@ window.PP_DATA = {
    "date": "2026-12-13",
    "adversaire": "Rembert Louis",
    "clubAdv": "Bourgneuf/St-Rogatien TT",
-   "pointsAdv": 521,
-   "ecart": -89.2,
-   "points": 5,
+   "pointsAdv": 533,
+   "ecart": -99.7,
+   "points": 4,
    "estime": true,
    "sets": null,
    "setsScore": null,
@@ -9525,8 +9569,8 @@ window.PP_DATA = {
    "date": "2026-12-13",
    "adversaire": "Rembert Julien",
    "clubAdv": "Bourgneuf/St-Rogatien TT",
-   "pointsAdv": 514,
-   "ecart": -49,
+   "pointsAdv": 543,
+   "ecart": -29.2,
    "points": -6,
    "estime": true,
    "sets": null,
@@ -9542,8 +9586,8 @@ window.PP_DATA = {
    "date": "2026-12-13",
    "adversaire": "Fouliot Bruno",
    "clubAdv": "Bourgneuf/St-Rogatien TT",
-   "pointsAdv": 478.5,
-   "ecart": -100.5,
+   "pointsAdv": 479,
+   "ecart": -100,
    "points": 4,
    "estime": true,
    "sets": null,
@@ -9559,8 +9603,8 @@ window.PP_DATA = {
    "date": "2026-12-13",
    "adversaire": "Girard Cyril",
    "clubAdv": "Bourgneuf/St-Rogatien TT",
-   "pointsAdv": 534,
-   "ecart": -29,
+   "pointsAdv": 540.5,
+   "ecart": -31.7,
    "points": 5.5,
    "estime": true,
    "sets": null,
@@ -9576,9 +9620,9 @@ window.PP_DATA = {
    "date": "2026-12-13",
    "adversaire": "Fouliot Bruno",
    "clubAdv": "Bourgneuf/St-Rogatien TT",
-   "pointsAdv": 478.5,
-   "ecart": -131.7,
-   "points": 4,
+   "pointsAdv": 479,
+   "ecart": -153.7,
+   "points": 3,
    "estime": true,
    "sets": null,
    "setsScore": null,
@@ -9593,8 +9637,8 @@ window.PP_DATA = {
    "date": "2026-12-13",
    "adversaire": "Rembert Julien",
    "clubAdv": "Bourgneuf/St-Rogatien TT",
-   "pointsAdv": 514,
-   "ecart": 22.5,
+   "pointsAdv": 543,
+   "ecart": 23.5,
    "points": -5,
    "estime": true,
    "sets": null,
@@ -9610,9 +9654,9 @@ window.PP_DATA = {
    "date": "2026-12-13",
    "adversaire": "Rembert Louis",
    "clubAdv": "Bourgneuf/St-Rogatien TT",
-   "pointsAdv": 521,
-   "ecart": -58,
-   "points": 5,
+   "pointsAdv": 533,
+   "ecart": -46,
+   "points": 5.5,
    "estime": true,
    "sets": null,
    "setsScore": null,
@@ -9627,8 +9671,8 @@ window.PP_DATA = {
    "date": "2026-12-13",
    "adversaire": "Girard Cyril",
    "clubAdv": "Bourgneuf/St-Rogatien TT",
-   "pointsAdv": 534,
-   "ecart": -76.2,
+   "pointsAdv": 540.5,
+   "ecart": -92.2,
    "points": 5,
    "estime": true,
    "sets": null,
@@ -9644,8 +9688,8 @@ window.PP_DATA = {
    "date": "2026-12-13",
    "adversaire": "Fouliot Bruno",
    "clubAdv": "Bourgneuf/St-Rogatien TT",
-   "pointsAdv": 478.5,
-   "ecart": -84.5,
+   "pointsAdv": 479,
+   "ecart": -93.2,
    "points": 5,
    "estime": true,
    "sets": null,
@@ -9661,9 +9705,9 @@ window.PP_DATA = {
    "date": "2026-12-13",
    "adversaire": "Rembert Louis",
    "clubAdv": "Bourgneuf/St-Rogatien TT",
-   "pointsAdv": 521,
-   "ecart": 29.5,
-   "points": -4.5,
+   "pointsAdv": 533,
+   "ecart": 13.5,
+   "points": -5,
    "estime": true,
    "sets": null,
    "setsScore": null,
@@ -9678,9 +9722,9 @@ window.PP_DATA = {
    "date": "2026-12-13",
    "adversaire": "Rembert Julien",
    "clubAdv": "Bourgneuf/St-Rogatien TT",
-   "pointsAdv": 514,
-   "ecart": -65,
-   "points": 5,
+   "pointsAdv": 543,
+   "ecart": -36,
+   "points": 5.5,
    "estime": true,
    "sets": null,
    "setsScore": null,
@@ -9695,8 +9739,8 @@ window.PP_DATA = {
    "date": "2026-12-12",
    "adversaire": "Treffort Léo",
    "clubAdv": "SA Moncoutant TT",
-   "pointsAdv": 1256.879882813,
-   "ecart": 128.4,
+   "pointsAdv": 1270.879882813,
+   "ecart": 126.9,
    "points": 10,
    "estime": true,
    "sets": null,
@@ -9712,8 +9756,8 @@ window.PP_DATA = {
    "date": "2026-12-12",
    "adversaire": "Mege-Sauer Mael",
    "clubAdv": "SA Moncoutant TT",
-   "pointsAdv": 1370.5,
-   "ecart": 168,
+   "pointsAdv": 1395,
+   "ecart": 190.5,
    "points": -2,
    "estime": true,
    "sets": null,
@@ -9729,8 +9773,8 @@ window.PP_DATA = {
    "date": "2026-12-12",
    "adversaire": "Cartier Alexandre",
    "clubAdv": "SA Moncoutant TT",
-   "pointsAdv": 1422.5,
-   "ecart": -56,
+   "pointsAdv": 1429.5,
+   "ecart": -55,
    "points": 5,
    "estime": true,
    "sets": null,
@@ -9746,9 +9790,9 @@ window.PP_DATA = {
    "date": "2026-12-12",
    "adversaire": "Thomas Jonas",
    "clubAdv": "SA Moncoutant TT",
-   "pointsAdv": 1186,
-   "ecart": -148.5,
-   "points": 4,
+   "pointsAdv": 1184,
+   "ecart": -161.7,
+   "points": 3,
    "estime": true,
    "sets": null,
    "setsScore": null,
@@ -9763,8 +9807,8 @@ window.PP_DATA = {
    "date": "2026-12-12",
    "adversaire": "Cartier Alexandre",
    "clubAdv": "SA Moncoutant TT",
-   "pointsAdv": 1422.5,
-   "ecart": 294,
+   "pointsAdv": 1429.5,
+   "ecart": 285.5,
    "points": 17,
    "estime": true,
    "sets": null,
@@ -9780,9 +9824,9 @@ window.PP_DATA = {
    "date": "2026-12-12",
    "adversaire": "Mege-Sauer Mael",
    "clubAdv": "SA Moncoutant TT",
-   "pointsAdv": 1370.5,
-   "ecart": 36,
-   "points": 7,
+   "pointsAdv": 1395,
+   "ecart": 49.3,
+   "points": 8,
    "estime": true,
    "sets": null,
    "setsScore": null,
@@ -9797,8 +9841,8 @@ window.PP_DATA = {
    "date": "2026-12-12",
    "adversaire": "Treffort Léo",
    "clubAdv": "SA Moncoutant TT",
-   "pointsAdv": 1256.879882813,
-   "ecart": -221.6,
+   "pointsAdv": 1270.879882813,
+   "ecart": -213.6,
    "points": 2,
    "estime": true,
    "sets": null,
@@ -9814,8 +9858,8 @@ window.PP_DATA = {
    "date": "2026-12-12",
    "adversaire": "Thomas Jonas",
    "clubAdv": "SA Moncoutant TT",
-   "pointsAdv": 1186,
-   "ecart": -16.5,
+   "pointsAdv": 1184,
+   "ecart": -20.5,
    "points": -5,
    "estime": true,
    "sets": null,
@@ -9831,8 +9875,8 @@ window.PP_DATA = {
    "date": "2026-12-12",
    "adversaire": "Mege-Sauer Mael",
    "clubAdv": "SA Moncoutant TT",
-   "pointsAdv": 1370.5,
-   "ecart": 242,
+   "pointsAdv": 1395,
+   "ecart": 251,
    "points": -1,
    "estime": true,
    "sets": null,
@@ -9848,8 +9892,8 @@ window.PP_DATA = {
    "date": "2026-12-12",
    "adversaire": "Cartier Alexandre",
    "clubAdv": "SA Moncoutant TT",
-   "pointsAdv": 1422.5,
-   "ecart": 88,
+   "pointsAdv": 1429.5,
+   "ecart": 83.8,
    "points": 8,
    "estime": true,
    "sets": null,
@@ -9865,8 +9909,8 @@ window.PP_DATA = {
    "date": "2026-12-12",
    "adversaire": "Treffort Léo",
    "clubAdv": "SA Moncoutant TT",
-   "pointsAdv": 1256.879882813,
-   "ecart": 54.4,
+   "pointsAdv": 1270.879882813,
+   "ecart": 66.4,
    "points": -4,
    "estime": true,
    "sets": null,
@@ -9882,9 +9926,9 @@ window.PP_DATA = {
    "date": "2026-12-12",
    "adversaire": "Thomas Jonas",
    "clubAdv": "SA Moncoutant TT",
-   "pointsAdv": 1186,
-   "ecart": -292.5,
-   "points": 2,
+   "pointsAdv": 1184,
+   "ecart": -300.5,
+   "points": 1,
    "estime": true,
    "sets": null,
    "setsScore": null,
@@ -9899,8 +9943,8 @@ window.PP_DATA = {
    "date": "2026-12-06",
    "adversaire": "Girard Cyril",
    "clubAdv": "Bourgneuf/St-Rogatien TT",
-   "pointsAdv": 534,
-   "ecart": 34,
+   "pointsAdv": 540.5,
+   "ecart": 40.5,
    "points": -4.5,
    "estime": true,
    "sets": null,
@@ -9917,8 +9961,8 @@ window.PP_DATA = {
    "adversaire": "Pepe Marcel",
    "clubAdv": "Bourgneuf/St-Rogatien TT",
    "pointsAdv": 500,
-   "ecart": -48,
-   "points": -6,
+   "ecart": -89,
+   "points": -7,
    "estime": true,
    "sets": null,
    "setsScore": null,
@@ -9934,7 +9978,7 @@ window.PP_DATA = {
    "adversaire": "Boiron Robin",
    "clubAdv": "Bourgneuf/St-Rogatien TT",
    "pointsAdv": 507.5,
-   "ecart": -72.5,
+   "ecart": -82.5,
    "points": 5,
    "estime": true,
    "sets": null,
@@ -9951,8 +9995,8 @@ window.PP_DATA = {
    "adversaire": "Satony Dorian",
    "clubAdv": "Bourgneuf/St-Rogatien TT",
    "pointsAdv": 500,
-   "ecart": -88.5,
-   "points": 5,
+   "ecart": -119,
+   "points": 4,
    "estime": true,
    "sets": null,
    "setsScore": null,
@@ -9967,9 +10011,9 @@ window.PP_DATA = {
    "date": "2026-12-06",
    "adversaire": "Girard Cyril",
    "clubAdv": "Bourgneuf/St-Rogatien TT",
-   "pointsAdv": 534,
-   "ecart": -46,
-   "points": -6,
+   "pointsAdv": 540.5,
+   "ecart": -49.5,
+   "points": -7,
    "estime": true,
    "sets": null,
    "setsScore": null,
@@ -9985,8 +10029,8 @@ window.PP_DATA = {
    "adversaire": "Satony Dorian",
    "clubAdv": "Bourgneuf/St-Rogatien TT",
    "pointsAdv": 500,
-   "ecart": -48,
-   "points": 5.5,
+   "ecart": -89,
+   "points": 5,
    "estime": true,
    "sets": null,
    "setsScore": null,
@@ -10019,8 +10063,8 @@ window.PP_DATA = {
    "adversaire": "Pepe Marcel",
    "clubAdv": "Bourgneuf/St-Rogatien TT",
    "pointsAdv": 500,
-   "ecart": -88.5,
-   "points": -7,
+   "ecart": -119,
+   "points": -8,
    "estime": true,
    "sets": null,
    "setsScore": null,
@@ -10035,9 +10079,9 @@ window.PP_DATA = {
    "date": "2026-12-06",
    "adversaire": "Girard Cyril",
    "clubAdv": "Bourgneuf/St-Rogatien TT",
-   "pointsAdv": 534,
-   "ecart": -14,
-   "points": 6,
+   "pointsAdv": 540.5,
+   "ecart": -48.5,
+   "points": 5.5,
    "estime": true,
    "sets": null,
    "setsScore": null,
@@ -10053,7 +10097,7 @@ window.PP_DATA = {
    "adversaire": "Satony Dorian",
    "clubAdv": "Bourgneuf/St-Rogatien TT",
    "pointsAdv": 500,
-   "ecart": -80,
+   "ecart": -90,
    "points": 5,
    "estime": true,
    "sets": null,
@@ -10087,8 +10131,8 @@ window.PP_DATA = {
    "adversaire": "Boiron Robin",
    "clubAdv": "Bourgneuf/St-Rogatien TT",
    "pointsAdv": 507.5,
-   "ecart": -81,
-   "points": 5,
+   "ecart": -111.5,
+   "points": 4,
    "estime": true,
    "sets": null,
    "setsScore": null,
@@ -10103,9 +10147,9 @@ window.PP_DATA = {
    "date": "2026-12-06",
    "adversaire": "Bernard Amelia",
    "clubAdv": "Marans-Courcon ALTT",
-   "pointsAdv": 717,
-   "ecart": 62.5,
-   "points": -4,
+   "pointsAdv": 722,
+   "ecart": 103,
+   "points": -3,
    "estime": true,
    "sets": null,
    "setsScore": null,
@@ -10120,9 +10164,9 @@ window.PP_DATA = {
    "date": "2026-12-06",
    "adversaire": "Jan Dominique",
    "clubAdv": "Marans-Courcon ALTT",
-   "pointsAdv": 688,
-   "ecart": -56,
-   "points": 5,
+   "pointsAdv": 700.5,
+   "ecart": -46,
+   "points": 5.5,
    "estime": true,
    "sets": null,
    "setsScore": null,
@@ -10138,8 +10182,8 @@ window.PP_DATA = {
    "adversaire": "Bidaubayle Simon",
    "clubAdv": "Marans-Courcon ALTT",
    "pointsAdv": 717.5,
-   "ecart": 104,
-   "points": -3,
+   "ecart": 87.5,
+   "points": -4,
    "estime": true,
    "sets": null,
    "setsScore": null,
@@ -10154,8 +10198,8 @@ window.PP_DATA = {
    "date": "2026-12-06",
    "adversaire": "Maggioni Joel",
    "clubAdv": "Marans-Courcon ALTT",
-   "pointsAdv": 799,
-   "ecart": -36,
+   "pointsAdv": 812,
+   "ecart": -38.5,
    "points": 5.5,
    "estime": true,
    "sets": null,
@@ -10171,9 +10215,9 @@ window.PP_DATA = {
    "date": "2026-12-06",
    "adversaire": "Bernard Amelia",
    "clubAdv": "Marans-Courcon ALTT",
-   "pointsAdv": 717,
-   "ecart": 103.5,
-   "points": 10,
+   "pointsAdv": 722,
+   "ecart": 92,
+   "points": 8,
    "estime": true,
    "sets": null,
    "setsScore": null,
@@ -10188,8 +10232,8 @@ window.PP_DATA = {
    "date": "2026-12-06",
    "adversaire": "Maggioni Joel",
    "clubAdv": "Marans-Courcon ALTT",
-   "pointsAdv": 799,
-   "ecart": 55,
+   "pointsAdv": 812,
+   "ecart": 65.5,
    "points": 8,
    "estime": true,
    "sets": null,
@@ -10206,7 +10250,7 @@ window.PP_DATA = {
    "adversaire": "Bidaubayle Simon",
    "clubAdv": "Marans-Courcon ALTT",
    "pointsAdv": 717.5,
-   "ecart": 63,
+   "ecart": 98.5,
    "points": -4,
    "estime": true,
    "sets": null,
@@ -10222,9 +10266,9 @@ window.PP_DATA = {
    "date": "2026-12-06",
    "adversaire": "Jan Dominique",
    "clubAdv": "Marans-Courcon ALTT",
-   "pointsAdv": 688,
-   "ecart": -147,
-   "points": 4,
+   "pointsAdv": 700.5,
+   "ecart": -150,
+   "points": 3,
    "estime": true,
    "sets": null,
    "setsScore": null,
@@ -10239,8 +10283,8 @@ window.PP_DATA = {
    "date": "2026-12-06",
    "adversaire": "Bernard Amelia",
    "clubAdv": "Marans-Courcon ALTT",
-   "pointsAdv": 717,
-   "ecart": -27,
+   "pointsAdv": 722,
+   "ecart": -24.5,
    "points": 5.5,
    "estime": true,
    "sets": null,
@@ -10256,8 +10300,8 @@ window.PP_DATA = {
    "date": "2026-12-06",
    "adversaire": "Maggioni Joel",
    "clubAdv": "Marans-Courcon ALTT",
-   "pointsAdv": 799,
-   "ecart": 185.5,
+   "pointsAdv": 812,
+   "ecart": 182,
    "points": -2,
    "estime": true,
    "sets": null,
@@ -10273,9 +10317,9 @@ window.PP_DATA = {
    "date": "2026-12-06",
    "adversaire": "Jan Dominique",
    "clubAdv": "Marans-Courcon ALTT",
-   "pointsAdv": 688,
-   "ecart": 33.5,
-   "points": -4.5,
+   "pointsAdv": 700.5,
+   "ecart": 81.5,
+   "points": -4,
    "estime": true,
    "sets": null,
    "setsScore": null,
@@ -10291,7 +10335,7 @@ window.PP_DATA = {
    "adversaire": "Bidaubayle Simon",
    "clubAdv": "Marans-Courcon ALTT",
    "pointsAdv": 717.5,
-   "ecart": -117.5,
+   "ecart": -133,
    "points": -8,
    "estime": true,
    "sets": null,
@@ -10308,8 +10352,8 @@ window.PP_DATA = {
    "adversaire": "Leroy Thierry",
    "clubAdv": "Gemozac Tennis de Table",
    "pointsAdv": 678,
-   "ecart": -98.7,
-   "points": 5,
+   "ecart": -150,
+   "points": 3,
    "estime": true,
    "sets": null,
    "setsScore": null,
@@ -10325,7 +10369,7 @@ window.PP_DATA = {
    "adversaire": "Riviere Lenny",
    "clubAdv": "Gemozac Tennis de Table",
    "pointsAdv": 749.375,
-   "ecart": -128.6,
+   "ecart": -111.6,
    "points": 4,
    "estime": true,
    "sets": null,
@@ -10342,7 +10386,7 @@ window.PP_DATA = {
    "adversaire": "Grenet Jean",
    "clubAdv": "Gemozac Tennis de Table",
    "pointsAdv": 705,
-   "ecart": -150,
+   "ecart": -160,
    "points": 3,
    "estime": true,
    "sets": null,
@@ -10358,9 +10402,9 @@ window.PP_DATA = {
    "date": "2026-12-06",
    "adversaire": "Boudeau Patrice",
    "clubAdv": "Gemozac Tennis de Table",
-   "pointsAdv": 814,
-   "ecart": -11.7,
-   "points": 6,
+   "pointsAdv": 798,
+   "ecart": -44.7,
+   "points": 5.5,
    "estime": true,
    "sets": null,
    "setsScore": null,
@@ -10376,7 +10420,7 @@ window.PP_DATA = {
    "adversaire": "Leroy Thierry",
    "clubAdv": "Gemozac Tennis de Table",
    "pointsAdv": 678,
-   "ecart": -177,
+   "ecart": -187,
    "points": 3,
    "estime": true,
    "sets": null,
@@ -10392,8 +10436,8 @@ window.PP_DATA = {
    "date": "2026-12-06",
    "adversaire": "Boudeau Patrice",
    "clubAdv": "Gemozac Tennis de Table",
-   "pointsAdv": 814,
-   "ecart": -64,
+   "pointsAdv": 798,
+   "ecart": -63,
    "points": 5,
    "estime": true,
    "sets": null,
@@ -10410,8 +10454,8 @@ window.PP_DATA = {
    "adversaire": "Grenet Jean",
    "clubAdv": "Gemozac Tennis de Table",
    "pointsAdv": 705,
-   "ecart": -71.7,
-   "points": 5,
+   "ecart": -123,
+   "points": 4,
    "estime": true,
    "sets": null,
    "setsScore": null,
@@ -10427,7 +10471,7 @@ window.PP_DATA = {
    "adversaire": "Riviere Lenny",
    "clubAdv": "Gemozac Tennis de Table",
    "pointsAdv": 749.375,
-   "ecart": -76.4,
+   "ecart": -93.4,
    "points": 5,
    "estime": true,
    "sets": null,
@@ -10444,8 +10488,8 @@ window.PP_DATA = {
    "adversaire": "Leroy Thierry",
    "clubAdv": "Gemozac Tennis de Table",
    "pointsAdv": 678,
-   "ecart": -200,
-   "points": 2,
+   "ecart": -183,
+   "points": 3,
    "estime": true,
    "sets": null,
    "setsScore": null,
@@ -10460,9 +10504,9 @@ window.PP_DATA = {
    "date": "2026-12-06",
    "adversaire": "Boudeau Patrice",
    "clubAdv": "Gemozac Tennis de Table",
-   "pointsAdv": 814,
-   "ecart": -41,
-   "points": 5.5,
+   "pointsAdv": 798,
+   "ecart": -67,
+   "points": 5,
    "estime": true,
    "sets": null,
    "setsScore": null,
@@ -10478,8 +10522,8 @@ window.PP_DATA = {
    "adversaire": "Riviere Lenny",
    "clubAdv": "Gemozac Tennis de Table",
    "pointsAdv": 749.375,
-   "ecart": -27.4,
-   "points": 5.5,
+   "ecart": -78.6,
+   "points": 5,
    "estime": true,
    "sets": null,
    "setsScore": null,
@@ -10495,7 +10539,7 @@ window.PP_DATA = {
    "adversaire": "Grenet Jean",
    "clubAdv": "Gemozac Tennis de Table",
    "pointsAdv": 705,
-   "ecart": -120.7,
+   "ecart": -137.7,
    "points": 4,
    "estime": true,
    "sets": null,
@@ -10511,8 +10555,8 @@ window.PP_DATA = {
    "date": "2026-12-06",
    "adversaire": "Bourru Sebastien",
    "clubAdv": "Gemozac Tennis de Table",
-   "pointsAdv": 804,
-   "ecart": -327,
+   "pointsAdv": 836.5,
+   "ecart": -308.5,
    "points": 1,
    "estime": true,
    "sets": null,
@@ -10528,9 +10572,9 @@ window.PP_DATA = {
    "date": "2026-12-06",
    "adversaire": "Sarrazin Sebastien",
    "clubAdv": "Gemozac Tennis de Table",
-   "pointsAdv": 1091,
-   "ecart": 16.5,
-   "points": -5,
+   "pointsAdv": 1094,
+   "ecart": 52.5,
+   "points": -4,
    "estime": true,
    "sets": null,
    "setsScore": null,
@@ -10545,8 +10589,8 @@ window.PP_DATA = {
    "date": "2026-12-06",
    "adversaire": "Renaud Lenaic",
    "clubAdv": "Gemozac Tennis de Table",
-   "pointsAdv": 919,
-   "ecart": -85,
+   "pointsAdv": 930.25,
+   "ecart": -88.5,
    "points": 5,
    "estime": true,
    "sets": null,
@@ -10562,8 +10606,8 @@ window.PP_DATA = {
    "date": "2026-12-06",
    "adversaire": "Mercier Patrick",
    "clubAdv": "Gemozac Tennis de Table",
-   "pointsAdv": 863,
-   "ecart": -141.5,
+   "pointsAdv": 901,
+   "ecart": -119,
    "points": 4,
    "estime": true,
    "sets": null,
@@ -10579,9 +10623,9 @@ window.PP_DATA = {
    "date": "2026-12-06",
    "adversaire": "Bourru Sebastien",
    "clubAdv": "Gemozac Tennis de Table",
-   "pointsAdv": 804,
-   "ecart": -200,
-   "points": 2,
+   "pointsAdv": 836.5,
+   "ecart": -182.2,
+   "points": 3,
    "estime": true,
    "sets": null,
    "setsScore": null,
@@ -10596,9 +10640,9 @@ window.PP_DATA = {
    "date": "2026-12-06",
    "adversaire": "Mercier Patrick",
    "clubAdv": "Gemozac Tennis de Table",
-   "pointsAdv": 863,
-   "ecart": -211.5,
-   "points": 2,
+   "pointsAdv": 901,
+   "ecart": -140.5,
+   "points": 4,
    "estime": true,
    "sets": null,
    "setsScore": null,
@@ -10613,8 +10657,8 @@ window.PP_DATA = {
    "date": "2026-12-06",
    "adversaire": "Renaud Lenaic",
    "clubAdv": "Gemozac Tennis de Table",
-   "pointsAdv": 919,
-   "ecart": -212,
+   "pointsAdv": 930.25,
+   "ecart": -214.7,
    "points": 2,
    "estime": true,
    "sets": null,
@@ -10630,8 +10674,8 @@ window.PP_DATA = {
    "date": "2026-12-06",
    "adversaire": "Sarrazin Sebastien",
    "clubAdv": "Gemozac Tennis de Table",
-   "pointsAdv": 1091,
-   "ecart": 86.5,
+   "pointsAdv": 1094,
+   "ecart": 74,
    "points": 8,
    "estime": true,
    "sets": null,
@@ -10647,8 +10691,8 @@ window.PP_DATA = {
    "date": "2026-12-06",
    "adversaire": "Bourru Sebastien",
    "clubAdv": "Gemozac Tennis de Table",
-   "pointsAdv": 804,
-   "ecart": -270.5,
+   "pointsAdv": 836.5,
+   "ecart": -205,
    "points": 2,
    "estime": true,
    "sets": null,
@@ -10664,8 +10708,8 @@ window.PP_DATA = {
    "date": "2026-12-06",
    "adversaire": "Mercier Patrick",
    "clubAdv": "Gemozac Tennis de Table",
-   "pointsAdv": 863,
-   "ecart": -141,
+   "pointsAdv": 901,
+   "ecart": -117.7,
    "points": 4,
    "estime": true,
    "sets": null,
@@ -10681,9 +10725,9 @@ window.PP_DATA = {
    "date": "2026-12-06",
    "adversaire": "Sarrazin Sebastien",
    "clubAdv": "Gemozac Tennis de Table",
-   "pointsAdv": 1091,
-   "ecart": -40,
-   "points": -6,
+   "pointsAdv": 1094,
+   "ecart": -51,
+   "points": -7,
    "estime": true,
    "sets": null,
    "setsScore": null,
@@ -10698,8 +10742,8 @@ window.PP_DATA = {
    "date": "2026-12-06",
    "adversaire": "Renaud Lenaic",
    "clubAdv": "Gemozac Tennis de Table",
-   "pointsAdv": 919,
-   "ecart": -85.5,
+   "pointsAdv": 930.25,
+   "ecart": -89.7,
    "points": 5,
    "estime": true,
    "sets": null,
@@ -10715,9 +10759,9 @@ window.PP_DATA = {
    "date": "2026-12-06",
    "adversaire": "Cuignet Quentin",
    "clubAdv": "Fouras CP",
-   "pointsAdv": 662.5,
-   "ecart": -11,
-   "points": 6,
+   "pointsAdv": 675.5,
+   "ecart": -47.7,
+   "points": 5.5,
    "estime": true,
    "sets": null,
    "setsScore": null,
@@ -10733,8 +10777,8 @@ window.PP_DATA = {
    "adversaire": "Orillac Héloïse",
    "clubAdv": "Fouras CP",
    "pointsAdv": 578.75,
-   "ecart": -279.2,
-   "points": 2,
+   "ecart": -309,
+   "points": 1,
    "estime": true,
    "sets": null,
    "setsScore": null,
@@ -10749,9 +10793,9 @@ window.PP_DATA = {
    "date": "2026-12-06",
    "adversaire": "Orillac Naïs",
    "clubAdv": "Fouras CP",
-   "pointsAdv": 698.75,
-   "ecart": 65.3,
-   "points": -4,
+   "pointsAdv": 730,
+   "ecart": 105.5,
+   "points": -3,
    "estime": true,
    "sets": null,
    "setsScore": null,
@@ -10766,9 +10810,9 @@ window.PP_DATA = {
    "date": "2026-12-06",
    "adversaire": "Martigne Antonin",
    "clubAdv": "Fouras CP",
-   "pointsAdv": 764.625,
-   "ecart": 138.4,
-   "points": -3,
+   "pointsAdv": 733.625,
+   "ecart": 84.6,
+   "points": -4,
    "estime": true,
    "sets": null,
    "setsScore": null,
@@ -10783,9 +10827,9 @@ window.PP_DATA = {
    "date": "2026-12-06",
    "adversaire": "Orillac Naïs",
    "clubAdv": "Fouras CP",
-   "pointsAdv": 698.75,
-   "ecart": 25.3,
-   "points": -4.5,
+   "pointsAdv": 730,
+   "ecart": 6.8,
+   "points": -5,
    "estime": true,
    "sets": null,
    "setsScore": null,
@@ -10801,8 +10845,8 @@ window.PP_DATA = {
    "adversaire": "Orillac Héloïse",
    "clubAdv": "Fouras CP",
    "pointsAdv": 578.75,
-   "ecart": -47.5,
-   "points": 5.5,
+   "ecart": -70.2,
+   "points": 5,
    "estime": true,
    "sets": null,
    "setsScore": null,
@@ -10817,9 +10861,9 @@ window.PP_DATA = {
    "date": "2026-12-06",
    "adversaire": "Cuignet Quentin",
    "clubAdv": "Fouras CP",
-   "pointsAdv": 662.5,
-   "ecart": 29,
-   "points": -4.5,
+   "pointsAdv": 675.5,
+   "ecart": 51,
+   "points": -4,
    "estime": true,
    "sets": null,
    "setsScore": null,
@@ -10834,9 +10878,9 @@ window.PP_DATA = {
    "date": "2026-12-06",
    "adversaire": "Martigne Antonin",
    "clubAdv": "Fouras CP",
-   "pointsAdv": 764.625,
-   "ecart": -93.4,
-   "points": 5,
+   "pointsAdv": 733.625,
+   "ecart": -154.1,
+   "points": 3,
    "estime": true,
    "sets": null,
    "setsScore": null,
@@ -10852,8 +10896,8 @@ window.PP_DATA = {
    "adversaire": "Orillac Héloïse",
    "clubAdv": "Fouras CP",
    "pointsAdv": 578.75,
-   "ecart": -94.7,
-   "points": 5,
+   "ecart": -144.5,
+   "points": 4,
    "estime": true,
    "sets": null,
    "setsScore": null,
@@ -10868,8 +10912,8 @@ window.PP_DATA = {
    "date": "2026-12-06",
    "adversaire": "Orillac Naïs",
    "clubAdv": "Fouras CP",
-   "pointsAdv": 698.75,
-   "ecart": 72.5,
+   "pointsAdv": 730,
+   "ecart": 81,
    "points": -4,
    "estime": true,
    "sets": null,
@@ -10885,9 +10929,9 @@ window.PP_DATA = {
    "date": "2026-12-06",
    "adversaire": "Cuignet Quentin",
    "clubAdv": "Fouras CP",
-   "pointsAdv": 662.5,
-   "ecart": -195.5,
-   "points": 3,
+   "pointsAdv": 675.5,
+   "ecart": -212.2,
+   "points": 2,
    "estime": true,
    "sets": null,
    "setsScore": null,
@@ -10902,8 +10946,8 @@ window.PP_DATA = {
    "date": "2026-12-06",
    "adversaire": "Martigne Antonin",
    "clubAdv": "Fouras CP",
-   "pointsAdv": 764.625,
-   "ecart": 131.1,
+   "pointsAdv": 733.625,
+   "ecart": 109.1,
    "points": -3,
    "estime": true,
    "sets": null,
@@ -10919,8 +10963,8 @@ window.PP_DATA = {
    "date": "2026-12-06",
    "adversaire": "Fouat Franck",
    "clubAdv": "Atlantique Tennis de Table 17",
-   "pointsAdv": 761,
-   "ecart": -27,
+   "pointsAdv": 760,
+   "ecart": -33.5,
    "points": 5.5,
    "estime": true,
    "sets": null,
@@ -10936,8 +10980,8 @@ window.PP_DATA = {
    "date": "2026-12-06",
    "adversaire": "Leroy Patrick",
    "clubAdv": "Atlantique Tennis de Table 17",
-   "pointsAdv": 777,
-   "ecart": 62,
+   "pointsAdv": 774,
+   "ecart": 52,
    "points": -4,
    "estime": true,
    "sets": null,
@@ -10953,9 +10997,9 @@ window.PP_DATA = {
    "date": "2026-12-06",
    "adversaire": "Zulberti Christophe",
    "clubAdv": "Atlantique Tennis de Table 17",
-   "pointsAdv": 698,
-   "ecart": 58,
-   "points": -4,
+   "pointsAdv": 689.75,
+   "ecart": 42.8,
+   "points": -4.5,
    "estime": true,
    "sets": null,
    "setsScore": null,
@@ -10970,8 +11014,8 @@ window.PP_DATA = {
    "date": "2026-12-06",
    "adversaire": "Nouali Farid",
    "clubAdv": "Atlantique Tennis de Table 17",
-   "pointsAdv": 770.5,
-   "ecart": -84.5,
+   "pointsAdv": 784.5,
+   "ecart": -80.5,
    "points": 5,
    "estime": true,
    "sets": null,
@@ -10987,9 +11031,9 @@ window.PP_DATA = {
    "date": "2026-12-06",
    "adversaire": "Zulberti Christophe",
    "clubAdv": "Atlantique Tennis de Table 17",
-   "pointsAdv": 698,
-   "ecart": -90,
-   "points": 5,
+   "pointsAdv": 689.75,
+   "ecart": -103.7,
+   "points": 4,
    "estime": true,
    "sets": null,
    "setsScore": null,
@@ -11004,8 +11048,8 @@ window.PP_DATA = {
    "date": "2026-12-06",
    "adversaire": "Leroy Patrick",
    "clubAdv": "Atlantique Tennis de Table 17",
-   "pointsAdv": 777,
-   "ecart": -78,
+   "pointsAdv": 774,
+   "ecart": -91,
    "points": -7,
    "estime": true,
    "sets": null,
@@ -11021,8 +11065,8 @@ window.PP_DATA = {
    "date": "2026-12-06",
    "adversaire": "Fouat Franck",
    "clubAdv": "Atlantique Tennis de Table 17",
-   "pointsAdv": 761,
-   "ecart": 121,
+   "pointsAdv": 760,
+   "ecart": 113,
    "points": -3,
    "estime": true,
    "sets": null,
@@ -11038,8 +11082,8 @@ window.PP_DATA = {
    "date": "2026-12-06",
    "adversaire": "Nouali Farid",
    "clubAdv": "Atlantique Tennis de Table 17",
-   "pointsAdv": 770.5,
-   "ecart": 55.5,
+   "pointsAdv": 784.5,
+   "ecart": 62.5,
    "points": -4,
    "estime": true,
    "sets": null,
@@ -11055,8 +11099,8 @@ window.PP_DATA = {
    "date": "2026-12-06",
    "adversaire": "Leroy Patrick",
    "clubAdv": "Atlantique Tennis de Table 17",
-   "pointsAdv": 777,
-   "ecart": -11,
+   "pointsAdv": 774,
+   "ecart": -19.5,
    "points": 6,
    "estime": true,
    "sets": null,
@@ -11072,8 +11116,8 @@ window.PP_DATA = {
    "date": "2026-12-06",
    "adversaire": "Zulberti Christophe",
    "clubAdv": "Atlantique Tennis de Table 17",
-   "pointsAdv": 698,
-   "ecart": -157,
+   "pointsAdv": 689.75,
+   "ecart": -175.2,
    "points": 3,
    "estime": true,
    "sets": null,
@@ -11089,8 +11133,8 @@ window.PP_DATA = {
    "date": "2026-12-06",
    "adversaire": "Fouat Franck",
    "clubAdv": "Atlantique Tennis de Table 17",
-   "pointsAdv": 761,
-   "ecart": 46,
+   "pointsAdv": 760,
+   "ecart": 38,
    "points": -4.5,
    "estime": true,
    "sets": null,
@@ -11106,8 +11150,8 @@ window.PP_DATA = {
    "date": "2026-12-06",
    "adversaire": "Nouali Farid",
    "clubAdv": "Atlantique Tennis de Table 17",
-   "pointsAdv": 770.5,
-   "ecart": 130.5,
+   "pointsAdv": 784.5,
+   "ecart": 137.5,
    "points": -3,
    "estime": true,
    "sets": null,
@@ -11124,7 +11168,7 @@ window.PP_DATA = {
    "adversaire": "Bossu Serge",
    "clubAdv": "Atlantique Tennis de Table 17",
    "pointsAdv": 514.5,
-   "ecart": 14.5,
+   "ecart": 23,
    "points": -5,
    "estime": true,
    "sets": null,
@@ -11140,8 +11184,8 @@ window.PP_DATA = {
    "date": "2026-12-06",
    "adversaire": "Lacaille Antonio",
    "clubAdv": "Atlantique Tennis de Table 17",
-   "pointsAdv": 676,
-   "ecart": 65.8,
+   "pointsAdv": 695,
+   "ecart": 62.3,
    "points": 8,
    "estime": true,
    "sets": null,
@@ -11157,15 +11201,15 @@ window.PP_DATA = {
    "date": "2026-12-06",
    "adversaire": "Vauth Joelle",
    "clubAdv": "Atlantique Tennis de Table 17",
-   "pointsAdv": 613.5,
-   "ecart": 12.5,
+   "pointsAdv": 614,
+   "ecart": -20.2,
    "points": -5,
    "estime": true,
    "sets": null,
    "setsScore": null,
    "resultat": "D",
    "perf": false,
-   "contrePerf": false
+   "contrePerf": true
   },
   {
    "id": "14860852",
@@ -11174,9 +11218,9 @@ window.PP_DATA = {
    "date": "2026-12-06",
    "adversaire": "Bossu Elisabeth",
    "clubAdv": "Atlantique Tennis de Table 17",
-   "pointsAdv": 643,
-   "ecart": 46,
-   "points": 7,
+   "pointsAdv": 654,
+   "ecart": 4.5,
+   "points": 6,
    "estime": true,
    "sets": null,
    "setsScore": null,
@@ -11191,8 +11235,8 @@ window.PP_DATA = {
    "date": "2026-12-06",
    "adversaire": "Vauth Joelle",
    "clubAdv": "Atlantique Tennis de Table 17",
-   "pointsAdv": 613.5,
-   "ecart": 113.5,
+   "pointsAdv": 614,
+   "ecart": 122.5,
    "points": -3,
    "estime": true,
    "sets": null,
@@ -11208,9 +11252,9 @@ window.PP_DATA = {
    "date": "2026-12-06",
    "adversaire": "Lacaille Antonio",
    "clubAdv": "Atlantique Tennis de Table 17",
-   "pointsAdv": 676,
-   "ecart": 79,
-   "points": -4,
+   "pointsAdv": 695,
+   "ecart": 45.5,
+   "points": -4.5,
    "estime": true,
    "sets": null,
    "setsScore": null,
@@ -11226,8 +11270,8 @@ window.PP_DATA = {
    "adversaire": "Bossu Serge",
    "clubAdv": "Atlantique Tennis de Table 17",
    "pointsAdv": 514.5,
-   "ecart": -86.5,
-   "points": -7,
+   "ecart": -119.7,
+   "points": -8,
    "estime": true,
    "sets": null,
    "setsScore": null,
@@ -11242,9 +11286,9 @@ window.PP_DATA = {
    "date": "2026-12-06",
    "adversaire": "Bossu Elisabeth",
    "clubAdv": "Atlantique Tennis de Table 17",
-   "pointsAdv": 643,
-   "ecart": 32.8,
-   "points": 7,
+   "pointsAdv": 654,
+   "ecart": 21.3,
+   "points": 6,
    "estime": true,
    "sets": null,
    "setsScore": null,
@@ -11259,9 +11303,9 @@ window.PP_DATA = {
    "date": "2026-12-06",
    "adversaire": "Lacaille Antonio",
    "clubAdv": "Atlantique Tennis de Table 17",
-   "pointsAdv": 676,
-   "ecart": 176,
-   "points": -2,
+   "pointsAdv": 695,
+   "ecart": 203.5,
+   "points": -1,
    "estime": true,
    "sets": null,
    "setsScore": null,
@@ -11276,14 +11320,14 @@ window.PP_DATA = {
    "date": "2026-12-06",
    "adversaire": "Vauth Joelle",
    "clubAdv": "Atlantique Tennis de Table 17",
-   "pointsAdv": 613.5,
-   "ecart": 16.5,
-   "points": 6,
+   "pointsAdv": 614,
+   "ecart": -35.5,
+   "points": 5.5,
    "estime": true,
    "sets": null,
    "setsScore": null,
    "resultat": "V",
-   "perf": true,
+   "perf": false,
    "contrePerf": false
   },
   {
@@ -11294,8 +11338,8 @@ window.PP_DATA = {
    "adversaire": "Bossu Serge",
    "clubAdv": "Atlantique Tennis de Table 17",
    "pointsAdv": 514.5,
-   "ecart": -95.7,
-   "points": 5,
+   "ecart": -118.2,
+   "points": 4,
    "estime": true,
    "sets": null,
    "setsScore": null,
@@ -11310,9 +11354,9 @@ window.PP_DATA = {
    "date": "2026-12-06",
    "adversaire": "Bossu Elisabeth",
    "clubAdv": "Atlantique Tennis de Table 17",
-   "pointsAdv": 643,
-   "ecart": 42,
-   "points": -4.5,
+   "pointsAdv": 654,
+   "ecart": 19.8,
+   "points": -5,
    "estime": true,
    "sets": null,
    "setsScore": null,
@@ -11328,7 +11372,7 @@ window.PP_DATA = {
    "adversaire": "Duqueyroix Emma",
    "clubAdv": "FUTURO VAL VERT TT",
    "pointsAdv": 1181.75,
-   "ecart": -20.7,
+   "ecart": -22.7,
    "points": -5,
    "estime": true,
    "sets": null,
@@ -11345,7 +11389,7 @@ window.PP_DATA = {
    "adversaire": "Lavaud-Brochain Louca",
    "clubAdv": "FUTURO VAL VERT TT",
    "pointsAdv": 1053.125,
-   "ecart": -75.4,
+   "ecart": -90.9,
    "points": -7,
    "estime": true,
    "sets": null,
@@ -11362,8 +11406,8 @@ window.PP_DATA = {
    "adversaire": "Pasquet Fabrice",
    "clubAdv": "FUTURO VAL VERT TT",
    "pointsAdv": 1185,
-   "ecart": -293.5,
-   "points": -12.5,
+   "ecart": -299.5,
+   "points": -16,
    "estime": true,
    "sets": null,
    "setsScore": null,
@@ -11379,7 +11423,7 @@ window.PP_DATA = {
    "adversaire": "Capelier Léni",
    "clubAdv": "FUTURO VAL VERT TT",
    "pointsAdv": 1176,
-   "ecart": -175,
+   "ecart": -167.5,
    "points": 3,
    "estime": true,
    "sets": null,
@@ -11396,8 +11440,8 @@ window.PP_DATA = {
    "adversaire": "Duqueyroix Emma",
    "clubAdv": "FUTURO VAL VERT TT",
    "pointsAdv": 1181.75,
-   "ecart": -296.7,
-   "points": 2,
+   "ecart": -302.7,
+   "points": 1,
    "estime": true,
    "sets": null,
    "setsScore": null,
@@ -11413,7 +11457,7 @@ window.PP_DATA = {
    "adversaire": "Capelier Léni",
    "clubAdv": "FUTURO VAL VERT TT",
    "pointsAdv": 1176,
-   "ecart": 47.5,
+   "ecart": 32,
    "points": -4.5,
    "estime": true,
    "sets": null,
@@ -11430,7 +11474,7 @@ window.PP_DATA = {
    "adversaire": "Pasquet Fabrice",
    "clubAdv": "FUTURO VAL VERT TT",
    "pointsAdv": 1185,
-   "ecart": -17.5,
+   "ecart": -19.5,
    "points": -5,
    "estime": true,
    "sets": null,
@@ -11447,7 +11491,7 @@ window.PP_DATA = {
    "adversaire": "Lavaud-Brochain Louca",
    "clubAdv": "FUTURO VAL VERT TT",
    "pointsAdv": 1053.125,
-   "ecart": -297.9,
+   "ecart": -290.4,
    "points": 2,
    "estime": true,
    "sets": null,
@@ -11464,8 +11508,8 @@ window.PP_DATA = {
    "adversaire": "Duqueyroix Emma",
    "clubAdv": "FUTURO VAL VERT TT",
    "pointsAdv": 1181.75,
-   "ecart": 53.3,
-   "points": 8,
+   "ecart": 37.8,
+   "points": 7,
    "estime": true,
    "sets": null,
    "setsScore": null,
@@ -11481,7 +11525,7 @@ window.PP_DATA = {
    "adversaire": "Capelier Léni",
    "clubAdv": "FUTURO VAL VERT TT",
    "pointsAdv": 1176,
-   "ecart": -302.5,
+   "ecart": -308.5,
    "points": 1,
    "estime": true,
    "sets": null,
@@ -11498,7 +11542,7 @@ window.PP_DATA = {
    "adversaire": "Lavaud-Brochain Louca",
    "clubAdv": "FUTURO VAL VERT TT",
    "pointsAdv": 1053.125,
-   "ecart": -149.4,
+   "ecart": -151.4,
    "points": -10,
    "estime": true,
    "sets": null,
@@ -11515,7 +11559,7 @@ window.PP_DATA = {
    "adversaire": "Pasquet Fabrice",
    "clubAdv": "FUTURO VAL VERT TT",
    "pointsAdv": 1185,
-   "ecart": -166,
+   "ecart": -158.5,
    "points": 3,
    "estime": true,
    "sets": null,
@@ -11532,7 +11576,7 @@ window.PP_DATA = {
    "adversaire": "Nicolas-Fourcade Baptiste",
    "clubAdv": "Club Pongiste Nieulais",
    "pointsAdv": 488,
-   "ecart": -92,
+   "ecart": -102,
    "points": 2.5,
    "estime": false,
    "sets": [
@@ -11566,7 +11610,7 @@ window.PP_DATA = {
    "adversaire": "Kestenberg Louis",
    "clubAdv": "Club Pongiste Nieulais",
    "pointsAdv": 497,
-   "ecart": 25.5,
+   "ecart": 29.3,
    "points": -2.2,
    "estime": false,
    "sets": [
@@ -11600,7 +11644,7 @@ window.PP_DATA = {
    "adversaire": "Nicolas-Fourcade Baptiste",
    "clubAdv": "Club Pongiste Nieulais",
    "pointsAdv": 488,
-   "ecart": 16.5,
+   "ecart": 20.3,
    "points": -2.5,
    "estime": false,
    "sets": [
@@ -11634,7 +11678,7 @@ window.PP_DATA = {
    "adversaire": "Kestenberg Louis",
    "clubAdv": "Club Pongiste Nieulais",
    "pointsAdv": 497,
-   "ecart": -83,
+   "ecart": -93,
    "points": -3.5,
    "estime": false,
    "sets": [
@@ -11664,7 +11708,7 @@ window.PP_DATA = {
    "adversaire": "Delaballe Camille",
    "clubAdv": "Club Pongiste Nieulais",
    "pointsAdv": 504,
-   "ecart": -76,
+   "ecart": -86,
    "points": 2.5,
    "estime": false,
    "sets": [
@@ -11694,7 +11738,7 @@ window.PP_DATA = {
    "adversaire": "Lucazeau Louise",
    "clubAdv": "Club Pongiste Nieulais",
    "pointsAdv": 497,
-   "ecart": -3,
+   "ecart": 7,
    "points": -2.5,
    "estime": false,
    "sets": [
@@ -11714,7 +11758,7 @@ window.PP_DATA = {
    "setsScore": "0-3",
    "resultat": "D",
    "perf": false,
-   "contrePerf": true
+   "contrePerf": false
   },
   {
    "id": "14726264",
@@ -11724,7 +11768,7 @@ window.PP_DATA = {
    "adversaire": "Delaballe Camille",
    "clubAdv": "Club Pongiste Nieulais",
    "pointsAdv": 504,
-   "ecart": 4,
+   "ecart": 14,
    "points": -2.5,
    "estime": false,
    "sets": [
@@ -11754,7 +11798,7 @@ window.PP_DATA = {
    "adversaire": "Lucazeau Louise",
    "clubAdv": "Club Pongiste Nieulais",
    "pointsAdv": 497,
-   "ecart": -83,
+   "ecart": -93,
    "points": 2.5,
    "estime": false,
    "sets": [
@@ -11792,7 +11836,7 @@ window.PP_DATA = {
    "adversaire": "Lemaitre Madi",
    "clubAdv": "Club Pongiste Nieulais",
    "pointsAdv": 500,
-   "ecart": 0,
+   "ecart": 10,
    "points": -2.5,
    "estime": false,
    "sets": [
@@ -11822,7 +11866,7 @@ window.PP_DATA = {
    "adversaire": "Pavio Hélory",
    "clubAdv": "Club Pongiste Nieulais",
    "pointsAdv": 500,
-   "ecart": 28.5,
+   "ecart": 32.3,
    "points": 3.5,
    "estime": false,
    "sets": [
@@ -11852,7 +11896,7 @@ window.PP_DATA = {
    "adversaire": "Pavio Hélory",
    "clubAdv": "Club Pongiste Nieulais",
    "pointsAdv": 500,
-   "ecart": 0,
+   "ecart": 10,
    "points": -2.5,
    "estime": false,
    "sets": [
@@ -11882,7 +11926,7 @@ window.PP_DATA = {
    "adversaire": "Lemaitre Madi",
    "clubAdv": "Club Pongiste Nieulais",
    "pointsAdv": 500,
-   "ecart": 28.5,
+   "ecart": 32.3,
    "points": 3.5,
    "estime": false,
    "sets": [
@@ -11912,7 +11956,7 @@ window.PP_DATA = {
    "adversaire": "Garousseau Luka",
    "clubAdv": "Marans-Courcon ALTT",
    "pointsAdv": 671,
-   "ecart": 57.5,
+   "ecart": 41,
    "points": -2,
    "estime": false,
    "sets": [
@@ -11950,7 +11994,7 @@ window.PP_DATA = {
    "adversaire": "Dao Sylvain",
    "clubAdv": "Marans-Courcon ALTT",
    "pointsAdv": 612.875,
-   "ecart": -285.9,
+   "ecart": -338.4,
    "points": 1,
    "estime": false,
    "sets": [
@@ -11980,7 +12024,7 @@ window.PP_DATA = {
    "adversaire": "Dao Sylvain",
    "clubAdv": "Marans-Courcon ALTT",
    "pointsAdv": 612.875,
-   "ecart": -0.6,
+   "ecart": -17.1,
    "points": 3,
    "estime": false,
    "sets": [
@@ -12010,7 +12054,7 @@ window.PP_DATA = {
    "adversaire": "Garousseau Luka",
    "clubAdv": "Marans-Courcon ALTT",
    "pointsAdv": 671,
-   "ecart": -227.7,
+   "ecart": -280.2,
    "points": 1,
    "estime": false,
    "sets": [
@@ -12044,7 +12088,7 @@ window.PP_DATA = {
    "adversaire": "Dony Aaron",
    "clubAdv": "T.T. Echillais",
    "pointsAdv": 584,
-   "ecart": -29.5,
+   "ecart": -46,
    "points": 2.8,
    "estime": false,
    "sets": [
@@ -12078,7 +12122,7 @@ window.PP_DATA = {
    "adversaire": "Lagorce Lenny",
    "clubAdv": "T.T. Echillais",
    "pointsAdv": 500,
-   "ecart": -398.7,
+   "ecart": -451.2,
    "points": 0.5,
    "estime": false,
    "sets": [
@@ -12108,7 +12152,7 @@ window.PP_DATA = {
    "adversaire": "Lagorce Lenny",
    "clubAdv": "T.T. Echillais",
    "pointsAdv": 500,
-   "ecart": -113.5,
+   "ecart": -130,
    "points": 2,
    "estime": false,
    "sets": [
@@ -12142,7 +12186,7 @@ window.PP_DATA = {
    "adversaire": "Dony Aaron",
    "clubAdv": "T.T. Echillais",
    "pointsAdv": 584,
-   "ecart": -314.7,
+   "ecart": -367.2,
    "points": 0.5,
    "estime": false,
    "sets": [
@@ -12172,7 +12216,7 @@ window.PP_DATA = {
    "adversaire": "Prezeau Gabriel",
    "clubAdv": "Club Pongiste Nieulais",
    "pointsAdv": 500,
-   "ecart": 0,
+   "ecart": -18,
    "points": 3,
    "estime": false,
    "sets": [
@@ -12202,7 +12246,7 @@ window.PP_DATA = {
    "adversaire": "Caro Isaac",
    "clubAdv": "Club Pongiste Nieulais",
    "pointsAdv": 500,
-   "ecart": 0,
+   "ecart": -18,
    "points": 3,
    "estime": false,
    "sets": [
@@ -12232,7 +12276,7 @@ window.PP_DATA = {
    "adversaire": "Prezeau Gabriel",
    "clubAdv": "Club Pongiste Nieulais",
    "pointsAdv": 500,
-   "ecart": 0,
+   "ecart": -18,
    "points": 3,
    "estime": false,
    "sets": [
@@ -12262,7 +12306,7 @@ window.PP_DATA = {
    "adversaire": "Caro Isaac",
    "clubAdv": "Club Pongiste Nieulais",
    "pointsAdv": 500,
-   "ecart": 0,
+   "ecart": -18,
    "points": 3,
    "estime": false,
    "sets": [
@@ -12292,7 +12336,7 @@ window.PP_DATA = {
    "adversaire": "Forzy Justin",
    "clubAdv": "Club Pongiste Nieulais",
    "pointsAdv": 500,
-   "ecart": 0,
+   "ecart": -18,
    "points": 3,
    "estime": false,
    "sets": [
@@ -12322,7 +12366,7 @@ window.PP_DATA = {
    "adversaire": "Doido Charley",
    "clubAdv": "Club Pongiste Nieulais",
    "pointsAdv": 500,
-   "ecart": 0,
+   "ecart": -18,
    "points": 3,
    "estime": false,
    "sets": [
@@ -12356,7 +12400,7 @@ window.PP_DATA = {
    "adversaire": "Doido Charley",
    "clubAdv": "Club Pongiste Nieulais",
    "pointsAdv": 500,
-   "ecart": 0,
+   "ecart": -18,
    "points": 3,
    "estime": false,
    "sets": [
@@ -12390,7 +12434,7 @@ window.PP_DATA = {
    "adversaire": "Forzy Justin",
    "clubAdv": "Club Pongiste Nieulais",
    "pointsAdv": 500,
-   "ecart": 0,
+   "ecart": -18,
    "points": 3,
    "estime": false,
    "sets": [
@@ -12420,7 +12464,7 @@ window.PP_DATA = {
    "adversaire": "Lacoste Aribaud Andrea",
    "clubAdv": "Marans-Courcon ALTT",
    "pointsAdv": 513.5,
-   "ecart": 13.5,
+   "ecart": 28.5,
    "points": -2.5,
    "estime": false,
    "sets": [
@@ -12450,7 +12494,7 @@ window.PP_DATA = {
    "adversaire": "Lascaud Louis",
    "clubAdv": "Marans-Courcon ALTT",
    "pointsAdv": 486,
-   "ecart": -14,
+   "ecart": 1,
    "points": -2.5,
    "estime": false,
    "sets": [
@@ -12470,7 +12514,7 @@ window.PP_DATA = {
    "setsScore": "0-3",
    "resultat": "D",
    "perf": false,
-   "contrePerf": true
+   "contrePerf": false
   },
   {
    "id": "14726229",
@@ -12480,7 +12524,7 @@ window.PP_DATA = {
    "adversaire": "Lacoste Aribaud Andrea",
    "clubAdv": "Marans-Courcon ALTT",
    "pointsAdv": 513.5,
-   "ecart": 13.5,
+   "ecart": 28.5,
    "points": -2.5,
    "estime": false,
    "sets": [
@@ -12514,7 +12558,7 @@ window.PP_DATA = {
    "adversaire": "Lascaud Louis",
    "clubAdv": "Marans-Courcon ALTT",
    "pointsAdv": 486,
-   "ecart": -14,
+   "ecart": 1,
    "points": -2.5,
    "estime": false,
    "sets": [
@@ -12538,7 +12582,7 @@ window.PP_DATA = {
    "setsScore": "1-3",
    "resultat": "D",
    "perf": false,
-   "contrePerf": true
+   "contrePerf": false
   },
   {
    "id": "14726223",
@@ -12548,7 +12592,7 @@ window.PP_DATA = {
    "adversaire": "Fourrier Timeo",
    "clubAdv": "Périgny Ping",
    "pointsAdv": 500,
-   "ecart": 0,
+   "ecart": -12.5,
    "points": 3,
    "estime": false,
    "sets": [
@@ -12578,7 +12622,7 @@ window.PP_DATA = {
    "adversaire": "Dulais Juliette",
    "clubAdv": "Marans-Courcon ALTT",
    "pointsAdv": 512,
-   "ecart": 12,
+   "ecart": -0.5,
    "points": 3,
    "estime": false,
    "sets": [
@@ -12601,7 +12645,7 @@ window.PP_DATA = {
    ],
    "setsScore": "3-1",
    "resultat": "V",
-   "perf": true,
+   "perf": false,
    "contrePerf": false
   },
   {
@@ -12612,7 +12656,7 @@ window.PP_DATA = {
    "adversaire": "Lascaud Louis",
    "clubAdv": "Marans-Courcon ALTT",
    "pointsAdv": 486,
-   "ecart": -14,
+   "ecart": -10,
    "points": -2.5,
    "estime": false,
    "sets": [
@@ -12642,7 +12686,7 @@ window.PP_DATA = {
    "adversaire": "Dulais Juliette",
    "clubAdv": "Marans-Courcon ALTT",
    "pointsAdv": 512,
-   "ecart": 12,
+   "ecart": 16,
    "points": -2.5,
    "estime": false,
    "sets": [
@@ -12676,7 +12720,7 @@ window.PP_DATA = {
    "adversaire": "Lascaud Louis",
    "clubAdv": "Marans-Courcon ALTT",
    "pointsAdv": 486,
-   "ecart": -14,
+   "ecart": -26.5,
    "points": -2.5,
    "estime": false,
    "sets": [
@@ -12706,7 +12750,7 @@ window.PP_DATA = {
    "adversaire": "Guilloteau Louis",
    "clubAdv": "Marans-Courcon ALTT",
    "pointsAdv": 499.5,
-   "ecart": 26,
+   "ecart": 23.8,
    "points": -2.2,
    "estime": false,
    "sets": [
@@ -12740,7 +12784,7 @@ window.PP_DATA = {
    "adversaire": "Boiteux Eyden",
    "clubAdv": "Marans-Courcon ALTT",
    "pointsAdv": 542.5,
-   "ecart": -46,
+   "ecart": -76.5,
    "points": 2.8,
    "estime": false,
    "sets": [
@@ -12774,7 +12818,7 @@ window.PP_DATA = {
    "adversaire": "Boiteux Eyden",
    "clubAdv": "Marans-Courcon ALTT",
    "pointsAdv": 542.5,
-   "ecart": 69,
+   "ecart": 66.8,
    "points": -2,
    "estime": false,
    "sets": [
@@ -12804,7 +12848,7 @@ window.PP_DATA = {
    "adversaire": "Guilloteau Louis",
    "clubAdv": "Marans-Courcon ALTT",
    "pointsAdv": 499.5,
-   "ecart": -89,
+   "ecart": -119.5,
    "points": -3.5,
    "estime": false,
    "sets": [
@@ -12834,7 +12878,7 @@ window.PP_DATA = {
    "adversaire": "Boiron Robin",
    "clubAdv": "Bourgneuf/St-Rogatien TT",
    "pointsAdv": 507.5,
-   "ecart": 34,
+   "ecart": 31.8,
    "points": 3.5,
    "estime": false,
    "sets": [
@@ -12864,7 +12908,7 @@ window.PP_DATA = {
    "adversaire": "Ragougneau-Savry Matéo",
    "clubAdv": "Bourgneuf/St-Rogatien TT",
    "pointsAdv": 514,
-   "ecart": -74.5,
+   "ecart": -105,
    "points": 2.5,
    "estime": false,
    "sets": [
@@ -12898,7 +12942,7 @@ window.PP_DATA = {
    "adversaire": "Ragougneau-Savry Matéo",
    "clubAdv": "Bourgneuf/St-Rogatien TT",
    "pointsAdv": 514,
-   "ecart": 40.5,
+   "ecart": 38.3,
    "points": -2.2,
    "estime": false,
    "sets": [
@@ -12932,7 +12976,7 @@ window.PP_DATA = {
    "adversaire": "Boiron Robin",
    "clubAdv": "Bourgneuf/St-Rogatien TT",
    "pointsAdv": 507.5,
-   "ecart": -81,
+   "ecart": -111.5,
    "points": 2.5,
    "estime": false,
    "sets": [
@@ -12962,7 +13006,7 @@ window.PP_DATA = {
    "adversaire": "Moravec Foucher Nathan",
    "clubAdv": "Marans-Courcon ALTT",
    "pointsAdv": 455.625,
-   "ecart": -20.4,
+   "ecart": -44.9,
    "points": -2.5,
    "estime": false,
    "sets": [
@@ -12996,7 +13040,7 @@ window.PP_DATA = {
    "adversaire": "Bidaubayle Simon",
    "clubAdv": "Marans-Courcon ALTT",
    "pointsAdv": 717.5,
-   "ecart": 187.5,
+   "ecart": 214,
    "points": -1,
    "estime": false,
    "sets": [
@@ -13026,7 +13070,7 @@ window.PP_DATA = {
    "adversaire": "Moravec Foucher Nathan",
    "clubAdv": "Marans-Courcon ALTT",
    "pointsAdv": 455.625,
-   "ecart": -74.4,
+   "ecart": -47.9,
    "points": -3.5,
    "estime": false,
    "sets": [
@@ -13060,7 +13104,7 @@ window.PP_DATA = {
    "adversaire": "Bidaubayle Simon",
    "clubAdv": "Marans-Courcon ALTT",
    "pointsAdv": 717.5,
-   "ecart": 241.5,
+   "ecart": 217,
    "points": -0.5,
    "estime": false,
    "sets": [
@@ -13090,7 +13134,7 @@ window.PP_DATA = {
    "adversaire": "Lambert Esteban",
    "clubAdv": "Fouras CP",
    "pointsAdv": 500,
-   "ecart": -88.5,
+   "ecart": -119,
    "points": 2.5,
    "estime": false,
    "sets": [
@@ -13120,7 +13164,7 @@ window.PP_DATA = {
    "adversaire": "Guerrot Raphaël",
    "clubAdv": "Fouras CP",
    "pointsAdv": 741.625,
-   "ecart": 268.1,
+   "ecart": 265.9,
    "points": -0.5,
    "estime": false,
    "sets": [
@@ -13150,7 +13194,7 @@ window.PP_DATA = {
    "adversaire": "Lambert Esteban",
    "clubAdv": "Fouras CP",
    "pointsAdv": 500,
-   "ecart": 26.5,
+   "ecart": 24.3,
    "points": 3.5,
    "estime": false,
    "sets": [
@@ -13180,7 +13224,7 @@ window.PP_DATA = {
    "adversaire": "Guerrot Raphaël",
    "clubAdv": "Fouras CP",
    "pointsAdv": 741.625,
-   "ecart": 153.1,
+   "ecart": 122.6,
    "points": -1,
    "estime": false,
    "sets": [
@@ -13210,7 +13254,7 @@ window.PP_DATA = {
    "adversaire": "Lesca Paul",
    "clubAdv": "Fouras CP",
    "pointsAdv": 500,
-   "ecart": 24,
+   "ecart": -0.5,
    "points": 3,
    "estime": false,
    "sets": [
@@ -13233,7 +13277,7 @@ window.PP_DATA = {
    ],
    "setsScore": "3-1",
    "resultat": "V",
-   "perf": true,
+   "perf": false,
    "contrePerf": false
   },
   {
@@ -13244,7 +13288,7 @@ window.PP_DATA = {
    "adversaire": "Leroy Timoté",
    "clubAdv": "Fouras CP",
    "pointsAdv": 539,
-   "ecart": 9,
+   "ecart": 35.5,
    "points": -2.5,
    "estime": false,
    "sets": [
@@ -13274,7 +13318,7 @@ window.PP_DATA = {
    "adversaire": "Lesca Paul",
    "clubAdv": "Fouras CP",
    "pointsAdv": 500,
-   "ecart": -30,
+   "ecart": -3.5,
    "points": 2.8,
    "estime": false,
    "sets": [
@@ -13308,7 +13352,7 @@ window.PP_DATA = {
    "adversaire": "Leroy Timoté",
    "clubAdv": "Fouras CP",
    "pointsAdv": 539,
-   "ecart": 63,
+   "ecart": 38.5,
    "points": -2,
    "estime": false,
    "sets": [
@@ -13342,7 +13386,7 @@ window.PP_DATA = {
    "adversaire": "Claveau Valentin",
    "clubAdv": "Fouras CP",
    "pointsAdv": 555,
-   "ecart": -8,
+   "ecart": -17.2,
    "points": -2.5,
    "estime": false,
    "sets": [
@@ -13372,7 +13416,7 @@ window.PP_DATA = {
    "adversaire": "Miasko Mercier Gautier",
    "clubAdv": "Fouras CP",
    "pointsAdv": 666.625,
-   "ecart": 166.6,
+   "ecart": 169.6,
    "points": -1,
    "estime": false,
    "sets": [
@@ -13402,7 +13446,7 @@ window.PP_DATA = {
    "adversaire": "Claveau Valentin",
    "clubAdv": "Fouras CP",
    "pointsAdv": 555,
-   "ecart": 55,
+   "ecart": 58,
    "points": -2,
    "estime": false,
    "sets": [
@@ -13432,7 +13476,7 @@ window.PP_DATA = {
    "adversaire": "Miasko Mercier Gautier",
    "clubAdv": "Fouras CP",
    "pointsAdv": 666.625,
-   "ecart": 103.6,
+   "ecart": 94.4,
    "points": -1.5,
    "estime": false,
    "sets": [
@@ -13462,7 +13506,7 @@ window.PP_DATA = {
    "adversaire": "Bernede Lorenzo",
    "clubAdv": "Club Pongiste Rochelais",
    "pointsAdv": 769.25,
-   "ecart": -129.5,
+   "ecart": -182,
    "points": 2,
    "estime": false,
    "sets": [
@@ -13496,7 +13540,7 @@ window.PP_DATA = {
    "adversaire": "Beda Roman",
    "clubAdv": "Club Pongiste Rochelais",
    "pointsAdv": 784.75,
-   "ecart": 171.3,
+   "ecart": 154.8,
    "points": -1,
    "estime": false,
    "sets": [
@@ -13534,7 +13578,7 @@ window.PP_DATA = {
    "adversaire": "Bernede Lorenzo",
    "clubAdv": "Club Pongiste Rochelais",
    "pointsAdv": 769.25,
-   "ecart": 155.8,
+   "ecart": 139.3,
    "points": -1,
    "estime": false,
    "sets": [
@@ -13564,7 +13608,7 @@ window.PP_DATA = {
    "adversaire": "Beda Roman",
    "clubAdv": "Club Pongiste Rochelais",
    "pointsAdv": 784.75,
-   "ecart": -114,
+   "ecart": -166.5,
    "points": 2,
    "estime": false,
    "sets": [
@@ -13594,7 +13638,7 @@ window.PP_DATA = {
    "adversaire": "Couturier-Follet Jules",
    "clubAdv": "Club Pongiste Rochelais",
    "pointsAdv": 500,
-   "ecart": 0,
+   "ecart": -18,
    "points": 3,
    "estime": false,
    "sets": [
@@ -13624,7 +13668,7 @@ window.PP_DATA = {
    "adversaire": "Leterrier Lemoine Swann",
    "clubAdv": "Club Pongiste Rochelais",
    "pointsAdv": 500,
-   "ecart": 0,
+   "ecart": -18,
    "points": 3,
    "estime": false,
    "sets": [
@@ -13654,7 +13698,7 @@ window.PP_DATA = {
    "adversaire": "Couturier-Follet Jules",
    "clubAdv": "Club Pongiste Rochelais",
    "pointsAdv": 500,
-   "ecart": 0,
+   "ecart": -18,
    "points": 3,
    "estime": false,
    "sets": [
@@ -13688,7 +13732,7 @@ window.PP_DATA = {
    "adversaire": "Leterrier Lemoine Swann",
    "clubAdv": "Club Pongiste Rochelais",
    "pointsAdv": 500,
-   "ecart": 0,
+   "ecart": -18,
    "points": 3,
    "estime": false,
    "sets": [
@@ -13718,7 +13762,7 @@ window.PP_DATA = {
    "adversaire": "Marion Noé",
    "clubAdv": "Club Pongiste Rochelais",
    "pointsAdv": 500,
-   "ecart": 0,
+   "ecart": 4,
    "points": -2.5,
    "estime": false,
    "sets": [
@@ -13752,7 +13796,7 @@ window.PP_DATA = {
    "adversaire": "Imekraz Arthur",
    "clubAdv": "Club Pongiste Rochelais",
    "pointsAdv": 504.5,
-   "ecart": 4.5,
+   "ecart": -8,
    "points": 3,
    "estime": false,
    "sets": [
@@ -13775,7 +13819,7 @@ window.PP_DATA = {
    ],
    "setsScore": "3-1",
    "resultat": "V",
-   "perf": true,
+   "perf": false,
    "contrePerf": false
   },
   {
@@ -13786,7 +13830,7 @@ window.PP_DATA = {
    "adversaire": "Imekraz Arthur",
    "clubAdv": "Club Pongiste Rochelais",
    "pointsAdv": 504.5,
-   "ecart": 4.5,
+   "ecart": 8.5,
    "points": -2.5,
    "estime": false,
    "sets": [
@@ -13816,7 +13860,7 @@ window.PP_DATA = {
    "adversaire": "Marion Noé",
    "clubAdv": "Club Pongiste Rochelais",
    "pointsAdv": 500,
-   "ecart": 0,
+   "ecart": -12.5,
    "points": 3,
    "estime": false,
    "sets": [
@@ -13846,7 +13890,7 @@ window.PP_DATA = {
    "adversaire": "Imekraz Arthur",
    "clubAdv": "Club Pongiste Rochelais",
    "pointsAdv": 504.5,
-   "ecart": 4.5,
+   "ecart": 19.5,
    "points": -2.5,
    "estime": false,
    "sets": [
@@ -13876,7 +13920,7 @@ window.PP_DATA = {
    "adversaire": "Marion Noé",
    "clubAdv": "Club Pongiste Rochelais",
    "pointsAdv": 500,
-   "ecart": 0,
+   "ecart": 15,
    "points": -2.5,
    "estime": false,
    "sets": [
@@ -13906,7 +13950,7 @@ window.PP_DATA = {
    "adversaire": "Imekraz Arthur",
    "clubAdv": "Club Pongiste Rochelais",
    "pointsAdv": 504.5,
-   "ecart": 4.5,
+   "ecart": 19.5,
    "points": -2.5,
    "estime": false,
    "sets": [
@@ -13936,7 +13980,7 @@ window.PP_DATA = {
    "adversaire": "Marion Noé",
    "clubAdv": "Club Pongiste Rochelais",
    "pointsAdv": 500,
-   "ecart": 0,
+   "ecart": 15,
    "points": -2.5,
    "estime": false,
    "sets": [
@@ -13974,7 +14018,7 @@ window.PP_DATA = {
    "adversaire": "Lefever Faure Timéo",
    "clubAdv": "Club Pongiste Rochelais",
    "pointsAdv": 539,
-   "ecart": 63,
+   "ecart": 38.5,
    "points": -2,
    "estime": false,
    "sets": [
@@ -14012,7 +14056,7 @@ window.PP_DATA = {
    "adversaire": "Grasset Soa",
    "clubAdv": "Club Pongiste Rochelais",
    "pointsAdv": 521.5,
-   "ecart": -8.5,
+   "ecart": 18,
    "points": -2.5,
    "estime": false,
    "sets": [
@@ -14032,7 +14076,7 @@ window.PP_DATA = {
    "setsScore": "0-3",
    "resultat": "D",
    "perf": false,
-   "contrePerf": true
+   "contrePerf": false
   },
   {
    "id": "14726077",
@@ -14042,7 +14086,7 @@ window.PP_DATA = {
    "adversaire": "Lefever Faure Timéo",
    "clubAdv": "Club Pongiste Rochelais",
    "pointsAdv": 539,
-   "ecart": 9,
+   "ecart": 35.5,
    "points": -2.5,
    "estime": false,
    "sets": [
@@ -14072,7 +14116,7 @@ window.PP_DATA = {
    "adversaire": "Grasset Soa",
    "clubAdv": "Club Pongiste Rochelais",
    "pointsAdv": 521.5,
-   "ecart": 45.5,
+   "ecart": 21,
    "points": -2.2,
    "estime": false,
    "sets": [
@@ -14110,7 +14154,7 @@ window.PP_DATA = {
    "adversaire": "Gay Elkaim Camille",
    "clubAdv": "Club Pongiste Rochelais",
    "pointsAdv": 500,
-   "ecart": -63,
+   "ecart": -72.2,
    "points": 2.5,
    "estime": false,
    "sets": [
@@ -14140,7 +14184,7 @@ window.PP_DATA = {
    "adversaire": "Azizi Solan",
    "clubAdv": "Club Pongiste Rochelais",
    "pointsAdv": 500,
-   "ecart": 0,
+   "ecart": -6,
    "points": 3,
    "estime": false,
    "sets": [
@@ -14178,7 +14222,7 @@ window.PP_DATA = {
    "adversaire": "Gay Elkaim Camille",
    "clubAdv": "Club Pongiste Rochelais",
    "pointsAdv": 500,
-   "ecart": 0,
+   "ecart": -6,
    "points": 3,
    "estime": false,
    "sets": [
@@ -14208,7 +14252,7 @@ window.PP_DATA = {
    "adversaire": "Azizi Solan",
    "clubAdv": "Club Pongiste Rochelais",
    "pointsAdv": 500,
-   "ecart": -63,
+   "ecart": -72.2,
    "points": 2.5,
    "estime": false,
    "sets": [
@@ -14238,7 +14282,7 @@ window.PP_DATA = {
    "adversaire": "Guillon Arnaud",
    "clubAdv": "Cozes club pongiste",
    "pointsAdv": 778.5,
-   "ecart": 61,
+   "ecart": 63.5,
    "points": -4,
    "estime": false,
    "sets": [
@@ -14272,7 +14316,7 @@ window.PP_DATA = {
    "adversaire": "Bizet Fabien",
    "clubAdv": "Cozes club pongiste",
    "pointsAdv": 719,
-   "ecart": 79,
+   "ecart": 72,
    "points": -4,
    "estime": false,
    "sets": [
@@ -14310,7 +14354,7 @@ window.PP_DATA = {
    "adversaire": "Thomas Gerard",
    "clubAdv": "Cozes club pongiste",
    "pointsAdv": 753.5,
-   "ecart": -10.5,
+   "ecart": -22.5,
    "points": 6,
    "estime": false,
    "sets": [
@@ -14348,7 +14392,7 @@ window.PP_DATA = {
    "adversaire": "Depauw Francois",
    "clubAdv": "Cozes club pongiste",
    "pointsAdv": 700,
-   "ecart": -155,
+   "ecart": -165,
    "points": 3,
    "estime": false,
    "sets": [
@@ -14386,7 +14430,7 @@ window.PP_DATA = {
    "adversaire": "Thomas Gerard",
    "clubAdv": "Cozes club pongiste",
    "pointsAdv": 753.5,
-   "ecart": 36,
+   "ecart": 38.5,
    "points": -4.5,
    "estime": false,
    "sets": [
@@ -14416,7 +14460,7 @@ window.PP_DATA = {
    "adversaire": "Bizet Fabien",
    "clubAdv": "Cozes club pongiste",
    "pointsAdv": 719,
-   "ecart": -136,
+   "ecart": -146,
    "points": 4,
    "estime": false,
    "sets": [
@@ -14450,7 +14494,7 @@ window.PP_DATA = {
    "adversaire": "Guillon Arnaud",
    "clubAdv": "Cozes club pongiste",
    "pointsAdv": 778.5,
-   "ecart": 14.5,
+   "ecart": 2.5,
    "points": 6,
    "estime": false,
    "sets": [
@@ -14488,7 +14532,7 @@ window.PP_DATA = {
    "adversaire": "Depauw Francois",
    "clubAdv": "Cozes club pongiste",
    "pointsAdv": 700,
-   "ecart": 60,
+   "ecart": 53,
    "points": 8,
    "estime": false,
    "sets": [
@@ -14522,7 +14566,7 @@ window.PP_DATA = {
    "adversaire": "Bizet Fabien",
    "clubAdv": "Cozes club pongiste",
    "pointsAdv": 719,
-   "ecart": 1.5,
+   "ecart": 4,
    "points": 6,
    "estime": false,
    "sets": [
@@ -14560,7 +14604,7 @@ window.PP_DATA = {
    "adversaire": "Thomas Gerard",
    "clubAdv": "Cozes club pongiste",
    "pointsAdv": 753.5,
-   "ecart": -101.5,
+   "ecart": -111.5,
    "points": 4,
    "estime": false,
    "sets": [
@@ -14590,7 +14634,7 @@ window.PP_DATA = {
    "adversaire": "Guillon Arnaud",
    "clubAdv": "Cozes club pongiste",
    "pointsAdv": 778.5,
-   "ecart": 138.5,
+   "ecart": 131.5,
    "points": -3,
    "estime": false,
    "sets": [
@@ -14620,7 +14664,7 @@ window.PP_DATA = {
    "adversaire": "Depauw Francois",
    "clubAdv": "Cozes club pongiste",
    "pointsAdv": 700,
-   "ecart": -64,
+   "ecart": -76,
    "points": -7,
    "estime": false,
    "sets": [
@@ -14658,7 +14702,7 @@ window.PP_DATA = {
    "adversaire": "Marcouiller Frederic",
    "clubAdv": "Cozes club pongiste",
    "pointsAdv": 736,
-   "ecart": 102.5,
+   "ecart": 111.5,
    "points": -3,
    "estime": false,
    "sets": [
@@ -14696,7 +14740,7 @@ window.PP_DATA = {
    "adversaire": "Vigneaud Jean-Marie",
    "clubAdv": "Cozes club pongiste",
    "pointsAdv": 706,
-   "ecart": -152,
+   "ecart": -181.7,
    "points": 3,
    "estime": false,
    "sets": [
@@ -14726,7 +14770,7 @@ window.PP_DATA = {
    "adversaire": "Maye Djohan",
    "clubAdv": "Cozes club pongiste",
    "pointsAdv": 620.5,
-   "ecart": -94.5,
+   "ecart": -101.5,
    "points": -7,
    "estime": false,
    "sets": [
@@ -14760,7 +14804,7 @@ window.PP_DATA = {
    "adversaire": "Guillon Maxime",
    "clubAdv": "Cozes club pongiste",
    "pointsAdv": 776.875,
-   "ecart": 268.4,
+   "ecart": 274.4,
    "points": -1,
    "estime": false,
    "sets": [
@@ -14794,7 +14838,7 @@ window.PP_DATA = {
    "adversaire": "Marcouiller Frederic",
    "clubAdv": "Cozes club pongiste",
    "pointsAdv": 736,
-   "ecart": 21,
+   "ecart": 14,
    "points": 6,
    "estime": false,
    "sets": [
@@ -14824,7 +14868,7 @@ window.PP_DATA = {
    "adversaire": "Guillon Maxime",
    "clubAdv": "Cozes club pongiste",
    "pointsAdv": 776.875,
-   "ecart": -81.1,
+   "ecart": -110.9,
    "points": 5,
    "estime": false,
    "sets": [
@@ -14862,7 +14906,7 @@ window.PP_DATA = {
    "adversaire": "Maye Djohan",
    "clubAdv": "Cozes club pongiste",
    "pointsAdv": 620.5,
-   "ecart": -13,
+   "ecart": -4,
    "points": -5,
    "estime": false,
    "sets": [
@@ -14896,7 +14940,7 @@ window.PP_DATA = {
    "adversaire": "Vigneaud Jean-Marie",
    "clubAdv": "Cozes club pongiste",
    "pointsAdv": 706,
-   "ecart": 197.5,
+   "ecart": 203.5,
    "points": -2,
    "estime": false,
    "sets": [
@@ -14930,7 +14974,7 @@ window.PP_DATA = {
    "adversaire": "Marcouiller Frederic",
    "clubAdv": "Cozes club pongiste",
    "pointsAdv": 736,
-   "ecart": -122,
+   "ecart": -151.7,
    "points": 4,
    "estime": false,
    "sets": [
@@ -14964,7 +15008,7 @@ window.PP_DATA = {
    "adversaire": "Guillon Maxime",
    "clubAdv": "Cozes club pongiste",
    "pointsAdv": 776.875,
-   "ecart": 61.9,
+   "ecart": 54.9,
    "points": 8,
    "estime": false,
    "sets": [
@@ -15002,7 +15046,7 @@ window.PP_DATA = {
    "adversaire": "Vigneaud Jean-Marie",
    "clubAdv": "Cozes club pongiste",
    "pointsAdv": 706,
-   "ecart": 72.5,
+   "ecart": 81.5,
    "points": 8,
    "estime": false,
    "sets": [
@@ -15032,7 +15076,7 @@ window.PP_DATA = {
    "adversaire": "Maye Djohan",
    "clubAdv": "Cozes club pongiste",
    "pointsAdv": 620.5,
-   "ecart": 112,
+   "ecart": 118,
    "points": -3,
    "estime": false,
    "sets": [
@@ -15066,7 +15110,7 @@ window.PP_DATA = {
    "adversaire": "Barbe Tom",
    "clubAdv": "Club Pongiste Nieulais",
    "pointsAdv": 502,
-   "ecart": -86.5,
+   "ecart": -117,
    "points": 5,
    "estime": false,
    "sets": [
@@ -15100,7 +15144,7 @@ window.PP_DATA = {
    "adversaire": "Descamps Hubert Mathéo",
    "clubAdv": "Club Pongiste Nieulais",
    "pointsAdv": 555.5,
-   "ecart": -33.2,
+   "ecart": -22.7,
    "points": -6,
    "estime": false,
    "sets": [
@@ -15130,7 +15174,7 @@ window.PP_DATA = {
    "adversaire": "Gadelle Daniele",
    "clubAdv": "Club Pongiste Nieulais",
    "pointsAdv": 523,
-   "ecart": -25,
+   "ecart": -66,
    "points": 5.5,
    "estime": false,
    "sets": [
@@ -15168,7 +15212,7 @@ window.PP_DATA = {
    "adversaire": "Bouju Philippe",
    "clubAdv": "Club Pongiste Nieulais",
    "pointsAdv": 591,
-   "ecart": 11,
+   "ecart": 1,
    "points": 6,
    "estime": false,
    "sets": [
@@ -15206,7 +15250,7 @@ window.PP_DATA = {
    "adversaire": "Barbe Tom",
    "clubAdv": "Club Pongiste Nieulais",
    "pointsAdv": 502,
-   "ecart": -46,
+   "ecart": -87,
    "points": 5.5,
    "estime": false,
    "sets": [
@@ -15236,7 +15280,7 @@ window.PP_DATA = {
    "adversaire": "Bouju Philippe",
    "clubAdv": "Club Pongiste Nieulais",
    "pointsAdv": 591,
-   "ecart": 2.3,
+   "ecart": 12.8,
    "points": -5,
    "estime": false,
    "sets": [
@@ -15274,7 +15318,7 @@ window.PP_DATA = {
    "adversaire": "Gadelle Daniele",
    "clubAdv": "Club Pongiste Nieulais",
    "pointsAdv": 523,
-   "ecart": -65.5,
+   "ecart": -96,
    "points": 5,
    "estime": false,
    "sets": [
@@ -15304,7 +15348,7 @@ window.PP_DATA = {
    "adversaire": "Descamps Hubert Mathéo",
    "clubAdv": "Club Pongiste Nieulais",
    "pointsAdv": 555.5,
-   "ecart": -24.5,
+   "ecart": -34.5,
    "points": -5,
    "estime": false,
    "sets": [
@@ -15342,7 +15386,7 @@ window.PP_DATA = {
    "adversaire": "Barbe Tom",
    "clubAdv": "Club Pongiste Nieulais",
    "pointsAdv": 502,
-   "ecart": -86.7,
+   "ecart": -76.2,
    "points": 5,
    "estime": false,
    "sets": [
@@ -15372,7 +15416,7 @@ window.PP_DATA = {
    "adversaire": "Bouju Philippe",
    "clubAdv": "Club Pongiste Nieulais",
    "pointsAdv": 591,
-   "ecart": 43,
+   "ecart": 2,
    "points": -4.5,
    "estime": false,
    "sets": [
@@ -15402,7 +15446,7 @@ window.PP_DATA = {
    "adversaire": "Descamps Hubert Mathéo",
    "clubAdv": "Club Pongiste Nieulais",
    "pointsAdv": 555.5,
-   "ecart": -33,
+   "ecart": -63.5,
    "points": 5.5,
    "estime": false,
    "sets": [
@@ -15440,7 +15484,7 @@ window.PP_DATA = {
    "adversaire": "Gadelle Daniele",
    "clubAdv": "Club Pongiste Nieulais",
    "pointsAdv": 523,
-   "ecart": -57,
+   "ecart": -67,
    "points": 5,
    "estime": false,
    "sets": [
@@ -15474,7 +15518,7 @@ window.PP_DATA = {
    "adversaire": "Roy Michel",
    "clubAdv": "La petite raq. Montils-Marignac",
    "pointsAdv": 810,
-   "ecart": -25,
+   "ecart": -40.5,
    "points": 5.5,
    "estime": false,
    "sets": [
@@ -15508,7 +15552,7 @@ window.PP_DATA = {
    "adversaire": "Girard Frederic",
    "clubAdv": "La petite raq. Montils-Marignac",
    "pointsAdv": 548.5,
-   "ecart": -65,
+   "ecart": -81.5,
    "points": -7,
    "estime": false,
    "sets": [
@@ -15546,7 +15590,7 @@ window.PP_DATA = {
    "adversaire": "Suire Gabin",
    "clubAdv": "La petite raq. Montils-Marignac",
    "pointsAdv": 566.5,
-   "ecart": -177.5,
+   "ecart": -180,
    "points": 3,
    "estime": false,
    "sets": [
@@ -15576,7 +15620,7 @@ window.PP_DATA = {
    "adversaire": "Thouard Jean Guy",
    "clubAdv": "La petite raq. Montils-Marignac",
    "pointsAdv": 639,
-   "ecart": -15.5,
+   "ecart": 20,
    "points": -5,
    "estime": false,
    "sets": [
@@ -15596,7 +15640,7 @@ window.PP_DATA = {
    "setsScore": "0-3",
    "resultat": "D",
    "perf": false,
-   "contrePerf": true
+   "contrePerf": false
   },
   {
    "id": "14661027",
@@ -15606,7 +15650,7 @@ window.PP_DATA = {
    "adversaire": "Roy Michel",
    "clubAdv": "La petite raq. Montils-Marignac",
    "pointsAdv": 810,
-   "ecart": 66,
+   "ecart": 63.5,
    "points": 8,
    "estime": false,
    "sets": [
@@ -15636,7 +15680,7 @@ window.PP_DATA = {
    "adversaire": "Thouard Jean Guy",
    "clubAdv": "La petite raq. Montils-Marignac",
    "pointsAdv": 639,
-   "ecart": 25.5,
+   "ecart": 9,
    "points": 7,
    "estime": false,
    "sets": [
@@ -15674,7 +15718,7 @@ window.PP_DATA = {
    "adversaire": "Suire Gabin",
    "clubAdv": "La petite raq. Montils-Marignac",
    "pointsAdv": 566.5,
-   "ecart": -268.5,
+   "ecart": -284,
    "points": 2,
    "estime": false,
    "sets": [
@@ -15708,7 +15752,7 @@ window.PP_DATA = {
    "adversaire": "Girard Frederic",
    "clubAdv": "La petite raq. Montils-Marignac",
    "pointsAdv": 548.5,
-   "ecart": -106,
+   "ecart": -70.5,
    "points": 4,
    "estime": false,
    "sets": [
@@ -15746,7 +15790,7 @@ window.PP_DATA = {
    "adversaire": "Roy Michel",
    "clubAdv": "La petite raq. Montils-Marignac",
    "pointsAdv": 810,
-   "ecart": 196.5,
+   "ecart": 180,
    "points": 13,
    "estime": false,
    "sets": [
@@ -15784,7 +15828,7 @@ window.PP_DATA = {
    "adversaire": "Thouard Jean Guy",
    "clubAdv": "La petite raq. Montils-Marignac",
    "pointsAdv": 639,
-   "ecart": -105,
+   "ecart": -107.5,
    "points": -8,
    "estime": false,
    "sets": [
@@ -15822,7 +15866,7 @@ window.PP_DATA = {
    "adversaire": "Girard Frederic",
    "clubAdv": "La petite raq. Montils-Marignac",
    "pointsAdv": 548.5,
-   "ecart": -286.5,
+   "ecart": -302,
    "points": 2,
    "estime": false,
    "sets": [
@@ -15852,7 +15896,7 @@ window.PP_DATA = {
    "adversaire": "Suire Gabin",
    "clubAdv": "La petite raq. Montils-Marignac",
    "pointsAdv": 566.5,
-   "ecart": -88,
+   "ecart": -52.5,
    "points": -7,
    "estime": false,
    "sets": [
@@ -15882,7 +15926,7 @@ window.PP_DATA = {
    "adversaire": "Goulard Laurent",
    "clubAdv": "Club Pongiste Nieulais",
    "pointsAdv": 709.875,
-   "ecart": -168.1,
+   "ecart": -151.1,
    "points": -10,
    "estime": false,
    "sets": [
@@ -15916,7 +15960,7 @@ window.PP_DATA = {
    "adversaire": "Boixiere Wilfried",
    "clubAdv": "Club Pongiste Nieulais",
    "pointsAdv": 732.125,
-   "ecart": -44.6,
+   "ecart": -95.9,
    "points": 5.5,
    "estime": false,
    "sets": [
@@ -15950,7 +15994,7 @@ window.PP_DATA = {
    "adversaire": "Um Praneth",
    "clubAdv": "Club Pongiste Nieulais",
    "pointsAdv": 721,
-   "ecart": -65,
+   "ecart": -68,
    "points": -7,
    "estime": false,
    "sets": [
@@ -15988,7 +16032,7 @@ window.PP_DATA = {
    "adversaire": "Vanrenterghem Laurent",
    "clubAdv": "Club Pongiste Nieulais",
    "pointsAdv": 730.5,
-   "ecart": -95.2,
+   "ecart": -112.2,
    "points": 5,
    "estime": false,
    "sets": [
@@ -16022,7 +16066,7 @@ window.PP_DATA = {
    "adversaire": "Goulard Laurent",
    "clubAdv": "Club Pongiste Nieulais",
    "pointsAdv": 709.875,
-   "ecart": -76.1,
+   "ecart": -79.1,
    "points": 5,
    "estime": false,
    "sets": [
@@ -16056,7 +16100,7 @@ window.PP_DATA = {
    "adversaire": "Vanrenterghem Laurent",
    "clubAdv": "Club Pongiste Nieulais",
    "pointsAdv": 730.5,
-   "ecart": -46.2,
+   "ecart": -97.5,
    "points": 5.5,
    "estime": false,
    "sets": [
@@ -16090,7 +16134,7 @@ window.PP_DATA = {
    "adversaire": "Um Praneth",
    "clubAdv": "Club Pongiste Nieulais",
    "pointsAdv": 721,
-   "ecart": -157,
+   "ecart": -140,
    "points": -10,
    "estime": false,
    "sets": [
@@ -16120,7 +16164,7 @@ window.PP_DATA = {
    "adversaire": "Boixiere Wilfried",
    "clubAdv": "Club Pongiste Nieulais",
    "pointsAdv": 732.125,
-   "ecart": -93.6,
+   "ecart": -110.6,
    "points": 5,
    "estime": false,
    "sets": [
@@ -16158,7 +16202,7 @@ window.PP_DATA = {
    "adversaire": "Goulard Laurent",
    "clubAdv": "Club Pongiste Nieulais",
    "pointsAdv": 709.875,
-   "ecart": -66.9,
+   "ecart": -118.1,
    "points": -7,
    "estime": false,
    "sets": [
@@ -16192,7 +16236,7 @@ window.PP_DATA = {
    "adversaire": "Vanrenterghem Laurent",
    "clubAdv": "Club Pongiste Nieulais",
    "pointsAdv": 730.5,
-   "ecart": -55.5,
+   "ecart": -58.5,
    "points": 5,
    "estime": false,
    "sets": [
@@ -16222,7 +16266,7 @@ window.PP_DATA = {
    "adversaire": "Boixiere Wilfried",
    "clubAdv": "Club Pongiste Nieulais",
    "pointsAdv": 732.125,
-   "ecart": -145.9,
+   "ecart": -128.9,
    "points": 4,
    "estime": false,
    "sets": [
@@ -16260,7 +16304,7 @@ window.PP_DATA = {
    "adversaire": "Um Praneth",
    "clubAdv": "Club Pongiste Nieulais",
    "pointsAdv": 721,
-   "ecart": -104.7,
+   "ecart": -121.7,
    "points": 4,
    "estime": false,
    "sets": [
@@ -16294,7 +16338,7 @@ window.PP_DATA = {
    "adversaire": "Lefevre Philippe",
    "clubAdv": "Saintes USSTT",
    "pointsAdv": 1064.5,
-   "ecart": -66.5,
+   "ecart": -80.5,
    "points": 5,
    "estime": false,
    "sets": [
@@ -16332,7 +16376,7 @@ window.PP_DATA = {
    "adversaire": "Daunas Eddy",
    "clubAdv": "Saintes USSTT",
    "pointsAdv": 976,
-   "ecart": -28,
+   "ecart": -42.7,
    "points": 5.5,
    "estime": false,
    "sets": [
@@ -16362,7 +16406,7 @@ window.PP_DATA = {
    "adversaire": "Le Dreo Arthur",
    "clubAdv": "Saintes USSTT",
    "pointsAdv": 1127.5,
-   "ecart": -205.5,
+   "ecart": -198.5,
    "points": -12.5,
    "estime": false,
    "sets": [
@@ -16396,7 +16440,7 @@ window.PP_DATA = {
    "adversaire": "Ricard Clement",
    "clubAdv": "Saintes USSTT",
    "pointsAdv": 1039,
-   "ecart": 34.5,
+   "ecart": 19,
    "points": -4.5,
    "estime": false,
    "sets": [
@@ -16430,7 +16474,7 @@ window.PP_DATA = {
    "adversaire": "Lefevre Philippe",
    "clubAdv": "Saintes USSTT",
    "pointsAdv": 1064.5,
-   "ecart": -268.5,
+   "ecart": -261.5,
    "points": 2,
    "estime": false,
    "sets": [
@@ -16460,7 +16504,7 @@ window.PP_DATA = {
    "adversaire": "Ricard Clement",
    "clubAdv": "Saintes USSTT",
    "pointsAdv": 1039,
-   "ecart": 35,
+   "ecart": 20.3,
    "points": -4.5,
    "estime": false,
    "sets": [
@@ -16498,7 +16542,7 @@ window.PP_DATA = {
    "adversaire": "Le Dreo Arthur",
    "clubAdv": "Saintes USSTT",
    "pointsAdv": 1127.5,
-   "ecart": -3.5,
+   "ecart": -17.5,
    "points": -5,
    "estime": false,
    "sets": [
@@ -16528,7 +16572,7 @@ window.PP_DATA = {
    "adversaire": "Daunas Eddy",
    "clubAdv": "Saintes USSTT",
    "pointsAdv": 976,
-   "ecart": -28.5,
+   "ecart": -44,
    "points": 5.5,
    "estime": false,
    "sets": [
@@ -16558,7 +16602,7 @@ window.PP_DATA = {
    "adversaire": "Lefevre Philippe",
    "clubAdv": "Saintes USSTT",
    "pointsAdv": 1064.5,
-   "ecart": 60.5,
+   "ecart": 45.8,
    "points": 8,
    "estime": false,
    "sets": [
@@ -16596,7 +16640,7 @@ window.PP_DATA = {
    "adversaire": "Ricard Clement",
    "clubAdv": "Saintes USSTT",
    "pointsAdv": 1039,
-   "ecart": -294,
+   "ecart": -287,
    "points": 2,
    "estime": false,
    "sets": [
@@ -16630,7 +16674,7 @@ window.PP_DATA = {
    "adversaire": "Daunas Eddy",
    "clubAdv": "Saintes USSTT",
    "pointsAdv": 976,
-   "ecart": -155,
+   "ecart": -169,
    "points": 3,
    "estime": false,
    "sets": [
@@ -16664,7 +16708,7 @@ window.PP_DATA = {
    "adversaire": "Le Dreo Arthur",
    "clubAdv": "Saintes USSTT",
    "pointsAdv": 1127.5,
-   "ecart": 123,
+   "ecart": 107.5,
    "points": -3,
    "estime": false,
    "sets": [
@@ -16694,7 +16738,7 @@ window.PP_DATA = {
    "adversaire": "Dony Aaron",
    "clubAdv": "T.T. Echillais",
    "pointsAdv": 584,
-   "ecart": 84,
+   "ecart": 92.5,
    "points": -4,
    "estime": false,
    "sets": [
@@ -16728,7 +16772,7 @@ window.PP_DATA = {
    "adversaire": "Lagorce Lenny",
    "clubAdv": "T.T. Echillais",
    "pointsAdv": 500,
-   "ecart": 8.5,
+   "ecart": -19.5,
    "points": 6,
    "estime": false,
    "sets": [
@@ -16747,7 +16791,7 @@ window.PP_DATA = {
    ],
    "setsScore": "3-0",
    "resultat": "V",
-   "perf": true,
+   "perf": false,
    "contrePerf": false
   },
   {
@@ -16758,7 +16802,7 @@ window.PP_DATA = {
    "adversaire": "Porte-Herault Gabin",
    "clubAdv": "T.T. Echillais",
    "pointsAdv": 514,
-   "ecart": 27.5,
+   "ecart": 28,
    "points": -4.5,
    "estime": false,
    "sets": [
@@ -16792,7 +16836,7 @@ window.PP_DATA = {
    "adversaire": "Arnaud Maxence",
    "clubAdv": "T.T. Echillais",
    "pointsAdv": 563.5,
-   "ecart": -37.5,
+   "ecart": -70.7,
    "points": 5.5,
    "estime": false,
    "sets": [
@@ -16826,7 +16870,7 @@ window.PP_DATA = {
    "adversaire": "Porte-Herault Gabin",
    "clubAdv": "T.T. Echillais",
    "pointsAdv": 514,
-   "ecart": 14,
+   "ecart": 22.5,
    "points": -5,
    "estime": false,
    "sets": [
@@ -16864,7 +16908,7 @@ window.PP_DATA = {
    "adversaire": "Lagorce Lenny",
    "clubAdv": "T.T. Echillais",
    "pointsAdv": 500,
-   "ecart": -101,
+   "ecart": -134.2,
    "points": 4,
    "estime": false,
    "sets": [
@@ -16894,7 +16938,7 @@ window.PP_DATA = {
    "adversaire": "Dony Aaron",
    "clubAdv": "T.T. Echillais",
    "pointsAdv": 584,
-   "ecart": 97.5,
+   "ecart": 98,
    "points": -4,
    "estime": false,
    "sets": [
@@ -16924,7 +16968,7 @@ window.PP_DATA = {
    "adversaire": "Arnaud Maxence",
    "clubAdv": "T.T. Echillais",
    "pointsAdv": 563.5,
-   "ecart": 72,
+   "ecart": 44,
    "points": 8,
    "estime": false,
    "sets": [
@@ -16954,7 +16998,7 @@ window.PP_DATA = {
    "adversaire": "Lagorce Lenny",
    "clubAdv": "T.T. Echillais",
    "pointsAdv": 500,
-   "ecart": 0,
+   "ecart": 8.5,
    "points": 6,
    "estime": false,
    "sets": [
@@ -16973,7 +17017,7 @@ window.PP_DATA = {
    ],
    "setsScore": "3-0",
    "resultat": "V",
-   "perf": false,
+   "perf": true,
    "contrePerf": false
   },
   {
@@ -16984,7 +17028,7 @@ window.PP_DATA = {
    "adversaire": "Porte-Herault Gabin",
    "clubAdv": "T.T. Echillais",
    "pointsAdv": 514,
-   "ecart": -87,
+   "ecart": -120.2,
    "points": 5,
    "estime": false,
    "sets": [
@@ -17018,7 +17062,7 @@ window.PP_DATA = {
    "adversaire": "Dony Aaron",
    "clubAdv": "T.T. Echillais",
    "pointsAdv": 584,
-   "ecart": 92.5,
+   "ecart": 64.5,
    "points": -4,
    "estime": false,
    "sets": [
@@ -17052,7 +17096,7 @@ window.PP_DATA = {
    "adversaire": "Arnaud Maxence",
    "clubAdv": "T.T. Echillais",
    "pointsAdv": 563.5,
-   "ecart": 77,
+   "ecart": 77.5,
    "points": 8,
    "estime": false,
    "sets": [
@@ -17090,7 +17134,7 @@ window.PP_DATA = {
    "adversaire": "Mouvant Guillaume",
    "clubAdv": "Bourgneuf/St-Rogatien TT",
    "pointsAdv": 939,
-   "ecart": -167,
+   "ecart": -175,
    "points": 3,
    "estime": false,
    "sets": [
@@ -17124,7 +17168,7 @@ window.PP_DATA = {
    "adversaire": "Fouliot Remi",
    "clubAdv": "Bourgneuf/St-Rogatien TT",
    "pointsAdv": 925,
-   "ecart": 14.3,
+   "ecart": 21.8,
    "points": -5,
    "estime": false,
    "sets": [
@@ -17154,7 +17198,7 @@ window.PP_DATA = {
    "adversaire": "Liege-Maria Mathurin",
    "clubAdv": "Bourgneuf/St-Rogatien TT",
    "pointsAdv": 934.5,
-   "ecart": -158.7,
+   "ecart": -125.2,
    "points": 3,
    "estime": false,
    "sets": [
@@ -17192,7 +17236,7 @@ window.PP_DATA = {
    "adversaire": "Fouliot Antoine",
    "clubAdv": "Bourgneuf/St-Rogatien TT",
    "pointsAdv": 627,
-   "ecart": -271.7,
+   "ecart": -324.2,
    "points": 2,
    "estime": false,
    "sets": [
@@ -17230,7 +17274,7 @@ window.PP_DATA = {
    "adversaire": "Liege-Maria Mathurin",
    "clubAdv": "Bourgneuf/St-Rogatien TT",
    "pointsAdv": 934.5,
-   "ecart": -171.5,
+   "ecart": -179.5,
    "points": -10,
    "estime": false,
    "sets": [
@@ -17260,7 +17304,7 @@ window.PP_DATA = {
    "adversaire": "Fouliot Remi",
    "clubAdv": "Bourgneuf/St-Rogatien TT",
    "pointsAdv": 925,
-   "ecart": 26.3,
+   "ecart": -26.2,
    "points": 7,
    "estime": false,
    "sets": [
@@ -17283,7 +17327,7 @@ window.PP_DATA = {
    ],
    "setsScore": "3-1",
    "resultat": "V",
-   "perf": true,
+   "perf": false,
    "contrePerf": false
   },
   {
@@ -17294,7 +17338,7 @@ window.PP_DATA = {
    "adversaire": "Mouvant Guillaume",
    "clubAdv": "Bourgneuf/St-Rogatien TT",
    "pointsAdv": 939,
-   "ecart": -154.2,
+   "ecart": -120.7,
    "points": 3,
    "estime": false,
    "sets": [
@@ -17332,7 +17376,7 @@ window.PP_DATA = {
    "adversaire": "Fouliot Antoine",
    "clubAdv": "Bourgneuf/St-Rogatien TT",
    "pointsAdv": 627,
-   "ecart": -283.7,
+   "ecart": -276.2,
    "points": 2,
    "estime": false,
    "sets": [
@@ -17362,7 +17406,7 @@ window.PP_DATA = {
    "adversaire": "Fouliot Remi",
    "clubAdv": "Bourgneuf/St-Rogatien TT",
    "pointsAdv": 925,
-   "ecart": -181,
+   "ecart": -189,
    "points": 3,
    "estime": false,
    "sets": [
@@ -17396,7 +17440,7 @@ window.PP_DATA = {
    "adversaire": "Liege-Maria Mathurin",
    "clubAdv": "Bourgneuf/St-Rogatien TT",
    "pointsAdv": 934.5,
-   "ecart": 35.8,
+   "ecart": -16.7,
    "points": -4.5,
    "estime": false,
    "sets": [
@@ -17416,7 +17460,7 @@ window.PP_DATA = {
    "setsScore": "0-3",
    "resultat": "D",
    "perf": false,
-   "contrePerf": false
+   "contrePerf": true
   },
   {
    "id": "14653690",
@@ -17426,7 +17470,7 @@ window.PP_DATA = {
    "adversaire": "Mouvant Guillaume",
    "clubAdv": "Bourgneuf/St-Rogatien TT",
    "pointsAdv": 939,
-   "ecart": 28.3,
+   "ecart": 35.8,
    "points": -4.5,
    "estime": false,
    "sets": [
@@ -17460,7 +17504,7 @@ window.PP_DATA = {
    "adversaire": "Fouliot Antoine",
    "clubAdv": "Bourgneuf/St-Rogatien TT",
    "pointsAdv": 627,
-   "ecart": -466.2,
+   "ecart": -432.7,
    "points": -20,
    "estime": false,
    "sets": [
@@ -17494,7 +17538,7 @@ window.PP_DATA = {
    "adversaire": "Salmon Sylvain",
    "clubAdv": "ASTT Dange / Les Ormes",
    "pointsAdv": 1104,
-   "ecart": 29.5,
+   "ecart": 62.5,
    "points": -4.5,
    "estime": false,
    "sets": [
@@ -17528,7 +17572,7 @@ window.PP_DATA = {
    "adversaire": "Moricet Tom",
    "clubAdv": "ASTT Dange / Les Ormes",
    "pointsAdv": 902,
-   "ecart": -300.5,
+   "ecart": -302.5,
    "points": -16,
    "estime": false,
    "sets": [
@@ -17558,7 +17602,7 @@ window.PP_DATA = {
    "adversaire": "Rabeau Cyril",
    "clubAdv": "ASTT Dange / Les Ormes",
    "pointsAdv": 1025,
-   "ecart": -326,
+   "ecart": -318.5,
    "points": 1,
    "estime": false,
    "sets": [
@@ -17588,7 +17632,7 @@ window.PP_DATA = {
    "adversaire": "Pichon David",
    "clubAdv": "ASTT Dange / Les Ormes",
    "pointsAdv": 1303.5,
-   "ecart": 175,
+   "ecart": 159.5,
    "points": -2,
    "estime": false,
    "sets": [
@@ -17626,7 +17670,7 @@ window.PP_DATA = {
    "adversaire": "Rabeau Cyril",
    "clubAdv": "ASTT Dange / Les Ormes",
    "pointsAdv": 1025,
-   "ecart": -49.5,
+   "ecart": -16.5,
    "points": 5.5,
    "estime": false,
    "sets": [
@@ -17656,7 +17700,7 @@ window.PP_DATA = {
    "adversaire": "Moricet Tom",
    "clubAdv": "ASTT Dange / Les Ormes",
    "pointsAdv": 902,
-   "ecart": -226.5,
+   "ecart": -242,
    "points": 2,
    "estime": false,
    "sets": [
@@ -17694,7 +17738,7 @@ window.PP_DATA = {
    "adversaire": "Salmon Sylvain",
    "clubAdv": "ASTT Dange / Les Ormes",
    "pointsAdv": 1104,
-   "ecart": -247,
+   "ecart": -239.5,
    "points": -12.5,
    "estime": false,
    "sets": [
@@ -17732,7 +17776,7 @@ window.PP_DATA = {
    "adversaire": "Pichon David",
    "clubAdv": "ASTT Dange / Les Ormes",
    "pointsAdv": 1303.5,
-   "ecart": 101,
+   "ecart": 99,
    "points": 10,
    "estime": false,
    "sets": [
@@ -17766,7 +17810,7 @@ window.PP_DATA = {
    "adversaire": "Moricet Tom",
    "clubAdv": "ASTT Dange / Les Ormes",
    "pointsAdv": 902,
-   "ecart": -172.5,
+   "ecart": -139.5,
    "points": -10,
    "estime": false,
    "sets": [
@@ -17796,7 +17840,7 @@ window.PP_DATA = {
    "adversaire": "Rabeau Cyril",
    "clubAdv": "ASTT Dange / Les Ormes",
    "pointsAdv": 1025,
-   "ecart": -103.5,
+   "ecart": -119,
    "points": 4,
    "estime": false,
    "sets": [
@@ -17830,7 +17874,7 @@ window.PP_DATA = {
    "adversaire": "Salmon Sylvain",
    "clubAdv": "ASTT Dange / Les Ormes",
    "pointsAdv": 1104,
-   "ecart": -98.5,
+   "ecart": -100.5,
    "points": 5,
    "estime": false,
    "sets": [
@@ -17868,7 +17912,7 @@ window.PP_DATA = {
    "adversaire": "Pichon David",
    "clubAdv": "ASTT Dange / Les Ormes",
    "pointsAdv": 1303.5,
-   "ecart": -47.5,
+   "ecart": -40,
    "points": -6,
    "estime": false,
    "sets": [
@@ -17902,7 +17946,7 @@ window.PP_DATA = {
    "adversaire": "Bontemps Mateos",
    "clubAdv": "Marennes Oleron CPPMO",
    "pointsAdv": 516,
-   "ecart": -72.7,
+   "ecart": -62.2,
    "points": -10.5,
    "estime": false,
    "sets": null,
@@ -17919,7 +17963,7 @@ window.PP_DATA = {
    "adversaire": "Carmona Christophe",
    "clubAdv": "Saintes USSTT",
    "pointsAdv": 552.25,
-   "ecart": -74,
+   "ecart": -96.7,
    "points": 7.5,
    "estime": false,
    "sets": null,
@@ -17936,7 +17980,7 @@ window.PP_DATA = {
    "adversaire": "Lebel Pascal",
    "clubAdv": "Saintes USSTT",
    "pointsAdv": 710.75,
-   "ecart": 109.8,
+   "ecart": 76.5,
    "points": -4.5,
    "estime": false,
    "sets": null,
@@ -17953,14 +17997,14 @@ window.PP_DATA = {
    "adversaire": "Cerf Gregory",
    "clubAdv": "Jonzac CP",
    "pointsAdv": 619.5,
-   "ecart": 22.5,
+   "ecart": -30,
    "points": -7.5,
    "estime": false,
    "sets": null,
    "setsScore": null,
    "resultat": "D",
    "perf": false,
-   "contrePerf": false
+   "contrePerf": true
   },
   {
    "id": "14526015",
@@ -17970,7 +18014,7 @@ window.PP_DATA = {
    "adversaire": "Jama Patrick",
    "clubAdv": "Club Pongiste Nieulais",
    "pointsAdv": 542.75,
-   "ecart": -46,
+   "ecart": -35.5,
    "points": 8.2,
    "estime": false,
    "sets": null,
@@ -17987,7 +18031,7 @@ window.PP_DATA = {
    "adversaire": "Legeron Jerome",
    "clubAdv": "Cozes club pongiste",
    "pointsAdv": 657.5,
-   "ecart": 31.3,
+   "ecart": 8.5,
    "points": 10.5,
    "estime": false,
    "sets": null,
@@ -18004,7 +18048,7 @@ window.PP_DATA = {
    "adversaire": "Lebel Pascal",
    "clubAdv": "Saintes USSTT",
    "pointsAdv": 710.75,
-   "ecart": 113.8,
+   "ecart": 61.3,
    "points": 15,
    "estime": false,
    "sets": null,
@@ -18021,14 +18065,14 @@ window.PP_DATA = {
    "adversaire": "Cerf Gregory",
    "clubAdv": "Jonzac CP",
    "pointsAdv": 619.5,
-   "ecart": 18.5,
+   "ecart": -14.7,
    "points": -7.5,
    "estime": false,
    "sets": null,
    "setsScore": null,
    "resultat": "D",
    "perf": false,
-   "contrePerf": false
+   "contrePerf": true
   },
   {
    "id": "14526008",
@@ -18038,7 +18082,7 @@ window.PP_DATA = {
    "adversaire": "Girard Yoann",
    "clubAdv": "Corme Royal TTC",
    "pointsAdv": 497,
-   "ecart": -91.7,
+   "ecart": -81.2,
    "points": 7.5,
    "estime": false,
    "sets": null,
@@ -18055,7 +18099,7 @@ window.PP_DATA = {
    "adversaire": "Carmona Christophe",
    "clubAdv": "Saintes USSTT",
    "pointsAdv": 552.25,
-   "ecart": -48.7,
+   "ecart": -82,
    "points": 8.2,
    "estime": false,
    "sets": null,
@@ -18072,7 +18116,7 @@ window.PP_DATA = {
    "adversaire": "Girard Yoann",
    "clubAdv": "Corme Royal TTC",
    "pointsAdv": 497,
-   "ecart": -100,
+   "ecart": -152.5,
    "points": 6,
    "estime": false,
    "sets": null,
@@ -18089,7 +18133,7 @@ window.PP_DATA = {
    "adversaire": "Roy Olivier",
    "clubAdv": "Périgny Ping",
    "pointsAdv": 588.75,
-   "ecart": -37.5,
+   "ecart": -60.2,
    "points": 8.25,
    "estime": false,
    "sets": null,
@@ -18106,7 +18150,7 @@ window.PP_DATA = {
    "adversaire": "Belly Maxime",
    "clubAdv": "Mirambeau MTT",
    "pointsAdv": 578,
-   "ecart": -23,
+   "ecart": -56.2,
    "points": 9,
    "estime": false,
    "sets": null,
@@ -18123,7 +18167,7 @@ window.PP_DATA = {
    "adversaire": "Coppens Martine",
    "clubAdv": "Mirambeau MTT",
    "pointsAdv": 454,
-   "ecart": -134.7,
+   "ecart": -124.2,
    "points": 6,
    "estime": false,
    "sets": null,
@@ -18140,7 +18184,7 @@ window.PP_DATA = {
    "adversaire": "Belly Maxime",
    "clubAdv": "Mirambeau MTT",
    "pointsAdv": 578,
-   "ecart": -19,
+   "ecart": -71.5,
    "points": 9,
    "estime": false,
    "sets": null,
@@ -18157,7 +18201,7 @@ window.PP_DATA = {
    "adversaire": "Bontemps Mateos",
    "clubAdv": "Marennes Oleron CPPMO",
    "pointsAdv": 516,
-   "ecart": -81,
+   "ecart": -133.5,
    "points": 7.5,
    "estime": false,
    "sets": null,
@@ -18174,7 +18218,7 @@ window.PP_DATA = {
    "adversaire": "Girard Yoann",
    "clubAdv": "Corme Royal TTC",
    "pointsAdv": 497,
-   "ecart": -104,
+   "ecart": -137.2,
    "points": 6,
    "estime": false,
    "sets": null,
@@ -18191,7 +18235,7 @@ window.PP_DATA = {
    "adversaire": "Boisnier Cyril",
    "clubAdv": "Burie CTT",
    "pointsAdv": 514.5,
-   "ecart": -86.5,
+   "ecart": -119.7,
    "points": 7.5,
    "estime": false,
    "sets": null,
@@ -18208,7 +18252,7 @@ window.PP_DATA = {
    "adversaire": "Moldovean Ioana",
    "clubAdv": "Marans-Courcon ALTT",
    "pointsAdv": 526.5,
-   "ecart": -62.2,
+   "ecart": -51.7,
    "points": -10.5,
    "estime": false,
    "sets": null,
@@ -18225,7 +18269,7 @@ window.PP_DATA = {
    "adversaire": "Landrein Vitali Jean-Yves",
    "clubAdv": "Marennes Oleron CPPMO",
    "pointsAdv": 499,
-   "ecart": -89.7,
+   "ecart": -79.2,
    "points": 7.5,
    "estime": false,
    "sets": null,
@@ -18242,7 +18286,7 @@ window.PP_DATA = {
    "adversaire": "Carmona Christophe",
    "clubAdv": "Saintes USSTT",
    "pointsAdv": 552.25,
-   "ecart": -74,
+   "ecart": -96.7,
    "points": 7.5,
    "estime": false,
    "sets": null,
@@ -18259,7 +18303,7 @@ window.PP_DATA = {
    "adversaire": "Girard Yannick",
    "clubAdv": "Corme Royal TTC",
    "pointsAdv": 495,
-   "ecart": -131.2,
+   "ecart": -154,
    "points": 6,
    "estime": false,
    "sets": null,
@@ -18276,7 +18320,7 @@ window.PP_DATA = {
    "adversaire": "Hardy Daniel",
    "clubAdv": "Corme Royal TTC",
    "pointsAdv": 629,
-   "ecart": -147.7,
+   "ecart": -199,
    "points": 6,
    "estime": false,
    "sets": null,
@@ -18293,7 +18337,7 @@ window.PP_DATA = {
    "adversaire": "Chambre Stephanie",
    "clubAdv": "Saintes USSTT",
    "pointsAdv": 660.25,
-   "ecart": -116.5,
+   "ecart": -167.7,
    "points": 6,
    "estime": false,
    "sets": null,
@@ -18310,7 +18354,7 @@ window.PP_DATA = {
    "adversaire": "Boixiere Wilfried",
    "clubAdv": "Club Pongiste Nieulais",
    "pointsAdv": 732.125,
-   "ecart": -44.6,
+   "ecart": -95.9,
    "points": 8.2,
    "estime": false,
    "sets": null,
@@ -18327,7 +18371,7 @@ window.PP_DATA = {
    "adversaire": "Blondel Eric",
    "clubAdv": "Cozes club pongiste",
    "pointsAdv": 683,
-   "ecart": 72.8,
+   "ecart": 50.3,
    "points": -6,
    "estime": false,
    "sets": null,
@@ -18344,7 +18388,7 @@ window.PP_DATA = {
    "adversaire": "Vanrenterghem Laurent",
    "clubAdv": "Club Pongiste Nieulais",
    "pointsAdv": 730.5,
-   "ecart": 120.3,
+   "ecart": 97.8,
    "points": -4.5,
    "estime": false,
    "sets": null,
@@ -18361,7 +18405,7 @@ window.PP_DATA = {
    "adversaire": "Grenet Jean",
    "clubAdv": "Gemozac Tennis de Table",
    "pointsAdv": 705,
-   "ecart": 94.8,
+   "ecart": 72.3,
    "points": -6,
    "estime": false,
    "sets": null,
@@ -18378,7 +18422,7 @@ window.PP_DATA = {
    "adversaire": "Fitan Aurelien",
    "clubAdv": "Jonzac CP",
    "pointsAdv": 644.25,
-   "ecart": -29.2,
+   "ecart": -79,
    "points": 8.2,
    "estime": false,
    "sets": null,
@@ -18395,7 +18439,7 @@ window.PP_DATA = {
    "adversaire": "Chavigneau Sebastien",
    "clubAdv": "Rochefort CRTT",
    "pointsAdv": 762.5,
-   "ecart": 89,
+   "ecart": 39.3,
    "points": 12,
    "estime": false,
    "sets": null,
@@ -18412,7 +18456,7 @@ window.PP_DATA = {
    "adversaire": "Mignon Cyril",
    "clubAdv": "St Georges des Coteaux AS",
    "pointsAdv": 655,
-   "ecart": -18.5,
+   "ecart": -68.2,
    "points": -7.5,
    "estime": false,
    "sets": null,
@@ -18429,7 +18473,7 @@ window.PP_DATA = {
    "adversaire": "Josse Thierry",
    "clubAdv": "Jonzac CP",
    "pointsAdv": 691.25,
-   "ecart": -273.7,
+   "ecart": -299.2,
    "points": 3,
    "estime": false,
    "sets": null,
@@ -18446,7 +18490,7 @@ window.PP_DATA = {
    "adversaire": "Silva Jérôme",
    "clubAdv": "Corme Royal TTC",
    "pointsAdv": 674,
-   "ecart": -291,
+   "ecart": -316.5,
    "points": 3,
    "estime": false,
    "sets": null,
@@ -18463,7 +18507,7 @@ window.PP_DATA = {
    "adversaire": "Chambre Pascal",
    "clubAdv": "Saintes USSTT",
    "pointsAdv": 649.5,
-   "ecart": -315.5,
+   "ecart": -341,
    "points": 1.5,
    "estime": false,
    "sets": null,
@@ -18480,7 +18524,7 @@ window.PP_DATA = {
    "adversaire": "Chavigneau Sebastien",
    "clubAdv": "Rochefort CRTT",
    "pointsAdv": 762.5,
-   "ecart": -202.5,
+   "ecart": -228,
    "points": 3,
    "estime": false,
    "sets": null,
@@ -18497,7 +18541,7 @@ window.PP_DATA = {
    "adversaire": "Chambre Pascal",
    "clubAdv": "Saintes USSTT",
    "pointsAdv": 649.5,
-   "ecart": 39.3,
+   "ecart": 16.8,
    "points": 10.5,
    "estime": false,
    "sets": null,
@@ -18514,7 +18558,7 @@ window.PP_DATA = {
    "adversaire": "Ruiz Benoit",
    "clubAdv": "Périgny Ping",
    "pointsAdv": 965,
-   "ecart": 188.3,
+   "ecart": 137,
    "points": -3,
    "estime": false,
    "sets": null,
@@ -18531,7 +18575,7 @@ window.PP_DATA = {
    "adversaire": "Chavigneau Sebastien",
    "clubAdv": "Rochefort CRTT",
    "pointsAdv": 762.5,
-   "ecart": 89,
+   "ecart": 39.3,
    "points": 12,
    "estime": false,
    "sets": null,
@@ -18548,7 +18592,7 @@ window.PP_DATA = {
    "adversaire": "Blondel Eric",
    "clubAdv": "Cozes club pongiste",
    "pointsAdv": 683,
-   "ecart": 72.8,
+   "ecart": 50.3,
    "points": -6,
    "estime": false,
    "sets": null,
@@ -18565,7 +18609,7 @@ window.PP_DATA = {
    "adversaire": "Mignon Cyril",
    "clubAdv": "St Georges des Coteaux AS",
    "pointsAdv": 655,
-   "ecart": -310,
+   "ecart": -335.5,
    "points": 1.5,
    "estime": false,
    "sets": null,
@@ -18582,7 +18626,7 @@ window.PP_DATA = {
    "adversaire": "Silva Jérôme",
    "clubAdv": "Corme Royal TTC",
    "pointsAdv": 674,
-   "ecart": -102.7,
+   "ecart": -154,
    "points": 6,
    "estime": false,
    "sets": null,
@@ -18599,13 +18643,13 @@ window.PP_DATA = {
    "adversaire": "Josse Thierry",
    "clubAdv": "Jonzac CP",
    "pointsAdv": 691.25,
-   "ecart": 17.8,
+   "ecart": -32,
    "points": 9,
    "estime": false,
    "sets": null,
    "setsScore": null,
    "resultat": "V",
-   "perf": true,
+   "perf": false,
    "contrePerf": false
   },
   {
@@ -18616,7 +18660,7 @@ window.PP_DATA = {
    "adversaire": "Fitan Aurelien",
    "clubAdv": "Jonzac CP",
    "pointsAdv": 644.25,
-   "ecart": 34,
+   "ecart": 11.5,
    "points": 10.5,
    "estime": false,
    "sets": null,
@@ -18633,7 +18677,7 @@ window.PP_DATA = {
    "adversaire": "Bichon Alexandre",
    "clubAdv": "Club Pongiste Rochelais",
    "pointsAdv": 1283.129882813,
-   "ecart": 189.9,
+   "ecart": 223.4,
    "points": -3,
    "estime": false,
    "sets": null,
@@ -18650,7 +18694,7 @@ window.PP_DATA = {
    "adversaire": "Gennesson Valentin",
    "clubAdv": "Marennes Oleron CPPMO",
    "pointsAdv": 1242,
-   "ecart": 93,
+   "ecart": 54.3,
    "points": 12,
    "estime": false,
    "sets": null,
@@ -18667,7 +18711,7 @@ window.PP_DATA = {
    "adversaire": "Lacombe-Grenier Charly",
    "clubAdv": "Montlieu LA GARDE T T",
    "pointsAdv": 1196.379882813,
-   "ecart": 67.9,
+   "ecart": 52.4,
    "points": -6,
    "estime": false,
    "sets": null,
@@ -18684,8 +18728,8 @@ window.PP_DATA = {
    "adversaire": "Arrignon Stephane",
    "clubAdv": "Cozes club pongiste",
    "pointsAdv": 992,
-   "ecart": -101.2,
-   "points": 6,
+   "ecart": -67.7,
+   "points": 7.5,
    "estime": true,
    "sets": null,
    "setsScore": null,
@@ -18701,7 +18745,7 @@ window.PP_DATA = {
    "adversaire": "Lacombe-Grenier Charly",
    "clubAdv": "Montlieu LA GARDE T T",
    "pointsAdv": 1196.379882813,
-   "ecart": 47.4,
+   "ecart": 8.6,
    "points": -6.8,
    "estime": false,
    "sets": null,
@@ -18718,7 +18762,7 @@ window.PP_DATA = {
    "adversaire": "Gennesson Valentin",
    "clubAdv": "Marennes Oleron CPPMO",
    "pointsAdv": 1242,
-   "ecart": 113.5,
+   "ecart": 98,
    "points": 15,
    "estime": false,
    "sets": null,
@@ -18735,14 +18779,14 @@ window.PP_DATA = {
    "adversaire": "Egretaud Amandine",
    "clubAdv": "Fouras CP",
    "pointsAdv": 1071.5,
-   "ecart": -21.7,
+   "ecart": 11.8,
    "points": -7.5,
    "estime": false,
    "sets": null,
    "setsScore": null,
    "resultat": "D",
    "perf": false,
-   "contrePerf": true
+   "contrePerf": false
   },
   {
    "id": "14523772",
@@ -18752,7 +18796,7 @@ window.PP_DATA = {
    "adversaire": "Chabot Nicolas",
    "clubAdv": "St Georges des Coteaux AS",
    "pointsAdv": 1090.5,
-   "ecart": -58.5,
+   "ecart": -97.2,
    "points": -10.5,
    "estime": false,
    "sets": null,
@@ -18769,7 +18813,7 @@ window.PP_DATA = {
    "adversaire": "Piet Clement",
    "clubAdv": "St Germain Lusignan FR",
    "pointsAdv": 1166,
-   "ecart": 37.5,
+   "ecart": 22,
    "points": -6.8,
    "estime": false,
    "sets": null,
@@ -18786,7 +18830,7 @@ window.PP_DATA = {
    "adversaire": "Hypach David",
    "clubAdv": "Atlantique Tennis de Table 17",
    "pointsAdv": 1322,
-   "ecart": 193.5,
+   "ecart": 178,
    "points": -3,
    "estime": false,
    "sets": null,
@@ -18803,7 +18847,7 @@ window.PP_DATA = {
    "adversaire": "Arrignon Stephane",
    "clubAdv": "Cozes club pongiste",
    "pointsAdv": 992,
-   "ecart": -136.5,
+   "ecart": -152,
    "points": 6,
    "estime": false,
    "sets": null,
@@ -18820,7 +18864,7 @@ window.PP_DATA = {
    "adversaire": "Boisseau Thomas",
    "clubAdv": "Club Pongiste Rochelais",
    "pointsAdv": 1071.5,
-   "ecart": -57,
+   "ecart": -72.5,
    "points": 7.5,
    "estime": false,
    "sets": null,
@@ -18837,7 +18881,7 @@ window.PP_DATA = {
    "adversaire": "Gennesson Valentin",
    "clubAdv": "Marennes Oleron CPPMO",
    "pointsAdv": 1242,
-   "ecart": 93,
+   "ecart": 54.3,
    "points": 12,
    "estime": false,
    "sets": null,
@@ -18854,7 +18898,7 @@ window.PP_DATA = {
    "adversaire": "Bichon Alexandre",
    "clubAdv": "Club Pongiste Rochelais",
    "pointsAdv": 1283.129882813,
-   "ecart": 134.1,
+   "ecart": 95.4,
    "points": 15,
    "estime": false,
    "sets": null,
@@ -18871,7 +18915,7 @@ window.PP_DATA = {
    "adversaire": "Egretaud Amandine",
    "clubAdv": "Fouras CP",
    "pointsAdv": 1071.5,
-   "ecart": -77.5,
+   "ecart": -116.2,
    "points": 7.5,
    "estime": false,
    "sets": null,
@@ -18888,14 +18932,14 @@ window.PP_DATA = {
    "adversaire": "Chabot Nicolas",
    "clubAdv": "St Georges des Coteaux AS",
    "pointsAdv": 1090.5,
-   "ecart": -2.7,
+   "ecart": 30.8,
    "points": -7.5,
    "estime": false,
    "sets": null,
    "setsScore": null,
    "resultat": "D",
    "perf": false,
-   "contrePerf": true
+   "contrePerf": false
   },
   {
    "id": "14523069",
@@ -18905,7 +18949,7 @@ window.PP_DATA = {
    "adversaire": "Lambert Dylan",
    "clubAdv": "Atlantique Tennis de Table 17",
    "pointsAdv": 1349.25,
-   "ecart": 256,
+   "ecart": 289.5,
    "points": -1.5,
    "estime": false,
    "sets": null,
@@ -18922,7 +18966,7 @@ window.PP_DATA = {
    "adversaire": "Chiron Guillaume",
    "clubAdv": "Club Pongiste Rochelais",
    "pointsAdv": 1277.25,
-   "ecart": 184,
+   "ecart": 217.5,
    "points": -3,
    "estime": false,
    "sets": null,
@@ -18939,7 +18983,7 @@ window.PP_DATA = {
    "adversaire": "Beltrand Léo",
    "clubAdv": "Saintes USSTT",
    "pointsAdv": 495.5,
-   "ecart": -52.5,
+   "ecart": -93.5,
    "points": 7.5,
    "estime": false,
    "sets": null,
@@ -18956,7 +19000,7 @@ window.PP_DATA = {
    "adversaire": "Nicolas-Fourcade Baptiste",
    "clubAdv": "Club Pongiste Nieulais",
    "pointsAdv": 488,
-   "ecart": -60,
+   "ecart": -101,
    "points": 7.5,
    "estime": false,
    "sets": null,
@@ -18973,7 +19017,7 @@ window.PP_DATA = {
    "adversaire": "Perraud Kalvin",
    "clubAdv": "U.P. St Genis Champagnac",
    "pointsAdv": 496,
-   "ecart": -52,
+   "ecart": -93,
    "points": 7.5,
    "estime": false,
    "sets": null,
@@ -18990,7 +19034,7 @@ window.PP_DATA = {
    "adversaire": "Roussel Adrien",
    "clubAdv": "Fouras CP",
    "pointsAdv": 516.5,
-   "ecart": 45,
+   "ecart": 48.8,
    "points": -6.8,
    "estime": false,
    "sets": null,
@@ -19007,7 +19051,7 @@ window.PP_DATA = {
    "adversaire": "Salagnac Théophane",
    "clubAdv": "Saintes USSTT",
    "pointsAdv": 539.75,
-   "ecart": 68.3,
+   "ecart": 72,
    "points": -6,
    "estime": false,
    "sets": null,
@@ -19024,7 +19068,7 @@ window.PP_DATA = {
    "adversaire": "Kestenberg Louis",
    "clubAdv": "Club Pongiste Nieulais",
    "pointsAdv": 497,
-   "ecart": 25.5,
+   "ecart": 29.3,
    "points": -6.8,
    "estime": false,
    "sets": null,
@@ -19041,7 +19085,7 @@ window.PP_DATA = {
    "adversaire": "Beltrand Léo",
    "clubAdv": "Saintes USSTT",
    "pointsAdv": 495.5,
-   "ecart": 24,
+   "ecart": 27.8,
    "points": -7.5,
    "estime": false,
    "sets": null,
@@ -19058,7 +19102,7 @@ window.PP_DATA = {
    "adversaire": "Duc Gabriel",
    "clubAdv": "Saintes USSTT",
    "pointsAdv": 521,
-   "ecart": 49.5,
+   "ecart": 53.3,
    "points": 12,
    "estime": true,
    "sets": null,
@@ -19075,7 +19119,7 @@ window.PP_DATA = {
    "adversaire": "Sohier Antoine",
    "clubAdv": "Aigrefeuille CP",
    "pointsAdv": 486.5,
-   "ecart": -61.5,
+   "ecart": -102.5,
    "points": 7.5,
    "estime": false,
    "sets": null,
@@ -19092,7 +19136,7 @@ window.PP_DATA = {
    "adversaire": "Kestenberg Louis",
    "clubAdv": "Club Pongiste Nieulais",
    "pointsAdv": 497,
-   "ecart": -51,
+   "ecart": -92,
    "points": -10.5,
    "estime": false,
    "sets": null,
@@ -19109,7 +19153,7 @@ window.PP_DATA = {
    "adversaire": "Perraud Kalvin",
    "clubAdv": "U.P. St Genis Champagnac",
    "pointsAdv": 496,
-   "ecart": 24.5,
+   "ecart": 28.3,
    "points": 9,
    "estime": false,
    "sets": null,
@@ -19126,7 +19170,7 @@ window.PP_DATA = {
    "adversaire": "Bidaubayle Alexis",
    "clubAdv": "Marans-Courcon ALTT",
    "pointsAdv": 480,
-   "ecart": -68,
+   "ecart": -109,
    "points": 7.5,
    "estime": false,
    "sets": null,
@@ -19143,7 +19187,7 @@ window.PP_DATA = {
    "adversaire": "Salagnac Théophane",
    "clubAdv": "Saintes USSTT",
    "pointsAdv": 539.75,
-   "ecart": 68.3,
+   "ecart": 72,
    "points": -6,
    "estime": false,
    "sets": null,
@@ -19160,7 +19204,7 @@ window.PP_DATA = {
    "adversaire": "Pajeau Enzo",
    "clubAdv": "Atlantique Tennis de Table 17",
    "pointsAdv": 565.5,
-   "ecart": -333.2,
+   "ecart": -385.7,
    "points": 1.5,
    "estime": false,
    "sets": null,
@@ -19177,7 +19221,7 @@ window.PP_DATA = {
    "adversaire": "Fin-Hannou Zacharie",
    "clubAdv": "Club Pongiste Rochelais",
    "pointsAdv": 685.25,
-   "ecart": -213.5,
+   "ecart": -266,
    "points": 3,
    "estime": false,
    "sets": null,
@@ -19194,7 +19238,7 @@ window.PP_DATA = {
    "adversaire": "Courthes Enzo",
    "clubAdv": "Saintes USSTT",
    "pointsAdv": 783,
-   "ecart": -115.7,
+   "ecart": -168.2,
    "points": 6,
    "estime": false,
    "sets": null,
@@ -19211,7 +19255,7 @@ window.PP_DATA = {
    "adversaire": "Beda Roman",
    "clubAdv": "Club Pongiste Rochelais",
    "pointsAdv": 784.75,
-   "ecart": -114,
+   "ecart": -166.5,
    "points": 6,
    "estime": false,
    "sets": null,
@@ -19228,7 +19272,7 @@ window.PP_DATA = {
    "adversaire": "Barault Charles",
    "clubAdv": "Atlantique Tennis de Table 17",
    "pointsAdv": 838.75,
-   "ecart": -60,
+   "ecart": -112.5,
    "points": 7.5,
    "estime": false,
    "sets": null,
@@ -19245,7 +19289,7 @@ window.PP_DATA = {
    "adversaire": "Grupp Titouan",
    "clubAdv": "Marans-Courcon ALTT",
    "pointsAdv": 504.5,
-   "ecart": 31,
+   "ecart": 28.8,
    "points": -6.8,
    "estime": false,
    "sets": null,
@@ -19262,7 +19306,7 @@ window.PP_DATA = {
    "adversaire": "Gaget Pablo",
    "clubAdv": "Club Pongiste Nieulais",
    "pointsAdv": 459.5,
-   "ecart": -14,
+   "ecart": -16.2,
    "points": -7.5,
    "estime": false,
    "sets": null,
@@ -19279,7 +19323,7 @@ window.PP_DATA = {
    "adversaire": "Marion Noé",
    "clubAdv": "Club Pongiste Rochelais",
    "pointsAdv": 500,
-   "ecart": 26.5,
+   "ecart": 24.3,
    "points": 10.5,
    "estime": false,
    "sets": null,
@@ -19296,7 +19340,7 @@ window.PP_DATA = {
    "adversaire": "Crouvizier Alexandre",
    "clubAdv": "Club Pongiste Rochelais",
    "pointsAdv": 500,
-   "ecart": 26.5,
+   "ecart": 24.3,
    "points": -6.8,
    "estime": false,
    "sets": null,
@@ -19313,7 +19357,7 @@ window.PP_DATA = {
    "adversaire": "Brosse-Rochais Baptiste",
    "clubAdv": "Marans-Courcon ALTT",
    "pointsAdv": 479,
-   "ecart": 5.5,
+   "ecart": 3.3,
    "points": 9,
    "estime": false,
    "sets": null,
@@ -19330,7 +19374,7 @@ window.PP_DATA = {
    "adversaire": "Grupp Titouan",
    "clubAdv": "Marans-Courcon ALTT",
    "pointsAdv": 504.5,
-   "ecart": 31,
+   "ecart": 28.8,
    "points": -6.8,
    "estime": false,
    "sets": null,
@@ -19347,7 +19391,7 @@ window.PP_DATA = {
    "adversaire": "Couturier-Follet Jules",
    "clubAdv": "Club Pongiste Rochelais",
    "pointsAdv": 500,
-   "ecart": 26.5,
+   "ecart": 24.3,
    "points": -6.8,
    "estime": false,
    "sets": null,
@@ -19364,7 +19408,7 @@ window.PP_DATA = {
    "adversaire": "Senechal Antoine",
    "clubAdv": "Atlantique Tennis de Table 17",
    "pointsAdv": 487.5,
-   "ecart": -42.5,
+   "ecart": -16,
    "points": -9,
    "estime": false,
    "sets": null,
@@ -19381,13 +19425,13 @@ window.PP_DATA = {
    "adversaire": "Porte-Herault Gabin",
    "clubAdv": "T.T. Echillais",
    "pointsAdv": 514,
-   "ecart": -16,
+   "ecart": 10.5,
    "points": 9,
    "estime": false,
    "sets": null,
    "setsScore": null,
    "resultat": "V",
-   "perf": false,
+   "perf": true,
    "contrePerf": false
   },
   {
@@ -19398,7 +19442,7 @@ window.PP_DATA = {
    "adversaire": "Gascoin César",
    "clubAdv": "Club Pongiste Rochelais",
    "pointsAdv": 476,
-   "ecart": -54,
+   "ecart": -27.5,
    "points": -10.5,
    "estime": false,
    "sets": null,
@@ -19415,14 +19459,14 @@ window.PP_DATA = {
    "adversaire": "Carnelutti Samuel",
    "clubAdv": "Fouras CP",
    "pointsAdv": 498,
-   "ecart": 22,
+   "ecart": -2.5,
    "points": -7.5,
    "estime": false,
    "sets": null,
    "setsScore": null,
    "resultat": "D",
    "perf": false,
-   "contrePerf": false
+   "contrePerf": true
   },
   {
    "id": "14437100",
@@ -19432,7 +19476,7 @@ window.PP_DATA = {
    "adversaire": "Dutheil Marcel",
    "clubAdv": "Club Pongiste Nieulais",
    "pointsAdv": 636.25,
-   "ecart": 160.3,
+   "ecart": 135.8,
    "points": -3,
    "estime": false,
    "sets": null,
@@ -19449,7 +19493,7 @@ window.PP_DATA = {
    "adversaire": "Lefever Faure Timéo",
    "clubAdv": "Club Pongiste Rochelais",
    "pointsAdv": 539,
-   "ecart": 63,
+   "ecart": 38.5,
    "points": 12,
    "estime": false,
    "sets": null,
@@ -19466,7 +19510,7 @@ window.PP_DATA = {
    "adversaire": "Claveau Valentin",
    "clubAdv": "Fouras CP",
    "pointsAdv": 555,
-   "ecart": -8,
+   "ecart": -17.2,
    "points": -7.5,
    "estime": false,
    "sets": null,
@@ -19483,7 +19527,7 @@ window.PP_DATA = {
    "adversaire": "Ragougneau-Savry Matéo",
    "clubAdv": "Bourgneuf/St-Rogatien TT",
    "pointsAdv": 514,
-   "ecart": -49,
+   "ecart": -58.2,
    "points": 8.2,
    "estime": false,
    "sets": null,
@@ -19500,7 +19544,7 @@ window.PP_DATA = {
    "adversaire": "Pinocheau Simon",
    "clubAdv": "Club Pongiste Rochelais",
    "pointsAdv": 583,
-   "ecart": 20,
+   "ecart": 10.8,
    "points": -7.5,
    "estime": false,
    "sets": null,
@@ -19517,7 +19561,7 @@ window.PP_DATA = {
    "adversaire": "Lacoste Timaël",
    "clubAdv": "Périgny Ping",
    "pointsAdv": 476,
-   "ecart": -87,
+   "ecart": -96.2,
    "points": -10.5,
    "estime": false,
    "sets": null,
@@ -19534,7 +19578,7 @@ window.PP_DATA = {
    "adversaire": "Grasset Soa",
    "clubAdv": "Club Pongiste Rochelais",
    "pointsAdv": 521.5,
-   "ecart": 45.5,
+   "ecart": 21,
    "points": -6.8,
    "estime": false,
    "sets": null,
@@ -19551,7 +19595,7 @@ window.PP_DATA = {
    "adversaire": "Fely Marin",
    "clubAdv": "Périgny Ping",
    "pointsAdv": 563,
-   "ecart": 33,
+   "ecart": 59.5,
    "points": -6.75,
    "estime": false,
    "sets": null,
@@ -19568,13 +19612,13 @@ window.PP_DATA = {
    "adversaire": "Carnelutti Samuel",
    "clubAdv": "Fouras CP",
    "pointsAdv": 498,
-   "ecart": 22,
+   "ecart": -2.5,
    "points": -7.5,
    "estime": false,
    "sets": null,
    "setsScore": null,
    "resultat": "V",
-   "perf": true,
+   "perf": false,
    "contrePerf": false
   },
   {
@@ -19585,7 +19629,7 @@ window.PP_DATA = {
    "adversaire": "Ragougneau-Savry Matéo",
    "clubAdv": "Bourgneuf/St-Rogatien TT",
    "pointsAdv": 514,
-   "ecart": -49,
+   "ecart": -58.2,
    "points": 8.2,
    "estime": false,
    "sets": null,
@@ -19602,7 +19646,7 @@ window.PP_DATA = {
    "adversaire": "Guilloteau Augustin",
    "clubAdv": "Marans-Courcon ALTT",
    "pointsAdv": 465,
-   "ecart": -65,
+   "ecart": -38.5,
    "points": 7.5,
    "estime": false,
    "sets": null,
@@ -19619,7 +19663,7 @@ window.PP_DATA = {
    "adversaire": "Pinocheau Simon",
    "clubAdv": "Club Pongiste Rochelais",
    "pointsAdv": 583,
-   "ecart": 107,
+   "ecart": 82.5,
    "points": 15,
    "estime": false,
    "sets": null,
@@ -19636,7 +19680,7 @@ window.PP_DATA = {
    "adversaire": "Claveau Valentin",
    "clubAdv": "Fouras CP",
    "pointsAdv": 555,
-   "ecart": -8,
+   "ecart": -17.2,
    "points": -7.5,
    "estime": false,
    "sets": null,
@@ -19653,7 +19697,7 @@ window.PP_DATA = {
    "adversaire": "Lefever Faure Timéo",
    "clubAdv": "Club Pongiste Rochelais",
    "pointsAdv": 539,
-   "ecart": 9,
+   "ecart": 35.5,
    "points": -7.5,
    "estime": false,
    "sets": null,
@@ -19670,7 +19714,7 @@ window.PP_DATA = {
    "adversaire": "Lefevre Sacha",
    "clubAdv": "Bourgneuf/St-Rogatien TT",
    "pointsAdv": 503.75,
-   "ecart": -84.7,
+   "ecart": -115.2,
    "points": 7.5,
    "estime": false,
    "sets": null,
@@ -19687,7 +19731,7 @@ window.PP_DATA = {
    "adversaire": "Boiteux Eyden",
    "clubAdv": "Marans-Courcon ALTT",
    "pointsAdv": 542.5,
-   "ecart": -46,
+   "ecart": -76.5,
    "points": 8.2,
    "estime": false,
    "sets": null,
@@ -19704,14 +19748,14 @@ window.PP_DATA = {
    "adversaire": "Boireau le Dorze Arthur",
    "clubAdv": "Saintes USSTT",
    "pointsAdv": 612.5,
-   "ecart": 24,
+   "ecart": -6.5,
    "points": -7.5,
    "estime": false,
    "sets": null,
    "setsScore": null,
    "resultat": "D",
    "perf": false,
-   "contrePerf": false
+   "contrePerf": true
   },
   {
    "id": "14437030",
@@ -19721,7 +19765,7 @@ window.PP_DATA = {
    "adversaire": "Orillac Héloïse",
    "clubAdv": "Fouras CP",
    "pointsAdv": 578.75,
-   "ecart": -9.7,
+   "ecart": -40.2,
    "points": 9,
    "estime": false,
    "sets": null,
@@ -19738,7 +19782,7 @@ window.PP_DATA = {
    "adversaire": "Grivault Julian",
    "clubAdv": "Club Pongiste Rochelais",
    "pointsAdv": 667.75,
-   "ecart": 79.3,
+   "ecart": 48.8,
    "points": -6,
    "estime": false,
    "sets": null,
@@ -19755,14 +19799,14 @@ window.PP_DATA = {
    "adversaire": "Boireau le Dorze Arthur",
    "clubAdv": "Saintes USSTT",
    "pointsAdv": 612.5,
-   "ecart": 24,
+   "ecart": -6.5,
    "points": -7.5,
    "estime": false,
    "sets": null,
    "setsScore": null,
    "resultat": "D",
    "perf": false,
-   "contrePerf": false
+   "contrePerf": true
   },
   {
    "id": "14423904",
@@ -19772,7 +19816,7 @@ window.PP_DATA = {
    "adversaire": "Chartier Yvan",
    "clubAdv": "St Georges des Coteaux AS",
    "pointsAdv": 1148.5,
-   "ecart": 74,
+   "ecart": 107,
    "points": -2,
    "estime": false,
    "sets": [
@@ -19806,7 +19850,7 @@ window.PP_DATA = {
    "adversaire": "Armand Sebastien",
    "clubAdv": "St Georges des Coteaux AS",
    "pointsAdv": 886.75,
-   "ecart": 28.8,
+   "ecart": -1,
    "points": -2.2,
    "estime": false,
    "sets": [
@@ -19834,7 +19878,7 @@ window.PP_DATA = {
    "setsScore": "2-3",
    "resultat": "D",
    "perf": false,
-   "contrePerf": false
+   "contrePerf": true
   },
   {
    "id": "14423902",
@@ -19844,7 +19888,7 @@ window.PP_DATA = {
    "adversaire": "Chantoury Sylvain",
    "clubAdv": "St Georges des Coteaux AS",
    "pointsAdv": 1049,
-   "ecart": -285.5,
+   "ecart": -296.7,
    "points": 1,
    "estime": false,
    "sets": [
@@ -19878,7 +19922,7 @@ window.PP_DATA = {
    "adversaire": "Chartier Yvan",
    "clubAdv": "St Georges des Coteaux AS",
    "pointsAdv": 1148.5,
-   "ecart": 290.5,
+   "ecart": 260.8,
    "points": -0.5,
    "estime": false,
    "sets": [
@@ -19912,7 +19956,7 @@ window.PP_DATA = {
    "adversaire": "Chantoury Sylvain",
    "clubAdv": "St Georges des Coteaux AS",
    "pointsAdv": 1049,
-   "ecart": -25.5,
+   "ecart": 7.5,
    "points": -3,
    "estime": false,
    "sets": [
@@ -19932,7 +19976,7 @@ window.PP_DATA = {
    "setsScore": "0-3",
    "resultat": "D",
    "perf": false,
-   "contrePerf": true
+   "contrePerf": false
   },
   {
    "id": "14423898",
@@ -19942,7 +19986,7 @@ window.PP_DATA = {
    "adversaire": "Armand Sebastien",
    "clubAdv": "St Georges des Coteaux AS",
    "pointsAdv": 886.75,
-   "ecart": -447.7,
+   "ecart": -459,
    "points": 0.2,
    "estime": false,
    "sets": [
@@ -19976,7 +20020,7 @@ window.PP_DATA = {
    "adversaire": "Chantoury Sylvain",
    "clubAdv": "St Georges des Coteaux AS",
    "pointsAdv": 1049,
-   "ecart": 191,
+   "ecart": 161.3,
    "points": 6.5,
    "estime": false,
    "sets": [
@@ -20014,7 +20058,7 @@ window.PP_DATA = {
    "adversaire": "Chartier Yvan",
    "clubAdv": "St Georges des Coteaux AS",
    "pointsAdv": 1148.5,
-   "ecart": -186,
+   "ecart": -197.2,
    "points": 1.5,
    "estime": false,
    "sets": [
@@ -20044,7 +20088,7 @@ window.PP_DATA = {
    "adversaire": "Armand Sebastien",
    "clubAdv": "St Georges des Coteaux AS",
    "pointsAdv": 886.75,
-   "ecart": -187.7,
+   "ecart": -154.7,
    "points": -5,
    "estime": false,
    "sets": [
@@ -20078,7 +20122,7 @@ window.PP_DATA = {
    "adversaire": "Fantaccino Franck",
    "clubAdv": "Muron Tennis de Table FR",
    "pointsAdv": 532,
-   "ecart": -122.5,
+   "ecart": -87,
    "points": -4,
    "estime": false,
    "sets": [
@@ -20116,7 +20160,7 @@ window.PP_DATA = {
    "adversaire": "Magne Serge",
    "clubAdv": "Muron Tennis de Table FR",
    "pointsAdv": 662,
-   "ecart": 64,
+   "ecart": 49,
    "points": 4,
    "estime": false,
    "sets": [
@@ -20146,7 +20190,7 @@ window.PP_DATA = {
    "adversaire": "Bouard Bruno",
    "clubAdv": "Muron Tennis de Table FR",
    "pointsAdv": 853,
-   "ecart": 109,
+   "ecart": 106.5,
    "points": 5,
    "estime": false,
    "sets": [
@@ -20184,7 +20228,7 @@ window.PP_DATA = {
    "adversaire": "Fantaccino Franck",
    "clubAdv": "Muron Tennis de Table FR",
    "pointsAdv": 532,
-   "ecart": -66,
+   "ecart": -81,
    "points": 2.5,
    "estime": false,
    "sets": [
@@ -20214,7 +20258,7 @@ window.PP_DATA = {
    "adversaire": "Bouard Bruno",
    "clubAdv": "Muron Tennis de Table FR",
    "pointsAdv": 853,
-   "ecart": 198.5,
+   "ecart": 234,
    "points": -1,
    "estime": false,
    "sets": [
@@ -20244,7 +20288,7 @@ window.PP_DATA = {
    "adversaire": "Magne Serge",
    "clubAdv": "Muron Tennis de Table FR",
    "pointsAdv": 662,
-   "ecart": -82,
+   "ecart": -84.5,
    "points": 2.5,
    "estime": false,
    "sets": [
@@ -20282,7 +20326,7 @@ window.PP_DATA = {
    "adversaire": "Bouard Bruno",
    "clubAdv": "Muron Tennis de Table FR",
    "pointsAdv": 853,
-   "ecart": 255,
+   "ecart": 240,
    "points": 8.5,
    "estime": false,
    "sets": [
@@ -20316,7 +20360,7 @@ window.PP_DATA = {
    "adversaire": "Fantaccino Franck",
    "clubAdv": "Muron Tennis de Table FR",
    "pointsAdv": 532,
-   "ecart": -212,
+   "ecart": -214.5,
    "points": 1,
    "estime": false,
    "sets": [
@@ -20346,7 +20390,7 @@ window.PP_DATA = {
    "adversaire": "Magne Serge",
    "clubAdv": "Muron Tennis de Table FR",
    "pointsAdv": 662,
-   "ecart": 7.5,
+   "ecart": 43,
    "points": -2.5,
    "estime": false,
    "sets": [
@@ -20380,7 +20424,7 @@ window.PP_DATA = {
    "adversaire": "Chacun Anton",
    "clubAdv": "Club Pongiste Nieulais",
    "pointsAdv": 706,
-   "ecart": -298,
+   "ecart": -312.7,
    "points": 1,
    "estime": false,
    "sets": null,
@@ -20397,7 +20441,7 @@ window.PP_DATA = {
    "adversaire": "Riviere Lenny",
    "clubAdv": "Gemozac Tennis de Table",
    "pointsAdv": 749.375,
-   "ecart": -254.6,
+   "ecart": -269.4,
    "points": 1,
    "estime": false,
    "sets": null,
@@ -20414,7 +20458,7 @@ window.PP_DATA = {
    "adversaire": "Seugnet Kilyan",
    "clubAdv": "T.T. Echillais",
    "pointsAdv": 928,
-   "ecart": -76,
+   "ecart": -90.7,
    "points": 2.5,
    "estime": false,
    "sets": null,
@@ -20431,7 +20475,7 @@ window.PP_DATA = {
    "adversaire": "Pain Valerian",
    "clubAdv": "U.P. St Genis Champagnac",
    "pointsAdv": 846,
-   "ecart": -158,
+   "ecart": -172.7,
    "points": 1.5,
    "estime": false,
    "sets": null,
@@ -20448,7 +20492,7 @@ window.PP_DATA = {
    "adversaire": "Gutierrez Thomas",
    "clubAdv": "U.P. St Genis Champagnac",
    "pointsAdv": 805,
-   "ecart": -199,
+   "ecart": -213.7,
    "points": 1.5,
    "estime": false,
    "sets": null,
@@ -20465,7 +20509,7 @@ window.PP_DATA = {
    "adversaire": "Legrand Jerome",
    "clubAdv": "UNION ATH. CADILLACAISE",
    "pointsAdv": 1069.379882813,
-   "ecart": 65.4,
+   "ecart": 50.6,
    "points": 4,
    "estime": false,
    "sets": null,
@@ -20482,7 +20526,7 @@ window.PP_DATA = {
    "adversaire": "Riquier Quentin",
    "clubAdv": "CA BEGLAIS",
    "pointsAdv": 1069.504882813,
-   "ecart": 65.5,
+   "ecart": 50.8,
    "points": -2,
    "estime": false,
    "sets": null,
@@ -20499,7 +20543,7 @@ window.PP_DATA = {
    "adversaire": "Rea Axel",
    "clubAdv": "UNION ATH. CADILLACAISE",
    "pointsAdv": 1375.629882813,
-   "ecart": 371.6,
+   "ecart": 356.9,
    "points": -0.2,
    "estime": false,
    "sets": null,
@@ -20516,7 +20560,7 @@ window.PP_DATA = {
    "adversaire": "Bodin Raphael",
    "clubAdv": "US TALENCE",
    "pointsAdv": 944.125,
-   "ecart": -59.9,
+   "ecart": -74.6,
    "points": -3.5,
    "estime": false,
    "sets": null,
@@ -20533,7 +20577,7 @@ window.PP_DATA = {
    "adversaire": "Otcep Jean-Luc",
    "clubAdv": "E F BERGERAC",
    "pointsAdv": 1126.379882813,
-   "ecart": -2.1,
+   "ecart": -17.6,
    "points": -2.5,
    "estime": false,
    "sets": null,
@@ -20550,7 +20594,7 @@ window.PP_DATA = {
    "adversaire": "Audebeaud Christian",
    "clubAdv": "Saintes USSTT",
    "pointsAdv": 775.5,
-   "ecart": -353,
+   "ecart": -368.5,
    "points": 0.5,
    "estime": false,
    "sets": null,
@@ -20567,7 +20611,7 @@ window.PP_DATA = {
    "adversaire": "Giraud Ortega Leon",
    "clubAdv": "Saintes USSTT",
    "pointsAdv": 1200.625,
-   "ecart": 51.6,
+   "ecart": 12.9,
    "points": 4,
    "estime": false,
    "sets": null,
@@ -20584,7 +20628,7 @@ window.PP_DATA = {
    "adversaire": "Blondel Eric",
    "clubAdv": "Cozes club pongiste",
    "pointsAdv": 683,
-   "ecart": -466,
+   "ecart": -504.7,
    "points": 0.2,
    "estime": false,
    "sets": null,
@@ -20601,7 +20645,7 @@ window.PP_DATA = {
    "adversaire": "Verdier Kaëlig",
    "clubAdv": "A S VILLENAVE T T",
    "pointsAdv": 1180.25,
-   "ecart": 51.8,
+   "ecart": 36.3,
    "points": -2,
    "estime": false,
    "sets": null,
@@ -20618,7 +20662,7 @@ window.PP_DATA = {
    "adversaire": "Cambefort Antoine",
    "clubAdv": "Cognac UA",
    "pointsAdv": 1138,
-   "ecart": -11,
+   "ecart": -49.7,
    "points": 3,
    "estime": false,
    "sets": null,
@@ -20635,7 +20679,7 @@ window.PP_DATA = {
    "adversaire": "Mohamed Obadah",
    "clubAdv": "Poitiers TTACC 86",
    "pointsAdv": 966.5,
-   "ecart": -182.5,
+   "ecart": -221.2,
    "points": 1.5,
    "estime": false,
    "sets": null,
@@ -20652,7 +20696,7 @@ window.PP_DATA = {
    "adversaire": "Otcep Jean-Luc",
    "clubAdv": "E F BERGERAC",
    "pointsAdv": 1126.379882813,
-   "ecart": -22.6,
+   "ecart": -61.4,
    "points": 3,
    "estime": false,
    "sets": null,
@@ -20669,7 +20713,7 @@ window.PP_DATA = {
    "adversaire": "Grenon Pierre-Henri",
    "clubAdv": "Surgeres ACP",
    "pointsAdv": 1215.004882813,
-   "ecart": 66,
+   "ecart": 27.3,
    "points": -2,
    "estime": false,
    "sets": null,
@@ -20686,7 +20730,7 @@ window.PP_DATA = {
    "adversaire": "Carmona Christophe",
    "clubAdv": "Saintes USSTT",
    "pointsAdv": 552.25,
-   "ecart": -576.2,
+   "ecart": -591.7,
    "points": 0,
    "estime": false,
    "sets": null,
@@ -20703,7 +20747,7 @@ window.PP_DATA = {
    "adversaire": "Lavoine Stephane",
    "clubAdv": "Atlantique Tennis de Table 17",
    "pointsAdv": 928,
-   "ecart": -200.5,
+   "ecart": -216,
    "points": 1,
    "estime": false,
    "sets": null,
@@ -20720,7 +20764,7 @@ window.PP_DATA = {
    "adversaire": "Lecuier David",
    "clubAdv": "Montlieu LA GARDE T T",
    "pointsAdv": 674.625,
-   "ecart": -474.4,
+   "ecart": -513.1,
    "points": 0.2,
    "estime": false,
    "sets": null,
@@ -20737,7 +20781,7 @@ window.PP_DATA = {
    "adversaire": "Juliot Gregory",
    "clubAdv": "Chatillon PPC",
    "pointsAdv": 882.625,
-   "ecart": -266.4,
+   "ecart": -305.1,
    "points": 1,
    "estime": false,
    "sets": null,
@@ -20754,7 +20798,7 @@ window.PP_DATA = {
    "adversaire": "Duzan Jerome",
    "clubAdv": "TT CASTELNAUDAIS",
    "pointsAdv": 702.75,
-   "ecart": -425.7,
+   "ecart": -441.2,
    "points": 0.2,
    "estime": false,
    "sets": null,
@@ -20771,7 +20815,7 @@ window.PP_DATA = {
    "adversaire": "Carlouet Quentin",
    "clubAdv": "Club Pongiste Nieulais",
    "pointsAdv": 942,
-   "ecart": -207,
+   "ecart": -245.7,
    "points": 1,
    "estime": false,
    "sets": null,
@@ -20788,14 +20832,14 @@ window.PP_DATA = {
    "adversaire": "Cambefort Antoine",
    "clubAdv": "Cognac UA",
    "pointsAdv": 1138,
-   "ecart": 9.5,
+   "ecart": -6,
    "points": -2.5,
    "estime": false,
    "sets": null,
    "setsScore": null,
    "resultat": "D",
    "perf": false,
-   "contrePerf": false
+   "contrePerf": true
   },
   {
    "id": "14412112",
@@ -20805,7 +20849,7 @@ window.PP_DATA = {
    "adversaire": "Le Dreo Arthur",
    "clubAdv": "Saintes USSTT",
    "pointsAdv": 1127.5,
-   "ecart": -21.5,
+   "ecart": -60.2,
    "points": -2.5,
    "estime": false,
    "sets": null,
@@ -20822,7 +20866,7 @@ window.PP_DATA = {
    "adversaire": "Petit Matthias",
    "clubAdv": "Club Pongiste Rochelais",
    "pointsAdv": 1643.379882813,
-   "ecart": 514.9,
+   "ecart": 499.4,
    "points": 0,
    "estime": false,
    "sets": null,
@@ -20839,7 +20883,7 @@ window.PP_DATA = {
    "adversaire": "Giraud Ortega Leon",
    "clubAdv": "Saintes USSTT",
    "pointsAdv": 1200.625,
-   "ecart": 72.1,
+   "ecart": 56.6,
    "points": 4,
    "estime": false,
    "sets": null,
@@ -20856,7 +20900,7 @@ window.PP_DATA = {
    "adversaire": "Henri Kevin",
    "clubAdv": "Gond Pontouvre T.T.G.P.",
    "pointsAdv": 1671.129882813,
-   "ecart": 542.6,
+   "ecart": 527.1,
    "points": 0,
    "estime": false,
    "sets": null,
@@ -20873,7 +20917,7 @@ window.PP_DATA = {
    "adversaire": "Carlouet Quentin",
    "clubAdv": "Club Pongiste Nieulais",
    "pointsAdv": 942,
-   "ecart": 43.3,
+   "ecart": -9.2,
    "points": -4.5,
    "estime": false,
    "sets": [
@@ -20897,7 +20941,7 @@ window.PP_DATA = {
    "setsScore": "1-3",
    "resultat": "D",
    "perf": false,
-   "contrePerf": false
+   "contrePerf": true
   },
   {
    "id": "14356074",
@@ -20907,7 +20951,7 @@ window.PP_DATA = {
    "adversaire": "Venturi Theo",
    "clubAdv": "Club Pongiste Nieulais",
    "pointsAdv": 1043.5,
-   "ecart": -62.5,
+   "ecart": -70.5,
    "points": 5,
    "estime": false,
    "sets": [
@@ -20937,7 +20981,7 @@ window.PP_DATA = {
    "adversaire": "Bonnet Jules",
    "clubAdv": "Club Pongiste Nieulais",
    "pointsAdv": 1045,
-   "ecart": 80,
+   "ecart": 54.5,
    "points": 8,
    "estime": false,
    "sets": [
@@ -20971,7 +21015,7 @@ window.PP_DATA = {
    "adversaire": "Bonnet Ethan",
    "clubAdv": "Club Pongiste Nieulais",
    "pointsAdv": 967.25,
-   "ecart": -126,
+   "ecart": -92.5,
    "points": -8,
    "estime": false,
    "sets": [
@@ -21005,7 +21049,7 @@ window.PP_DATA = {
    "adversaire": "Carlouet Quentin",
    "clubAdv": "Club Pongiste Nieulais",
    "pointsAdv": 942,
-   "ecart": -23,
+   "ecart": -48.5,
    "points": 6,
    "estime": false,
    "sets": [
@@ -21039,7 +21083,7 @@ window.PP_DATA = {
    "adversaire": "Bonnet Ethan",
    "clubAdv": "Club Pongiste Nieulais",
    "pointsAdv": 967.25,
-   "ecart": -138.7,
+   "ecart": -146.7,
    "points": 4,
    "estime": false,
    "sets": [
@@ -21069,7 +21113,7 @@ window.PP_DATA = {
    "adversaire": "Bonnet Jules",
    "clubAdv": "Club Pongiste Nieulais",
    "pointsAdv": 1045,
-   "ecart": 146.3,
+   "ecart": 93.8,
    "points": 10,
    "estime": false,
    "sets": [
@@ -21099,7 +21143,7 @@ window.PP_DATA = {
    "adversaire": "Venturi Theo",
    "clubAdv": "Club Pongiste Nieulais",
    "pointsAdv": 1043.5,
-   "ecart": -49.7,
+   "ecart": -16.2,
    "points": 5.5,
    "estime": false,
    "sets": [
@@ -21133,7 +21177,7 @@ window.PP_DATA = {
    "adversaire": "Carlouet Quentin",
    "clubAdv": "Club Pongiste Nieulais",
    "pointsAdv": 942,
-   "ecart": -164,
+   "ecart": -172,
    "points": 3,
    "estime": false,
    "sets": [
@@ -21167,7 +21211,7 @@ window.PP_DATA = {
    "adversaire": "Bonnet Ethan",
    "clubAdv": "Club Pongiste Nieulais",
    "pointsAdv": 967.25,
-   "ecart": 2.3,
+   "ecart": -23.2,
    "points": -5,
    "estime": false,
    "sets": [
@@ -21187,7 +21231,7 @@ window.PP_DATA = {
    "setsScore": "0-3",
    "resultat": "D",
    "perf": false,
-   "contrePerf": false
+   "contrePerf": true
   },
   {
    "id": "14356063",
@@ -21197,7 +21241,7 @@ window.PP_DATA = {
    "adversaire": "Venturi Theo",
    "clubAdv": "Club Pongiste Nieulais",
    "pointsAdv": 1043.5,
-   "ecart": 144.8,
+   "ecart": 92.3,
    "points": 10,
    "estime": false,
    "sets": [
@@ -21235,7 +21279,7 @@ window.PP_DATA = {
    "adversaire": "Bonnet Jules",
    "clubAdv": "Club Pongiste Nieulais",
    "pointsAdv": 1045,
-   "ecart": -48.2,
+   "ecart": -14.7,
    "points": 5.5,
    "estime": false,
    "sets": [
@@ -21269,7 +21313,7 @@ window.PP_DATA = {
    "adversaire": "Lambeseur Baptiste",
    "clubAdv": "La petite raq. Montils-Marignac",
    "pointsAdv": 493,
-   "ecart": 1.5,
+   "ecart": -26.5,
    "points": 6,
    "estime": false,
    "sets": [
@@ -21288,7 +21332,7 @@ window.PP_DATA = {
    ],
    "setsScore": "3-0",
    "resultat": "V",
-   "perf": true,
+   "perf": false,
    "contrePerf": false
   },
   {
@@ -21299,7 +21343,7 @@ window.PP_DATA = {
    "adversaire": "Lambeseur Paulin",
    "clubAdv": "La petite raq. Montils-Marignac",
    "pointsAdv": 496.5,
-   "ecart": -100.5,
+   "ecart": -153,
    "points": 4,
    "estime": false,
    "sets": [
@@ -21329,7 +21373,7 @@ window.PP_DATA = {
    "adversaire": "Lambeseur Eric",
    "clubAdv": "La petite raq. Montils-Marignac",
    "pointsAdv": 472.5,
-   "ecart": -27.5,
+   "ecart": -19,
    "points": 5.5,
    "estime": false,
    "sets": [
@@ -21359,7 +21403,7 @@ window.PP_DATA = {
    "adversaire": "Forchelet Lucas",
    "clubAdv": "La petite raq. Montils-Marignac",
    "pointsAdv": 463.5,
-   "ecart": -146.7,
+   "ecart": -169.2,
    "points": 4,
    "estime": false,
    "sets": [
@@ -21389,7 +21433,7 @@ window.PP_DATA = {
    "adversaire": "Lambeseur Baptiste",
    "clubAdv": "La petite raq. Montils-Marignac",
    "pointsAdv": 493,
-   "ecart": -7,
+   "ecart": 1.5,
    "points": -5,
    "estime": false,
    "sets": [
@@ -21417,7 +21461,7 @@ window.PP_DATA = {
    "setsScore": "2-3",
    "resultat": "D",
    "perf": false,
-   "contrePerf": true
+   "contrePerf": false
   },
   {
    "id": "14351005",
@@ -21427,7 +21471,7 @@ window.PP_DATA = {
    "adversaire": "Forchelet Lucas",
    "clubAdv": "La petite raq. Montils-Marignac",
    "pointsAdv": 463.5,
-   "ecart": -133.5,
+   "ecart": -186,
    "points": 4,
    "estime": false,
    "sets": [
@@ -21457,7 +21501,7 @@ window.PP_DATA = {
    "adversaire": "Lambeseur Eric",
    "clubAdv": "La petite raq. Montils-Marignac",
    "pointsAdv": 472.5,
-   "ecart": -19,
+   "ecart": -47,
    "points": 6,
    "estime": false,
    "sets": [
@@ -21487,7 +21531,7 @@ window.PP_DATA = {
    "adversaire": "Lambeseur Paulin",
    "clubAdv": "La petite raq. Montils-Marignac",
    "pointsAdv": 496.5,
-   "ecart": -113.7,
+   "ecart": -136.2,
    "points": 4,
    "estime": false,
    "sets": [
@@ -21517,7 +21561,7 @@ window.PP_DATA = {
    "adversaire": "Lambeseur Baptiste",
    "clubAdv": "La petite raq. Montils-Marignac",
    "pointsAdv": 493,
-   "ecart": -104,
+   "ecart": -156.5,
    "points": 4,
    "estime": false,
    "sets": [
@@ -21551,7 +21595,7 @@ window.PP_DATA = {
    "adversaire": "Forchelet Lucas",
    "clubAdv": "La petite raq. Montils-Marignac",
    "pointsAdv": 463.5,
-   "ecart": -36.5,
+   "ecart": -28,
    "points": -6,
    "estime": false,
    "sets": [
@@ -21589,7 +21633,7 @@ window.PP_DATA = {
    "adversaire": "Lambeseur Paulin",
    "clubAdv": "La petite raq. Montils-Marignac",
    "pointsAdv": 496.5,
-   "ecart": 5,
+   "ecart": -23,
    "points": 6,
    "estime": false,
    "sets": [
@@ -21608,7 +21652,7 @@ window.PP_DATA = {
    ],
    "setsScore": "3-0",
    "resultat": "V",
-   "perf": true,
+   "perf": false,
    "contrePerf": false
   },
   {
@@ -21619,7 +21663,7 @@ window.PP_DATA = {
    "adversaire": "Lambeseur Eric",
    "clubAdv": "La petite raq. Montils-Marignac",
    "pointsAdv": 472.5,
-   "ecart": -137.7,
+   "ecart": -160.2,
    "points": 4,
    "estime": false,
    "sets": [
@@ -21649,7 +21693,7 @@ window.PP_DATA = {
    "adversaire": "Lignier Olivier",
    "clubAdv": "Saintes USSTT",
    "pointsAdv": 572,
-   "ecart": -101.5,
+   "ecart": -151.2,
    "points": 4,
    "estime": false,
    "sets": [
@@ -21687,7 +21731,7 @@ window.PP_DATA = {
    "adversaire": "Carmona Christophe",
    "clubAdv": "Saintes USSTT",
    "pointsAdv": 552.25,
-   "ecart": -81.2,
+   "ecart": -72.2,
    "points": -7,
    "estime": false,
    "sets": [
@@ -21721,7 +21765,7 @@ window.PP_DATA = {
    "adversaire": "Vattier Gabriel",
    "clubAdv": "Saintes USSTT",
    "pointsAdv": 589.25,
-   "ecart": -37,
+   "ecart": -59.7,
    "points": -6,
    "estime": false,
    "sets": [
@@ -21755,7 +21799,7 @@ window.PP_DATA = {
    "adversaire": "Cloux Philippe",
    "clubAdv": "Saintes USSTT",
    "pointsAdv": 544.5,
-   "ecart": -69,
+   "ecart": -73,
    "points": -7,
    "estime": false,
    "sets": [
@@ -21793,7 +21837,7 @@ window.PP_DATA = {
    "adversaire": "Lignier Olivier",
    "clubAdv": "Saintes USSTT",
    "pointsAdv": 572,
-   "ecart": -54.2,
+   "ecart": -77,
    "points": -7,
    "estime": false,
    "sets": [
@@ -21823,7 +21867,7 @@ window.PP_DATA = {
    "adversaire": "Cloux Philippe",
    "clubAdv": "Saintes USSTT",
    "pointsAdv": 544.5,
-   "ecart": -89,
+   "ecart": -80,
    "points": 5,
    "estime": false,
    "sets": [
@@ -21857,7 +21901,7 @@ window.PP_DATA = {
    "adversaire": "Vattier Gabriel",
    "clubAdv": "Saintes USSTT",
    "pointsAdv": 589.25,
-   "ecart": -84.2,
+   "ecart": -134,
    "points": 5,
    "estime": false,
    "sets": [
@@ -21887,7 +21931,7 @@ window.PP_DATA = {
    "adversaire": "Carmona Christophe",
    "clubAdv": "Saintes USSTT",
    "pointsAdv": 552.25,
-   "ecart": -61.2,
+   "ecart": -65.2,
    "points": 5,
    "estime": false,
    "sets": [
@@ -21925,7 +21969,7 @@ window.PP_DATA = {
    "adversaire": "Lignier Olivier",
    "clubAdv": "Saintes USSTT",
    "pointsAdv": 572,
-   "ecart": -61.5,
+   "ecart": -52.5,
    "points": -7,
    "estime": false,
    "sets": [
@@ -21963,7 +22007,7 @@ window.PP_DATA = {
    "adversaire": "Cloux Philippe",
    "clubAdv": "Saintes USSTT",
    "pointsAdv": 544.5,
-   "ecart": -81.7,
+   "ecart": -104.5,
    "points": 5,
    "estime": false,
    "sets": [
@@ -21993,7 +22037,7 @@ window.PP_DATA = {
    "adversaire": "Carmona Christophe",
    "clubAdv": "Saintes USSTT",
    "pointsAdv": 552.25,
-   "ecart": -121.2,
+   "ecart": -171,
    "points": 4,
    "estime": false,
    "sets": [
@@ -22023,7 +22067,7 @@ window.PP_DATA = {
    "adversaire": "Vattier Gabriel",
    "clubAdv": "Saintes USSTT",
    "pointsAdv": 589.25,
-   "ecart": -24.2,
+   "ecart": -28.2,
    "points": 6,
    "estime": false,
    "sets": [
@@ -22053,7 +22097,7 @@ window.PP_DATA = {
    "adversaire": "Georget Christian",
    "clubAdv": "St Georges des Coteaux AS",
    "pointsAdv": 617,
-   "ecart": -127,
+   "ecart": -129.5,
    "points": 4,
    "estime": false,
    "sets": [
@@ -22083,7 +22127,7 @@ window.PP_DATA = {
    "adversaire": "Couturier Christophe",
    "clubAdv": "St Georges des Coteaux AS",
    "pointsAdv": 704.5,
-   "ecart": 50,
+   "ecart": 85.5,
    "points": -4,
    "estime": false,
    "sets": [
@@ -22113,7 +22157,7 @@ window.PP_DATA = {
    "adversaire": "Mignon Cyril",
    "clubAdv": "St Georges des Coteaux AS",
    "pointsAdv": 655,
-   "ecart": -180,
+   "ecart": -195.5,
    "points": 3,
    "estime": false,
    "sets": [
@@ -22151,7 +22195,7 @@ window.PP_DATA = {
    "adversaire": "Pereira Philippe",
    "clubAdv": "St Georges des Coteaux AS",
    "pointsAdv": 501,
-   "ecart": -139,
+   "ecart": -146,
    "points": 4,
    "estime": false,
    "sets": [
@@ -22181,7 +22225,7 @@ window.PP_DATA = {
    "adversaire": "Mignon Cyril",
    "clubAdv": "St Georges des Coteaux AS",
    "pointsAdv": 655,
-   "ecart": -89,
+   "ecart": -91.5,
    "points": -7,
    "estime": false,
    "sets": [
@@ -22215,7 +22259,7 @@ window.PP_DATA = {
    "adversaire": "Couturier Christophe",
    "clubAdv": "St Georges des Coteaux AS",
    "pointsAdv": 704.5,
-   "ecart": 64.5,
+   "ecart": 57.5,
    "points": -4,
    "estime": false,
    "sets": [
@@ -22249,7 +22293,7 @@ window.PP_DATA = {
    "adversaire": "Georget Christian",
    "clubAdv": "St Georges des Coteaux AS",
    "pointsAdv": 617,
-   "ecart": -218,
+   "ecart": -233.5,
    "points": 2,
    "estime": false,
    "sets": [
@@ -22283,7 +22327,7 @@ window.PP_DATA = {
    "adversaire": "Pereira Philippe",
    "clubAdv": "St Georges des Coteaux AS",
    "pointsAdv": 501,
-   "ecart": -153.5,
+   "ecart": -118,
    "points": -10,
    "estime": false,
    "sets": [
@@ -22321,7 +22365,7 @@ window.PP_DATA = {
    "adversaire": "Couturier Christophe",
    "clubAdv": "St Georges des Coteaux AS",
    "pointsAdv": 704.5,
-   "ecart": -39.5,
+   "ecart": -42,
    "points": -6,
    "estime": false,
    "sets": [
@@ -22351,7 +22395,7 @@ window.PP_DATA = {
    "adversaire": "Mignon Cyril",
    "clubAdv": "St Georges des Coteaux AS",
    "pointsAdv": 655,
-   "ecart": 15,
+   "ecart": 8,
    "points": 6,
    "estime": false,
    "sets": [
@@ -22385,7 +22429,7 @@ window.PP_DATA = {
    "adversaire": "Georget Christian",
    "clubAdv": "St Georges des Coteaux AS",
    "pointsAdv": 617,
-   "ecart": -37.5,
+   "ecart": -2,
    "points": -6,
    "estime": false,
    "sets": [
@@ -22423,7 +22467,7 @@ window.PP_DATA = {
    "adversaire": "Pereira Philippe",
    "clubAdv": "St Georges des Coteaux AS",
    "pointsAdv": 501,
-   "ecart": -334,
+   "ecart": -349.5,
    "points": 1,
    "estime": false,
    "sets": [
@@ -22453,7 +22497,7 @@ window.PP_DATA = {
    "adversaire": "Lopez Gabriel",
    "clubAdv": "Saintes USSTT",
    "pointsAdv": 752,
-   "ecart": -106,
+   "ecart": -135.7,
    "points": 4,
    "estime": false,
    "sets": [
@@ -22483,7 +22527,7 @@ window.PP_DATA = {
    "adversaire": "Salesse Mathieu",
    "clubAdv": "Saintes USSTT",
    "pointsAdv": 837.75,
-   "ecart": 49.8,
+   "ecart": 44.3,
    "points": 7,
    "estime": false,
    "sets": [
@@ -22513,7 +22557,7 @@ window.PP_DATA = {
    "adversaire": "Grelier Julien",
    "clubAdv": "Saintes USSTT",
    "pointsAdv": 742,
-   "ecart": -113,
+   "ecart": -123,
    "points": 4,
    "estime": false,
    "sets": [
@@ -22551,7 +22595,7 @@ window.PP_DATA = {
    "adversaire": "Laroche Laurent",
    "clubAdv": "Saintes USSTT",
    "pointsAdv": 702,
-   "ecart": -62,
+   "ecart": -74,
    "points": 5,
    "estime": false,
    "sets": [
@@ -22585,7 +22629,7 @@ window.PP_DATA = {
    "adversaire": "Lopez Gabriel",
    "clubAdv": "Saintes USSTT",
    "pointsAdv": 752,
-   "ecart": -103,
+   "ecart": -113,
    "points": -8,
    "estime": false,
    "sets": [
@@ -22619,7 +22663,7 @@ window.PP_DATA = {
    "adversaire": "Laroche Laurent",
    "clubAdv": "Saintes USSTT",
    "pointsAdv": 702,
-   "ecart": -86,
+   "ecart": -91.5,
    "points": -7,
    "estime": false,
    "sets": [
@@ -22649,7 +22693,7 @@ window.PP_DATA = {
    "adversaire": "Grelier Julien",
    "clubAdv": "Saintes USSTT",
    "pointsAdv": 742,
-   "ecart": -116,
+   "ecart": -145.7,
    "points": 4,
    "estime": false,
    "sets": [
@@ -22679,7 +22723,7 @@ window.PP_DATA = {
    "adversaire": "Salesse Mathieu",
    "clubAdv": "Saintes USSTT",
    "pointsAdv": 837.75,
-   "ecart": 73.8,
+   "ecart": 61.8,
    "points": -4,
    "estime": false,
    "sets": [
@@ -22713,7 +22757,7 @@ window.PP_DATA = {
    "adversaire": "Lopez Gabriel",
    "clubAdv": "Saintes USSTT",
    "pointsAdv": 752,
-   "ecart": -36,
+   "ecart": -41.5,
    "points": 5.5,
    "estime": false,
    "sets": [
@@ -22743,7 +22787,7 @@ window.PP_DATA = {
    "adversaire": "Laroche Laurent",
    "clubAdv": "Saintes USSTT",
    "pointsAdv": 702,
-   "ecart": -153,
+   "ecart": -163,
    "points": 3,
    "estime": false,
    "sets": [
@@ -22781,7 +22825,7 @@ window.PP_DATA = {
    "adversaire": "Salesse Mathieu",
    "clubAdv": "Saintes USSTT",
    "pointsAdv": 837.75,
-   "ecart": -20.2,
+   "ecart": -50,
    "points": 6,
    "estime": false,
    "sets": [
@@ -22815,7 +22859,7 @@ window.PP_DATA = {
    "adversaire": "Grelier Julien",
    "clubAdv": "Saintes USSTT",
    "pointsAdv": 742,
-   "ecart": -22,
+   "ecart": -34,
    "points": 6,
    "estime": false,
    "sets": [
@@ -22849,7 +22893,7 @@ window.PP_DATA = {
    "adversaire": "Moravec Mickael",
    "clubAdv": "Marans-Courcon ALTT",
    "pointsAdv": 1107.379882813,
-   "ecart": 32.9,
+   "ecart": 65.9,
    "points": -4.5,
    "estime": false,
    "sets": [
@@ -22879,7 +22923,7 @@ window.PP_DATA = {
    "adversaire": "Lacoste Aribaud Florian",
    "clubAdv": "Marans-Courcon ALTT",
    "pointsAdv": 919.5,
-   "ecart": -211.5,
+   "ecart": -225.5,
    "points": 2,
    "estime": false,
    "sets": [
@@ -22909,7 +22953,7 @@ window.PP_DATA = {
    "adversaire": "Arnaud Antony",
    "clubAdv": "Marans-Courcon ALTT",
    "pointsAdv": 785,
-   "ecart": -219.5,
+   "ecart": -235,
    "points": 2,
    "estime": false,
    "sets": [
@@ -22943,7 +22987,7 @@ window.PP_DATA = {
    "adversaire": "Jouanel Olivier",
    "clubAdv": "Marans-Courcon ALTT",
    "pointsAdv": 960.25,
-   "ecart": -372.7,
+   "ecart": -365.7,
    "points": 1,
    "estime": false,
    "sets": [
@@ -22973,7 +23017,7 @@ window.PP_DATA = {
    "adversaire": "Arnaud Antony",
    "clubAdv": "Marans-Courcon ALTT",
    "pointsAdv": 785,
-   "ecart": -289.5,
+   "ecart": -256.5,
    "points": -12.5,
    "estime": false,
    "sets": [
@@ -23007,7 +23051,7 @@ window.PP_DATA = {
    "adversaire": "Lacoste Aribaud Florian",
    "clubAdv": "Marans-Courcon ALTT",
    "pointsAdv": 919.5,
-   "ecart": -413.5,
+   "ecart": -406.5,
    "points": 0.5,
    "estime": false,
    "sets": [
@@ -23037,7 +23081,7 @@ window.PP_DATA = {
    "adversaire": "Moravec Mickael",
    "clubAdv": "Marans-Courcon ALTT",
    "pointsAdv": 1107.379882813,
-   "ecart": 102.9,
+   "ecart": 87.4,
    "points": 10,
    "estime": false,
    "sets": [
@@ -23071,7 +23115,7 @@ window.PP_DATA = {
    "adversaire": "Jouanel Olivier",
    "clubAdv": "Marans-Courcon ALTT",
    "pointsAdv": 960.25,
-   "ecart": -170.7,
+   "ecart": -184.7,
    "points": 3,
    "estime": false,
    "sets": [
@@ -23109,7 +23153,7 @@ window.PP_DATA = {
    "adversaire": "Lacoste Aribaud Florian",
    "clubAdv": "Marans-Courcon ALTT",
    "pointsAdv": 919.5,
-   "ecart": -155,
+   "ecart": -122,
    "points": 3,
    "estime": false,
    "sets": [
@@ -23147,7 +23191,7 @@ window.PP_DATA = {
    "adversaire": "Arnaud Antony",
    "clubAdv": "Marans-Courcon ALTT",
    "pointsAdv": 785,
-   "ecart": -548,
+   "ecart": -541,
    "points": 0,
    "estime": false,
    "sets": [
@@ -23177,7 +23221,7 @@ window.PP_DATA = {
    "adversaire": "Moravec Mickael",
    "clubAdv": "Marans-Courcon ALTT",
    "pointsAdv": 1107.379882813,
-   "ecart": -23.6,
+   "ecart": -37.6,
    "points": 6,
    "estime": false,
    "sets": [
@@ -23211,7 +23255,7 @@ window.PP_DATA = {
    "adversaire": "Jouanel Olivier",
    "clubAdv": "Marans-Courcon ALTT",
    "pointsAdv": 960.25,
-   "ecart": -44.2,
+   "ecart": -59.7,
    "points": 5.5,
    "estime": false,
    "sets": [
@@ -23241,7 +23285,7 @@ window.PP_DATA = {
    "adversaire": "Foucrier Eric",
    "clubAdv": "Marans-Courcon ALTT",
    "pointsAdv": 587.5,
-   "ecart": -1.2,
+   "ecart": 9.3,
    "points": -5,
    "estime": false,
    "sets": [
@@ -23265,7 +23309,7 @@ window.PP_DATA = {
    "setsScore": "1-3",
    "resultat": "D",
    "perf": false,
-   "contrePerf": true
+   "contrePerf": false
   },
   {
    "id": "14348239",
@@ -23275,7 +23319,7 @@ window.PP_DATA = {
    "adversaire": "Boiteux Eyden",
    "clubAdv": "Marans-Courcon ALTT",
    "pointsAdv": 542.5,
-   "ecart": -5.5,
+   "ecart": -46.5,
    "points": 6,
    "estime": false,
    "sets": [
@@ -23305,7 +23349,7 @@ window.PP_DATA = {
    "adversaire": "Lacoste Aribaud Andrea",
    "clubAdv": "Marans-Courcon ALTT",
    "pointsAdv": 513.5,
-   "ecart": -75,
+   "ecart": -105.5,
    "points": 5,
    "estime": false,
    "sets": [
@@ -23339,7 +23383,7 @@ window.PP_DATA = {
    "adversaire": "Bonneau Catherine",
    "clubAdv": "Marans-Courcon ALTT",
    "pointsAdv": 563.5,
-   "ecart": 63.5,
+   "ecart": 77,
    "points": -4,
    "estime": false,
    "sets": [
@@ -23369,7 +23413,7 @@ window.PP_DATA = {
    "adversaire": "Foucrier Eric",
    "clubAdv": "Marans-Courcon ALTT",
    "pointsAdv": 587.5,
-   "ecart": -1,
+   "ecart": -31.5,
    "points": -5,
    "estime": false,
    "sets": [
@@ -23407,7 +23451,7 @@ window.PP_DATA = {
    "adversaire": "Bonneau Catherine",
    "clubAdv": "Marans-Courcon ALTT",
    "pointsAdv": 563.5,
-   "ecart": 15.5,
+   "ecart": -25.5,
    "points": 6,
    "estime": false,
    "sets": [
@@ -23426,7 +23470,7 @@ window.PP_DATA = {
    ],
    "setsScore": "3-0",
    "resultat": "V",
-   "perf": true,
+   "perf": false,
    "contrePerf": false
   },
   {
@@ -23437,7 +23481,7 @@ window.PP_DATA = {
    "adversaire": "Lacoste Aribaud Andrea",
    "clubAdv": "Marans-Courcon ALTT",
    "pointsAdv": 513.5,
-   "ecart": -75.2,
+   "ecart": -64.7,
    "points": 5,
    "estime": false,
    "sets": [
@@ -23471,7 +23515,7 @@ window.PP_DATA = {
    "adversaire": "Boiteux Eyden",
    "clubAdv": "Marans-Courcon ALTT",
    "pointsAdv": 542.5,
-   "ecart": 42.5,
+   "ecart": 56,
    "points": -4.5,
    "estime": false,
    "sets": [
@@ -23501,7 +23545,7 @@ window.PP_DATA = {
    "adversaire": "Foucrier Eric",
    "clubAdv": "Marans-Courcon ALTT",
    "pointsAdv": 587.5,
-   "ecart": 39.5,
+   "ecart": -1.5,
    "points": -4.5,
    "estime": false,
    "sets": [
@@ -23525,7 +23569,7 @@ window.PP_DATA = {
    "setsScore": "1-3",
    "resultat": "D",
    "perf": false,
-   "contrePerf": false
+   "contrePerf": true
   },
   {
    "id": "14348229",
@@ -23535,7 +23579,7 @@ window.PP_DATA = {
    "adversaire": "Bonneau Catherine",
    "clubAdv": "Marans-Courcon ALTT",
    "pointsAdv": 563.5,
-   "ecart": -25,
+   "ecart": -55.5,
    "points": 5.5,
    "estime": false,
    "sets": [
@@ -23573,7 +23617,7 @@ window.PP_DATA = {
    "adversaire": "Boiteux Eyden",
    "clubAdv": "Marans-Courcon ALTT",
    "pointsAdv": 542.5,
-   "ecart": -46.2,
+   "ecart": -35.7,
    "points": -6,
    "estime": false,
    "sets": [
@@ -23611,7 +23655,7 @@ window.PP_DATA = {
    "adversaire": "Lacoste Aribaud Andrea",
    "clubAdv": "Marans-Courcon ALTT",
    "pointsAdv": 513.5,
-   "ecart": 13.5,
+   "ecart": 27,
    "points": -5,
    "estime": false,
    "sets": [
@@ -23641,7 +23685,7 @@ window.PP_DATA = {
    "adversaire": "Arnaud Romaric",
    "clubAdv": "T.T. Echillais",
    "pointsAdv": 667.875,
-   "ecart": -187.1,
+   "ecart": -197.1,
    "points": 3,
    "estime": false,
    "sets": [
@@ -23675,7 +23719,7 @@ window.PP_DATA = {
    "adversaire": "Rivaud Christian",
    "clubAdv": "T.T. Echillais",
    "pointsAdv": 583.5,
-   "ecart": -294.5,
+   "ecart": -277.5,
    "points": 2,
    "estime": false,
    "sets": [
@@ -23705,7 +23749,7 @@ window.PP_DATA = {
    "adversaire": "Polvent Claude",
    "clubAdv": "T.T. Echillais",
    "pointsAdv": 788,
-   "ecart": 11.3,
+   "ecart": -40,
    "points": 6,
    "estime": false,
    "sets": [
@@ -23724,7 +23768,7 @@ window.PP_DATA = {
    ],
    "setsScore": "3-0",
    "resultat": "V",
-   "perf": true,
+   "perf": false,
    "contrePerf": false
   },
   {
@@ -23735,7 +23779,7 @@ window.PP_DATA = {
    "adversaire": "Dromer Rémy",
    "clubAdv": "T.T. Echillais",
    "pointsAdv": 874,
-   "ecart": 48.3,
+   "ecart": 31.3,
    "points": -4.5,
    "estime": false,
    "sets": [
@@ -23769,7 +23813,7 @@ window.PP_DATA = {
    "adversaire": "Polvent Claude",
    "clubAdv": "T.T. Echillais",
    "pointsAdv": 788,
-   "ecart": -67,
+   "ecart": -77,
    "points": 5,
    "estime": false,
    "sets": [
@@ -23799,7 +23843,7 @@ window.PP_DATA = {
    "adversaire": "Rivaud Christian",
    "clubAdv": "T.T. Echillais",
    "pointsAdv": 583.5,
-   "ecart": -242.2,
+   "ecart": -259.2,
    "points": 2,
    "estime": false,
    "sets": [
@@ -23829,7 +23873,7 @@ window.PP_DATA = {
    "adversaire": "Arnaud Romaric",
    "clubAdv": "T.T. Echillais",
    "pointsAdv": 667.875,
-   "ecart": -108.9,
+   "ecart": -160.1,
    "points": 4,
    "estime": false,
    "sets": [
@@ -23863,7 +23907,7 @@ window.PP_DATA = {
    "adversaire": "Dromer Rémy",
    "clubAdv": "T.T. Echillais",
    "pointsAdv": 874,
-   "ecart": -4,
+   "ecart": 13,
    "points": -5,
    "estime": false,
    "sets": [
@@ -23887,7 +23931,7 @@ window.PP_DATA = {
    "setsScore": "1-3",
    "resultat": "D",
    "perf": false,
-   "contrePerf": true
+   "contrePerf": false
   },
   {
    "id": "14345812",
@@ -23897,7 +23941,7 @@ window.PP_DATA = {
    "adversaire": "Rivaud Christian",
    "clubAdv": "T.T. Echillais",
    "pointsAdv": 583.5,
-   "ecart": -271.5,
+   "ecart": -281.5,
    "points": 2,
    "estime": false,
    "sets": [
@@ -23935,7 +23979,7 @@ window.PP_DATA = {
    "adversaire": "Polvent Claude",
    "clubAdv": "T.T. Echillais",
    "pointsAdv": 788,
-   "ecart": -37.7,
+   "ecart": -54.7,
    "points": 5.5,
    "estime": false,
    "sets": [
@@ -23969,7 +24013,7 @@ window.PP_DATA = {
    "adversaire": "Arnaud Romaric",
    "clubAdv": "T.T. Echillais",
    "pointsAdv": 667.875,
-   "ecart": -210.1,
+   "ecart": -193.1,
    "points": 2,
    "estime": false,
    "sets": [
@@ -24003,7 +24047,7 @@ window.PP_DATA = {
    "adversaire": "Dromer Rémy",
    "clubAdv": "T.T. Echillais",
    "pointsAdv": 874,
-   "ecart": 97.3,
+   "ecart": 46,
    "points": 8,
    "estime": false,
    "sets": [
@@ -24037,7 +24081,7 @@ window.PP_DATA = {
    "adversaire": "De Vendeuil Remi",
    "clubAdv": "Poitiers TTACC 86",
    "pointsAdv": 1118,
-   "ecart": -84.5,
+   "ecart": -86.5,
    "points": -7,
    "estime": false,
    "sets": [
@@ -24075,7 +24119,7 @@ window.PP_DATA = {
    "adversaire": "Bellanger Elliot",
    "clubAdv": "Poitiers TTACC 86",
    "pointsAdv": 1009.879882813,
-   "ecart": -324.6,
+   "ecart": -335.9,
    "points": 1,
    "estime": false,
    "sets": [
@@ -24105,7 +24149,7 @@ window.PP_DATA = {
    "adversaire": "Gougis Frederique",
    "clubAdv": "Poitiers TTACC 86",
    "pointsAdv": 1236.129882813,
-   "ecart": -242.4,
+   "ecart": -248.4,
    "points": 2,
    "estime": false,
    "sets": [
@@ -24143,7 +24187,7 @@ window.PP_DATA = {
    "adversaire": "Brossard Yohann",
    "clubAdv": "Poitiers TTACC 86",
    "pointsAdv": 1298.5,
-   "ecart": -52.5,
+   "ecart": -45,
    "points": 5,
    "estime": false,
    "sets": [
@@ -24181,7 +24225,7 @@ window.PP_DATA = {
    "adversaire": "De Vendeuil Remi",
    "clubAdv": "Poitiers TTACC 86",
    "pointsAdv": 1118,
-   "ecart": -360.5,
+   "ecart": -366.5,
    "points": 1,
    "estime": false,
    "sets": [
@@ -24211,7 +24255,7 @@ window.PP_DATA = {
    "adversaire": "Brossard Yohann",
    "clubAdv": "Poitiers TTACC 86",
    "pointsAdv": 1298.5,
-   "ecart": -36,
+   "ecart": -47.2,
    "points": 5.5,
    "estime": false,
    "sets": [
@@ -24241,7 +24285,7 @@ window.PP_DATA = {
    "adversaire": "Gougis Frederique",
    "clubAdv": "Poitiers TTACC 86",
    "pointsAdv": 1236.129882813,
-   "ecart": 33.6,
+   "ecart": 31.6,
    "points": 7,
    "estime": false,
    "sets": [
@@ -24279,7 +24323,7 @@ window.PP_DATA = {
    "adversaire": "Bellanger Elliot",
    "clubAdv": "Poitiers TTACC 86",
    "pointsAdv": 1009.879882813,
-   "ecart": -341.1,
+   "ecart": -333.6,
    "points": 1,
    "estime": false,
    "sets": [
@@ -24313,7 +24357,7 @@ window.PP_DATA = {
    "adversaire": "De Vendeuil Remi",
    "clubAdv": "Poitiers TTACC 86",
    "pointsAdv": 1118,
-   "ecart": -216.5,
+   "ecart": -227.7,
    "points": 2,
    "estime": false,
    "sets": [
@@ -24347,7 +24391,7 @@ window.PP_DATA = {
    "adversaire": "Brossard Yohann",
    "clubAdv": "Poitiers TTACC 86",
    "pointsAdv": 1298.5,
-   "ecart": -180,
+   "ecart": -186,
    "points": 3,
    "estime": false,
    "sets": [
@@ -24377,7 +24421,7 @@ window.PP_DATA = {
    "adversaire": "Bellanger Elliot",
    "clubAdv": "Poitiers TTACC 86",
    "pointsAdv": 1009.879882813,
-   "ecart": -192.6,
+   "ecart": -194.6,
    "points": 3,
    "estime": false,
    "sets": [
@@ -24411,7 +24455,7 @@ window.PP_DATA = {
    "adversaire": "Gougis Frederique",
    "clubAdv": "Poitiers TTACC 86",
    "pointsAdv": 1236.129882813,
-   "ecart": -114.9,
+   "ecart": -107.4,
    "points": 4,
    "estime": false,
    "sets": [
@@ -24445,7 +24489,7 @@ window.PP_DATA = {
    "adversaire": "Fafet Florentin",
    "clubAdv": "FOURMIES PPC",
    "pointsAdv": 805.375,
-   "ecart": 208.4,
+   "ecart": 155.9,
    "points": -0.75,
    "estime": false,
    "sets": null,
@@ -24462,7 +24506,7 @@ window.PP_DATA = {
    "adversaire": "Herve Sebastien",
    "clubAdv": "SAINS RICHAUMONT TT",
    "pointsAdv": 677.625,
-   "ecart": 80.6,
+   "ecart": 28.1,
    "points": 9.75,
    "estime": false,
    "sets": null,
@@ -24479,14 +24523,14 @@ window.PP_DATA = {
    "adversaire": "Hontang Benoit",
    "clubAdv": "Les Loups de DAMVILLERS ASTT",
    "pointsAdv": 640.25,
-   "ecart": 43.3,
+   "ecart": -9.2,
    "points": -3.75,
    "estime": false,
    "sets": null,
    "setsScore": null,
    "resultat": "D",
    "perf": false,
-   "contrePerf": false
+   "contrePerf": true
   },
   {
    "id": "14258098",
@@ -24496,7 +24540,7 @@ window.PP_DATA = {
    "adversaire": "Lefebvre Matthieu",
    "clubAdv": "SAINS RICHAUMONT TT",
    "pointsAdv": 695.125,
-   "ecart": 98.1,
+   "ecart": 45.6,
    "points": 12.75,
    "estime": false,
    "sets": null,
@@ -24513,14 +24557,14 @@ window.PP_DATA = {
    "adversaire": "Hontang Benoit",
    "clubAdv": "Les Loups de DAMVILLERS ASTT",
    "pointsAdv": 640.25,
-   "ecart": 43.3,
+   "ecart": -9.2,
    "points": -3.75,
    "estime": false,
    "sets": null,
    "setsScore": null,
    "resultat": "D",
    "perf": false,
-   "contrePerf": false
+   "contrePerf": true
   },
   {
    "id": "14258066",
@@ -24530,13 +24574,13 @@ window.PP_DATA = {
    "adversaire": "Cienki Fostier Nathalie",
    "clubAdv": "LES MAZURES TT",
    "pointsAdv": 635,
-   "ecart": 38,
+   "ecart": -14.5,
    "points": 7.5,
    "estime": false,
    "sets": null,
    "setsScore": null,
    "resultat": "V",
-   "perf": true,
+   "perf": false,
    "contrePerf": false
   },
   {
@@ -24547,7 +24591,7 @@ window.PP_DATA = {
    "adversaire": "Batiste Quentin",
    "clubAdv": "PING SAINT MICHEL SUR ORGE",
    "pointsAdv": 761.75,
-   "ecart": 164.8,
+   "ecart": 112.3,
    "points": -2.25,
    "estime": false,
    "sets": null,
@@ -24564,7 +24608,7 @@ window.PP_DATA = {
    "adversaire": "Michelet Guy",
    "clubAdv": "Fouras CP",
    "pointsAdv": 760.5,
-   "ecart": 212.5,
+   "ecart": 171.5,
    "points": -1,
    "estime": false,
    "sets": [
@@ -24598,7 +24642,7 @@ window.PP_DATA = {
    "adversaire": "Melle Fredy",
    "clubAdv": "Fouras CP",
    "pointsAdv": 511.5,
-   "ecart": -77.2,
+   "ecart": -66.7,
    "points": -8,
    "estime": false,
    "sets": [
@@ -24636,7 +24680,7 @@ window.PP_DATA = {
    "adversaire": "Carnelutti Samuel",
    "clubAdv": "Fouras CP",
    "pointsAdv": 498,
-   "ecart": -90.5,
+   "ecart": -121,
    "points": 5.5,
    "estime": false,
    "sets": [
@@ -24666,7 +24710,7 @@ window.PP_DATA = {
    "adversaire": "Miasko Mercier Gautier",
    "clubAdv": "Fouras CP",
    "pointsAdv": 666.625,
-   "ecart": 86.6,
+   "ecart": 76.6,
    "points": 10,
    "estime": false,
    "sets": [
@@ -24704,7 +24748,7 @@ window.PP_DATA = {
    "adversaire": "Michelet Guy",
    "clubAdv": "Fouras CP",
    "pointsAdv": 760.5,
-   "ecart": 172,
+   "ecart": 141.5,
    "points": 17,
    "estime": false,
    "sets": [
@@ -24734,7 +24778,7 @@ window.PP_DATA = {
    "adversaire": "Miasko Mercier Gautier",
    "clubAdv": "Fouras CP",
    "pointsAdv": 666.625,
-   "ecart": 77.9,
+   "ecart": 88.4,
    "points": -4,
    "estime": false,
    "sets": [
@@ -24772,7 +24816,7 @@ window.PP_DATA = {
    "adversaire": "Carnelutti Samuel",
    "clubAdv": "Fouras CP",
    "pointsAdv": 498,
-   "ecart": -50,
+   "ecart": -91,
    "points": 6,
    "estime": false,
    "sets": [
@@ -24802,7 +24846,7 @@ window.PP_DATA = {
    "adversaire": "Melle Fredy",
    "clubAdv": "Fouras CP",
    "pointsAdv": 511.5,
-   "ecart": -68.5,
+   "ecart": -78.5,
    "points": 5.5,
    "estime": false,
    "sets": [
@@ -24840,7 +24884,7 @@ window.PP_DATA = {
    "adversaire": "Michelet Guy",
    "clubAdv": "Fouras CP",
    "pointsAdv": 760.5,
-   "ecart": 171.8,
+   "ecart": 182.3,
    "points": -2,
    "estime": false,
    "sets": [
@@ -24874,7 +24918,7 @@ window.PP_DATA = {
    "adversaire": "Miasko Mercier Gautier",
    "clubAdv": "Fouras CP",
    "pointsAdv": 666.625,
-   "ecart": 78.1,
+   "ecart": 47.6,
    "points": 13,
    "estime": false,
    "sets": [
@@ -24904,7 +24948,7 @@ window.PP_DATA = {
    "adversaire": "Melle Fredy",
    "clubAdv": "Fouras CP",
    "pointsAdv": 511.5,
-   "ecart": -36.5,
+   "ecart": -77.5,
    "points": -5,
    "estime": false,
    "sets": [
@@ -24934,7 +24978,7 @@ window.PP_DATA = {
    "adversaire": "Carnelutti Samuel",
    "clubAdv": "Fouras CP",
    "pointsAdv": 498,
-   "ecart": -82,
+   "ecart": -92,
    "points": 5,
    "estime": false,
    "sets": [
@@ -24964,7 +25008,7 @@ window.PP_DATA = {
    "adversaire": "Marcq Didier",
    "clubAdv": "Atlantique Tennis de Table 17",
    "pointsAdv": 645,
-   "ecart": -9.5,
+   "ecart": 26,
    "points": -6,
    "estime": false,
    "sets": [
@@ -24988,7 +25032,7 @@ window.PP_DATA = {
    "setsScore": "1-3",
    "resultat": "D",
    "perf": false,
-   "contrePerf": true
+   "contrePerf": false
   },
   {
    "id": "14163915",
@@ -24998,7 +25042,7 @@ window.PP_DATA = {
    "adversaire": "Corgnac Julien",
    "clubAdv": "Atlantique Tennis de Table 17",
    "pointsAdv": 777,
-   "ecart": 33,
+   "ecart": 30.5,
    "points": 6,
    "estime": false,
    "sets": [
@@ -25036,7 +25080,7 @@ window.PP_DATA = {
    "adversaire": "Guiot Célestin",
    "clubAdv": "Atlantique Tennis de Table 17",
    "pointsAdv": 714,
-   "ecart": -121,
+   "ecart": -136.5,
    "points": -10,
    "estime": false,
    "sets": [
@@ -25070,7 +25114,7 @@ window.PP_DATA = {
    "adversaire": "Micheaud Christian",
    "clubAdv": "Atlantique Tennis de Table 17",
    "pointsAdv": 640,
-   "ecart": 26.5,
+   "ecart": 10,
    "points": 6,
    "estime": false,
    "sets": [
@@ -25108,7 +25152,7 @@ window.PP_DATA = {
    "adversaire": "Marcq Didier",
    "clubAdv": "Atlantique Tennis de Table 17",
    "pointsAdv": 645,
-   "ecart": -190,
+   "ecart": -205.5,
    "points": 2,
    "estime": false,
    "sets": [
@@ -25146,7 +25190,7 @@ window.PP_DATA = {
    "adversaire": "Micheaud Christian",
    "clubAdv": "Atlantique Tennis de Table 17",
    "pointsAdv": 640,
-   "ecart": -104,
+   "ecart": -106.5,
    "points": -8,
    "estime": false,
    "sets": [
@@ -25180,7 +25224,7 @@ window.PP_DATA = {
    "adversaire": "Guiot Célestin",
    "clubAdv": "Atlantique Tennis de Table 17",
    "pointsAdv": 714,
-   "ecart": 59.5,
+   "ecart": 95,
    "points": -5,
    "estime": false,
    "sets": [
@@ -25218,7 +25262,7 @@ window.PP_DATA = {
    "adversaire": "Corgnac Julien",
    "clubAdv": "Atlantique Tennis de Table 17",
    "pointsAdv": 777,
-   "ecart": 163.5,
+   "ecart": 147,
    "points": -2,
    "estime": false,
    "sets": [
@@ -25256,7 +25300,7 @@ window.PP_DATA = {
    "adversaire": "Marcq Didier",
    "clubAdv": "Atlantique Tennis de Table 17",
    "pointsAdv": 645,
-   "ecart": -99,
+   "ecart": -101.5,
    "points": -8,
    "estime": false,
    "sets": [
@@ -25286,7 +25330,7 @@ window.PP_DATA = {
    "adversaire": "Micheaud Christian",
    "clubAdv": "Atlantique Tennis de Table 17",
    "pointsAdv": 640,
-   "ecart": -195,
+   "ecart": -210.5,
    "points": 2,
    "estime": false,
    "sets": [
@@ -25324,7 +25368,7 @@ window.PP_DATA = {
    "adversaire": "Corgnac Julien",
    "clubAdv": "Atlantique Tennis de Table 17",
    "pointsAdv": 777,
-   "ecart": 122.5,
+   "ecart": 158,
    "points": -3,
    "estime": false,
    "sets": [
@@ -25354,7 +25398,7 @@ window.PP_DATA = {
    "adversaire": "Guiot Célestin",
    "clubAdv": "Atlantique Tennis de Table 17",
    "pointsAdv": 714,
-   "ecart": 100.5,
+   "ecart": 84,
    "points": -4,
    "estime": false,
    "sets": [
@@ -25392,7 +25436,7 @@ window.PP_DATA = {
    "adversaire": "Fettu Patrick",
    "clubAdv": "Atlantique Tennis de Table 17",
    "pointsAdv": 709,
-   "ecart": -169,
+   "ecart": -152,
    "points": 4,
    "estime": false,
    "sets": [
@@ -25422,7 +25466,7 @@ window.PP_DATA = {
    "adversaire": "Stouvenot Bruno",
    "clubAdv": "Atlantique Tennis de Table 17",
    "pointsAdv": 643.5,
-   "ecart": -133.2,
+   "ecart": -184.5,
    "points": 5,
    "estime": false,
    "sets": [
@@ -25452,7 +25496,7 @@ window.PP_DATA = {
    "adversaire": "Ternoir Christian",
    "clubAdv": "Atlantique Tennis de Table 17",
    "pointsAdv": 772.5,
-   "ecart": -82.5,
+   "ecart": -92.5,
    "points": 5,
    "estime": false,
    "sets": [
@@ -25486,7 +25530,7 @@ window.PP_DATA = {
    "adversaire": "Leblond Mathilde",
    "clubAdv": "Atlantique Tennis de Table 17",
    "pointsAdv": 629,
-   "ecart": -157,
+   "ecart": -160,
    "points": 4,
    "estime": false,
    "sets": [
@@ -25516,7 +25560,7 @@ window.PP_DATA = {
    "adversaire": "Ternoir Christian",
    "clubAdv": "Atlantique Tennis de Table 17",
    "pointsAdv": 772.5,
-   "ecart": -105.5,
+   "ecart": -88.5,
    "points": 5,
    "estime": false,
    "sets": [
@@ -25546,7 +25590,7 @@ window.PP_DATA = {
    "adversaire": "Stouvenot Bruno",
    "clubAdv": "Atlantique Tennis de Table 17",
    "pointsAdv": 643.5,
-   "ecart": -142.5,
+   "ecart": -145.5,
    "points": 5,
    "estime": false,
    "sets": [
@@ -25576,7 +25620,7 @@ window.PP_DATA = {
    "adversaire": "Fettu Patrick",
    "clubAdv": "Atlantique Tennis de Table 17",
    "pointsAdv": 709,
-   "ecart": -146,
+   "ecart": -156,
    "points": 4,
    "estime": false,
    "sets": [
@@ -25606,7 +25650,7 @@ window.PP_DATA = {
    "adversaire": "Leblond Mathilde",
    "clubAdv": "Atlantique Tennis de Table 17",
    "pointsAdv": 629,
-   "ecart": -147.7,
+   "ecart": -199,
    "points": -8,
    "estime": false,
    "sets": [
@@ -25640,7 +25684,7 @@ window.PP_DATA = {
    "adversaire": "Stouvenot Bruno",
    "clubAdv": "Atlantique Tennis de Table 17",
    "pointsAdv": 643.5,
-   "ecart": -234.5,
+   "ecart": -217.5,
    "points": 3,
    "estime": false,
    "sets": [
@@ -25670,7 +25714,7 @@ window.PP_DATA = {
    "adversaire": "Ternoir Christian",
    "clubAdv": "Atlantique Tennis de Table 17",
    "pointsAdv": 772.5,
-   "ecart": -13.5,
+   "ecart": -16.5,
    "points": 7,
    "estime": false,
    "sets": [
@@ -25704,7 +25748,7 @@ window.PP_DATA = {
    "adversaire": "Fettu Patrick",
    "clubAdv": "Atlantique Tennis de Table 17",
    "pointsAdv": 709,
-   "ecart": -67.7,
+   "ecart": -119,
    "points": 6,
    "estime": false,
    "sets": [
@@ -25738,7 +25782,7 @@ window.PP_DATA = {
    "adversaire": "Leblond Mathilde",
    "clubAdv": "Atlantique Tennis de Table 17",
    "pointsAdv": 629,
-   "ecart": -226,
+   "ecart": -236,
    "points": 2,
    "estime": false,
    "sets": [
@@ -25768,7 +25812,7 @@ window.PP_DATA = {
    "adversaire": "Courson Alain",
    "clubAdv": "Aigrefeuille CP",
    "pointsAdv": 756,
-   "ecart": -248,
+   "ecart": -262.7,
    "points": 2,
    "estime": false,
    "sets": [
@@ -25798,7 +25842,7 @@ window.PP_DATA = {
    "adversaire": "Maupu Mathis",
    "clubAdv": "Aigrefeuille CP",
    "pointsAdv": 559.25,
-   "ecart": -571.7,
+   "ecart": -585.7,
    "points": 0,
    "estime": false,
    "sets": [
@@ -25828,7 +25872,7 @@ window.PP_DATA = {
    "adversaire": "Alenda Jerome",
    "clubAdv": "Aigrefeuille CP",
    "pointsAdv": 995,
-   "ecart": -154,
+   "ecart": -192.7,
    "points": 5,
    "estime": false,
    "sets": [
@@ -25858,7 +25902,7 @@ window.PP_DATA = {
    "adversaire": "Gauzy Valentin",
    "clubAdv": "Aigrefeuille CP",
    "pointsAdv": 1200,
-   "ecart": 195.5,
+   "ecart": 180,
    "points": -2,
    "estime": false,
    "sets": [
@@ -25888,7 +25932,7 @@ window.PP_DATA = {
    "adversaire": "Alenda Jerome",
    "clubAdv": "Aigrefeuille CP",
    "pointsAdv": 995,
-   "ecart": -9,
+   "ecart": -23.7,
    "points": 6,
    "estime": false,
    "sets": [
@@ -25922,7 +25966,7 @@ window.PP_DATA = {
    "adversaire": "Maupu Mathis",
    "clubAdv": "Aigrefeuille CP",
    "pointsAdv": 559.25,
-   "ecart": -445.2,
+   "ecart": -460.7,
    "points": 0.5,
    "estime": false,
    "sets": [
@@ -25952,7 +25996,7 @@ window.PP_DATA = {
    "adversaire": "Courson Alain",
    "clubAdv": "Aigrefeuille CP",
    "pointsAdv": 756,
-   "ecart": -393,
+   "ecart": -431.7,
    "points": 1,
    "estime": false,
    "sets": [
@@ -25982,7 +26026,7 @@ window.PP_DATA = {
    "adversaire": "Gauzy Valentin",
    "clubAdv": "Aigrefeuille CP",
    "pointsAdv": 1200,
-   "ecart": 69,
+   "ecart": 55,
    "points": -4,
    "estime": false,
    "sets": [
@@ -26012,7 +26056,7 @@ window.PP_DATA = {
    "adversaire": "Maupu Mathis",
    "clubAdv": "Aigrefeuille CP",
    "pointsAdv": 559.25,
-   "ecart": -444.7,
+   "ecart": -459.5,
    "points": 0.5,
    "estime": false,
    "sets": [
@@ -26042,7 +26086,7 @@ window.PP_DATA = {
    "adversaire": "Alenda Jerome",
    "clubAdv": "Aigrefeuille CP",
    "pointsAdv": 995,
-   "ecart": -9.5,
+   "ecart": -25,
    "points": -5,
    "estime": false,
    "sets": [
@@ -26076,7 +26120,7 @@ window.PP_DATA = {
    "adversaire": "Courson Alain",
    "clubAdv": "Aigrefeuille CP",
    "pointsAdv": 756,
-   "ecart": -375,
+   "ecart": -389,
    "points": 1,
    "estime": false,
    "sets": [
@@ -26106,7 +26150,7 @@ window.PP_DATA = {
    "adversaire": "Gauzy Valentin",
    "clubAdv": "Aigrefeuille CP",
    "pointsAdv": 1200,
-   "ecart": 51,
+   "ecart": 12.3,
    "points": -3,
    "estime": false,
    "sets": [
@@ -26140,7 +26184,7 @@ window.PP_DATA = {
    "adversaire": "Chat Bernard",
    "clubAdv": "Fouras CP",
    "pointsAdv": 529,
-   "ecart": -81.2,
+   "ecart": -103.7,
    "points": 6,
    "estime": false,
    "sets": [
@@ -26170,7 +26214,7 @@ window.PP_DATA = {
    "adversaire": "Sauvage François",
    "clubAdv": "Fouras CP",
    "pointsAdv": 546.5,
-   "ecart": 60,
+   "ecart": 60.5,
    "points": -4.5,
    "estime": false,
    "sets": [
@@ -26208,7 +26252,7 @@ window.PP_DATA = {
    "adversaire": "Cote Benoit",
    "clubAdv": "Fouras CP",
    "pointsAdv": 487,
-   "ecart": -114,
+   "ecart": -147.2,
    "points": 5,
    "estime": false,
    "sets": [
@@ -26246,7 +26290,7 @@ window.PP_DATA = {
    "adversaire": "Bleusez Bertrand",
    "clubAdv": "Fouras CP",
    "pointsAdv": 528,
-   "ecart": -69,
+   "ecart": -121.5,
    "points": 7,
    "estime": false,
    "sets": [
@@ -26276,7 +26320,7 @@ window.PP_DATA = {
    "adversaire": "Cote Benoit",
    "clubAdv": "Fouras CP",
    "pointsAdv": 487,
-   "ecart": -123.2,
+   "ecart": -145.7,
    "points": 5,
    "estime": false,
    "sets": [
@@ -26306,7 +26350,7 @@ window.PP_DATA = {
    "adversaire": "Sauvage François",
    "clubAdv": "Fouras CP",
    "pointsAdv": 546.5,
-   "ecart": -50.5,
+   "ecart": -103,
    "points": 7,
    "estime": false,
    "sets": [
@@ -26336,7 +26380,7 @@ window.PP_DATA = {
    "adversaire": "Chat Bernard",
    "clubAdv": "Fouras CP",
    "pointsAdv": 529,
-   "ecart": -72,
+   "ecart": -105.2,
    "points": 5.5,
    "estime": false,
    "sets": [
@@ -26374,7 +26418,7 @@ window.PP_DATA = {
    "adversaire": "Bleusez Bertrand",
    "clubAdv": "Fouras CP",
    "pointsAdv": 528,
-   "ecart": 41.5,
+   "ecart": 42,
    "points": -4.5,
    "estime": false,
    "sets": [
@@ -26404,7 +26448,7 @@ window.PP_DATA = {
    "adversaire": "Sauvage François",
    "clubAdv": "Fouras CP",
    "pointsAdv": 546.5,
-   "ecart": -63.7,
+   "ecart": -86.2,
    "points": -5,
    "estime": false,
    "sets": [
@@ -26442,7 +26486,7 @@ window.PP_DATA = {
    "adversaire": "Cote Benoit",
    "clubAdv": "Fouras CP",
    "pointsAdv": 487,
-   "ecart": -110,
+   "ecart": -162.5,
    "points": 6,
    "estime": false,
    "sets": [
@@ -26472,7 +26516,7 @@ window.PP_DATA = {
    "adversaire": "Chat Bernard",
    "clubAdv": "Fouras CP",
    "pointsAdv": 529,
-   "ecart": 42.5,
+   "ecart": 43,
    "points": -4.5,
    "estime": false,
    "sets": [
@@ -26502,7 +26546,7 @@ window.PP_DATA = {
    "adversaire": "Bleusez Bertrand",
    "clubAdv": "Fouras CP",
    "pointsAdv": 528,
-   "ecart": -73,
+   "ecart": -106.2,
    "points": 5.5,
    "estime": false,
    "sets": [
@@ -26536,7 +26580,7 @@ window.PP_DATA = {
    "adversaire": "Margat Patricia",
    "clubAdv": "Fouras CP",
    "pointsAdv": 749.5,
-   "ecart": -105.5,
+   "ecart": -115.5,
    "points": 5,
    "estime": false,
    "sets": [
@@ -26574,7 +26618,7 @@ window.PP_DATA = {
    "adversaire": "Parenteau Dominique",
    "clubAdv": "Fouras CP",
    "pointsAdv": 747,
-   "ecart": -41,
+   "ecart": -46.5,
    "points": 5.5,
    "estime": false,
    "sets": [
@@ -26604,7 +26648,7 @@ window.PP_DATA = {
    "adversaire": "Hillairet Eric",
    "clubAdv": "Fouras CP",
    "pointsAdv": 897.5,
-   "ecart": 180,
+   "ecart": 182.5,
    "points": -2,
    "estime": false,
    "sets": [
@@ -26668,7 +26712,7 @@ window.PP_DATA = {
    "adversaire": "Margat Patricia",
    "clubAdv": "Fouras CP",
    "pointsAdv": 749.5,
-   "ecart": 32,
+   "ecart": 34.5,
    "points": -5,
    "estime": false,
    "sets": [
@@ -26706,7 +26750,7 @@ window.PP_DATA = {
    "adversaire": "Alexandre Dominique",
    "clubAdv": "Fouras CP",
    "pointsAdv": 671,
-   "ecart": -117,
+   "ecart": -122.5,
    "points": 5,
    "estime": false,
    "sets": [
@@ -26736,7 +26780,7 @@ window.PP_DATA = {
    "adversaire": "Hillairet Eric",
    "clubAdv": "Fouras CP",
    "pointsAdv": 897.5,
-   "ecart": 42.5,
+   "ecart": 32.5,
    "points": -4.5,
    "estime": false,
    "sets": [
@@ -26796,7 +26840,7 @@ window.PP_DATA = {
    "adversaire": "Margat Patricia",
    "clubAdv": "Fouras CP",
    "pointsAdv": 749.5,
-   "ecart": -38.5,
+   "ecart": -44,
    "points": -6,
    "estime": false,
    "sets": [
@@ -26834,7 +26878,7 @@ window.PP_DATA = {
    "adversaire": "Alexandre Dominique",
    "clubAdv": "Fouras CP",
    "pointsAdv": 671,
-   "ecart": -46.5,
+   "ecart": -44,
    "points": 5.5,
    "estime": false,
    "sets": [
@@ -26872,7 +26916,7 @@ window.PP_DATA = {
    "adversaire": "Parenteau Dominique",
    "clubAdv": "Fouras CP",
    "pointsAdv": 747,
-   "ecart": -108,
+   "ecart": -118,
    "points": 5,
    "estime": false,
    "sets": [
@@ -26936,7 +26980,7 @@ window.PP_DATA = {
    "adversaire": "Torres Bruno",
    "clubAdv": "Angoulins TT",
    "pointsAdv": 746,
-   "ecart": 72.5,
+   "ecart": 22.8,
    "points": -4,
    "estime": false,
    "sets": [
@@ -26966,7 +27010,7 @@ window.PP_DATA = {
    "adversaire": "Levert Marc",
    "clubAdv": "Angoulins TT",
    "pointsAdv": 524.5,
-   "ecart": 16,
+   "ecart": 22,
    "points": 7,
    "estime": false,
    "sets": [
@@ -27004,7 +27048,7 @@ window.PP_DATA = {
    "adversaire": "Brunet Gerard",
    "clubAdv": "Angoulins TT",
    "pointsAdv": 483,
-   "ecart": -130.5,
+   "ecart": -134.5,
    "points": 5,
    "estime": false,
    "sets": [
@@ -27042,7 +27086,7 @@ window.PP_DATA = {
    "adversaire": "Savidan Christian",
    "clubAdv": "Angoulins TT",
    "pointsAdv": 561,
-   "ecart": -65.2,
+   "ecart": -88,
    "points": 5,
    "estime": false,
    "sets": [
@@ -27076,7 +27120,7 @@ window.PP_DATA = {
    "adversaire": "Brunet Gerard",
    "clubAdv": "Angoulins TT",
    "pointsAdv": 483,
-   "ecart": -190.5,
+   "ecart": -240.2,
    "points": 3,
    "estime": false,
    "sets": [
@@ -27106,7 +27150,7 @@ window.PP_DATA = {
    "adversaire": "Levert Marc",
    "clubAdv": "Angoulins TT",
    "pointsAdv": 524.5,
-   "ecart": -101.7,
+   "ecart": -124.5,
    "points": 5,
    "estime": false,
    "sets": [
@@ -27140,7 +27184,7 @@ window.PP_DATA = {
    "adversaire": "Torres Bruno",
    "clubAdv": "Angoulins TT",
    "pointsAdv": 746,
-   "ecart": 132.5,
+   "ecart": 128.5,
    "points": -3,
    "estime": false,
    "sets": [
@@ -27174,7 +27218,7 @@ window.PP_DATA = {
    "adversaire": "Savidan Christian",
    "clubAdv": "Angoulins TT",
    "pointsAdv": 561,
-   "ecart": 52.5,
+   "ecart": 58.5,
    "points": -4,
    "estime": false,
    "sets": [
@@ -27204,7 +27248,7 @@ window.PP_DATA = {
    "adversaire": "Levert Marc",
    "clubAdv": "Angoulins TT",
    "pointsAdv": 524.5,
-   "ecart": -149,
+   "ecart": -198.7,
    "points": 4,
    "estime": false,
    "sets": [
@@ -27234,7 +27278,7 @@ window.PP_DATA = {
    "adversaire": "Brunet Gerard",
    "clubAdv": "Angoulins TT",
    "pointsAdv": 483,
-   "ecart": -143.2,
+   "ecart": -166,
    "points": 4,
    "estime": false,
    "sets": [
@@ -27264,7 +27308,7 @@ window.PP_DATA = {
    "adversaire": "Torres Bruno",
    "clubAdv": "Angoulins TT",
    "pointsAdv": 746,
-   "ecart": 237.5,
+   "ecart": 243.5,
    "points": -1,
    "estime": false,
    "sets": [
@@ -27294,7 +27338,7 @@ window.PP_DATA = {
    "adversaire": "Savidan Christian",
    "clubAdv": "Angoulins TT",
    "pointsAdv": 561,
-   "ecart": -52.5,
+   "ecart": -56.5,
    "points": 5.5,
    "estime": false,
    "sets": [
@@ -27328,7 +27372,7 @@ window.PP_DATA = {
    "adversaire": "Bertal Emmanuel",
    "clubAdv": "Surgeres ACP",
    "pointsAdv": 1104,
-   "ecart": 205.3,
+   "ecart": 152.8,
    "points": -1,
    "estime": false,
    "sets": [
@@ -27362,7 +27406,7 @@ window.PP_DATA = {
    "adversaire": "Azais Marc-Alexis",
    "clubAdv": "Surgeres ACP",
    "pointsAdv": 1008,
-   "ecart": 97.3,
+   "ecart": 104.8,
    "points": -4,
    "estime": false,
    "sets": [
@@ -27396,7 +27440,7 @@ window.PP_DATA = {
    "adversaire": "Guillon Sébastien",
    "clubAdv": "Surgeres ACP",
    "pointsAdv": 1025.5,
-   "ecart": -67.7,
+   "ecart": -34.2,
    "points": -7,
    "estime": false,
    "sets": [
@@ -27426,7 +27470,7 @@ window.PP_DATA = {
    "adversaire": "Chauveau Hervé",
    "clubAdv": "Surgeres ACP",
    "pointsAdv": 1165.5,
-   "ecart": 200.5,
+   "ecart": 175,
    "points": 17,
    "estime": false,
    "sets": [
@@ -27456,7 +27500,7 @@ window.PP_DATA = {
    "adversaire": "Guillon Sébastien",
    "clubAdv": "Surgeres ACP",
    "pointsAdv": 1025.5,
-   "ecart": 126.8,
+   "ecart": 74.3,
    "points": 10,
    "estime": false,
    "sets": [
@@ -27494,7 +27538,7 @@ window.PP_DATA = {
    "adversaire": "Azais Marc-Alexis",
    "clubAdv": "Surgeres ACP",
    "pointsAdv": 1008,
-   "ecart": 43,
+   "ecart": 17.5,
    "points": -4,
    "estime": false,
    "sets": [
@@ -27528,7 +27572,7 @@ window.PP_DATA = {
    "adversaire": "Bertal Emmanuel",
    "clubAdv": "Surgeres ACP",
    "pointsAdv": 1104,
-   "ecart": 10.8,
+   "ecart": 44.3,
    "points": 6,
    "estime": false,
    "sets": [
@@ -27562,7 +27606,7 @@ window.PP_DATA = {
    "adversaire": "Chauveau Hervé",
    "clubAdv": "Surgeres ACP",
    "pointsAdv": 1165.5,
-   "ecart": 254.8,
+   "ecart": 262.3,
    "points": -1,
    "estime": false,
    "sets": [
@@ -27592,7 +27636,7 @@ window.PP_DATA = {
    "adversaire": "Azais Marc-Alexis",
    "clubAdv": "Surgeres ACP",
    "pointsAdv": 1008,
-   "ecart": 109.3,
+   "ecart": 56.8,
    "points": -3,
    "estime": false,
    "sets": [
@@ -27630,7 +27674,7 @@ window.PP_DATA = {
    "adversaire": "Guillon Sébastien",
    "clubAdv": "Surgeres ACP",
    "pointsAdv": 1025.5,
-   "ecart": 60.5,
+   "ecart": 35,
    "points": 8,
    "estime": false,
    "sets": [
@@ -27664,7 +27708,7 @@ window.PP_DATA = {
    "adversaire": "Bertal Emmanuel",
    "clubAdv": "Surgeres ACP",
    "pointsAdv": 1104,
-   "ecart": 193.3,
+   "ecart": 200.8,
    "points": -2,
    "estime": false,
    "sets": [
@@ -27694,7 +27738,7 @@ window.PP_DATA = {
    "adversaire": "Chauveau Hervé",
    "clubAdv": "Surgeres ACP",
    "pointsAdv": 1165.5,
-   "ecart": 72.3,
+   "ecart": 105.8,
    "points": -4,
    "estime": false,
    "sets": [
@@ -27728,7 +27772,7 @@ window.PP_DATA = {
    "adversaire": "Jardet Stephane",
    "clubAdv": "La Mothe St Heray ACMTT",
    "pointsAdv": 1061.5,
-   "ecart": -289.5,
+   "ecart": -282,
    "points": 2,
    "estime": false,
    "sets": [
@@ -27758,7 +27802,7 @@ window.PP_DATA = {
    "adversaire": "Magnen Kevin",
    "clubAdv": "La Mothe St Heray ACMTT",
    "pointsAdv": 1417.5,
-   "ecart": 289,
+   "ecart": 273.5,
    "points": -0.5,
    "estime": false,
    "sets": [
@@ -27788,7 +27832,7 @@ window.PP_DATA = {
    "adversaire": "Fournier Cyril",
    "clubAdv": "La Mothe St Heray ACMTT",
    "pointsAdv": 1676,
-   "ecart": 197.5,
+   "ecart": 191.5,
    "points": 17,
    "estime": false,
    "sets": [
@@ -27822,7 +27866,7 @@ window.PP_DATA = {
    "adversaire": "Vion Julien",
    "clubAdv": "La Mothe St Heray ACMTT",
    "pointsAdv": 686,
-   "ecart": -648.5,
+   "ecart": -659.7,
    "points": 0,
    "estime": false,
    "sets": [
@@ -27852,7 +27896,7 @@ window.PP_DATA = {
    "adversaire": "Jardet Stephane",
    "clubAdv": "La Mothe St Heray ACMTT",
    "pointsAdv": 1061.5,
-   "ecart": -417,
+   "ecart": -423,
    "points": 0.5,
    "estime": false,
    "sets": [
@@ -27882,7 +27926,7 @@ window.PP_DATA = {
    "adversaire": "Vion Julien",
    "clubAdv": "La Mothe St Heray ACMTT",
    "pointsAdv": 686,
-   "ecart": -442.5,
+   "ecart": -458,
    "points": 1,
    "estime": false,
    "sets": [
@@ -27912,7 +27956,7 @@ window.PP_DATA = {
    "adversaire": "Fournier Cyril",
    "clubAdv": "La Mothe St Heray ACMTT",
    "pointsAdv": 1676,
-   "ecart": 325,
+   "ecart": 332.5,
    "points": -0.5,
    "estime": false,
    "sets": [
@@ -27950,7 +27994,7 @@ window.PP_DATA = {
    "adversaire": "Magnen Kevin",
    "clubAdv": "La Mothe St Heray ACMTT",
    "pointsAdv": 1417.5,
-   "ecart": 83,
+   "ecart": 71.8,
    "points": 10,
    "estime": false,
    "sets": [
@@ -27980,7 +28024,7 @@ window.PP_DATA = {
    "adversaire": "Jardet Stephane",
    "clubAdv": "La Mothe St Heray ACMTT",
    "pointsAdv": 1061.5,
-   "ecart": -67,
+   "ecart": -82.5,
    "points": -5,
    "estime": false,
    "sets": [
@@ -28010,7 +28054,7 @@ window.PP_DATA = {
    "adversaire": "Vion Julien",
    "clubAdv": "La Mothe St Heray ACMTT",
    "pointsAdv": 686,
-   "ecart": -792.5,
+   "ecart": -798.5,
    "points": 0,
    "estime": false,
    "sets": [
@@ -28040,7 +28084,7 @@ window.PP_DATA = {
    "adversaire": "Magnen Kevin",
    "clubAdv": "La Mothe St Heray ACMTT",
    "pointsAdv": 1417.5,
-   "ecart": 66.5,
+   "ecart": 74,
    "points": -4,
    "estime": false,
    "sets": [
@@ -28070,7 +28114,7 @@ window.PP_DATA = {
    "adversaire": "Fournier Cyril",
    "clubAdv": "La Mothe St Heray ACMTT",
    "pointsAdv": 1676,
-   "ecart": 341.5,
+   "ecart": 330.3,
    "points": -0.5,
    "estime": false,
    "sets": [
@@ -28100,13 +28144,13 @@ window.PP_DATA = {
    "adversaire": "Salesse Mathieu",
    "clubAdv": "Saintes USSTT",
    "pointsAdv": 837.75,
-   "ecart": 12,
+   "ecart": -5,
    "points": 9,
    "estime": false,
    "sets": null,
    "setsScore": null,
    "resultat": "V",
-   "perf": true,
+   "perf": false,
    "contrePerf": false
   },
   {
@@ -28117,7 +28161,7 @@ window.PP_DATA = {
    "adversaire": "Salesse Mathieu",
    "clubAdv": "Saintes USSTT",
    "pointsAdv": 837.75,
-   "ecart": -73,
+   "ecart": -65.5,
    "points": -12,
    "estime": false,
    "sets": null,
@@ -28134,7 +28178,7 @@ window.PP_DATA = {
    "adversaire": "Girard Yannick",
    "clubAdv": "Corme Royal TTC",
    "pointsAdv": 495,
-   "ecart": -106,
+   "ecart": -139.2,
    "points": 8.2,
    "estime": false,
    "sets": null,
@@ -28151,7 +28195,7 @@ window.PP_DATA = {
    "adversaire": "Arrignon Virginie",
    "clubAdv": "Cozes club pongiste",
    "pointsAdv": 444.25,
-   "ecart": -156.7,
+   "ecart": -190,
    "points": 7.5,
    "estime": false,
    "sets": null,
@@ -28168,7 +28212,7 @@ window.PP_DATA = {
    "adversaire": "Glenisson-Choppin Théo",
    "clubAdv": "Gemozac Tennis de Table",
    "pointsAdv": 592.25,
-   "ecart": -8.7,
+   "ecart": -42,
    "points": -7.5,
    "estime": false,
    "sets": null,
@@ -28185,7 +28229,7 @@ window.PP_DATA = {
    "adversaire": "Bauchere Matthieu",
    "clubAdv": "Fouras CP",
    "pointsAdv": 635,
-   "ecart": 34,
+   "ecart": 0.8,
    "points": 15,
    "estime": false,
    "sets": null,
@@ -28202,7 +28246,7 @@ window.PP_DATA = {
    "adversaire": "Brossette Yves-Francis",
    "clubAdv": "Atlantique Tennis de Table 17",
    "pointsAdv": 585,
-   "ecart": -25.2,
+   "ecart": -47.7,
    "points": 0,
    "estime": false,
    "sets": null,
@@ -28219,7 +28263,7 @@ window.PP_DATA = {
    "adversaire": "Raaberg Dominique",
    "clubAdv": "Royan Gazelec Sports",
    "pointsAdv": 588.5,
-   "ecart": -21.7,
+   "ecart": -44.2,
    "points": 12,
    "estime": false,
    "sets": null,
@@ -28236,13 +28280,13 @@ window.PP_DATA = {
    "adversaire": "Maye Djohan",
    "clubAdv": "Cozes club pongiste",
    "pointsAdv": 620.5,
-   "ecart": 10.3,
+   "ecart": -12.2,
    "points": 12,
    "estime": false,
    "sets": null,
    "setsScore": null,
    "resultat": "V",
-   "perf": true,
+   "perf": false,
    "contrePerf": false
   },
   {
@@ -28253,7 +28297,7 @@ window.PP_DATA = {
    "adversaire": "Girard Yoann",
    "clubAdv": "Corme Royal TTC",
    "pointsAdv": 497,
-   "ecart": -113.2,
+   "ecart": -135.7,
    "points": -10.5,
    "estime": false,
    "sets": null,
@@ -28270,7 +28314,7 @@ window.PP_DATA = {
    "adversaire": "Josse Thierry",
    "clubAdv": "Jonzac CP",
    "pointsAdv": 691.25,
-   "ecart": 102.5,
+   "ecart": 113,
    "points": -7.5,
    "estime": false,
    "sets": null,
@@ -28287,7 +28331,7 @@ window.PP_DATA = {
    "adversaire": "Belly Maxime",
    "clubAdv": "Mirambeau MTT",
    "pointsAdv": 578,
-   "ecart": -10.7,
+   "ecart": -0.2,
    "points": -10.5,
    "estime": false,
    "sets": null,
@@ -28304,7 +28348,7 @@ window.PP_DATA = {
    "adversaire": "Hardy Tony",
    "clubAdv": "Corme Royal TTC",
    "pointsAdv": 466,
-   "ecart": -122.7,
+   "ecart": -112.2,
    "points": 6,
    "estime": false,
    "sets": null,
@@ -28321,7 +28365,7 @@ window.PP_DATA = {
    "adversaire": "Lecuier David",
    "clubAdv": "Montlieu LA GARDE T T",
    "pointsAdv": 674.625,
-   "ecart": 85.9,
+   "ecart": 96.4,
    "points": -7.5,
    "estime": false,
    "sets": null,
@@ -28338,7 +28382,7 @@ window.PP_DATA = {
    "adversaire": "Legeron Jerome",
    "clubAdv": "Cozes club pongiste",
    "pointsAdv": 657.5,
-   "ecart": 68.8,
+   "ecart": 79.3,
    "points": -6.8,
    "estime": false,
    "sets": null,
@@ -28355,14 +28399,14 @@ window.PP_DATA = {
    "adversaire": "Dubard Dimitri",
    "clubAdv": "Corme Royal TTC",
    "pointsAdv": 629,
-   "ecart": 32,
+   "ecart": -20.5,
    "points": -6,
    "estime": false,
    "sets": null,
    "setsScore": null,
    "resultat": "D",
    "perf": false,
-   "contrePerf": false
+   "contrePerf": true
   },
   {
    "id": "14037671",
@@ -28372,7 +28416,7 @@ window.PP_DATA = {
    "adversaire": "Carmona Christophe",
    "clubAdv": "Saintes USSTT",
    "pointsAdv": 552.25,
-   "ecart": -44.7,
+   "ecart": -97.2,
    "points": 10.5,
    "estime": false,
    "sets": null,
@@ -28389,13 +28433,13 @@ window.PP_DATA = {
    "adversaire": "Cerf Gregory",
    "clubAdv": "Jonzac CP",
    "pointsAdv": 619.5,
-   "ecart": 22.5,
+   "ecart": -30,
    "points": 15,
    "estime": false,
    "sets": null,
    "setsScore": null,
    "resultat": "V",
-   "perf": true,
+   "perf": false,
    "contrePerf": false
   },
   {
@@ -28406,7 +28450,7 @@ window.PP_DATA = {
    "adversaire": "Jama Patrick",
    "clubAdv": "Club Pongiste Nieulais",
    "pointsAdv": 542.75,
-   "ecart": -54.2,
+   "ecart": -106.7,
    "points": 12,
    "estime": false,
    "sets": null,
@@ -28423,7 +28467,7 @@ window.PP_DATA = {
    "adversaire": "Coppens Martine",
    "clubAdv": "Mirambeau MTT",
    "pointsAdv": 454,
-   "ecart": -143,
+   "ecart": -195.5,
    "points": 9,
    "estime": false,
    "sets": null,
@@ -28440,7 +28484,7 @@ window.PP_DATA = {
    "adversaire": "Legeron Jerome",
    "clubAdv": "Cozes club pongiste",
    "pointsAdv": 657.5,
-   "ecart": 56.5,
+   "ecart": 23.3,
    "points": 12,
    "estime": false,
    "sets": null,
@@ -28457,13 +28501,13 @@ window.PP_DATA = {
    "adversaire": "Bauchere Matthieu",
    "clubAdv": "Fouras CP",
    "pointsAdv": 635,
-   "ecart": 38,
+   "ecart": -14.5,
    "points": 19.5,
    "estime": false,
    "sets": null,
    "setsScore": null,
    "resultat": "V",
-   "perf": true,
+   "perf": false,
    "contrePerf": false
   },
   {
@@ -28474,7 +28518,7 @@ window.PP_DATA = {
    "adversaire": "Josse Thierry",
    "clubAdv": "Jonzac CP",
    "pointsAdv": 691.25,
-   "ecart": 90.3,
+   "ecart": 57,
    "points": -6.8,
    "estime": false,
    "sets": null,
@@ -28491,7 +28535,7 @@ window.PP_DATA = {
    "adversaire": "Josse Thierry",
    "clubAdv": "Jonzac CP",
    "pointsAdv": 691.25,
-   "ecart": 81,
+   "ecart": 58.5,
    "points": -6.8,
    "estime": false,
    "sets": null,
@@ -28508,13 +28552,13 @@ window.PP_DATA = {
    "adversaire": "Maye Djohan",
    "clubAdv": "Cozes club pongiste",
    "pointsAdv": 620.5,
-   "ecart": 10.3,
+   "ecart": -12.2,
    "points": 12,
    "estime": false,
    "sets": null,
    "setsScore": null,
    "resultat": "V",
-   "perf": true,
+   "perf": false,
    "contrePerf": false
   },
   {
@@ -28525,14 +28569,14 @@ window.PP_DATA = {
    "adversaire": "Dubard Dimitri",
    "clubAdv": "Corme Royal TTC",
    "pointsAdv": 629,
-   "ecart": 28,
+   "ecart": -5.2,
    "points": -7.5,
    "estime": false,
    "sets": null,
    "setsScore": null,
    "resultat": "D",
    "perf": false,
-   "contrePerf": false
+   "contrePerf": true
   },
   {
    "id": "14037638",
@@ -28542,7 +28586,7 @@ window.PP_DATA = {
    "adversaire": "Girard Yannick",
    "clubAdv": "Corme Royal TTC",
    "pointsAdv": 495,
-   "ecart": -93.7,
+   "ecart": -83.2,
    "points": 7.5,
    "estime": false,
    "sets": null,
@@ -28559,7 +28603,7 @@ window.PP_DATA = {
    "adversaire": "Hardy Tony",
    "clubAdv": "Corme Royal TTC",
    "pointsAdv": 466,
-   "ecart": -122.7,
+   "ecart": -112.2,
    "points": 6,
    "estime": false,
    "sets": null,
@@ -28576,7 +28620,7 @@ window.PP_DATA = {
    "adversaire": "Belly Maxime",
    "clubAdv": "Mirambeau MTT",
    "pointsAdv": 578,
-   "ecart": -10.7,
+   "ecart": -0.2,
    "points": -10.5,
    "estime": false,
    "sets": null,
@@ -28593,7 +28637,7 @@ window.PP_DATA = {
    "adversaire": "Blondel Eric",
    "clubAdv": "Cozes club pongiste",
    "pointsAdv": 683,
-   "ecart": -93.7,
+   "ecart": -145,
    "points": -10.5,
    "estime": false,
    "sets": null,
@@ -28610,7 +28654,7 @@ window.PP_DATA = {
    "adversaire": "Chambre Pascal",
    "clubAdv": "Saintes USSTT",
    "pointsAdv": 649.5,
-   "ecart": -127.2,
+   "ecart": -178.5,
    "points": 7.5,
    "estime": false,
    "sets": null,
@@ -28627,7 +28671,7 @@ window.PP_DATA = {
    "adversaire": "Hardy Daniel",
    "clubAdv": "Corme Royal TTC",
    "pointsAdv": 629,
-   "ecart": -147.7,
+   "ecart": -199,
    "points": 7.5,
    "estime": false,
    "sets": null,
@@ -28644,7 +28688,7 @@ window.PP_DATA = {
    "adversaire": "Svrzic Tom",
    "clubAdv": "Saintes USSTT",
    "pointsAdv": 708,
-   "ecart": 81.8,
+   "ecart": 59,
    "points": -7.5,
    "estime": false,
    "sets": null,
@@ -28661,7 +28705,7 @@ window.PP_DATA = {
    "adversaire": "Dubard Gabriel",
    "clubAdv": "Corme Royal TTC",
    "pointsAdv": 745,
-   "ecart": 118.8,
+   "ecart": 96,
    "points": -6.8,
    "estime": false,
    "sets": null,
@@ -28678,7 +28722,7 @@ window.PP_DATA = {
    "adversaire": "Vanrenterghem Laurent",
    "clubAdv": "Club Pongiste Nieulais",
    "pointsAdv": 730.5,
-   "ecart": 104.3,
+   "ecart": 81.5,
    "points": -4.5,
    "estime": false,
    "sets": null,
@@ -28695,7 +28739,7 @@ window.PP_DATA = {
    "adversaire": "Fitan Aurelien",
    "clubAdv": "Jonzac CP",
    "pointsAdv": 644.25,
-   "ecart": -29.2,
+   "ecart": -79,
    "points": -9,
    "estime": false,
    "sets": null,
@@ -28712,7 +28756,7 @@ window.PP_DATA = {
    "adversaire": "Chambre Stephanie",
    "clubAdv": "Saintes USSTT",
    "pointsAdv": 660.25,
-   "ecart": -13.2,
+   "ecart": -63,
    "points": 9,
    "estime": false,
    "sets": null,
@@ -28729,7 +28773,7 @@ window.PP_DATA = {
    "adversaire": "Mignon Cyril",
    "clubAdv": "St Georges des Coteaux AS",
    "pointsAdv": 655,
-   "ecart": -18.5,
+   "ecart": -68.2,
    "points": -7.5,
    "estime": false,
    "sets": null,
@@ -28746,7 +28790,7 @@ window.PP_DATA = {
    "adversaire": "Dubard Gabriel",
    "clubAdv": "Corme Royal TTC",
    "pointsAdv": 745,
-   "ecart": 71.5,
+   "ecart": 21.8,
    "points": -7.5,
    "estime": false,
    "sets": null,
@@ -28763,7 +28807,7 @@ window.PP_DATA = {
    "adversaire": "Grenet Jean",
    "clubAdv": "Gemozac Tennis de Table",
    "pointsAdv": 705,
-   "ecart": -71.7,
+   "ecart": -123,
    "points": 8.2,
    "estime": false,
    "sets": null,
@@ -28780,7 +28824,7 @@ window.PP_DATA = {
    "adversaire": "Moldovean Ioana",
    "clubAdv": "Marans-Courcon ALTT",
    "pointsAdv": 526.5,
-   "ecart": -147,
+   "ecart": -196.7,
    "points": 6,
    "estime": false,
    "sets": null,
@@ -28797,7 +28841,7 @@ window.PP_DATA = {
    "adversaire": "Silva Jérôme",
    "clubAdv": "Corme Royal TTC",
    "pointsAdv": 674,
-   "ecart": 47.8,
+   "ecart": 25,
    "points": -7.5,
    "estime": false,
    "sets": null,
@@ -28814,7 +28858,7 @@ window.PP_DATA = {
    "adversaire": "Svrzic Tom",
    "clubAdv": "Saintes USSTT",
    "pointsAdv": 708,
-   "ecart": -68.7,
+   "ecart": -120,
    "points": -10.5,
    "estime": false,
    "sets": null,
@@ -28831,7 +28875,7 @@ window.PP_DATA = {
    "adversaire": "Fitan Aurelien",
    "clubAdv": "Jonzac CP",
    "pointsAdv": 644.25,
-   "ecart": -132.5,
+   "ecart": -183.7,
    "points": 7.5,
    "estime": false,
    "sets": null,
@@ -28848,7 +28892,7 @@ window.PP_DATA = {
    "adversaire": "Hardy Daniel",
    "clubAdv": "Corme Royal TTC",
    "pointsAdv": 629,
-   "ecart": -44.5,
+   "ecart": -94.2,
    "points": 9,
    "estime": false,
    "sets": null,
@@ -28865,7 +28909,7 @@ window.PP_DATA = {
    "adversaire": "Chambre Stephanie",
    "clubAdv": "Saintes USSTT",
    "pointsAdv": 660.25,
-   "ecart": 34,
+   "ecart": 11.3,
    "points": -7.5,
    "estime": false,
    "sets": null,
@@ -28882,7 +28926,7 @@ window.PP_DATA = {
    "adversaire": "Vanrenterghem Laurent",
    "clubAdv": "Club Pongiste Nieulais",
    "pointsAdv": 730.5,
-   "ecart": -46.2,
+   "ecart": -97.5,
    "points": 9,
    "estime": false,
    "sets": null,
@@ -28899,13 +28943,13 @@ window.PP_DATA = {
    "adversaire": "Silva Jérôme",
    "clubAdv": "Corme Royal TTC",
    "pointsAdv": 674,
-   "ecart": 0.5,
+   "ecart": -49.2,
    "points": 9,
    "estime": false,
    "sets": null,
    "setsScore": null,
    "resultat": "V",
-   "perf": true,
+   "perf": false,
    "contrePerf": false
   },
   {
@@ -28916,7 +28960,7 @@ window.PP_DATA = {
    "adversaire": "Moldovean Ioana",
    "clubAdv": "Marans-Courcon ALTT",
    "pointsAdv": 526.5,
-   "ecart": -99.7,
+   "ecart": -122.5,
    "points": 7.5,
    "estime": false,
    "sets": null,
@@ -28933,7 +28977,7 @@ window.PP_DATA = {
    "adversaire": "Lavoine Stephane",
    "clubAdv": "Atlantique Tennis de Table 17",
    "pointsAdv": 928,
-   "ecart": 17.3,
+   "ecart": 24.8,
    "points": -9,
    "estime": false,
    "sets": null,
@@ -28950,7 +28994,7 @@ window.PP_DATA = {
    "adversaire": "Briteau Nicolas",
    "clubAdv": "Surgeres ACP",
    "pointsAdv": 935.25,
-   "ecart": 24.5,
+   "ecart": 32,
    "points": 8.2,
    "estime": false,
    "sets": null,
@@ -28967,7 +29011,7 @@ window.PP_DATA = {
    "adversaire": "Venturi Theo",
    "clubAdv": "Club Pongiste Nieulais",
    "pointsAdv": 1043.5,
-   "ecart": 132.8,
+   "ecart": 140.3,
    "points": -6,
    "estime": false,
    "sets": null,
@@ -28984,7 +29028,7 @@ window.PP_DATA = {
    "adversaire": "Maturana Diego",
    "clubAdv": "Saintes USSTT",
    "pointsAdv": 987,
-   "ecart": 161.3,
+   "ecart": 144.3,
    "points": -6,
    "estime": false,
    "sets": null,
@@ -29001,7 +29045,7 @@ window.PP_DATA = {
    "adversaire": "Armand Sebastien",
    "clubAdv": "St Georges des Coteaux AS",
    "pointsAdv": 886.75,
-   "ecart": 61,
+   "ecart": 44,
    "points": 15,
    "estime": false,
    "sets": null,
@@ -29018,7 +29062,7 @@ window.PP_DATA = {
    "adversaire": "Lavoine Stephane",
    "clubAdv": "Atlantique Tennis de Table 17",
    "pointsAdv": 928,
-   "ecart": 102.3,
+   "ecart": 85.3,
    "points": -6,
    "estime": false,
    "sets": null,
@@ -29035,7 +29079,7 @@ window.PP_DATA = {
    "adversaire": "Chavigneau Sebastien",
    "clubAdv": "Rochefort CRTT",
    "pointsAdv": 762.5,
-   "ecart": -63.2,
+   "ecart": -80.2,
    "points": 8.2,
    "estime": false,
    "sets": null,
@@ -29052,7 +29096,7 @@ window.PP_DATA = {
    "adversaire": "Marot Nicolas",
    "clubAdv": "Club Pongiste Nieulais",
    "pointsAdv": 938.875,
-   "ecart": 113.1,
+   "ecart": 96.1,
    "points": -3,
    "estime": false,
    "sets": null,
@@ -29069,7 +29113,7 @@ window.PP_DATA = {
    "adversaire": "Boisseau Thomas",
    "clubAdv": "Club Pongiste Rochelais",
    "pointsAdv": 1071.5,
-   "ecart": -57,
+   "ecart": -72.5,
    "points": 9,
    "estime": false,
    "sets": null,
@@ -29086,7 +29130,7 @@ window.PP_DATA = {
    "adversaire": "Beaugy Thomas",
    "clubAdv": "St Germain Lusignan FR",
    "pointsAdv": 980.75,
-   "ecart": -147.7,
+   "ecart": -163.2,
    "points": 7.5,
    "estime": false,
    "sets": null,
@@ -29103,7 +29147,7 @@ window.PP_DATA = {
    "adversaire": "Hypach David",
    "clubAdv": "Atlantique Tennis de Table 17",
    "pointsAdv": 1322,
-   "ecart": 193.5,
+   "ecart": 178,
    "points": -1.5,
    "estime": false,
    "sets": null,
@@ -29120,7 +29164,7 @@ window.PP_DATA = {
    "adversaire": "Bourieau Maxime",
    "clubAdv": "Surgeres ACP",
    "pointsAdv": 1078,
-   "ecart": -71,
+   "ecart": -109.7,
    "points": 10.5,
    "estime": false,
    "sets": null,
@@ -29137,7 +29181,7 @@ window.PP_DATA = {
    "adversaire": "Roulaud Nicolas",
    "clubAdv": "St Georges des Coteaux AS",
    "pointsAdv": 1301,
-   "ecart": 152,
+   "ecart": 113.3,
    "points": -1.5,
    "estime": false,
    "sets": null,
@@ -29154,7 +29198,7 @@ window.PP_DATA = {
    "adversaire": "Jouanel Olivier",
    "clubAdv": "Marans-Courcon ALTT",
    "pointsAdv": 960.25,
-   "ecart": -188.7,
+   "ecart": -227.5,
    "points": 6,
    "estime": false,
    "sets": null,
@@ -29171,7 +29215,7 @@ window.PP_DATA = {
    "adversaire": "Chiron Guillaume",
    "clubAdv": "Club Pongiste Rochelais",
    "pointsAdv": 1277.25,
-   "ecart": 184,
+   "ecart": 217.5,
    "points": -3,
    "estime": false,
    "sets": null,
@@ -29188,7 +29232,7 @@ window.PP_DATA = {
    "adversaire": "Labbe Mickael",
    "clubAdv": "Aigrefeuille CP",
    "pointsAdv": 1191.5,
-   "ecart": 98.3,
+   "ecart": 131.8,
    "points": 19.5,
    "estime": false,
    "sets": null,
@@ -29205,13 +29249,13 @@ window.PP_DATA = {
    "adversaire": "Egretaud Amandine",
    "clubAdv": "Fouras CP",
    "pointsAdv": 1071.5,
-   "ecart": -21.7,
+   "ecart": 11.8,
    "points": 7.5,
    "estime": false,
    "sets": null,
    "setsScore": null,
    "resultat": "V",
-   "perf": false,
+   "perf": true,
    "contrePerf": false
   },
   {
@@ -29222,7 +29266,7 @@ window.PP_DATA = {
    "adversaire": "Labbe Mickael",
    "clubAdv": "Aigrefeuille CP",
    "pointsAdv": 1191.5,
-   "ecart": 42.5,
+   "ecart": 3.8,
    "points": 19.5,
    "estime": false,
    "sets": null,
@@ -29239,7 +29283,7 @@ window.PP_DATA = {
    "adversaire": "Jouanel Olivier",
    "clubAdv": "Marans-Courcon ALTT",
    "pointsAdv": 960.25,
-   "ecart": -133,
+   "ecart": -99.5,
    "points": 4.5,
    "estime": false,
    "sets": null,
@@ -29256,7 +29300,7 @@ window.PP_DATA = {
    "adversaire": "Trinh Quang Dao",
    "clubAdv": "Club Pongiste Rochelais",
    "pointsAdv": 1208,
-   "ecart": 79.5,
+   "ecart": 64,
    "points": 25.5,
    "estime": false,
    "sets": null,
@@ -29273,7 +29317,7 @@ window.PP_DATA = {
    "adversaire": "Hypach David",
    "clubAdv": "Atlantique Tennis de Table 17",
    "pointsAdv": 1322,
-   "ecart": 173,
+   "ecart": 134.3,
    "points": -1.5,
    "estime": false,
    "sets": null,
@@ -29290,7 +29334,7 @@ window.PP_DATA = {
    "adversaire": "Lacombe-Grenier Charly",
    "clubAdv": "Montlieu LA GARDE T T",
    "pointsAdv": 1196.379882813,
-   "ecart": 103.1,
+   "ecart": 136.6,
    "points": -6.8,
    "estime": false,
    "sets": null,
@@ -29307,7 +29351,7 @@ window.PP_DATA = {
    "adversaire": "Roulaud Nicolas",
    "clubAdv": "St Georges des Coteaux AS",
    "pointsAdv": 1301,
-   "ecart": 172.5,
+   "ecart": 157,
    "points": 25.5,
    "estime": false,
    "sets": null,
@@ -29324,7 +29368,7 @@ window.PP_DATA = {
    "adversaire": "Gennesson Valentin",
    "clubAdv": "Marennes Oleron CPPMO",
    "pointsAdv": 1242,
-   "ecart": 113.5,
+   "ecart": 98,
    "points": -3,
    "estime": false,
    "sets": null,
@@ -29341,7 +29385,7 @@ window.PP_DATA = {
    "adversaire": "Hypach David",
    "clubAdv": "Atlantique Tennis de Table 17",
    "pointsAdv": 1322,
-   "ecart": 193.5,
+   "ecart": 178,
    "points": -1.5,
    "estime": false,
    "sets": null,
@@ -29358,7 +29402,7 @@ window.PP_DATA = {
    "adversaire": "Roulaud Nicolas",
    "clubAdv": "St Georges des Coteaux AS",
    "pointsAdv": 1301,
-   "ecart": 152,
+   "ecart": 113.3,
    "points": -1.5,
    "estime": false,
    "sets": null,
@@ -29375,7 +29419,7 @@ window.PP_DATA = {
    "adversaire": "Chiron Guillaume",
    "clubAdv": "Club Pongiste Rochelais",
    "pointsAdv": 1277.25,
-   "ecart": 184,
+   "ecart": 217.5,
    "points": -3,
    "estime": false,
    "sets": null,
@@ -29392,7 +29436,7 @@ window.PP_DATA = {
    "adversaire": "Leblanc Matéo",
    "clubAdv": "Marans-Courcon ALTT",
    "pointsAdv": 538,
-   "ecart": -10,
+   "ecart": -51,
    "points": -7.5,
    "estime": false,
    "sets": null,
@@ -29409,7 +29453,7 @@ window.PP_DATA = {
    "adversaire": "Lafite Néo",
    "clubAdv": "Atlantique Tennis de Table 17",
    "pointsAdv": 479,
-   "ecart": -69,
+   "ecart": -110,
    "points": 9,
    "estime": false,
    "sets": null,
@@ -29426,7 +29470,7 @@ window.PP_DATA = {
    "adversaire": "Plot Clovis",
    "clubAdv": "Muron Tennis de Table FR",
    "pointsAdv": 456.5,
-   "ecart": -91.5,
+   "ecart": -132.5,
    "points": 9,
    "estime": false,
    "sets": null,
@@ -29443,7 +29487,7 @@ window.PP_DATA = {
    "adversaire": "Nicolas-Fourcade Baptiste",
    "clubAdv": "Club Pongiste Nieulais",
    "pointsAdv": 488,
-   "ecart": 16.5,
+   "ecart": 20.3,
    "points": -7.5,
    "estime": false,
    "sets": null,
@@ -29460,7 +29504,7 @@ window.PP_DATA = {
    "adversaire": "Roussel Adrien",
    "clubAdv": "Fouras CP",
    "pointsAdv": 516.5,
-   "ecart": 45,
+   "ecart": 48.8,
    "points": -7.5,
    "estime": false,
    "sets": null,
@@ -29477,7 +29521,7 @@ window.PP_DATA = {
    "adversaire": "Duc Gabriel",
    "clubAdv": "Saintes USSTT",
    "pointsAdv": 521,
-   "ecart": 49.5,
+   "ecart": 53.3,
    "points": -7.5,
    "estime": false,
    "sets": null,
@@ -29494,7 +29538,7 @@ window.PP_DATA = {
    "adversaire": "Bidaubayle Alexis",
    "clubAdv": "Marans-Courcon ALTT",
    "pointsAdv": 480,
-   "ecart": -68,
+   "ecart": -109,
    "points": 9,
    "estime": false,
    "sets": null,
@@ -29511,7 +29555,7 @@ window.PP_DATA = {
    "adversaire": "Duc Gabriel",
    "clubAdv": "Saintes USSTT",
    "pointsAdv": 521,
-   "ecart": -27,
+   "ecart": -68,
    "points": 9,
    "estime": false,
    "sets": null,
@@ -29528,7 +29572,7 @@ window.PP_DATA = {
    "adversaire": "Plot Clovis",
    "clubAdv": "Muron Tennis de Table FR",
    "pointsAdv": 456.5,
-   "ecart": -15,
+   "ecart": -11.2,
    "points": 9,
    "estime": false,
    "sets": null,
@@ -29545,7 +29589,7 @@ window.PP_DATA = {
    "adversaire": "Grandjean Lohan",
    "clubAdv": "Marans-Courcon ALTT",
    "pointsAdv": 540.5,
-   "ecart": -7.5,
+   "ecart": -48.5,
    "points": -7.5,
    "estime": false,
    "sets": null,
@@ -29562,7 +29606,7 @@ window.PP_DATA = {
    "adversaire": "Bidaubayle Alexis",
    "clubAdv": "Marans-Courcon ALTT",
    "pointsAdv": 480,
-   "ecart": 8.5,
+   "ecart": 12.3,
    "points": -7.5,
    "estime": false,
    "sets": null,
@@ -29579,7 +29623,7 @@ window.PP_DATA = {
    "adversaire": "Salagnac Théophane",
    "clubAdv": "Saintes USSTT",
    "pointsAdv": 539.75,
-   "ecart": -8.2,
+   "ecart": -49.2,
    "points": 9,
    "estime": false,
    "sets": null,
@@ -29596,7 +29640,7 @@ window.PP_DATA = {
    "adversaire": "Nicolas-Fourcade Baptiste",
    "clubAdv": "Club Pongiste Nieulais",
    "pointsAdv": 488,
-   "ecart": 16.5,
+   "ecart": 20.3,
    "points": -7.5,
    "estime": false,
    "sets": null,
@@ -29613,7 +29657,7 @@ window.PP_DATA = {
    "adversaire": "Cerf Axel",
    "clubAdv": "Jonzac CP",
    "pointsAdv": 593.5,
-   "ecart": -305.2,
+   "ecart": -357.7,
    "points": 3,
    "estime": false,
    "sets": null,
@@ -29630,7 +29674,7 @@ window.PP_DATA = {
    "adversaire": "Bonnard Fevre Timéo",
    "clubAdv": "Club Pongiste Rochelais",
    "pointsAdv": 779,
-   "ecart": -119.7,
+   "ecart": -172.2,
    "points": -15,
    "estime": false,
    "sets": null,
@@ -29647,7 +29691,7 @@ window.PP_DATA = {
    "adversaire": "Barault Charles",
    "clubAdv": "Atlantique Tennis de Table 17",
    "pointsAdv": 838.75,
-   "ecart": -60,
+   "ecart": -112.5,
    "points": 8.25,
    "estime": false,
    "sets": null,
@@ -29664,7 +29708,7 @@ window.PP_DATA = {
    "adversaire": "Dony Aaron",
    "clubAdv": "T.T. Echillais",
    "pointsAdv": 584,
-   "ecart": -314.7,
+   "ecart": -367.2,
    "points": 1.5,
    "estime": false,
    "sets": null,
@@ -29681,7 +29725,7 @@ window.PP_DATA = {
    "adversaire": "Iskandar Mano",
    "clubAdv": "Club Pongiste Rochelais",
    "pointsAdv": 884.5,
-   "ecart": -14.2,
+   "ecart": -66.7,
    "points": 9,
    "estime": false,
    "sets": null,
@@ -29698,7 +29742,7 @@ window.PP_DATA = {
    "adversaire": "Leroy Thomas",
    "clubAdv": "Club Pongiste Nieulais",
    "pointsAdv": 1052.5,
-   "ecart": 153.8,
+   "ecart": 101.3,
    "points": -4.5,
    "estime": false,
    "sets": null,
@@ -29715,7 +29759,7 @@ window.PP_DATA = {
    "adversaire": "Bonnard Fevre Timéo",
    "clubAdv": "Club Pongiste Rochelais",
    "pointsAdv": 779,
-   "ecart": -119.7,
+   "ecart": -172.2,
    "points": 4.5,
    "estime": false,
    "sets": null,
@@ -29732,7 +29776,7 @@ window.PP_DATA = {
    "adversaire": "Grupp Titouan",
    "clubAdv": "Marans-Courcon ALTT",
    "pointsAdv": 504.5,
-   "ecart": 31,
+   "ecart": 28.8,
    "points": -7.5,
    "estime": false,
    "sets": null,
@@ -29749,7 +29793,7 @@ window.PP_DATA = {
    "adversaire": "Carrere Max",
    "clubAdv": "Saintes USSTT",
    "pointsAdv": 514,
-   "ecart": 40.5,
+   "ecart": 38.3,
    "points": -7.5,
    "estime": false,
    "sets": null,
@@ -29766,7 +29810,7 @@ window.PP_DATA = {
    "adversaire": "Maccotta Warren",
    "clubAdv": "Bourgneuf/St-Rogatien TT",
    "pointsAdv": 488,
-   "ecart": 14.5,
+   "ecart": 12.3,
    "points": -7.5,
    "estime": false,
    "sets": null,
@@ -29783,7 +29827,7 @@ window.PP_DATA = {
    "adversaire": "Masse Fleury Louis",
    "clubAdv": "Saintes USSTT",
    "pointsAdv": 530,
-   "ecart": 56.5,
+   "ecart": 54.3,
    "points": -7.5,
    "estime": false,
    "sets": null,
@@ -29800,7 +29844,7 @@ window.PP_DATA = {
    "adversaire": "Grupp Titouan",
    "clubAdv": "Marans-Courcon ALTT",
    "pointsAdv": 504.5,
-   "ecart": 31,
+   "ecart": 28.8,
    "points": -7.5,
    "estime": false,
    "sets": null,
@@ -29817,7 +29861,7 @@ window.PP_DATA = {
    "adversaire": "Maccotta Warren",
    "clubAdv": "Bourgneuf/St-Rogatien TT",
    "pointsAdv": 488,
-   "ecart": 14.5,
+   "ecart": 12.3,
    "points": -7.5,
    "estime": false,
    "sets": null,
@@ -29834,7 +29878,7 @@ window.PP_DATA = {
    "adversaire": "Lefever Faure Timéo",
    "clubAdv": "Club Pongiste Rochelais",
    "pointsAdv": 539,
-   "ecart": 9,
+   "ecart": 35.5,
    "points": -7.5,
    "estime": false,
    "sets": null,
@@ -29851,7 +29895,7 @@ window.PP_DATA = {
    "adversaire": "Billaudel Jules",
    "clubAdv": "St Germain Lusignan FR",
    "pointsAdv": 447.5,
-   "ecart": -82.5,
+   "ecart": -56,
    "points": 9,
    "estime": false,
    "sets": null,
@@ -29868,7 +29912,7 @@ window.PP_DATA = {
    "adversaire": "Chantoiseau Noah",
    "clubAdv": "Saintes USSTT",
    "pointsAdv": 480.5,
-   "ecart": -49.5,
+   "ecart": -23,
    "points": 9,
    "estime": false,
    "sets": null,
@@ -29885,7 +29929,7 @@ window.PP_DATA = {
    "adversaire": "Held-Prieto Gaëtan",
    "clubAdv": "Saintes USSTT",
    "pointsAdv": 480.5,
-   "ecart": -49.5,
+   "ecart": -23,
    "points": 9,
    "estime": false,
    "sets": null,
@@ -29902,13 +29946,13 @@ window.PP_DATA = {
    "adversaire": "Floret Charlély",
    "clubAdv": "Cozes club pongiste",
    "pointsAdv": 513.5,
-   "ecart": -16.5,
+   "ecart": 10,
    "points": 9,
    "estime": false,
    "sets": null,
    "setsScore": null,
    "resultat": "V",
-   "perf": false,
+   "perf": true,
    "contrePerf": false
   },
   {
@@ -29919,7 +29963,7 @@ window.PP_DATA = {
    "adversaire": "Leblanc Lucas",
    "clubAdv": "Marans-Courcon ALTT",
    "pointsAdv": 506,
-   "ecart": -57,
+   "ecart": -66.2,
    "points": 9,
    "estime": false,
    "sets": null,
@@ -29936,7 +29980,7 @@ window.PP_DATA = {
    "adversaire": "Leroy Timoté",
    "clubAdv": "Fouras CP",
    "pointsAdv": 539,
-   "ecart": -24,
+   "ecart": -33.2,
    "points": 9,
    "estime": false,
    "sets": null,
@@ -29953,7 +29997,7 @@ window.PP_DATA = {
    "adversaire": "Labarthe Ugo",
    "clubAdv": "Aigrefeuille CP",
    "pointsAdv": 489.5,
-   "ecart": -73.5,
+   "ecart": -82.7,
    "points": 9,
    "estime": false,
    "sets": null,
@@ -29970,7 +30014,7 @@ window.PP_DATA = {
    "adversaire": "Zbairi Adem",
    "clubAdv": "Saintes USSTT",
    "pointsAdv": 480.5,
-   "ecart": -82.5,
+   "ecart": -91.7,
    "points": 9,
    "estime": false,
    "sets": null,
@@ -29987,7 +30031,7 @@ window.PP_DATA = {
    "adversaire": "Chantoury Charlie",
    "clubAdv": "Saintes USSTT",
    "pointsAdv": 497,
-   "ecart": -66,
+   "ecart": -75.2,
    "points": 9,
    "estime": false,
    "sets": null,
@@ -30004,7 +30048,7 @@ window.PP_DATA = {
    "adversaire": "Lefever Faure Timéo",
    "clubAdv": "Club Pongiste Rochelais",
    "pointsAdv": 539,
-   "ecart": -24,
+   "ecart": -33.2,
    "points": 9,
    "estime": false,
    "sets": null,
@@ -30021,7 +30065,7 @@ window.PP_DATA = {
    "adversaire": "Leroy Timoté",
    "clubAdv": "Fouras CP",
    "pointsAdv": 539,
-   "ecart": 9,
+   "ecart": 35.5,
    "points": -7.5,
    "estime": false,
    "sets": null,
@@ -30038,7 +30082,7 @@ window.PP_DATA = {
    "adversaire": "Leroy Timoté",
    "clubAdv": "Fouras CP",
    "pointsAdv": 539,
-   "ecart": -24,
+   "ecart": -33.2,
    "points": 9,
    "estime": false,
    "sets": null,
@@ -30055,7 +30099,7 @@ window.PP_DATA = {
    "adversaire": "Lefever Faure Timéo",
    "clubAdv": "Club Pongiste Rochelais",
    "pointsAdv": 539,
-   "ecart": 9,
+   "ecart": 35.5,
    "points": -7.5,
    "estime": false,
    "sets": null,
@@ -30072,7 +30116,7 @@ window.PP_DATA = {
    "adversaire": "Ragougneau-Savry Matéo",
    "clubAdv": "Bourgneuf/St-Rogatien TT",
    "pointsAdv": 514,
-   "ecart": 38,
+   "ecart": 13.5,
    "points": -7.5,
    "estime": false,
    "sets": null,
@@ -30089,14 +30133,14 @@ window.PP_DATA = {
    "adversaire": "Carnelutti Samuel",
    "clubAdv": "Fouras CP",
    "pointsAdv": 498,
-   "ecart": 22,
+   "ecart": -2.5,
    "points": -7.5,
    "estime": false,
    "sets": null,
    "setsScore": null,
    "resultat": "D",
    "perf": false,
-   "contrePerf": false
+   "contrePerf": true
   },
   {
    "id": "13910981",
@@ -30106,7 +30150,7 @@ window.PP_DATA = {
    "adversaire": "Porte-Herault Gabin",
    "clubAdv": "T.T. Echillais",
    "pointsAdv": 514,
-   "ecart": 38,
+   "ecart": 13.5,
    "points": -7.5,
    "estime": false,
    "sets": null,
@@ -30123,7 +30167,7 @@ window.PP_DATA = {
    "adversaire": "Fasquelle Martin",
    "clubAdv": "Club Pongiste Rochelais",
    "pointsAdv": 669.75,
-   "ecart": 193.8,
+   "ecart": 169.3,
    "points": -4.5,
    "estime": false,
    "sets": null,
@@ -30140,7 +30184,7 @@ window.PP_DATA = {
    "adversaire": "Grasset Soa",
    "clubAdv": "Club Pongiste Rochelais",
    "pointsAdv": 521.5,
-   "ecart": 45.5,
+   "ecart": 21,
    "points": -7.5,
    "estime": false,
    "sets": null,
@@ -30157,7 +30201,7 @@ window.PP_DATA = {
    "adversaire": "Guilloteau Augustin",
    "clubAdv": "Marans-Courcon ALTT",
    "pointsAdv": 465,
-   "ecart": -11,
+   "ecart": -35.5,
    "points": 9,
    "estime": false,
    "sets": null,
@@ -30174,14 +30218,14 @@ window.PP_DATA = {
    "adversaire": "Carnelutti Samuel",
    "clubAdv": "Fouras CP",
    "pointsAdv": 498,
-   "ecart": 22,
+   "ecart": -2.5,
    "points": -7.5,
    "estime": false,
    "sets": null,
    "setsScore": null,
    "resultat": "D",
    "perf": false,
-   "contrePerf": false
+   "contrePerf": true
   },
   {
    "id": "13910962",
@@ -30191,7 +30235,7 @@ window.PP_DATA = {
    "adversaire": "Gascoin César",
    "clubAdv": "Club Pongiste Rochelais",
    "pointsAdv": 476,
-   "ecart": 0,
+   "ecart": -24.5,
    "points": 9,
    "estime": false,
    "sets": null,
@@ -30208,7 +30252,7 @@ window.PP_DATA = {
    "adversaire": "Lefevre Sacha",
    "clubAdv": "Bourgneuf/St-Rogatien TT",
    "pointsAdv": 503.75,
-   "ecart": -84.7,
+   "ecart": -115.2,
    "points": 9,
    "estime": false,
    "sets": null,
@@ -30225,7 +30269,7 @@ window.PP_DATA = {
    "adversaire": "Touillet Mahé",
    "clubAdv": "Saintes USSTT",
    "pointsAdv": 488,
-   "ecart": -100.5,
+   "ecart": -131,
    "points": 9,
    "estime": false,
    "sets": null,
@@ -30242,7 +30286,7 @@ window.PP_DATA = {
    "adversaire": "Duprez Nolan",
    "clubAdv": "T.T. Echillais",
    "pointsAdv": 530,
-   "ecart": -58.5,
+   "ecart": -89,
    "points": 9,
    "estime": false,
    "sets": null,
@@ -30259,7 +30303,7 @@ window.PP_DATA = {
    "adversaire": "Grivault Julian",
    "clubAdv": "Club Pongiste Rochelais",
    "pointsAdv": 667.75,
-   "ecart": 79.3,
+   "ecart": 48.8,
    "points": -4.5,
    "estime": false,
    "sets": null,
@@ -30276,7 +30320,7 @@ window.PP_DATA = {
    "adversaire": "Parnaudeau Paul",
    "clubAdv": "Saintes USSTT",
    "pointsAdv": 551.5,
-   "ecart": -37,
+   "ecart": -67.5,
    "points": -7.5,
    "estime": false,
    "sets": null,
@@ -30293,7 +30337,7 @@ window.PP_DATA = {
    "adversaire": "Guilloteau Louis",
    "clubAdv": "Marans-Courcon ALTT",
    "pointsAdv": 499.5,
-   "ecart": -89,
+   "ecart": -119.5,
    "points": 9,
    "estime": false,
    "sets": null,
@@ -30310,7 +30354,7 @@ window.PP_DATA = {
    "adversaire": "Poiraudeau Felicia",
    "clubAdv": "U.P. St Genis Champagnac",
    "pointsAdv": 537,
-   "ecart": -96.5,
+   "ecart": -87.5,
    "points": 5,
    "estime": false,
    "sets": [
@@ -30344,7 +30388,7 @@ window.PP_DATA = {
    "adversaire": "Solana Florian",
    "clubAdv": "U.P. St Genis Champagnac",
    "pointsAdv": 767.5,
-   "ecart": 94,
+   "ecart": 44.3,
    "points": -4,
    "estime": false,
    "sets": [
@@ -30374,7 +30418,7 @@ window.PP_DATA = {
    "adversaire": "Diet Jonathan",
    "clubAdv": "U.P. St Genis Champagnac",
    "pointsAdv": 528,
-   "ecart": -85.5,
+   "ecart": -89.5,
    "points": 5,
    "estime": false,
    "sets": [
@@ -30404,7 +30448,7 @@ window.PP_DATA = {
    "adversaire": "Gutierrez Thomas",
    "clubAdv": "U.P. St Genis Champagnac",
    "pointsAdv": 805,
-   "ecart": 41,
+   "ecart": 29,
    "points": -5,
    "estime": false,
    "sets": [
@@ -30434,7 +30478,7 @@ window.PP_DATA = {
    "adversaire": "Poiraudeau Felicia",
    "clubAdv": "U.P. St Genis Champagnac",
    "pointsAdv": 537,
-   "ecart": -76.5,
+   "ecart": -80.5,
    "points": 5,
    "estime": false,
    "sets": [
@@ -30464,7 +30508,7 @@ window.PP_DATA = {
    "adversaire": "Gutierrez Thomas",
    "clubAdv": "U.P. St Genis Champagnac",
    "pointsAdv": 805,
-   "ecart": 131.5,
+   "ecart": 81.8,
    "points": -3,
    "estime": false,
    "sets": [
@@ -30502,7 +30546,7 @@ window.PP_DATA = {
    "adversaire": "Diet Jonathan",
    "clubAdv": "U.P. St Genis Champagnac",
    "pointsAdv": 528,
-   "ecart": -105.5,
+   "ecart": -96.5,
    "points": 5,
    "estime": false,
    "sets": [
@@ -30532,7 +30576,7 @@ window.PP_DATA = {
    "adversaire": "Solana Florian",
    "clubAdv": "U.P. St Genis Champagnac",
    "pointsAdv": 767.5,
-   "ecart": 3.5,
+   "ecart": -8.5,
    "points": 6,
    "estime": false,
    "sets": [
@@ -30559,7 +30603,7 @@ window.PP_DATA = {
    ],
    "setsScore": "3-2",
    "resultat": "V",
-   "perf": true,
+   "perf": false,
    "contrePerf": false
   },
   {
@@ -30570,7 +30614,7 @@ window.PP_DATA = {
    "adversaire": "Poiraudeau Felicia",
    "clubAdv": "U.P. St Genis Champagnac",
    "pointsAdv": 537,
-   "ecart": -136.5,
+   "ecart": -186.2,
    "points": 4,
    "estime": false,
    "sets": [
@@ -30604,7 +30648,7 @@ window.PP_DATA = {
    "adversaire": "Gutierrez Thomas",
    "clubAdv": "U.P. St Genis Champagnac",
    "pointsAdv": 805,
-   "ecart": 191.5,
+   "ecart": 187.5,
    "points": -2,
    "estime": false,
    "sets": [
@@ -30634,7 +30678,7 @@ window.PP_DATA = {
    "adversaire": "Solana Florian",
    "clubAdv": "U.P. St Genis Champagnac",
    "pointsAdv": 767.5,
-   "ecart": 134,
+   "ecart": 143,
    "points": -3,
    "estime": false,
    "sets": [
@@ -30664,7 +30708,7 @@ window.PP_DATA = {
    "adversaire": "Diet Jonathan",
    "clubAdv": "U.P. St Genis Champagnac",
    "pointsAdv": 528,
-   "ecart": -236,
+   "ecart": -248,
    "points": 2,
    "estime": false,
    "sets": [
@@ -30698,7 +30742,7 @@ window.PP_DATA = {
    "adversaire": "Morice Kélyann",
    "clubAdv": "Marennes Oleron CPPMO",
    "pointsAdv": 652,
-   "ecart": 51,
+   "ecart": 17.8,
    "points": -4,
    "estime": false,
    "sets": [
@@ -30736,7 +30780,7 @@ window.PP_DATA = {
    "adversaire": "Bontemps Mateos",
    "clubAdv": "Marennes Oleron CPPMO",
    "pointsAdv": 516,
-   "ecart": 24.5,
+   "ecart": -3.5,
    "points": -5,
    "estime": false,
    "sets": [
@@ -30760,7 +30804,7 @@ window.PP_DATA = {
    "setsScore": "1-3",
    "resultat": "D",
    "perf": false,
-   "contrePerf": false
+   "contrePerf": true
   },
   {
    "id": "13893549",
@@ -30770,7 +30814,7 @@ window.PP_DATA = {
    "adversaire": "Lanneau Laujac Djendsy",
    "clubAdv": "Marennes Oleron CPPMO",
    "pointsAdv": 504,
-   "ecart": -93,
+   "ecart": -145.5,
    "points": 7,
    "estime": false,
    "sets": [
@@ -30804,7 +30848,7 @@ window.PP_DATA = {
    "adversaire": "Daza Nicolas",
    "clubAdv": "Marennes Oleron CPPMO",
    "pointsAdv": 817.5,
-   "ecart": 207.3,
+   "ecart": 184.8,
    "points": 17,
    "estime": false,
    "sets": [
@@ -30834,7 +30878,7 @@ window.PP_DATA = {
    "adversaire": "Morice Kélyann",
    "clubAdv": "Marennes Oleron CPPMO",
    "pointsAdv": 652,
-   "ecart": 55,
+   "ecart": 2.5,
    "points": -3,
    "estime": false,
    "sets": [
@@ -30868,7 +30912,7 @@ window.PP_DATA = {
    "adversaire": "Daza Nicolas",
    "clubAdv": "Marennes Oleron CPPMO",
    "pointsAdv": 817.5,
-   "ecart": 326,
+   "ecart": 298,
    "points": -0.5,
    "estime": false,
    "sets": [
@@ -30898,7 +30942,7 @@ window.PP_DATA = {
    "adversaire": "Lanneau Laujac Djendsy",
    "clubAdv": "Marennes Oleron CPPMO",
    "pointsAdv": 504,
-   "ecart": -97,
+   "ecart": -130.2,
    "points": 6,
    "estime": false,
    "sets": [
@@ -30936,7 +30980,7 @@ window.PP_DATA = {
    "adversaire": "Bontemps Mateos",
    "clubAdv": "Marennes Oleron CPPMO",
    "pointsAdv": 516,
-   "ecart": -94.2,
+   "ecart": -116.7,
    "points": 5,
    "estime": false,
    "sets": [
@@ -30970,7 +31014,7 @@ window.PP_DATA = {
    "adversaire": "Morice Kélyann",
    "clubAdv": "Marennes Oleron CPPMO",
    "pointsAdv": 652,
-   "ecart": 160.5,
+   "ecart": 132.5,
    "points": -3,
    "estime": false,
    "sets": [
@@ -31000,7 +31044,7 @@ window.PP_DATA = {
    "adversaire": "Daza Nicolas",
    "clubAdv": "Marennes Oleron CPPMO",
    "pointsAdv": 817.5,
-   "ecart": 220.5,
+   "ecart": 168,
    "points": -0.5,
    "estime": false,
    "sets": [
@@ -31030,7 +31074,7 @@ window.PP_DATA = {
    "adversaire": "Bontemps Mateos",
    "clubAdv": "Marennes Oleron CPPMO",
    "pointsAdv": 516,
-   "ecart": -85,
+   "ecart": -118.2,
    "points": 5,
    "estime": false,
    "sets": [
@@ -31060,7 +31104,7 @@ window.PP_DATA = {
    "adversaire": "Lanneau Laujac Djendsy",
    "clubAdv": "Marennes Oleron CPPMO",
    "pointsAdv": 504,
-   "ecart": -106.2,
+   "ecart": -128.7,
    "points": 6,
    "estime": false,
    "sets": [
@@ -31090,7 +31134,7 @@ window.PP_DATA = {
    "adversaire": "Sorlut Thomas",
    "clubAdv": "Jonzac CP",
    "pointsAdv": 812,
-   "ecart": -43,
+   "ecart": -53,
    "points": 5.5,
    "estime": false,
    "sets": [
@@ -31120,7 +31164,7 @@ window.PP_DATA = {
    "adversaire": "Tremel Eric",
    "clubAdv": "Jonzac CP",
    "pointsAdv": 855,
-   "ecart": 67,
+   "ecart": 61.5,
    "points": 8,
    "estime": false,
    "sets": [
@@ -31154,7 +31198,7 @@ window.PP_DATA = {
    "adversaire": "Cerf Axel",
    "clubAdv": "Jonzac CP",
    "pointsAdv": 593.5,
-   "ecart": -124,
+   "ecart": -121.5,
    "points": 4,
    "estime": false,
    "sets": [
@@ -31184,7 +31228,7 @@ window.PP_DATA = {
    "adversaire": "Boisnard Killian",
    "clubAdv": "Jonzac CP",
    "pointsAdv": 848.5,
-   "ecart": 71.8,
+   "ecart": 20.5,
    "points": 10,
    "estime": false,
    "sets": [
@@ -31214,7 +31258,7 @@ window.PP_DATA = {
    "adversaire": "Sorlut Thomas",
    "clubAdv": "Jonzac CP",
    "pointsAdv": 812,
-   "ecart": 94.5,
+   "ecart": 97,
    "points": -4,
    "estime": false,
    "sets": [
@@ -31244,7 +31288,7 @@ window.PP_DATA = {
    "adversaire": "Boisnard Killian",
    "clubAdv": "Jonzac CP",
    "pointsAdv": 848.5,
-   "ecart": 60.5,
+   "ecart": 55,
    "points": -4.5,
    "estime": false,
    "sets": [
@@ -31274,7 +31318,7 @@ window.PP_DATA = {
    "adversaire": "Cerf Axel",
    "clubAdv": "Jonzac CP",
    "pointsAdv": 593.5,
-   "ecart": -261.5,
+   "ecart": -271.5,
    "points": 2,
    "estime": false,
    "sets": [
@@ -31308,7 +31352,7 @@ window.PP_DATA = {
    "adversaire": "Tremel Eric",
    "clubAdv": "Jonzac CP",
    "pointsAdv": 855,
-   "ecart": 78.3,
+   "ecart": 27,
    "points": 10,
    "estime": false,
    "sets": [
@@ -31346,7 +31390,7 @@ window.PP_DATA = {
    "adversaire": "Sorlut Thomas",
    "clubAdv": "Jonzac CP",
    "pointsAdv": 812,
-   "ecart": 24,
+   "ecart": 18.5,
    "points": -5,
    "estime": false,
    "sets": [
@@ -31384,7 +31428,7 @@ window.PP_DATA = {
    "adversaire": "Boisnard Killian",
    "clubAdv": "Jonzac CP",
    "pointsAdv": 848.5,
-   "ecart": 131,
+   "ecart": 133.5,
    "points": -3,
    "estime": false,
    "sets": [
@@ -31418,7 +31462,7 @@ window.PP_DATA = {
    "adversaire": "Tremel Eric",
    "clubAdv": "Jonzac CP",
    "pointsAdv": 855,
-   "ecart": 0,
+   "ecart": -10,
    "points": 7,
    "estime": false,
    "sets": [
@@ -31448,7 +31492,7 @@ window.PP_DATA = {
    "adversaire": "Cerf Axel",
    "clubAdv": "Jonzac CP",
    "pointsAdv": 593.5,
-   "ecart": -183.2,
+   "ecart": -234.5,
    "points": 4,
    "estime": false,
    "sets": [
@@ -31478,7 +31522,7 @@ window.PP_DATA = {
    "adversaire": "Ferrand Clement",
    "clubAdv": "Aigrefeuille CP",
    "pointsAdv": 898,
-   "ecart": -67,
+   "ecart": -92.5,
    "points": -7,
    "estime": false,
    "sets": [
@@ -31516,7 +31560,7 @@ window.PP_DATA = {
    "adversaire": "Pizon Aurelien",
    "clubAdv": "Aigrefeuille CP",
    "pointsAdv": 916,
-   "ecart": -190,
+   "ecart": -198,
    "points": 3,
    "estime": false,
    "sets": [
@@ -31546,7 +31590,7 @@ window.PP_DATA = {
    "adversaire": "Zini Benjamin",
    "clubAdv": "Aigrefeuille CP",
    "pointsAdv": 1073.5,
-   "ecart": 162.8,
+   "ecart": 170.3,
    "points": -3,
    "estime": false,
    "sets": [
@@ -31576,7 +31620,7 @@ window.PP_DATA = {
    "adversaire": "Labbe Mickael",
    "clubAdv": "Aigrefeuille CP",
    "pointsAdv": 1191.5,
-   "ecart": 98.3,
+   "ecart": 131.8,
    "points": -2,
    "estime": false,
    "sets": [
@@ -31610,7 +31654,7 @@ window.PP_DATA = {
    "adversaire": "Ferrand Clement",
    "clubAdv": "Aigrefeuille CP",
    "pointsAdv": 898,
-   "ecart": -12.7,
+   "ecart": -5.2,
    "points": -7,
    "estime": false,
    "sets": [
@@ -31640,7 +31684,7 @@ window.PP_DATA = {
    "adversaire": "Labbe Mickael",
    "clubAdv": "Aigrefeuille CP",
    "pointsAdv": 1191.5,
-   "ecart": 85.5,
+   "ecart": 77.5,
    "points": 13,
    "estime": false,
    "sets": [
@@ -31678,7 +31722,7 @@ window.PP_DATA = {
    "adversaire": "Zini Benjamin",
    "clubAdv": "Aigrefeuille CP",
    "pointsAdv": 1073.5,
-   "ecart": 108.5,
+   "ecart": 83,
    "points": 10,
    "estime": false,
    "sets": [
@@ -31712,7 +31756,7 @@ window.PP_DATA = {
    "adversaire": "Pizon Aurelien",
    "clubAdv": "Aigrefeuille CP",
    "pointsAdv": 916,
-   "ecart": -177.2,
+   "ecart": -143.7,
    "points": 3,
    "estime": false,
    "sets": [
@@ -31746,7 +31790,7 @@ window.PP_DATA = {
    "adversaire": "Ferrand Clement",
    "clubAdv": "Aigrefeuille CP",
    "pointsAdv": 898,
-   "ecart": -208,
+   "ecart": -216,
    "points": 2,
    "estime": false,
    "sets": [
@@ -31780,7 +31824,7 @@ window.PP_DATA = {
    "adversaire": "Labbe Mickael",
    "clubAdv": "Aigrefeuille CP",
    "pointsAdv": 1191.5,
-   "ecart": 280.8,
+   "ecart": 288.3,
    "points": -0.5,
    "estime": false,
    "sets": [
@@ -31814,7 +31858,7 @@ window.PP_DATA = {
    "adversaire": "Pizon Aurelien",
    "clubAdv": "Aigrefeuille CP",
    "pointsAdv": 916,
-   "ecart": -49,
+   "ecart": -74.5,
    "points": -6,
    "estime": false,
    "sets": [
@@ -31848,7 +31892,7 @@ window.PP_DATA = {
    "adversaire": "Zini Benjamin",
    "clubAdv": "Aigrefeuille CP",
    "pointsAdv": 1073.5,
-   "ecart": -19.7,
+   "ecart": 13.8,
    "points": -6,
    "estime": false,
    "sets": [
@@ -31876,7 +31920,7 @@ window.PP_DATA = {
    "setsScore": "2-3",
    "resultat": "D",
    "perf": false,
-   "contrePerf": true
+   "contrePerf": false
   },
   {
    "id": "13891853",
@@ -31886,7 +31930,7 @@ window.PP_DATA = {
    "adversaire": "Megnent Alexis",
    "clubAdv": "St Sauveur asp",
    "pointsAdv": 1213,
-   "ecart": 84.5,
+   "ecart": 69,
    "points": 13,
    "estime": false,
    "sets": null,
@@ -31903,7 +31947,7 @@ window.PP_DATA = {
    "adversaire": "Sigogneau Kenzo",
    "clubAdv": "St Sauveur asp",
    "pointsAdv": 1029,
-   "ecart": -305.5,
+   "ecart": -316.7,
    "points": 2,
    "estime": false,
    "sets": null,
@@ -31920,7 +31964,7 @@ window.PP_DATA = {
    "adversaire": "Renaud Romain",
    "clubAdv": "St Sauveur asp",
    "pointsAdv": 1325.375,
-   "ecart": -25.6,
+   "ecart": -18.1,
    "points": 5.5,
    "estime": false,
    "sets": null,
@@ -31937,7 +31981,7 @@ window.PP_DATA = {
    "adversaire": "Moreau Mathis",
    "clubAdv": "St Sauveur asp",
    "pointsAdv": 1352.5,
-   "ecart": -126,
+   "ecart": -132,
    "points": 4,
    "estime": false,
    "sets": null,
@@ -31954,7 +31998,7 @@ window.PP_DATA = {
    "adversaire": "Renaud Romain",
    "clubAdv": "St Sauveur asp",
    "pointsAdv": 1325.375,
-   "ecart": 196.9,
+   "ecart": 181.4,
    "points": 17,
    "estime": false,
    "sets": null,
@@ -31971,7 +32015,7 @@ window.PP_DATA = {
    "adversaire": "Sigogneau Kenzo",
    "clubAdv": "St Sauveur asp",
    "pointsAdv": 1029,
-   "ecart": -449.5,
+   "ecart": -455.5,
    "points": 0.5,
    "estime": false,
    "sets": null,
@@ -31988,7 +32032,7 @@ window.PP_DATA = {
    "adversaire": "Megnent Alexis",
    "clubAdv": "St Sauveur asp",
    "pointsAdv": 1213,
-   "ecart": -138,
+   "ecart": -130.5,
    "points": -8,
    "estime": false,
    "sets": null,
@@ -32005,7 +32049,7 @@ window.PP_DATA = {
    "adversaire": "Moreau Mathis",
    "clubAdv": "St Sauveur asp",
    "pointsAdv": 1352.5,
-   "ecart": 18,
+   "ecart": 6.8,
    "points": 7,
    "estime": false,
    "sets": null,
@@ -32022,7 +32066,7 @@ window.PP_DATA = {
    "adversaire": "Sigogneau Kenzo",
    "clubAdv": "St Sauveur asp",
    "pointsAdv": 1029,
-   "ecart": -99.5,
+   "ecart": -115,
    "points": -5,
    "estime": false,
    "sets": null,
@@ -32039,7 +32083,7 @@ window.PP_DATA = {
    "adversaire": "Renaud Romain",
    "clubAdv": "St Sauveur asp",
    "pointsAdv": 1325.375,
-   "ecart": -153.1,
+   "ecart": -159.1,
    "points": -8,
    "estime": false,
    "sets": null,
@@ -32056,7 +32100,7 @@ window.PP_DATA = {
    "adversaire": "Megnent Alexis",
    "clubAdv": "St Sauveur asp",
    "pointsAdv": 1213,
-   "ecart": -121.5,
+   "ecart": -132.7,
    "points": 5,
    "estime": false,
    "sets": null,
@@ -32073,7 +32117,7 @@ window.PP_DATA = {
    "adversaire": "Moreau Mathis",
    "clubAdv": "St Sauveur asp",
    "pointsAdv": 1352.5,
-   "ecart": 1.5,
+   "ecart": 9,
    "points": 6,
    "estime": false,
    "sets": null,
@@ -32090,7 +32134,7 @@ window.PP_DATA = {
    "adversaire": "Renaud Kylian",
    "clubAdv": "Rochefort CRTT",
    "pointsAdv": 519.5,
-   "ecart": -335.5,
+   "ecart": -345.5,
    "points": 1,
    "estime": false,
    "sets": [
@@ -32120,7 +32164,7 @@ window.PP_DATA = {
    "adversaire": "Coussy Alain",
    "clubAdv": "Rochefort CRTT",
    "pointsAdv": 600.5,
-   "ecart": -185.5,
+   "ecart": -188.5,
    "points": 3,
    "estime": false,
    "sets": [
@@ -32150,7 +32194,7 @@ window.PP_DATA = {
    "adversaire": "Chavigneau Sebastien",
    "clubAdv": "Rochefort CRTT",
    "pointsAdv": 762.5,
-   "ecart": -63.2,
+   "ecart": -80.2,
    "points": 5.5,
    "estime": false,
    "sets": [
@@ -32188,7 +32232,7 @@ window.PP_DATA = {
    "adversaire": "Renaud Morgan",
    "clubAdv": "Rochefort CRTT",
    "pointsAdv": 942.25,
-   "ecart": 64.3,
+   "ecart": 81.3,
    "points": 7,
    "estime": false,
    "sets": [
@@ -32222,7 +32266,7 @@ window.PP_DATA = {
    "adversaire": "Chavigneau Sebastien",
    "clubAdv": "Rochefort CRTT",
    "pointsAdv": 762.5,
-   "ecart": -92.5,
+   "ecart": -102.5,
    "points": -7,
    "estime": false,
    "sets": [
@@ -32260,7 +32304,7 @@ window.PP_DATA = {
    "adversaire": "Coussy Alain",
    "clubAdv": "Rochefort CRTT",
    "pointsAdv": 600.5,
-   "ecart": -277.5,
+   "ecart": -260.5,
    "points": 2,
    "estime": false,
    "sets": [
@@ -32290,7 +32334,7 @@ window.PP_DATA = {
    "adversaire": "Renaud Kylian",
    "clubAdv": "Rochefort CRTT",
    "pointsAdv": 519.5,
-   "ecart": -306.2,
+   "ecart": -323.2,
    "points": -16,
    "estime": false,
    "sets": [
@@ -32324,7 +32368,7 @@ window.PP_DATA = {
    "adversaire": "Renaud Morgan",
    "clubAdv": "Rochefort CRTT",
    "pointsAdv": 942.25,
-   "ecart": 156.3,
+   "ecart": 153.3,
    "points": 10,
    "estime": false,
    "sets": [
@@ -32358,7 +32402,7 @@ window.PP_DATA = {
    "adversaire": "Coussy Alain",
    "clubAdv": "Rochefort CRTT",
    "pointsAdv": 600.5,
-   "ecart": -254.5,
+   "ecart": -264.5,
    "points": 2,
    "estime": false,
    "sets": [
@@ -32388,7 +32432,7 @@ window.PP_DATA = {
    "adversaire": "Chavigneau Sebastien",
    "clubAdv": "Rochefort CRTT",
    "pointsAdv": 762.5,
-   "ecart": -115.5,
+   "ecart": -98.5,
    "points": 5,
    "estime": false,
    "sets": [
@@ -32426,7 +32470,7 @@ window.PP_DATA = {
    "adversaire": "Renaud Kylian",
    "clubAdv": "Rochefort CRTT",
    "pointsAdv": 519.5,
-   "ecart": -266.5,
+   "ecart": -269.5,
    "points": 2,
    "estime": false,
    "sets": [
@@ -32460,7 +32504,7 @@ window.PP_DATA = {
    "adversaire": "Renaud Morgan",
    "clubAdv": "Rochefort CRTT",
    "pointsAdv": 942.25,
-   "ecart": 116.5,
+   "ecart": 99.5,
    "points": -4,
    "estime": false,
    "sets": [
@@ -32490,7 +32534,7 @@ window.PP_DATA = {
    "adversaire": "Ballet Gerard",
    "clubAdv": "Jonzac CP",
    "pointsAdv": 849,
-   "ecart": 194.5,
+   "ecart": 230,
    "points": -2,
    "estime": false,
    "sets": [
@@ -32520,7 +32564,7 @@ window.PP_DATA = {
    "adversaire": "Malige Didier",
    "clubAdv": "Jonzac CP",
    "pointsAdv": 518,
-   "ecart": -226,
+   "ecart": -228.5,
    "points": 2,
    "estime": false,
    "sets": [
@@ -32558,7 +32602,7 @@ window.PP_DATA = {
    "adversaire": "Geron Mickael",
    "clubAdv": "Jonzac CP",
    "pointsAdv": 683,
-   "ecart": -152,
+   "ecart": -167.5,
    "points": 3,
    "estime": false,
    "sets": [
@@ -32588,7 +32632,7 @@ window.PP_DATA = {
    "adversaire": "Fitan Aurelien",
    "clubAdv": "Jonzac CP",
    "pointsAdv": 644.25,
-   "ecart": 30.8,
+   "ecart": 14.3,
    "points": -4.5,
    "estime": false,
    "sets": [
@@ -32618,7 +32662,7 @@ window.PP_DATA = {
    "adversaire": "Geron Mickael",
    "clubAdv": "Jonzac CP",
    "pointsAdv": 683,
-   "ecart": 28.5,
+   "ecart": 64,
    "points": -5,
    "estime": false,
    "sets": [
@@ -32652,7 +32696,7 @@ window.PP_DATA = {
    "adversaire": "Malige Didier",
    "clubAdv": "Jonzac CP",
    "pointsAdv": 518,
-   "ecart": -95.5,
+   "ecart": -112,
    "points": 5,
    "estime": false,
    "sets": [
@@ -32686,7 +32730,7 @@ window.PP_DATA = {
    "adversaire": "Ballet Gerard",
    "clubAdv": "Jonzac CP",
    "pointsAdv": 849,
-   "ecart": 14,
+   "ecart": -1.5,
    "points": 6,
    "estime": false,
    "sets": [
@@ -32709,7 +32753,7 @@ window.PP_DATA = {
    ],
    "setsScore": "3-1",
    "resultat": "V",
-   "perf": true,
+   "perf": false,
    "contrePerf": false
   },
   {
@@ -32720,7 +32764,7 @@ window.PP_DATA = {
    "adversaire": "Fitan Aurelien",
    "clubAdv": "Jonzac CP",
    "pointsAdv": 644.25,
-   "ecart": -99.7,
+   "ecart": -102.2,
    "points": -8,
    "estime": false,
    "sets": [
@@ -32754,7 +32798,7 @@ window.PP_DATA = {
    "adversaire": "Malige Didier",
    "clubAdv": "Jonzac CP",
    "pointsAdv": 518,
-   "ecart": -136.5,
+   "ecart": -101,
    "points": 4,
    "estime": false,
    "sets": [
@@ -32788,7 +32832,7 @@ window.PP_DATA = {
    "adversaire": "Geron Mickael",
    "clubAdv": "Jonzac CP",
    "pointsAdv": 683,
-   "ecart": 69.5,
+   "ecart": 53,
    "points": 8,
    "estime": false,
    "sets": [
@@ -32826,7 +32870,7 @@ window.PP_DATA = {
    "adversaire": "Ballet Gerard",
    "clubAdv": "Jonzac CP",
    "pointsAdv": 849,
-   "ecart": 105,
+   "ecart": 102.5,
    "points": -4,
    "estime": false,
    "sets": [
@@ -32860,7 +32904,7 @@ window.PP_DATA = {
    "adversaire": "Fitan Aurelien",
    "clubAdv": "Jonzac CP",
    "pointsAdv": 644.25,
-   "ecart": -190.7,
+   "ecart": -206.2,
    "points": 3,
    "estime": false,
    "sets": [
@@ -32890,7 +32934,7 @@ window.PP_DATA = {
    "adversaire": "Poncelet Stephane",
    "clubAdv": "Aigrefeuille CP",
    "pointsAdv": 497,
-   "ecart": -91.5,
+   "ecart": -122,
    "points": -6,
    "estime": false,
    "sets": [
@@ -32928,7 +32972,7 @@ window.PP_DATA = {
    "adversaire": "Jousset Alain",
    "clubAdv": "Aigrefeuille CP",
    "pointsAdv": 473.5,
-   "ecart": -115.2,
+   "ecart": -104.7,
    "points": 4,
    "estime": false,
    "sets": [
@@ -32958,7 +33002,7 @@ window.PP_DATA = {
    "adversaire": "Pailler Patrice",
    "clubAdv": "Aigrefeuille CP",
    "pointsAdv": 460,
-   "ecart": -120,
+   "ecart": -130,
    "points": 5,
    "estime": false,
    "sets": [
@@ -32988,7 +33032,7 @@ window.PP_DATA = {
    "adversaire": "Bris Joel",
    "clubAdv": "Aigrefeuille CP",
    "pointsAdv": 611.5,
-   "ecart": 63.5,
+   "ecart": 22.5,
    "points": -4,
    "estime": false,
    "sets": [
@@ -33026,7 +33070,7 @@ window.PP_DATA = {
    "adversaire": "Poncelet Stephane",
    "clubAdv": "Aigrefeuille CP",
    "pointsAdv": 497,
-   "ecart": -83,
+   "ecart": -93,
    "points": 5.5,
    "estime": false,
    "sets": [
@@ -33060,7 +33104,7 @@ window.PP_DATA = {
    "adversaire": "Bris Joel",
    "clubAdv": "Aigrefeuille CP",
    "pointsAdv": 611.5,
-   "ecart": 22.8,
+   "ecart": 33.3,
    "points": -5,
    "estime": false,
    "sets": [
@@ -33090,7 +33134,7 @@ window.PP_DATA = {
    "adversaire": "Pailler Patrice",
    "clubAdv": "Aigrefeuille CP",
    "pointsAdv": 460,
-   "ecart": -128.5,
+   "ecart": -159,
    "points": 5.5,
    "estime": false,
    "sets": [
@@ -33120,7 +33164,7 @@ window.PP_DATA = {
    "adversaire": "Jousset Alain",
    "clubAdv": "Aigrefeuille CP",
    "pointsAdv": 473.5,
-   "ecart": -74.5,
+   "ecart": -115.5,
    "points": 6,
    "estime": false,
    "sets": [
@@ -33154,7 +33198,7 @@ window.PP_DATA = {
    "adversaire": "Poncelet Stephane",
    "clubAdv": "Aigrefeuille CP",
    "pointsAdv": 497,
-   "ecart": -91.7,
+   "ecart": -81.2,
    "points": 4,
    "estime": false,
    "sets": [
@@ -33184,7 +33228,7 @@ window.PP_DATA = {
    "adversaire": "Bris Joel",
    "clubAdv": "Aigrefeuille CP",
    "pointsAdv": 611.5,
-   "ecart": 31.5,
+   "ecart": 21.5,
    "points": 8,
    "estime": false,
    "sets": [
@@ -33218,7 +33262,7 @@ window.PP_DATA = {
    "adversaire": "Jousset Alain",
    "clubAdv": "Aigrefeuille CP",
    "pointsAdv": 473.5,
-   "ecart": -115,
+   "ecart": -145.5,
    "points": 5.5,
    "estime": false,
    "sets": [
@@ -33248,7 +33292,7 @@ window.PP_DATA = {
    "adversaire": "Pailler Patrice",
    "clubAdv": "Aigrefeuille CP",
    "pointsAdv": 460,
-   "ecart": -88,
+   "ecart": -129,
    "points": 6,
    "estime": false,
    "sets": [
@@ -33278,7 +33322,7 @@ window.PP_DATA = {
    "adversaire": "Grellier Philippe",
    "clubAdv": "Marennes Oleron CPPMO",
    "pointsAdv": 696.5,
-   "ecart": -378,
+   "ecart": -345,
    "points": 1,
    "estime": false,
    "sets": [
@@ -33308,7 +33352,7 @@ window.PP_DATA = {
    "adversaire": "Dutreuil Jean-Gabriel",
    "clubAdv": "Marennes Oleron CPPMO",
    "pointsAdv": 691.5,
-   "ecart": -439.5,
+   "ecart": -453.5,
    "points": 0.5,
    "estime": false,
    "sets": [
@@ -33338,7 +33382,7 @@ window.PP_DATA = {
    "adversaire": "Lechat Anthony",
    "clubAdv": "Marennes Oleron CPPMO",
    "pointsAdv": 876,
-   "ecart": -22.7,
+   "ecart": -75.2,
    "points": -5,
    "estime": false,
    "sets": [
@@ -33376,7 +33420,7 @@ window.PP_DATA = {
    "adversaire": "Roge Antoine",
    "clubAdv": "Marennes Oleron CPPMO",
    "pointsAdv": 926.5,
-   "ecart": -406.5,
+   "ecart": -399.5,
    "points": 1,
    "estime": false,
    "sets": [
@@ -33406,7 +33450,7 @@ window.PP_DATA = {
    "adversaire": "Lechat Anthony",
    "clubAdv": "Marennes Oleron CPPMO",
    "pointsAdv": 876,
-   "ecart": -198.5,
+   "ecart": -165.5,
    "points": 3,
    "estime": false,
    "sets": [
@@ -33440,7 +33484,7 @@ window.PP_DATA = {
    "adversaire": "Dutreuil Jean-Gabriel",
    "clubAdv": "Marennes Oleron CPPMO",
    "pointsAdv": 691.5,
-   "ecart": -641.5,
+   "ecart": -634.5,
    "points": 0,
    "estime": false,
    "sets": [
@@ -33470,7 +33514,7 @@ window.PP_DATA = {
    "adversaire": "Grellier Philippe",
    "clubAdv": "Marennes Oleron CPPMO",
    "pointsAdv": 696.5,
-   "ecart": -202.2,
+   "ecart": -254.7,
    "points": 3,
    "estime": false,
    "sets": [
@@ -33504,7 +33548,7 @@ window.PP_DATA = {
    "adversaire": "Roge Antoine",
    "clubAdv": "Marennes Oleron CPPMO",
    "pointsAdv": 926.5,
-   "ecart": -204.5,
+   "ecart": -218.5,
    "points": 3,
    "estime": false,
    "sets": [
@@ -33534,7 +33578,7 @@ window.PP_DATA = {
    "adversaire": "Dutreuil Jean-Gabriel",
    "clubAdv": "Marennes Oleron CPPMO",
    "pointsAdv": 691.5,
-   "ecart": -383,
+   "ecart": -350,
    "points": 1,
    "estime": false,
    "sets": [
@@ -33568,7 +33612,7 @@ window.PP_DATA = {
    "adversaire": "Lechat Anthony",
    "clubAdv": "Marennes Oleron CPPMO",
    "pointsAdv": 876,
-   "ecart": -457,
+   "ecart": -450,
    "points": 0.5,
    "estime": false,
    "sets": [
@@ -33598,7 +33642,7 @@ window.PP_DATA = {
    "adversaire": "Grellier Philippe",
    "clubAdv": "Marennes Oleron CPPMO",
    "pointsAdv": 696.5,
-   "ecart": -434.5,
+   "ecart": -448.5,
    "points": 0.5,
    "estime": false,
    "sets": [
@@ -33628,7 +33672,7 @@ window.PP_DATA = {
    "adversaire": "Roge Antoine",
    "clubAdv": "Marennes Oleron CPPMO",
    "pointsAdv": 926.5,
-   "ecart": 27.8,
+   "ecart": -24.7,
    "points": 8,
    "estime": false,
    "sets": [
@@ -33651,7 +33695,7 @@ window.PP_DATA = {
    ],
    "setsScore": "3-1",
    "resultat": "V",
-   "perf": true,
+   "perf": false,
    "contrePerf": false
   },
   {
@@ -33662,7 +33706,7 @@ window.PP_DATA = {
    "adversaire": "Bonnet Jules",
    "clubAdv": "Club Pongiste Nieulais",
    "pointsAdv": 1045,
-   "ecart": 146.3,
+   "ecart": 93.8,
    "points": -2.25,
    "estime": false,
    "sets": null,
@@ -33679,7 +33723,7 @@ window.PP_DATA = {
    "adversaire": "Bonnet Ethan",
    "clubAdv": "Club Pongiste Nieulais",
    "pointsAdv": 967.25,
-   "ecart": 68.5,
+   "ecart": 16,
    "points": 6,
    "estime": false,
    "sets": null,
@@ -33696,7 +33740,7 @@ window.PP_DATA = {
    "adversaire": "Leroy Thomas",
    "clubAdv": "Club Pongiste Nieulais",
    "pointsAdv": 1052.5,
-   "ecart": 153.8,
+   "ecart": 101.3,
    "points": -1.5,
    "estime": false,
    "sets": null,
@@ -33713,7 +33757,7 @@ window.PP_DATA = {
    "adversaire": "Masteau Camille",
    "clubAdv": "Atlantique Tennis de Table 17",
    "pointsAdv": 1107.25,
-   "ecart": 208.5,
+   "ecart": 156,
    "points": -2.25,
    "estime": false,
    "sets": null,
@@ -33730,7 +33774,7 @@ window.PP_DATA = {
    "adversaire": "Lagoueyte Raphael",
    "clubAdv": "Club Pongiste Rochelais",
    "pointsAdv": 1355.629882813,
-   "ecart": 456.9,
+   "ecart": 404.4,
    "points": 0,
    "estime": false,
    "sets": null,
@@ -33747,7 +33791,7 @@ window.PP_DATA = {
    "adversaire": "Gallois Tyloan",
    "clubAdv": "Club Pongiste Rochelais",
    "pointsAdv": 1170.379882813,
-   "ecart": 271.6,
+   "ecart": 219.1,
    "points": -1.5,
    "estime": false,
    "sets": null,
@@ -33764,7 +33808,7 @@ window.PP_DATA = {
    "adversaire": "Ricard Clement",
    "clubAdv": "Saintes USSTT",
    "pointsAdv": 1039,
-   "ecart": 140.3,
+   "ecart": 87.8,
    "points": -1.5,
    "estime": false,
    "sets": null,
@@ -33781,7 +33825,7 @@ window.PP_DATA = {
    "adversaire": "Letot Leonard",
    "clubAdv": "Club Pongiste Rochelais",
    "pointsAdv": 934.5,
-   "ecart": 79.5,
+   "ecart": 69.5,
    "points": -4,
    "estime": false,
    "sets": [
@@ -33811,7 +33855,7 @@ window.PP_DATA = {
    "adversaire": "Rivas Alexandre",
    "clubAdv": "Club Pongiste Rochelais",
    "pointsAdv": 701,
-   "ecart": 61,
+   "ecart": 54,
    "points": -4,
    "estime": false,
    "sets": [
@@ -33845,7 +33889,7 @@ window.PP_DATA = {
    "adversaire": "Tran Minh Tam",
    "clubAdv": "Club Pongiste Rochelais",
    "pointsAdv": 886,
-   "ecart": 122,
+   "ecart": 110,
    "points": -4,
    "estime": false,
    "sets": [
@@ -33875,7 +33919,7 @@ window.PP_DATA = {
    "adversaire": "Gouron Mathis",
    "clubAdv": "Club Pongiste Rochelais",
    "pointsAdv": 890,
-   "ecart": 172.5,
+   "ecart": 175,
    "points": -2,
    "estime": false,
    "sets": [
@@ -33905,7 +33949,7 @@ window.PP_DATA = {
    "adversaire": "Tran Minh Tam",
    "clubAdv": "Club Pongiste Rochelais",
    "pointsAdv": 886,
-   "ecart": 31,
+   "ecart": 21,
    "points": 6,
    "estime": false,
    "sets": [
@@ -33943,7 +33987,7 @@ window.PP_DATA = {
    "adversaire": "Rivas Alexandre",
    "clubAdv": "Club Pongiste Rochelais",
    "pointsAdv": 701,
-   "ecart": -16.5,
+   "ecart": -14,
    "points": 6,
    "estime": false,
    "sets": [
@@ -33981,7 +34025,7 @@ window.PP_DATA = {
    "adversaire": "Letot Leonard",
    "clubAdv": "Club Pongiste Rochelais",
    "pointsAdv": 934.5,
-   "ecart": 170.5,
+   "ecart": 158.5,
    "points": 10,
    "estime": false,
    "sets": [
@@ -34015,7 +34059,7 @@ window.PP_DATA = {
    "adversaire": "Gouron Mathis",
    "clubAdv": "Club Pongiste Rochelais",
    "pointsAdv": 890,
-   "ecart": 250,
+   "ecart": 243,
    "points": -1,
    "estime": false,
    "sets": [
@@ -34053,7 +34097,7 @@ window.PP_DATA = {
    "adversaire": "Rivas Alexandre",
    "clubAdv": "Club Pongiste Rochelais",
    "pointsAdv": 701,
-   "ecart": -154,
+   "ecart": -164,
    "points": 4,
    "estime": false,
    "sets": [
@@ -34083,7 +34127,7 @@ window.PP_DATA = {
    "adversaire": "Tran Minh Tam",
    "clubAdv": "Club Pongiste Rochelais",
    "pointsAdv": 886,
-   "ecart": 168.5,
+   "ecart": 171,
    "points": -3,
    "estime": false,
    "sets": [
@@ -34113,7 +34157,7 @@ window.PP_DATA = {
    "adversaire": "Letot Leonard",
    "clubAdv": "Club Pongiste Rochelais",
    "pointsAdv": 934.5,
-   "ecart": 294.5,
+   "ecart": 287.5,
    "points": -1,
    "estime": false,
    "sets": [
@@ -34143,7 +34187,7 @@ window.PP_DATA = {
    "adversaire": "Gouron Mathis",
    "clubAdv": "Club Pongiste Rochelais",
    "pointsAdv": 890,
-   "ecart": 126,
+   "ecart": 114,
    "points": -3,
    "estime": false,
    "sets": [
@@ -34181,7 +34225,7 @@ window.PP_DATA = {
    "adversaire": "Nauleau Guillaume",
    "clubAdv": "Club Pongiste Nieulais",
    "pointsAdv": 920.5,
-   "ecart": -83.5,
+   "ecart": -98.2,
    "points": 5.5,
    "estime": false,
    "sets": [
@@ -34211,7 +34255,7 @@ window.PP_DATA = {
    "adversaire": "El Ganari Idriss",
    "clubAdv": "Club Pongiste Nieulais",
    "pointsAdv": 979,
-   "ecart": -95.5,
+   "ecart": -62.5,
    "points": 4,
    "estime": false,
    "sets": [
@@ -34241,7 +34285,7 @@ window.PP_DATA = {
    "adversaire": "Chagneau Mathieu",
    "clubAdv": "Club Pongiste Nieulais",
    "pointsAdv": 795.5,
-   "ecart": -537.5,
+   "ecart": -530.5,
    "points": 0,
    "estime": false,
    "sets": [
@@ -34271,7 +34315,7 @@ window.PP_DATA = {
    "adversaire": "Chagneau Pauline",
    "clubAdv": "Club Pongiste Nieulais",
    "pointsAdv": 843,
-   "ecart": -288,
+   "ecart": -302,
    "points": 1,
    "estime": false,
    "sets": [
@@ -34301,7 +34345,7 @@ window.PP_DATA = {
    "adversaire": "Nauleau Guillaume",
    "clubAdv": "Club Pongiste Nieulais",
    "pointsAdv": 920.5,
-   "ecart": -412.5,
+   "ecart": -405.5,
    "points": 0.5,
    "estime": false,
    "sets": [
@@ -34331,7 +34375,7 @@ window.PP_DATA = {
    "adversaire": "Chagneau Pauline",
    "clubAdv": "Club Pongiste Nieulais",
    "pointsAdv": 843,
-   "ecart": -231.5,
+   "ecart": -198.5,
    "points": -12.5,
    "estime": false,
    "sets": [
@@ -34369,7 +34413,7 @@ window.PP_DATA = {
    "adversaire": "Chagneau Mathieu",
    "clubAdv": "Club Pongiste Nieulais",
    "pointsAdv": 795.5,
-   "ecart": -208.5,
+   "ecart": -223.2,
    "points": 3,
    "estime": false,
    "sets": [
@@ -34407,7 +34451,7 @@ window.PP_DATA = {
    "adversaire": "El Ganari Idriss",
    "clubAdv": "Club Pongiste Nieulais",
    "pointsAdv": 979,
-   "ecart": -152,
+   "ecart": -166,
    "points": 4,
    "estime": false,
    "sets": [
@@ -34437,7 +34481,7 @@ window.PP_DATA = {
    "adversaire": "Nauleau Guillaume",
    "clubAdv": "Club Pongiste Nieulais",
    "pointsAdv": 920.5,
-   "ecart": -154,
+   "ecart": -121,
    "points": -10,
    "estime": false,
    "sets": [
@@ -34471,7 +34515,7 @@ window.PP_DATA = {
    "adversaire": "Chagneau Pauline",
    "clubAdv": "Club Pongiste Nieulais",
    "pointsAdv": 843,
-   "ecart": -490,
+   "ecart": -483,
    "points": 0,
    "estime": false,
    "sets": [
@@ -34501,7 +34545,7 @@ window.PP_DATA = {
    "adversaire": "El Ganari Idriss",
    "clubAdv": "Club Pongiste Nieulais",
    "pointsAdv": 979,
-   "ecart": -25,
+   "ecart": -39.7,
    "points": 6,
    "estime": false,
    "sets": [
@@ -34535,7 +34579,7 @@ window.PP_DATA = {
    "adversaire": "Chagneau Mathieu",
    "clubAdv": "Club Pongiste Nieulais",
    "pointsAdv": 795.5,
-   "ecart": -335.5,
+   "ecart": -349.5,
    "points": 1,
    "estime": false,
    "sets": [
@@ -34565,7 +34609,7 @@ window.PP_DATA = {
    "adversaire": "Legeron Jerome",
    "clubAdv": "Cozes club pongiste",
    "pointsAdv": 657.5,
-   "ecart": -119.2,
+   "ecart": -170.5,
    "points": 5,
    "estime": false,
    "sets": [
@@ -34595,7 +34639,7 @@ window.PP_DATA = {
    "adversaire": "Guillon Charlie",
    "clubAdv": "Cozes club pongiste",
    "pointsAdv": 751.5,
-   "ecart": -103.5,
+   "ecart": -113.5,
    "points": -8,
    "estime": false,
    "sets": [
@@ -34625,7 +34669,7 @@ window.PP_DATA = {
    "adversaire": "Dalle Piagge Yves",
    "clubAdv": "Cozes club pongiste",
    "pointsAdv": 1039,
-   "ecart": 365.5,
+   "ecart": 315.8,
    "points": -0.5,
    "estime": false,
    "sets": [
@@ -34655,7 +34699,7 @@ window.PP_DATA = {
    "adversaire": "Blondel Eric",
    "clubAdv": "Cozes club pongiste",
    "pointsAdv": 683,
-   "ecart": -195,
+   "ecart": -178,
    "points": 3,
    "estime": false,
    "sets": [
@@ -34685,7 +34729,7 @@ window.PP_DATA = {
    "adversaire": "Legeron Jerome",
    "clubAdv": "Cozes club pongiste",
    "pointsAdv": 657.5,
-   "ecart": -16,
+   "ecart": -65.7,
    "points": -5,
    "estime": false,
    "sets": [
@@ -34719,7 +34763,7 @@ window.PP_DATA = {
    "adversaire": "Blondel Eric",
    "clubAdv": "Cozes club pongiste",
    "pointsAdv": 683,
-   "ecart": -172,
+   "ecart": -182,
    "points": 3,
    "estime": false,
    "sets": [
@@ -34753,7 +34797,7 @@ window.PP_DATA = {
    "adversaire": "Dalle Piagge Yves",
    "clubAdv": "Cozes club pongiste",
    "pointsAdv": 1039,
-   "ecart": 262.3,
+   "ecart": 211,
    "points": -1,
    "estime": false,
    "sets": [
@@ -34787,7 +34831,7 @@ window.PP_DATA = {
    "adversaire": "Guillon Charlie",
    "clubAdv": "Cozes club pongiste",
    "pointsAdv": 751.5,
-   "ecart": -126.5,
+   "ecart": -109.5,
    "points": 4,
    "estime": false,
    "sets": [
@@ -34817,7 +34861,7 @@ window.PP_DATA = {
    "adversaire": "Legeron Jerome",
    "clubAdv": "Cozes club pongiste",
    "pointsAdv": 657.5,
-   "ecart": -197.5,
+   "ecart": -207.5,
    "points": 3,
    "estime": false,
    "sets": [
@@ -34847,7 +34891,7 @@ window.PP_DATA = {
    "adversaire": "Blondel Eric",
    "clubAdv": "Cozes club pongiste",
    "pointsAdv": 683,
-   "ecart": 9.5,
+   "ecart": -40.2,
    "points": 6,
    "estime": false,
    "sets": [
@@ -34866,7 +34910,7 @@ window.PP_DATA = {
    ],
    "setsScore": "3-0",
    "resultat": "V",
-   "perf": true,
+   "perf": false,
    "contrePerf": false
   },
   {
@@ -34877,7 +34921,7 @@ window.PP_DATA = {
    "adversaire": "Guillon Charlie",
    "clubAdv": "Cozes club pongiste",
    "pointsAdv": 751.5,
-   "ecart": -25.2,
+   "ecart": -76.5,
    "points": -5,
    "estime": false,
    "sets": [
@@ -34915,7 +34959,7 @@ window.PP_DATA = {
    "adversaire": "Dalle Piagge Yves",
    "clubAdv": "Cozes club pongiste",
    "pointsAdv": 1039,
-   "ecart": 161,
+   "ecart": 178,
    "points": -2,
    "estime": false,
    "sets": [
@@ -34949,7 +34993,7 @@ window.PP_DATA = {
    "adversaire": "Gonny Muriel",
    "clubAdv": "Saintes USSTT",
    "pointsAdv": 597,
-   "ecart": -57.5,
+   "ecart": -22,
    "points": 5,
    "estime": false,
    "sets": [
@@ -34987,7 +35031,7 @@ window.PP_DATA = {
    "adversaire": "Carrere Max",
    "clubAdv": "Saintes USSTT",
    "pointsAdv": 514,
-   "ecart": -230,
+   "ecart": -232.5,
    "points": 2,
    "estime": false,
    "sets": [
@@ -35017,7 +35061,7 @@ window.PP_DATA = {
    "adversaire": "Bensa Lucas",
    "clubAdv": "Saintes USSTT",
    "pointsAdv": 726.5,
-   "ecart": 113,
+   "ecart": 96.5,
    "points": 10,
    "estime": false,
    "sets": [
@@ -35055,7 +35099,7 @@ window.PP_DATA = {
    "adversaire": "Bonhomme Didier",
    "clubAdv": "Saintes USSTT",
    "pointsAdv": 589,
-   "ecart": -246,
+   "ecart": -261.5,
    "points": 2,
    "estime": false,
    "sets": [
@@ -35085,7 +35129,7 @@ window.PP_DATA = {
    "adversaire": "Gonny Muriel",
    "clubAdv": "Saintes USSTT",
    "pointsAdv": 597,
-   "ecart": -16.5,
+   "ecart": -33,
    "points": 7,
    "estime": false,
    "sets": [
@@ -35123,7 +35167,7 @@ window.PP_DATA = {
    "adversaire": "Bonhomme Didier",
    "clubAdv": "Saintes USSTT",
    "pointsAdv": 589,
-   "ecart": -155,
+   "ecart": -157.5,
    "points": 3,
    "estime": false,
    "sets": [
@@ -35153,7 +35197,7 @@ window.PP_DATA = {
    "adversaire": "Bensa Lucas",
    "clubAdv": "Saintes USSTT",
    "pointsAdv": 726.5,
-   "ecart": 72,
+   "ecart": 107.5,
    "points": -4.5,
    "estime": false,
    "sets": [
@@ -35187,7 +35231,7 @@ window.PP_DATA = {
    "adversaire": "Carrere Max",
    "clubAdv": "Saintes USSTT",
    "pointsAdv": 514,
-   "ecart": -321,
+   "ecart": -336.5,
    "points": 1,
    "estime": false,
    "sets": [
@@ -35217,7 +35261,7 @@ window.PP_DATA = {
    "adversaire": "Gonny Muriel",
    "clubAdv": "Saintes USSTT",
    "pointsAdv": 597,
-   "ecart": -147,
+   "ecart": -149.5,
    "points": -10,
    "estime": false,
    "sets": [
@@ -35251,7 +35295,7 @@ window.PP_DATA = {
    "adversaire": "Bonhomme Didier",
    "clubAdv": "Saintes USSTT",
    "pointsAdv": 589,
-   "ecart": -24.5,
+   "ecart": -41,
    "points": 7,
    "estime": false,
    "sets": [
@@ -35281,7 +35325,7 @@ window.PP_DATA = {
    "adversaire": "Carrere Max",
    "clubAdv": "Saintes USSTT",
    "pointsAdv": 514,
-   "ecart": -140.5,
+   "ecart": -105,
    "points": 3,
    "estime": false,
    "sets": [
@@ -35311,7 +35355,7 @@ window.PP_DATA = {
    "adversaire": "Bensa Lucas",
    "clubAdv": "Saintes USSTT",
    "pointsAdv": 726.5,
-   "ecart": -108.5,
+   "ecart": -124,
    "points": -8,
    "estime": false,
    "sets": [
@@ -35341,7 +35385,7 @@ window.PP_DATA = {
    "adversaire": "Lignier Olivier",
    "clubAdv": "Saintes USSTT",
    "pointsAdv": 572,
-   "ecart": -326.7,
+   "ecart": -379.2,
    "points": 1,
    "estime": false,
    "sets": [
@@ -35375,7 +35419,7 @@ window.PP_DATA = {
    "adversaire": "Audebeau Jean",
    "clubAdv": "Saintes USSTT",
    "pointsAdv": 607,
-   "ecart": -542,
+   "ecart": -580.7,
    "points": 0.5,
    "estime": false,
    "sets": [
@@ -35405,7 +35449,7 @@ window.PP_DATA = {
    "adversaire": "Jedat Gunter",
    "clubAdv": "Saintes USSTT",
    "pointsAdv": 899,
-   "ecart": -194.2,
+   "ecart": -160.7,
    "points": 3,
    "estime": false,
    "sets": [
@@ -35439,7 +35483,7 @@ window.PP_DATA = {
    "adversaire": "Combaud Loann",
    "clubAdv": "Saintes USSTT",
    "pointsAdv": 838.75,
-   "ecart": -289.7,
+   "ecart": -305.2,
    "points": 2,
    "estime": false,
    "sets": [
@@ -35473,7 +35517,7 @@ window.PP_DATA = {
    "adversaire": "Jedat Gunter",
    "clubAdv": "Saintes USSTT",
    "pointsAdv": 899,
-   "ecart": 0.3,
+   "ecart": -52.2,
    "points": 7,
    "estime": false,
    "sets": [
@@ -35496,7 +35540,7 @@ window.PP_DATA = {
    ],
    "setsScore": "3-1",
    "resultat": "V",
-   "perf": true,
+   "perf": false,
    "contrePerf": false
   },
   {
@@ -35507,7 +35551,7 @@ window.PP_DATA = {
    "adversaire": "Audebeau Jean",
    "clubAdv": "Saintes USSTT",
    "pointsAdv": 607,
-   "ecart": -521.5,
+   "ecart": -537,
    "points": 0.5,
    "estime": false,
    "sets": [
@@ -35537,7 +35581,7 @@ window.PP_DATA = {
    "adversaire": "Lignier Olivier",
    "clubAdv": "Saintes USSTT",
    "pointsAdv": 572,
-   "ecart": -521.2,
+   "ecart": -487.7,
    "points": 0,
    "estime": false,
    "sets": [
@@ -35571,7 +35615,7 @@ window.PP_DATA = {
    "adversaire": "Combaud Loann",
    "clubAdv": "Saintes USSTT",
    "pointsAdv": 838.75,
-   "ecart": -310.2,
+   "ecart": -349,
    "points": 2,
    "estime": false,
    "sets": [
@@ -35601,7 +35645,7 @@ window.PP_DATA = {
    "adversaire": "Audebeau Jean",
    "clubAdv": "Saintes USSTT",
    "pointsAdv": 607,
-   "ecart": -291.7,
+   "ecart": -344.2,
    "points": 2,
    "estime": false,
    "sets": [
@@ -35631,7 +35675,7 @@ window.PP_DATA = {
    "adversaire": "Jedat Gunter",
    "clubAdv": "Saintes USSTT",
    "pointsAdv": 899,
-   "ecart": -229.5,
+   "ecart": -245,
    "points": 4,
    "estime": false,
    "sets": [
@@ -35665,7 +35709,7 @@ window.PP_DATA = {
    "adversaire": "Lignier Olivier",
    "clubAdv": "Saintes USSTT",
    "pointsAdv": 572,
-   "ecart": -577,
+   "ecart": -615.7,
    "points": 0,
    "estime": false,
    "sets": [
@@ -35695,7 +35739,7 @@ window.PP_DATA = {
    "adversaire": "Combaud Loann",
    "clubAdv": "Saintes USSTT",
    "pointsAdv": 838.75,
-   "ecart": -254.5,
+   "ecart": -221,
    "points": 2,
    "estime": false,
    "sets": [
@@ -35725,7 +35769,7 @@ window.PP_DATA = {
    "adversaire": "Douteau Philippe",
    "clubAdv": "Club Pongiste Nieulais",
    "pointsAdv": 1021.5,
-   "ecart": 408,
+   "ecart": 404,
    "points": 0,
    "estime": false,
    "sets": [
@@ -35755,7 +35799,7 @@ window.PP_DATA = {
    "adversaire": "Brochec Alain",
    "clubAdv": "Club Pongiste Nieulais",
    "pointsAdv": 826,
-   "ecart": 199.8,
+   "ecart": 177,
    "points": -2,
    "estime": false,
    "sets": [
@@ -35789,7 +35833,7 @@ window.PP_DATA = {
    "adversaire": "Jornet Colin",
    "clubAdv": "Club Pongiste Nieulais",
    "pointsAdv": 544,
-   "ecart": -89.5,
+   "ecart": -80.5,
    "points": 5.5,
    "estime": false,
    "sets": [
@@ -35819,7 +35863,7 @@ window.PP_DATA = {
    "adversaire": "Chacun Anton",
    "clubAdv": "Club Pongiste Nieulais",
    "pointsAdv": 706,
-   "ecart": 197.5,
+   "ecart": 203.5,
    "points": -2,
    "estime": false,
    "sets": [
@@ -35857,7 +35901,7 @@ window.PP_DATA = {
    "adversaire": "Jornet Colin",
    "clubAdv": "Club Pongiste Nieulais",
    "pointsAdv": 544,
-   "ecart": -69.5,
+   "ecart": -73.5,
    "points": 6,
    "estime": false,
    "sets": [
@@ -35887,7 +35931,7 @@ window.PP_DATA = {
    "adversaire": "Brochec Alain",
    "clubAdv": "Club Pongiste Nieulais",
    "pointsAdv": 826,
-   "ecart": 317.5,
+   "ecart": 323.5,
    "points": -0.5,
    "estime": false,
    "sets": [
@@ -35921,7 +35965,7 @@ window.PP_DATA = {
    "adversaire": "Douteau Philippe",
    "clubAdv": "Club Pongiste Nieulais",
    "pointsAdv": 1021.5,
-   "ecart": 388,
+   "ecart": 397,
    "points": -0.5,
    "estime": false,
    "sets": [
@@ -35951,7 +35995,7 @@ window.PP_DATA = {
    "adversaire": "Chacun Anton",
    "clubAdv": "Club Pongiste Nieulais",
    "pointsAdv": 706,
-   "ecart": 79.8,
+   "ecart": 57,
    "points": 7,
    "estime": false,
    "sets": [
@@ -35981,7 +36025,7 @@ window.PP_DATA = {
    "adversaire": "Brochec Alain",
    "clubAdv": "Club Pongiste Nieulais",
    "pointsAdv": 826,
-   "ecart": 212.5,
+   "ecart": 208.5,
    "points": -1,
    "estime": false,
    "sets": [
@@ -36019,7 +36063,7 @@ window.PP_DATA = {
    "adversaire": "Jornet Colin",
    "clubAdv": "Club Pongiste Nieulais",
    "pointsAdv": 544,
-   "ecart": 35.5,
+   "ecart": 41.5,
    "points": 8,
    "estime": false,
    "sets": [
@@ -36049,7 +36093,7 @@ window.PP_DATA = {
    "adversaire": "Douteau Philippe",
    "clubAdv": "Club Pongiste Nieulais",
    "pointsAdv": 1021.5,
-   "ecart": 395.3,
+   "ecart": 372.5,
    "points": -0.5,
    "estime": false,
    "sets": [
@@ -36083,7 +36127,7 @@ window.PP_DATA = {
    "adversaire": "Chacun Anton",
    "clubAdv": "Club Pongiste Nieulais",
    "pointsAdv": 706,
-   "ecart": 72.5,
+   "ecart": 81.5,
    "points": -4.5,
    "estime": false,
    "sets": [
@@ -36113,7 +36157,7 @@ window.PP_DATA = {
    "adversaire": "Martin Romain",
    "clubAdv": "Club Pongiste Rochelais",
    "pointsAdv": 1226,
-   "ecart": -108.5,
+   "ecart": -119.7,
    "points": 5,
    "estime": false,
    "sets": [
@@ -36143,7 +36187,7 @@ window.PP_DATA = {
    "adversaire": "Gallois Tyloan",
    "clubAdv": "Club Pongiste Rochelais",
    "pointsAdv": 1170.379882813,
-   "ecart": -32.1,
+   "ecart": -34.1,
    "points": -10,
    "estime": false,
    "sets": [
@@ -36181,7 +36225,7 @@ window.PP_DATA = {
    "adversaire": "Babeau Jean-Luc",
    "clubAdv": "Club Pongiste Rochelais",
    "pointsAdv": 1279.5,
-   "ecart": -71.5,
+   "ecart": -64,
    "points": -7,
    "estime": false,
    "sets": [
@@ -36211,7 +36255,7 @@ window.PP_DATA = {
    "adversaire": "Petit Matthias",
    "clubAdv": "Club Pongiste Rochelais",
    "pointsAdv": 1643.379882813,
-   "ecart": 164.9,
+   "ecart": 158.9,
    "points": -3,
    "estime": false,
    "sets": [
@@ -36245,7 +36289,7 @@ window.PP_DATA = {
    "adversaire": "Babeau Jean-Luc",
    "clubAdv": "Club Pongiste Rochelais",
    "pointsAdv": 1279.5,
-   "ecart": -55,
+   "ecart": -66.2,
    "points": 6,
    "estime": false,
    "sets": [
@@ -36279,7 +36323,7 @@ window.PP_DATA = {
    "adversaire": "Gallois Tyloan",
    "clubAdv": "Club Pongiste Rochelais",
    "pointsAdv": 1170.379882813,
-   "ecart": -308.1,
+   "ecart": -314.1,
    "points": 0.5,
    "estime": false,
    "sets": [
@@ -36317,7 +36361,7 @@ window.PP_DATA = {
    "adversaire": "Martin Romain",
    "clubAdv": "Club Pongiste Rochelais",
    "pointsAdv": 1226,
-   "ecart": -125,
+   "ecart": -117.5,
    "points": 4,
    "estime": false,
    "sets": [
@@ -36347,7 +36391,7 @@ window.PP_DATA = {
    "adversaire": "Petit Matthias",
    "clubAdv": "Club Pongiste Rochelais",
    "pointsAdv": 1643.379882813,
-   "ecart": 440.9,
+   "ecart": 438.9,
    "points": -0.5,
    "estime": false,
    "sets": [
@@ -36377,7 +36421,7 @@ window.PP_DATA = {
    "adversaire": "Gallois Tyloan",
    "clubAdv": "Club Pongiste Rochelais",
    "pointsAdv": 1170.379882813,
-   "ecart": -164.1,
+   "ecart": -175.4,
    "points": 2,
    "estime": false,
    "sets": [
@@ -36407,7 +36451,7 @@ window.PP_DATA = {
    "adversaire": "Babeau Jean-Luc",
    "clubAdv": "Club Pongiste Rochelais",
    "pointsAdv": 1279.5,
-   "ecart": -199,
+   "ecart": -205,
    "points": 3,
    "estime": false,
    "sets": [
@@ -36445,7 +36489,7 @@ window.PP_DATA = {
    "adversaire": "Martin Romain",
    "clubAdv": "Club Pongiste Rochelais",
    "pointsAdv": 1226,
-   "ecart": 23.5,
+   "ecart": 21.5,
    "points": -5,
    "estime": false,
    "sets": [
@@ -36483,7 +36527,7 @@ window.PP_DATA = {
    "adversaire": "Petit Matthias",
    "clubAdv": "Club Pongiste Rochelais",
    "pointsAdv": 1643.379882813,
-   "ecart": 292.4,
+   "ecart": 299.9,
    "points": -1,
    "estime": false,
    "sets": [
@@ -36521,7 +36565,7 @@ window.PP_DATA = {
    "adversaire": "N'Guyen Vesnah",
    "clubAdv": "NANTES ST MEDARD DOULON",
    "pointsAdv": 1633.75,
-   "ecart": 629.8,
+   "ecart": 615,
    "points": 0,
    "estime": false,
    "sets": null,
@@ -36538,7 +36582,7 @@ window.PP_DATA = {
    "adversaire": "Metais Sylvain",
    "clubAdv": "TT GENETOUZE / VENANSAULT",
    "pointsAdv": 1447.879882813,
-   "ecart": 443.9,
+   "ecart": 429.1,
    "points": 0,
    "estime": false,
    "sets": null,
@@ -36555,7 +36599,7 @@ window.PP_DATA = {
    "adversaire": "Diep Guillaume",
    "clubAdv": "NANTES TENNIS DE TABLE",
    "pointsAdv": 828.75,
-   "ecart": -175.2,
+   "ecart": -190,
    "points": 1.5,
    "estime": false,
    "sets": null,
@@ -36572,7 +36616,7 @@ window.PP_DATA = {
    "adversaire": "Boixiere Wilfried",
    "clubAdv": "Club Pongiste Nieulais",
    "pointsAdv": 732.125,
-   "ecart": -271.9,
+   "ecart": -286.6,
    "points": 1.5,
    "estime": false,
    "sets": null,
@@ -36589,7 +36633,7 @@ window.PP_DATA = {
    "adversaire": "Fosse Steven",
    "clubAdv": "COQS PEUJARDAIS",
    "pointsAdv": 826.375,
-   "ecart": -177.6,
+   "ecart": -192.4,
    "points": 2.2,
    "estime": false,
    "sets": null,
@@ -36606,13 +36650,13 @@ window.PP_DATA = {
    "adversaire": "Humbert Matisse",
    "clubAdv": "MACHECOUL GDRTT",
    "pointsAdv": 1014.375,
-   "ecart": 10.4,
+   "ecart": -4.4,
    "points": 3,
    "estime": false,
    "sets": null,
    "setsScore": null,
    "resultat": "V",
-   "perf": true,
+   "perf": false,
    "contrePerf": false
   },
   {
@@ -36623,7 +36667,7 @@ window.PP_DATA = {
    "adversaire": "Venturi Theo",
    "clubAdv": "Club Pongiste Nieulais",
    "pointsAdv": 1043.5,
-   "ecart": 39.5,
+   "ecart": 24.8,
    "points": 5.2,
    "estime": false,
    "sets": null,
@@ -36640,7 +36684,7 @@ window.PP_DATA = {
    "adversaire": "Vanpoucke Antonin",
    "clubAdv": "Marans-Courcon ALTT",
    "pointsAdv": 1046.25,
-   "ecart": 42.3,
+   "ecart": 27.5,
    "points": 5.2,
    "estime": false,
    "sets": null,
@@ -36657,7 +36701,7 @@ window.PP_DATA = {
    "adversaire": "Naudin Bastien",
    "clubAdv": "SAINTE-MAURE TENNIS DE TABLE",
    "pointsAdv": 1020,
-   "ecart": 16,
+   "ecart": 1.3,
    "points": 5.2,
    "estime": false,
    "sets": null,
