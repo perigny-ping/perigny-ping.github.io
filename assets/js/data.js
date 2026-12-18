@@ -5779,7 +5779,7 @@ window.PP_DATA = {
    "famille": "Vétérans",
    "licence": "4454932",
    "sexe": "H",
-   "type": "Loisir",
+   "type": "Compétition",
    "classe": 5,
    "points": 537,
    "pointsOfficiels": 537,
